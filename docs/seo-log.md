@@ -774,3 +774,9 @@ Verification: tsc, eslint 0, build, seo:validate PASS (0 required missing), seo:
 - Indexing: no pages changed since the 27 Nov submission list; Bing not possible (no key); IndexNow 403 UserForbiddedToAccessSite.
 - Tracker: no rows due (earliest check_on 3 Dec).
 - Changes: none (no fresh data to justify a change).
+
+## Run 22: 28 Nov 2026 20:43 UTC (02:13 IST run, no indexing by rule)
+- Search Console and Bing not measured: both key files still missing (fifth run in a row).
+- Bots unchanged: Googlebot, OAI-SearchBot, PerplexityBot, ClaudeBot, browser 200; Bingbot 403, GPTBot 429.
+- Tracker: no rows due (earliest check_on 3 Dec).
+- Changes: none (no fresh data).

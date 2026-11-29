@@ -1125,6 +1125,23 @@ What it costs
 | ~$5,000 | $120–$160 | 24–31% ($5K–$10K)
 | $10,000+ | $180–$280 | 19–26% ($10K–$25K)
 From our cost per booked call and close rate benchmarks. Model your own with the cost per booked call calculator . We work remotely with clients in the US, UK, Canada and Australia.
+High-ticket lead generation: direct answers
+
+## What is high-ticket lead generation?
+High-ticket lead generation finds and qualifies buyers for offers of roughly $3,000 to $25,000, then books them onto sales calls. Because each sale is large, the system filters hard on budget and fit before a call is booked.
+
+## How do you get high-ticket clients?
+Use ads or content that show real results, a short application that asks about budget and timeline, fast follow-up, and a sales call with someone who has already seen proof. Read how to get high-ticket clients .
+
+## What results have high-ticket funnels produced?
+An executive consulting funnel collected $150,348 in five days, including 30 high-ticket done-for-you programs worth $65,600. A fitness coaching funnel collected $203,941 in 11 days, including 35 mastermind clients worth $89,000.
+
+## Published high-ticket funnel results
+| | Case study | High-ticket sales | Total revenue | Period
+| Executive consulting | 30 done-for-you programs ($65,600) | $150,348 | 5 days
+| Fitness coaching | 35 mastermind clients ($89,000) | $203,941 | 11 days
+| Digital media agency | 28 mastermind enrollments ($68,292) | $157,184 | Not stated
+Source: published campaigns on this site, each with the ad spend shown in the original post. Results vary by offer, market and budget.
 COMMON QUESTIONS
 
 ## Frequently Asked Questions About High Ticket Lead Gen
@@ -1987,6 +2004,16 @@ Highest booking rate when answered. Best within the first few minutes, triggered
 ### Email
 Useful for the record and for details, but rarely the fastest way to start a conversation.
 Pair fast response with qualification and booking: see appointment setting and CRM automation .
+Speed to lead: direct answers
+
+## What is speed to lead?
+Speed to lead is the time between a person submitting a form and your first contact with them. The shorter it is, the more leads you reach while they still remember asking. Our system makes first contact in under 3 minutes by call, SMS and WhatsApp.
+
+## Why does speed to lead matter?
+Interest fades fast, and many people fill in more than one form, so the first business to respond usually gets the conversation. Read our speed to lead statistics for the research.
+
+## How does speed to lead affect show rates?
+Fast contact plus instant confirmation and reminders keeps booked calls on the calendar. Our appointment setting system averages an 88.3% call show-up rate.
 SPEED TO LEAD FAQ
 
 ## Frequently Asked Questions
@@ -2493,6 +2520,16 @@ QualifiedLeadsX™ Agreement
 Signed & sealed
 90-Day
 Guarantee
+Outsourced sales closers: direct answers
+
+## What does an outsourced sales closer do?
+An outsourced closer takes your booked sales calls, runs the conversation and closes the deal on your behalf, usually on commission or a base plus commission. They work best when calls are pre-qualified so they spend their time on buyers.
+
+## How do I know if my calls are ready for a closer?
+Check your show rate and close rate first. If booked calls do not show up or are not qualified, fix lead quality and follow-up before adding a closer. See our close rate benchmarks .
+
+## What does a good booked-call funnel look like?
+For a med spa with three New York clinics, 453 booked appointments led to 303 attended visits and 247 paying clients, with $74,100 in revenue. That is the kind of pipeline a closer can convert.
 
 ## Frequently Asked Questions
 
@@ -2672,13 +2709,30 @@ Creative burns out within weeks. Agencies need the same creative pipeline they s
 
 ### 05 Judging on cost per lead
 Cheap leads that never book cost more than expensive leads that close. Track cost per booked call and cost per signed retainer; model yours with the CAC calculator .
+Agency client acquisition: direct answers
+
+## How do marketing agencies get more clients?
+Pair one clear offer for one niche with ads that show real client results, a short application that filters for budget, and fast follow-up that books strategy calls. Retargeting with case studies warms prospects before they apply.
+
+## What results have agency acquisition systems produced?
+A B2B agency tracked $846,000 in 2025 revenue from 235 clients closed at an average deal of $3,600. A med spa marketing agency closed 178 clients and $639,000 in sales in two months. See the $846K agency case study .
+
+## Should an agency outsource appointment setting?
+Often, yes, once lead flow is steady. A setter who contacts every lead within minutes and books qualified calls frees the founder to close. See appointment setting for agencies .
+
+## Published agency and info-business results
+| | Case study | Result | Revenue | Period
+| B2B agency | 235 clients, $3,600 average deal | $846,000 | 2025
+| Med spa marketing agency | 178 clients closed | $639,000 | 2 months
+| Digital media agency | 1,202 low-ticket offers, 28 mastermind enrollments | $157,184 | Not stated
+Source: published campaigns on this site, each with the ad spend shown in the original post. Results vary by offer, market and budget.
 Agency Growth FAQs
 
 ### Frequently Asked Questions
 How do marketing agencies generate qualified leads without cold email or referrals? Modern agencies replace cold outreach with a high-converting Video Sales Letter (VSL) funnel paired with broad Meta ads. Rather than spamming inboxes with automated sequences that risk domain blacklisting, this system presents a proprietary, commercial mechanism directly to CEOs, CMOs, and founders on Facebook and Instagram, and books pre-qualified discovery calls on your calendar.
 What is the typical cost per booked retainer call for a digital agency? Across our managed agency partner accounts, the average Cost Per Qualified Booked Call ranges from $140 to $250. Because prospects watch a 12-minute case study breakdown and pass through strict revenue gating ($5,000+ liquid budget requirement), agency closers achieve a 25% to 35% close rate on high-ticket retainers ($3,000 to $25,000/mo).
 Why do white-label lead generation and cold outreach fail for agencies in 2026? Google and Microsoft have enforced strict DMARC, DKIM, and spam rate thresholds, dropping cold email inbox delivery rates below 15%. Furthermore, white-label agencies share commoditized lead lists across multiple competitors. In contrast, our direct-to-consumer VSL funnel builds proprietary branded authority that positions your agency as a category-of-one market leader.
-We are an agency ourselves—why not just run ads internally? Most agencies are trapped working in their business rather than on it. Delivering for clients eats your creative bandwidth. We provide the dedicated operational focus, vetted $150M+ VSL frameworks, and proprietary lead qualification filters so you don't waste 6 months in internal trial-and-error.
+We are an agency ourselves, so why not just run ads internally? Most agencies are trapped working in their business rather than on it. Delivering for clients eats your creative bandwidth. We provide the dedicated operational focus, vetted $150M+ VSL frameworks, and proprietary lead qualification filters so you don't waste 6 months in internal trial-and-error.
 Will this work if we sell specialized services like Web3, SEO, or custom software dev? Yes. The core mechanism of the VSL funnel is translating specialized, technical services into clear commercial outcomes (revenue, efficiency, CAC reduction) that non-technical CEOs and CMOs gladly pay premium retainers for.
 How does this prevent commoditization and price haggling? A VSL positions your agency around a proprietary, branded mechanism rather than a generic deliverable (e.g. 'Custom Growth Engine' vs 'We do Facebook Ads'). When prospects view you as a strategic category-of-one partner, price shopping evaporates.
 What monthly retainer size does this system best support? The system is optimized for monthly agency retainers ranging from $3,000/mo to $25,000/mo+, as well as enterprise project fees exceeding $15,000.
@@ -3574,6 +3628,22 @@ Volume for a team of agents, with lead routing and reporting through CRM automat
 ### Pay-per-lead sellers
 Our 2,440-lead final expense campaign was run for a pay-per-lead client.
 Insurance advertising and telemarketing rules (including consent to be contacted) vary by state and channel. You and your compliance team approve the ads, form and consent language before launch.
+Final expense leads: direct answers
+
+## How much do final expense leads cost?
+In one published campaign, $19,011.31 in Meta ads produced 2,440 exclusive final expense leads for a pay-per-lead client in a month, $7.79 per lead. Prices vary by state, age band and season, so judge every source on cost per policy, not cost per lead.
+
+## Are exclusive final expense leads better than shared leads?
+Usually, yes. Shared leads are sold to several agents, so the first caller wins and the rest waste dials. Exclusive leads from your own campaign go to you only, which raises contact and close rates. Read our guide to the best leads for insurance agents .
+
+## How fast should I call a final expense lead?
+Within minutes. Final expense prospects often fill in more than one form, so speed decides who gets the conversation. Our system contacts new leads in under 3 minutes by call, SMS and WhatsApp.
+
+## Published insurance lead campaigns
+| | Campaign | Ad spend | Leads | Cost per lead
+| Final expense, pay-per-lead client (one month) | $19,011.31 | 2,440 | $7.79
+| Life insurance agents (14 days) | $990 | 55 | About $18
+Source: published campaigns on this site, each with the ad spend shown in the original post. Results vary by offer, market and budget.
 
 ## Final expense leads: frequently asked questions
 
@@ -4447,6 +4517,19 @@ QualifiedLeadsX™ Agreement
 Signed & sealed
 90-Day
 Guarantee
+Solar leads: direct answers
+
+## How do you qualify solar leads?
+Ask about home ownership, roof and electricity bill before booking, and verify the phone number with a one-time code. Only homeowners who fit are booked for a consultation.
+
+## Do you use free solar or government handout ads?
+No. Misleading offers attract people who do not qualify and can get ad accounts restricted. We use clear, accurate offers aimed at homeowners actively looking at solar.
+
+## Published solar campaigns
+| | Campaign | Ad spend | Leads | Cost per lead
+| Solar, California and Texas (5 days) | $3,642.68 | 353 OTP-verified | $10.32
+| Solar client (15 days) | About $6,000 | 232 qualified homeowners | About $26
+Source: published campaigns on this site, each with the ad spend shown in the original post. Results vary by offer, market and budget.
 
 ## Frequently Asked Questions
 
@@ -4614,6 +4697,22 @@ QualifiedLeadsX™ Agreement
 Signed & sealed
 90-Day
 Guarantee
+Real estate investor leads: direct answers
+
+## How much do motivated seller leads cost?
+In one published campaign, $4,397 in Meta ads produced 157 motivated home seller leads in 7 days, $28 per lead. Offers such as a cash offer in 24 hours or selling as-is drove the response.
+
+## Do Facebook ads work for luxury real estate?
+In published campaigns, a luxury condo client received 69 qualified leads in 5 days from $798 ($11.57 each), and another campaign booked 10 qualified buyer appointments in 24 hours from $172.90.
+
+## Published real estate campaigns
+| | Campaign | Ad spend | Result | Cost
+| Motivated home sellers (7 days) | $4,397 | 157 seller leads | $28 per lead
+| Texas real estate (3 months) | $49,888 | 2,279 OTP-verified leads | About $22 per lead
+| Luxury condos (5 days) | $798 | 69 qualified leads | $11.57 per lead
+| Real estate client (14 days) | $860 | 71 qualified leads | $12.12 per lead
+| Luxury real estate (24 hours) | $172.90 | 10 buyer appointments | $17.29 per appointment
+Source: published campaigns on this site, each with the ad spend shown in the original post. Results vary by offer, market and budget.
 
 ## Frequently Asked Questions
 
@@ -4731,6 +4830,23 @@ QualifiedLeadsX™ Agreement
 Signed & sealed
 90-Day
 Guarantee
+Home improvement leads: direct answers
+
+## How much do home improvement leads cost?
+In our published campaigns, home improvement leads cost $5.10 to $23.82 each. A New York garage door and kitchen remodeling client got 361 pre-qualified inquiries for $1,840, and a Texas remodeler got 542 leads in 30 days for $12,911.
+
+## Can Meta ads book remodeling appointments?
+Yes. A New York kitchen remodeling campaign booked 337 appointments in 19 days from $1,621 in ads, $4.81 per appointment, from cold traffic with tested ad angles.
+
+## Are these leads shared with other contractors?
+No. Every lead comes from a campaign run in your own ad account, so it is never sold to a competing contractor.
+
+## Published home improvement campaigns
+| | Campaign | Ad spend | Result | Cost
+| Kitchen remodeling, New York (19 days) | $1,621 | 337 booked appointments | $4.81 per appointment
+| Garage doors and kitchens, New York | $1,840 | 361 pre-qualified inquiries | $5.10 per lead
+| Remodeler, Texas (30 days) | $12,911 | 542 leads | $23.82 per lead
+Source: published campaigns on this site, each with the ad spend shown in the original post. Results vary by offer, market and budget.
 
 ## Frequently Asked Questions
 

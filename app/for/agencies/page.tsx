@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 import Link from "next/link";
 import { ShortAnswer } from "@/components/seo/ShortAnswer";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
@@ -65,7 +67,7 @@ const agencyFaqs = [
     a: "Google and Microsoft have enforced strict DMARC, DKIM, and spam rate thresholds, dropping cold email inbox delivery rates below 15%. Furthermore, white-label agencies share commoditized lead lists across multiple competitors. In contrast, our direct-to-consumer VSL funnel builds proprietary branded authority that positions your agency as a category-of-one market leader.",
   },
   {
-    q: "We are an agency ourselves—why not just run ads internally?",
+    q: "We are an agency ourselves, so why not just run ads internally?",
     a: "Most agencies are trapped working in their business rather than on it. Delivering for clients eats your creative bandwidth. We provide the dedicated operational focus, vetted $150M+ VSL frameworks, and proprietary lead qualification filters so you don't waste 6 months in internal trial-and-error.",
   },
   {
@@ -296,6 +298,7 @@ export default function AgenciesLandingPage() {
 
       <DeepDive content={agenciesDeepDive} />
 
+      <AnswerSection content={answerContent["/for/agencies"]} />
       {/* FAQs */}
       <section className="py-20 bg-base/50 border-t border-line">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">

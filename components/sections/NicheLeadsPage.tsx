@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 import type { ReactNode } from "react";
 import { site } from "@/lib/site";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
@@ -100,6 +102,8 @@ export function NicheLeadsPage(p: NicheLeadsPageProps) {
         </section>
 
         <DeepDive content={p.content} />
+
+        <AnswerSection content={answerContent[p.path]} />
 
         <section className="py-16 border-t border-line">
           <div className="max-w-4xl mx-auto px-4 sm:px-6">

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 import Link from "next/link";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
 import { Nav } from "@/components/layout/Nav";
@@ -265,6 +267,7 @@ export default function HighTicketLeadGenPage() {
 
       <DeepDive content={highTicketDeepDive} />
 
+      <AnswerSection content={answerContent["/high-ticket-lead-generation"]} />
       {/* Frequently Asked Questions */}
       <section className="py-16 sm:py-24 border-t border-line bg-panel/40">
         <div className="container-x max-w-4xl">

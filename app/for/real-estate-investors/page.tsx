@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 import Link from "next/link";
 import { site, defaultOgImage } from "@/lib/site";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
@@ -228,6 +230,7 @@ export default function RealEstateInvestorsPage() {
 
         <ProofStack variant="full" />
 
+        <AnswerSection content={answerContent["/for/real-estate-investors"]} />
         {/* FAQs */}
         <section className="py-16">
           <div className="max-w-4xl mx-auto px-4 sm:px-6">

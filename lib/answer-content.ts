@@ -295,4 +295,192 @@ export const answerContent: Record<string, AnswerContent> = {
     ],
     table: appointmentTable,
   },
+  "/final-expense-leads": {
+    eyebrow: "Final expense leads: direct answers",
+    items: [
+      {
+        q: "How much do final expense leads cost?",
+        a: "In one published campaign, $19,011.31 in Meta ads produced 2,440 exclusive final expense leads for a pay-per-lead client in a month, $7.79 per lead. Prices vary by state, age band and season, so judge every source on cost per policy, not cost per lead.",
+      },
+      {
+        q: "Are exclusive final expense leads better than shared leads?",
+        a: "Usually, yes. Shared leads are sold to several agents, so the first caller wins and the rest waste dials. Exclusive leads from your own campaign go to you only, which raises contact and close rates. Read our guide to the [best leads for insurance agents](/blog/best-leads-for-insurance-agents).",
+      },
+      {
+        q: "How fast should I call a final expense lead?",
+        a: "Within minutes. Final expense prospects often fill in more than one form, so speed decides who gets the conversation. Our system contacts new leads in under 3 minutes by call, SMS and WhatsApp.",
+      },
+    ],
+    table: {
+      title: "Published insurance lead campaigns",
+      head: ["Campaign", "Ad spend", "Leads", "Cost per lead"],
+      rows: [
+        ["Final expense, pay-per-lead client (one month)", "$19,011.31", "2,440", "$7.79"],
+        ["Life insurance agents (14 days)", "$990", "55", "About $18"],
+      ],
+      source: SRC,
+    },
+  },
+  "/for/agencies": {
+    eyebrow: "Agency client acquisition: direct answers",
+    items: [
+      {
+        q: "How do marketing agencies get more clients?",
+        a: "Pair one clear offer for one niche with ads that show real client results, a short application that filters for budget, and fast follow-up that books strategy calls. Retargeting with case studies warms prospects before they apply.",
+      },
+      {
+        q: "What results have agency acquisition systems produced?",
+        a: "A B2B agency tracked $846,000 in 2025 revenue from 235 clients closed at an average deal of $3,600. A med spa marketing agency closed 178 clients and $639,000 in sales in two months. See the [$846K agency case study](/case-studies/b2b-agency-scaling-846k).",
+      },
+      {
+        q: "Should an agency outsource appointment setting?",
+        a: "Often, yes, once lead flow is steady. A setter who contacts every lead within minutes and books qualified calls frees the founder to close. See [appointment setting for agencies](/appointment-setting-for-agencies).",
+      },
+    ],
+    table: {
+      title: "Published agency and info-business results",
+      head: ["Case study", "Result", "Revenue", "Period"],
+      rows: [
+        ["[B2B agency](/case-studies/b2b-agency-scaling-846k)", "235 clients, $3,600 average deal", "$846,000", "2025"],
+        ["[Med spa marketing agency](/case-studies/med-spa-marketing-agency-639k)", "178 clients closed", "$639,000", "2 months"],
+        ["[Digital media agency](/case-studies/digital-media-agency-157k)", "1,202 low-ticket offers, 28 mastermind enrollments", "$157,184", "Not stated"],
+      ],
+      source: SRC,
+    },
+  },
+  "/high-ticket-lead-generation": {
+    eyebrow: "High-ticket lead generation: direct answers",
+    items: [
+      {
+        q: "What is high-ticket lead generation?",
+        a: "High-ticket lead generation finds and qualifies buyers for offers of roughly $3,000 to $25,000, then books them onto sales calls. Because each sale is large, the system filters hard on budget and fit before a call is booked.",
+      },
+      {
+        q: "How do you get high-ticket clients?",
+        a: "Use ads or content that show real results, a short application that asks about budget and timeline, fast follow-up, and a sales call with someone who has already seen proof. Read [how to get high-ticket clients](/blog/high-ticket-sales-how-to-get-high-ticket-clients).",
+      },
+      {
+        q: "What results have high-ticket funnels produced?",
+        a: "An executive consulting funnel collected $150,348 in five days, including 30 high-ticket done-for-you programs worth $65,600. A fitness coaching funnel collected $203,941 in 11 days, including 35 mastermind clients worth $89,000.",
+      },
+    ],
+    table: {
+      title: "Published high-ticket funnel results",
+      head: ["Case study", "High-ticket sales", "Total revenue", "Period"],
+      rows: [
+        ["[Executive consulting](/case-studies/executive-consulting-150k)", "30 done-for-you programs ($65,600)", "$150,348", "5 days"],
+        ["[Fitness coaching](/case-studies/high-ticket-coaching-203k)", "35 mastermind clients ($89,000)", "$203,941", "11 days"],
+        ["[Digital media agency](/case-studies/digital-media-agency-157k)", "28 mastermind enrollments ($68,292)", "$157,184", "Not stated"],
+      ],
+      source: SRC,
+    },
+  },
+  "/speed-to-lead": {
+    eyebrow: "Speed to lead: direct answers",
+    items: [
+      {
+        q: "What is speed to lead?",
+        a: "Speed to lead is the time between a person submitting a form and your first contact with them. The shorter it is, the more leads you reach while they still remember asking. Our system makes first contact in under 3 minutes by call, SMS and WhatsApp.",
+      },
+      {
+        q: "Why does speed to lead matter?",
+        a: "Interest fades fast, and many people fill in more than one form, so the first business to respond usually gets the conversation. Read our [speed to lead statistics](/blog/speed-to-lead-statistics-response-time) for the research.",
+      },
+      {
+        q: "How does speed to lead affect show rates?",
+        a: "Fast contact plus instant confirmation and reminders keeps booked calls on the calendar. Our appointment setting system averages an 88.3% call show-up rate.",
+      },
+    ],
+  },
+  "/outsourced-sales-closers": {
+    eyebrow: "Outsourced sales closers: direct answers",
+    items: [
+      {
+        q: "What does an outsourced sales closer do?",
+        a: "An outsourced closer takes your booked sales calls, runs the conversation and closes the deal on your behalf, usually on commission or a base plus commission. They work best when calls are pre-qualified so they spend their time on buyers.",
+      },
+      {
+        q: "How do I know if my calls are ready for a closer?",
+        a: "Check your show rate and close rate first. If booked calls do not show up or are not qualified, fix lead quality and follow-up before adding a closer. See our [close rate benchmarks](/benchmarks/close-rate).",
+      },
+      {
+        q: "What does a good booked-call funnel look like?",
+        a: "For a med spa with three New York clinics, 453 booked appointments led to 303 attended visits and 247 paying clients, with $74,100 in revenue. That is the kind of pipeline a closer can convert.",
+      },
+    ],
+  },
+  "/for/real-estate-investors": {
+    eyebrow: "Real estate investor leads: direct answers",
+    items: [
+      {
+        q: "How much do motivated seller leads cost?",
+        a: "In one published campaign, $4,397 in Meta ads produced 157 motivated home seller leads in 7 days, $28 per lead. Offers such as a cash offer in 24 hours or selling as-is drove the response.",
+      },
+      {
+        q: "Do Facebook ads work for luxury real estate?",
+        a: "In published campaigns, a luxury condo client received 69 qualified leads in 5 days from $798 ($11.57 each), and another campaign booked 10 qualified buyer appointments in 24 hours from $172.90.",
+      },
+    ],
+    table: {
+      title: "Published real estate campaigns",
+      head: ["Campaign", "Ad spend", "Result", "Cost"],
+      rows: [
+        ["Motivated home sellers (7 days)", "$4,397", "157 seller leads", "$28 per lead"],
+        ["Texas real estate (3 months)", "$49,888", "2,279 OTP-verified leads", "About $22 per lead"],
+        ["Luxury condos (5 days)", "$798", "69 qualified leads", "$11.57 per lead"],
+        ["Real estate client (14 days)", "$860", "71 qualified leads", "$12.12 per lead"],
+        ["Luxury real estate (24 hours)", "$172.90", "10 buyer appointments", "$17.29 per appointment"],
+      ],
+      source: SRC,
+    },
+  },
+  "/for/home-improvement": {
+    eyebrow: "Home improvement leads: direct answers",
+    items: [
+      {
+        q: "How much do home improvement leads cost?",
+        a: "In our published campaigns, home improvement leads cost $5.10 to $23.82 each. A New York garage door and kitchen remodeling client got 361 pre-qualified inquiries for $1,840, and a Texas remodeler got 542 leads in 30 days for $12,911.",
+      },
+      {
+        q: "Can Meta ads book remodeling appointments?",
+        a: "Yes. A New York kitchen remodeling campaign booked 337 appointments in 19 days from $1,621 in ads, $4.81 per appointment, from cold traffic with tested ad angles.",
+      },
+      {
+        q: "Are these leads shared with other contractors?",
+        a: "No. Every lead comes from a campaign run in your own ad account, so it is never sold to a competing contractor.",
+      },
+    ],
+    table: {
+      title: "Published home improvement campaigns",
+      head: ["Campaign", "Ad spend", "Result", "Cost"],
+      rows: [
+        ["Kitchen remodeling, New York (19 days)", "$1,621", "337 booked appointments", "$4.81 per appointment"],
+        ["Garage doors and kitchens, New York", "$1,840", "361 pre-qualified inquiries", "$5.10 per lead"],
+        ["Remodeler, Texas (30 days)", "$12,911", "542 leads", "$23.82 per lead"],
+      ],
+      source: SRC,
+    },
+  },
+  "/for/solar-companies": {
+    eyebrow: "Solar leads: direct answers",
+    items: [
+      {
+        q: "How do you qualify solar leads?",
+        a: "Ask about home ownership, roof and electricity bill before booking, and verify the phone number with a one-time code. Only homeowners who fit are booked for a consultation.",
+      },
+      {
+        q: "Do you use free solar or government handout ads?",
+        a: "No. Misleading offers attract people who do not qualify and can get ad accounts restricted. We use clear, accurate offers aimed at homeowners actively looking at solar.",
+      },
+    ],
+    table: {
+      title: "Published solar campaigns",
+      head: ["Campaign", "Ad spend", "Leads", "Cost per lead"],
+      rows: [
+        ["Solar, California and Texas (5 days)", "$3,642.68", "353 OTP-verified", "$10.32"],
+        ["Solar client (15 days)", "About $6,000", "232 qualified homeowners", "About $26"],
+      ],
+      source: SRC,
+    },
+  },
 };

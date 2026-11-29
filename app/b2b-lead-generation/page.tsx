@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 import Link from "next/link";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
 import { Nav } from "@/components/layout/Nav";
@@ -61,7 +63,7 @@ const capabilities = [
     icon: Zap,
     title: "Algorithmic Paid Social Acquisition",
     description:
-      "Instead of burning domain reputations with burnt cold email lists, we intercept enterprise founders and C-suite leaders where they spend downtime—on Meta.",
+      "Instead of burning domain reputations with burnt cold email lists, we intercept enterprise founders and C-suite leaders where they spend downtime: on Meta.",
   },
   {
     icon: PhoneCall,
@@ -263,6 +265,7 @@ export default function B2bLeadGenAgencyPage() {
 
       <ProofStack variant="full" />
 
+      <AnswerSection content={answerContent["/b2b-lead-generation"]} />
       {/* Frequently Asked Questions */}
       <section className="py-16 sm:py-24 border-t border-line bg-panel/40">
         <div className="container-x max-w-4xl">

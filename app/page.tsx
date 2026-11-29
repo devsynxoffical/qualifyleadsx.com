@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import Link from "next/link";
 import { ShortAnswer } from "@/components/seo/ShortAnswer";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
@@ -207,36 +206,17 @@ export default function Home() {
           <Link href="/high-ticket-lead-generation" className="text-lime underline-offset-2 hover:underline">high-ticket lead generation</Link>.
         </p>
       </section>
-      {/* 20 Nov 2026: each below-the-fold section is its own Suspense boundary, so React
-          hydrates them in separate small tasks instead of one long task (TBT). */}
-      <Suspense fallback={null}>
+      {/* 29 Nov 2026: Suspense wrappers removed so every section is in the HTML in reading
+          order (they were streamed as 21 hidden blocks at the end of the document). */}
         <VSL />
-      </Suspense>
-      <Suspense fallback={null}>
         <LogoBar />
-      </Suspense>
-      <Suspense fallback={null}>
         <TrustBar />
-      </Suspense>
-      <Suspense fallback={null}>
         <WhyScale />
-      </Suspense>
-      <Suspense fallback={null}>
         <Different />
-      </Suspense>
-      <Suspense fallback={null}>
         <FunnelProof />
-      </Suspense>
-      <Suspense fallback={null}>
         <EverythingIncluded />
-      </Suspense>
-      <Suspense fallback={null}>
         <ClientSuccess subtitle="Published campaigns have booked appointments for $4.81 to $45 each, including 337 remodeling appointments in 19 days and 453 med spa appointments that became 247 paying clients." />
-      </Suspense>
-      <Suspense fallback={null}>
         <Process />
-      </Suspense>
-      <Suspense fallback={null}>
         <CTABanner
           compact
           eyebrow="Done-for-you"
@@ -247,17 +227,9 @@ export default function Home() {
             </>
           }
         />
-      </Suspense>
-      <Suspense fallback={null}>
         <Training />
-      </Suspense>
-      <Suspense fallback={null}>
         <Industries />
-      </Suspense>
-      <Suspense fallback={null}>
         <Guarantee />
-      </Suspense>
-      <Suspense fallback={null}>
         <CTABanner
           compact
           eyebrow="Risk reversed"
@@ -268,28 +240,13 @@ export default function Home() {
             </>
           }
         />
-      </Suspense>
-      <Suspense fallback={null}>
         <Testimonials />
-      </Suspense>
-      <Suspense fallback={null}>
         <FAQ />
-      </Suspense>
-      <Suspense fallback={null}>
         <Pricing />
-      </Suspense>
-      <Suspense fallback={null}>
         <Community />
-      </Suspense>
-      <Suspense fallback={null}>
         <FeaturedInsights />
-      </Suspense>
-      <Suspense fallback={null}>
         <UFSquareMarquee />
-      </Suspense>
-      <Suspense fallback={null}>
         <FinalCTA />
-      </Suspense>
       <Footer />
     </main>
   );

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 import { ShortAnswer } from "@/components/seo/ShortAnswer";
 import Link from "next/link";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
@@ -80,7 +82,7 @@ export const metadata: Metadata = {
 const metaAgencyFaqs = [
   {
     q: "How does Meta ads compare to LinkedIn ads for B2B client acquisition?",
-    a: "LinkedIn ads typically carry exorbitant CPMs ($80 to $130+) and strict text limitations, resulting in $350+ costs per booked call. On Meta (Facebook & Instagram), CPMs hover between $18 and $35. Because B2B founders, CEOs, and VP-level executives spend 45+ minutes daily on Instagram and Facebook, our direct-response video creative targets those exact decision-makers using Meta's algorithmic interest-free broad targeting—slashing B2B customer acquisition costs by 60% compared to LinkedIn.",
+    a: "LinkedIn ads typically carry exorbitant CPMs ($80 to $130+) and strict text limitations, resulting in $350+ costs per booked call. On Meta (Facebook & Instagram), CPMs hover between $18 and $35. Because B2B founders, CEOs, and VP-level executives spend 45+ minutes daily on Instagram and Facebook, our direct-response video creative targets those exact decision-makers using Meta's algorithmic interest-free broad targeting, slashing B2B customer acquisition costs by 60% compared to LinkedIn.",
   },
   {
     q: "What tracking and attribution infrastructure do you deploy for Meta ads in 2026?",
@@ -108,11 +110,11 @@ const metaAgencyFaqs = [
   },
   {
     q: "What is the typical Customer Acquisition Cost (CAC) and Cost Per Booked Call on Meta for B2B?",
-    a: "Across our managed high-ticket client accounts ($5K–$25K offers), the average Cost Per Qualified Booked Call ranges from $140 to $260. Because our speed-to-lead and nurture protocols produce an 88%+ show-up rate and a 25% average close rate, typical customer acquisition costs sit between $900 and $1,800—delivering an immediate front-end ROAS of 3.8x to 6.2x.",
+    a: "Across our managed high-ticket client accounts ($5K–$25K offers), the average Cost Per Qualified Booked Call ranges from $140 to $260. Because our speed-to-lead and nurture protocols produce an 88%+ show-up rate and a 25% average close rate, typical customer acquisition costs sit between $900 and $1,800, delivering an immediate front-end ROAS of 3.8x to 6.2x.",
   },
   {
     q: "How does broad targeting work on Meta without wasting budget on irrelevant consumers?",
-    a: "Broad targeting uses your creative asset—specifically your video hooks, problem-agitation scripts, and qualifying terminology—as the primary targeting mechanism. Consumer audiences scroll past within 3 seconds, while founders and high-net-worth operators stop and watch. Meta's auction AI identifies these engagement patterns and continuously optimizes delivery to lookalike decision-maker cohorts at the lowest possible CPMs.",
+    a: "Broad targeting uses your creative asset (specifically your video hooks, problem-agitation scripts, and qualifying terminology) as the primary targeting mechanism. Consumer audiences scroll past within 3 seconds, while founders and high-net-worth operators stop and watch. Meta's auction AI identifies these engagement patterns and continuously optimizes delivery to lookalike decision-maker cohorts at the lowest possible CPMs.",
   },
   {
     q: "Why do you recommend a 12-minute VSL over standard direct-booking or lead form ads?",
@@ -535,6 +537,7 @@ export default function MetaAdsAgencyPage() {
         </div>
       </section>
 
+      <AnswerSection content={answerContent["/meta-ads-agency"]} />
       {/* Frequently Asked Questions */}
       <section className="py-16 sm:py-24 bg-ink border-t border-line">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">

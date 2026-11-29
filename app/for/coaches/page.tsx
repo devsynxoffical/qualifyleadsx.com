@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 import { ShortAnswer } from "@/components/seo/ShortAnswer";
 import Image from "next/image";
 import Link from "next/link";
@@ -375,7 +377,7 @@ export default function CoachesLandingPage() {
                 <div className="font-mono text-3xl font-bold text-lime mb-2">03</div>
                 <h4 className="text-lg font-bold text-fog mb-2">Smart Application Filter</h4>
                 <p className="text-sm text-mist leading-relaxed">
-                  Multi-step conditional logic asks budget, timeline, and goals—routing unqualified leads away and booking closable buyers.
+                  Multi-step conditional logic asks budget, timeline, and goals, routing unqualified leads away and booking closable buyers.
                 </p>
               </div>
             </div>
@@ -495,6 +497,7 @@ export default function CoachesLandingPage() {
 
       <DeepDive content={coachesDeepDive} />
 
+      <AnswerSection content={answerContent["/for/coaches"]} />
       {/* FAQ Section */}
       <section className="py-20 bg-base/50 border-t border-line">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">

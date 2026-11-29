@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 import Link from "next/link";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
 import { Nav } from "@/components/layout/Nav";
@@ -258,6 +260,7 @@ export default function FinancialAdvisorsPage() {
 
       <ProofStack variant="full" />
 
+      <AnswerSection content={answerContent["/for/financial-advisors"]} />
       {/* Frequently Asked Questions */}
       <section className="py-16 sm:py-24 border-t border-line bg-panel/40">
         <div className="container-x max-w-4xl">

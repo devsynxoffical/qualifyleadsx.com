@@ -1,0 +1,298 @@
+/**
+ * 29 Nov 2026 (AEO/GEO landing page upgrade): question-led answer blocks for the main landing
+ * pages, rendered by components/seo/AnswerSection.tsx. Rules: answer in the first sentence,
+ * 40 to 70 words, no em dashes, and only figures already published on the site
+ * (lib/case-studies-data.ts source posts, lib/brand-facts.ts). Pricing is custom quoted.
+ */
+export type AnswerContent = {
+  eyebrow: string;
+  intro?: string;
+  items: { q: string; a: string; more?: string[] }[];
+  table?: { title: string; head: string[]; rows: string[][]; source?: string };
+};
+
+const SRC = "Source: published campaigns on this site, each with the ad spend shown in the original post. Results vary by offer, market and budget.";
+
+const appointmentTable = {
+  title: "Published cost per booked appointment",
+  head: ["Campaign", "Ad spend", "Booked appointments", "Cost per appointment"],
+  rows: [
+    ["Kitchen remodeling, New York (19 days)", "$1,621", "337", "$4.81"],
+    ["HVAC company, New Jersey", "$1,956", "140", "$13.97"],
+    ["Luxury real estate (24 hours)", "$172.90", "10", "$17.29"],
+    ["Med spa, 3 New York clinics", "$10,387", "453", "$22.93"],
+    ["HVAC company, Florida", "$5,628", "125", "$45"],
+  ],
+  source: SRC,
+};
+
+export const answerContent: Record<string, AnswerContent> = {
+  "/appointment-setting": {
+    eyebrow: "Appointment setting: direct answers",
+    items: [
+      {
+        q: "What does an appointment setting service do?",
+        a: "An appointment setting service contacts every new lead, asks the qualifying questions you set, and books the people who qualify into your calendar with reminders. You speak only to prospects who have already answered budget, timing and fit questions.",
+        more: ["Our system reaches new leads in under 3 minutes by call, SMS and WhatsApp, and every booking gets an instant confirmation plus reminders."],
+      },
+      {
+        q: "How much does a booked appointment cost?",
+        a: "In our published campaigns, booked appointments cost between $4.81 and $45 each, depending on the industry, offer and location. Pricing for the service itself is custom quoted on your niche, ad budget and funnel scope; there is no public price list.",
+      },
+      {
+        q: "What show rate do booked appointments have?",
+        a: "Our appointment setting system averages an 88.3% call show-up rate. For a med spa with three New York clinics, 453 booked appointments led to 303 visits (67%) and 247 paying clients, with $74,100 in revenue.",
+        more: ["See the [full med spa case study](/case-studies/nyc-med-spa-rf-microneedling-74k) and how to [increase your show rate](/blog/how-to-increase-show-rate)."],
+      },
+      {
+        q: "Is appointment setting better than cold calling?",
+        a: "For most service businesses, yes. Appointment setting follows up with people who asked to be contacted, while cold calling starts with strangers. Cold calling can still suit B2B sellers with a short, known list of buyers. Read the full [appointment setting vs cold calling](/blog/appointment-setting-vs-cold-calling) comparison.",
+      },
+    ],
+    table: appointmentTable,
+  },
+  "/pay-per-appointment": {
+    eyebrow: "Pay per appointment: direct answers",
+    items: [
+      {
+        q: "How does pay per appointment lead generation work?",
+        a: "The campaign is judged on booked, qualified sales appointments instead of raw leads. We run the ads, qualify every lead on your questions, contact them within minutes and book them into your calendar, then report cost per appointment, per show and per sale.",
+      },
+      {
+        q: "Is pay per appointment better than pay per lead?",
+        a: "Pay per lead suits businesses with their own fast sales team that can call every lead within minutes. Pay per appointment suits owners who want calls on the calendar without chasing leads. Compare both on cost per closed client, not cost per unit.",
+        more: ["Bought leads are often shared; see [buy qualified leads vs generating your own](/blog/buy-qualified-leads-vs-generating-your-own)."],
+      },
+      {
+        q: "Which businesses suit pay per appointment?",
+        a: "Businesses that sell on a call or a visit and earn $1,000 or more per client: home services such as HVAC and remodeling, med spas, real estate, insurance and high-ticket coaching. Published results in these niches range from $4.81 to $45 per booked appointment.",
+      },
+    ],
+    table: appointmentTable,
+  },
+  "/for/insurance-agencies": {
+    eyebrow: "Insurance leads: direct answers",
+    items: [
+      {
+        q: "What are the best leads for insurance agents?",
+        a: "Exclusive, recent and verified leads contacted within minutes. They cost more per lead than shared or aged leads but usually less per policy written, because more answer the phone and fewer have spoken to another agent. Read our full guide to the [best leads for insurance agents](/blog/best-leads-for-insurance-agents).",
+      },
+      {
+        q: "How much do final expense leads cost?",
+        a: "In one published campaign, $19,011.31 in Meta ads produced 2,440 exclusive final expense leads for a pay-per-lead client in a month, $7.79 per lead. Prices vary by state, age band and season.",
+        more: ["See the [2,440 final expense leads case study](/case-studies/Dd9D3rnSCMT) or our [final expense leads](/final-expense-leads) page."],
+      },
+      {
+        q: "How much do life insurance leads cost?",
+        a: "In a published 14-day campaign for life insurance agents, $990 in ads produced 55 qualified life insurance leads, about $18 each.",
+      },
+      {
+        q: "How do I generate life insurance leads myself?",
+        a: "Run Meta ads in your own ad account to a short qualifying form, verify the phone number, and call or message each lead within minutes. Your own campaign keeps every lead exclusive and lets you set the questions. We set this up and run it for agents and agencies.",
+      },
+    ],
+    table: {
+      title: "Published insurance lead campaigns",
+      head: ["Campaign", "Ad spend", "Leads", "Cost per lead"],
+      rows: [
+        ["Final expense, pay-per-lead client (one month)", "$19,011.31", "2,440", "$7.79"],
+        ["Life insurance agents (14 days)", "$990", "55", "About $18"],
+      ],
+      source: SRC,
+    },
+  },
+  "/hvac-leads": {
+    eyebrow: "HVAC leads: direct answers",
+    items: [
+      {
+        q: "How much do HVAC leads cost?",
+        a: "In our published HVAC campaigns, verified leads cost from $4.68 to $23.09 each. One campaign produced 630 OTP-verified HVAC leads from $14,548 ($23.09 each); another produced 326 leads in 26 days at $4.68 in a competitive local market.",
+      },
+      {
+        q: "Do Facebook ads work for HVAC companies?",
+        a: "Yes, when the ads lead to a qualifying form and fast follow-up. A New Jersey HVAC company booked 140 appointments from $1,956 in ads, made 12 installs and earned $38,400. A Florida HVAC company booked 125 appointments from $5,628 and collected $65,872 net.",
+        more: ["Read the [Florida HVAC case study](/case-studies/florida-hvac-65k-cash-collected) and our guide to [Facebook ads for HVAC companies](/blog/facebook-ads-for-hvac-companies)."],
+      },
+      {
+        q: "Are these HVAC leads exclusive?",
+        a: "Yes. Every lead comes from a campaign run for your company in your own ad account, so it is never sold to another contractor.",
+      },
+    ],
+    table: {
+      title: "Published HVAC campaigns",
+      head: ["Campaign", "Ad spend", "Result", "Cost"],
+      rows: [
+        ["HVAC company, New Jersey", "$1,956", "140 booked appointments, 12 installs, $38,400", "$13.97 per appointment"],
+        ["HVAC company, Florida", "$5,628", "125 booked appointments, $65,872 net", "$45 per appointment"],
+        ["HVAC client", "$14,548", "630 OTP-verified leads", "$23.09 per lead"],
+        ["Competitive local market (26 days)", "Not stated", "326 leads", "$4.68 per lead"],
+        ["New HVAC client (5 days)", "$606", "55 qualified leads", "$11.02 per lead"],
+      ],
+      source: SRC,
+    },
+  },
+  "/mortgage-leads": {
+    eyebrow: "Mortgage leads: direct answers",
+    items: [
+      {
+        q: "How much do mortgage leads cost?",
+        a: "In our published mortgage campaigns, leads cost from $4.31 to $25.48 each. A Texas lender received 823 OTP-verified mortgage leads from $19,725 ($23.97 each), and a refinance company received 154 verified refinance leads in 9 days at $14.58.",
+      },
+      {
+        q: "Do Facebook mortgage leads close?",
+        a: "They can when they are verified and called fast. In one published campaign, 208 leads from $5,300 in ads became 37 closings in 21 days, with $9.2M funded.",
+      },
+      {
+        q: "What makes a mortgage lead qualified?",
+        a: "A verified phone number (we use one-time codes), a stated loan purpose such as purchase or refinance, the property state, and a timeline. Leads that answer these before the call waste far less loan officer time.",
+      },
+    ],
+    table: {
+      title: "Published mortgage campaigns",
+      head: ["Campaign", "Ad spend", "Leads", "Cost per lead"],
+      rows: [
+        ["Mortgage lender, Texas", "$19,725", "823 OTP-verified", "$23.97"],
+        ["Mortgage client (21 days)", "$5,300", "208 (37 closings, $9.2M funded)", "$25.48"],
+        ["Refinance company (9 days)", "Not stated", "154 OTP-verified", "$14.58"],
+        ["Mortgage client (19 days)", "$2,573", "492 registrations", "$5.23"],
+        ["Mortgage lender, Texas (11-day test)", "$612", "142 qualified", "$4.31"],
+      ],
+      source: SRC,
+    },
+  },
+  "/for/coaches": {
+    eyebrow: "Coaching clients: direct answers",
+    items: [
+      {
+        q: "How do coaches get clients with Meta ads?",
+        a: "Run ads to an offer people can say yes to quickly, collect answers on budget and timing, then book discovery calls or sell a front-end product that leads to a high-ticket offer. Contact every lead within minutes so interest does not cool.",
+        more: ["Read [how to get coaching clients](/blog/how-to-get-coaching-clients) for the six methods we use."],
+      },
+      {
+        q: "What results have coaching funnels produced?",
+        a: "A fitness coaching funnel collected $203,941 in 11 days from 1,566 memberships, 246 one-time offers and 35 mastermind clients. A $97-a-month coaching community added 537 paying members in 19 days, collecting $57,577 from $22,774 in ads (2.53 ROAS).",
+      },
+      {
+        q: "Should coaches use low-ticket offers first?",
+        a: "Often, yes. A low-ticket or monthly offer pays back ad spend early and builds a list of buyers to offer coaching to. The 537-member community above had no sales calls in month one.",
+      },
+    ],
+    table: {
+      title: "Published coaching campaigns",
+      head: ["Campaign", "Result", "Revenue", "Return"],
+      rows: [
+        ["Fitness coaching funnel (11 days)", "1,566 memberships, 246 OTOs, 35 mastermind clients", "$203,941", "Not stated"],
+        ["Online course (8 days)", "Course sales", "$69,652", "3.65x"],
+        ["Coaching community at $97 a month (19 days)", "537 paying members", "$57,577", "2.53 ROAS"],
+        ["Course funnel", "696 courses sold", "$70,673", "3.24 ROAS"],
+      ],
+      source: SRC,
+    },
+  },
+  "/for/consultants": {
+    eyebrow: "Consulting clients: direct answers",
+    items: [
+      {
+        q: "How do consultants get clients consistently?",
+        a: "Pair a clear, specific offer with ads that reach decision makers, a short application that asks about budget and timing, and fast follow-up that books qualified calls. Retargeting with case studies and objection-handling content warms prospects before they apply.",
+      },
+      {
+        q: "What results have consulting funnels produced?",
+        a: "An executive consulting funnel collected $150,348 in five days from 2,063 memberships, 183 bundle upsells and 30 high-ticket done-for-you programs. An agency consulting client reached an $85K month, tracking toward $95K+, after we rebuilt its retargeting.",
+        more: ["See the [$150K executive consulting case study](/case-studies/executive-consulting-150k) and the [strategic consulting case study](/case-studies/strategic-consulting-85k)."],
+      },
+      {
+        q: "Do Facebook ads work for B2B consultants?",
+        a: "Yes, when targeting is broad, the creative speaks to a specific business problem and the form filters for fit. See [Facebook ads for consultants](/meta-ads-for-consultants) and [Meta ads vs Google ads for high-ticket offers](/compare/meta-ads-vs-google-ads-high-ticket).",
+      },
+    ],
+  },
+  "/for/med-spas": {
+    eyebrow: "Med spa marketing: direct answers",
+    items: [
+      {
+        q: "How much does a med spa appointment cost from Meta ads?",
+        a: "For a med spa with three New York clinics, $10,387 in Meta ads booked 453 appointments at $22.93 each. 303 people showed up (67%), 247 became paying clients and revenue reached $74,100.",
+        more: ["Read the [full med spa case study](/case-studies/nyc-med-spa-rf-microneedling-74k)."],
+      },
+      {
+        q: "Why do med spa leads not show up?",
+        a: "Most no-shows come from slow follow-up and no reminders. Booking within minutes, confirming instantly and sending SMS and WhatsApp reminders protects the show rate; our appointment setting system averages an 88.3% call show-up rate.",
+      },
+      {
+        q: "Do discount ads work for med spas?",
+        a: "Deep discounts fill the calendar with bargain hunters who rarely come back. Treatment-led offers with clear outcomes and a qualifying form attract patients who book higher-value treatments.",
+      },
+    ],
+  },
+  "/for/financial-advisors": {
+    eyebrow: "Financial advisor leads: direct answers",
+    items: [
+      {
+        q: "How do financial advisors get qualified leads?",
+        a: "Run educational, compliance-reviewed ads to a short survey that asks about investable assets, goals and timing, then book only prospects above your minimum. Advisors spend their time on meetings with people who fit, not on screening calls.",
+      },
+      {
+        q: "Are Facebook ads compliant for financial advisors?",
+        a: "They can be. We write educational ads with no performance promises, send every ad to your compliance team for review before launch, and keep the ad account in your name.",
+      },
+      {
+        q: "How fast should an advisor follow up on a new lead?",
+        a: "Within minutes. Our system contacts new leads in under 3 minutes by call, SMS and email, books the meeting and sends reminders before it.",
+      },
+    ],
+  },
+  "/meta-ads-agency": {
+    eyebrow: "Meta ads agency: direct answers",
+    items: [
+      {
+        q: "What does a Meta ads agency do?",
+        a: "A Meta ads agency plans, builds and runs Facebook and Instagram campaigns: creative, audiences, tracking with the Conversions API and daily optimisation. We go further and run the funnel, lead qualification and follow-up, so ads are judged on booked calls rather than cheap clicks.",
+      },
+      {
+        q: "Is a Meta ads agency better than an in-house media buyer?",
+        a: "An agency is usually cheaper below a large monthly ad spend because you get a team, tested creative and tools without a full-time salary. Read the full comparison: [Facebook ads agency vs hiring an in-house media buyer](/blog/facebook-ads-agency-vs-in-house-media-buyer).",
+      },
+      {
+        q: "What results can Meta ads produce?",
+        a: "Published campaigns on this site booked appointments from $4.81 to $45 each, including 337 remodeling appointments in 19 days and 453 med spa appointments that became 247 paying clients. QualifiedLeadsX has managed $50M+ in Meta ads.",
+      },
+    ],
+    table: appointmentTable,
+  },
+  "/b2b-lead-generation": {
+    eyebrow: "B2B lead generation: direct answers",
+    items: [
+      {
+        q: "What is B2B lead generation?",
+        a: "B2B lead generation finds businesses that may buy from you and turns them into qualified sales conversations. For service firms we run Meta ads, a qualifying form and fast follow-up, so decision makers book calls on your calendar.",
+      },
+      {
+        q: "How do you get qualified B2B leads?",
+        a: "Ask qualifying questions before the call, such as company size, role, budget and timeline, and only book prospects who match. Read [how to qualify leads](/blog/how-to-qualify-leads) for the method and the [B2B ROAS benchmarks](/blog/b2b-roas-benchmarks-qualified-appointment-generation) guide.",
+      },
+      {
+        q: "Does Meta work for B2B lead generation?",
+        a: "Yes, for many B2B service and software offers. A published AI SaaS campaign added 320 customers and $71,934 in 24 days at a 2.78 ROAS. See the [B2B technology agency case study](/case-studies/b2b-technology-agency-71k).",
+      },
+    ],
+  },
+  "/lead-generation-agency": {
+    eyebrow: "Lead generation agency: direct answers",
+    items: [
+      {
+        q: "What does a lead generation agency do?",
+        a: "A lead generation agency brings you new prospects who are interested in what you sell. We run the ads, landing pages, qualification and follow-up, then book qualified prospects into your calendar, in an ad account you own so every lead is exclusive.",
+      },
+      {
+        q: "How much does a lead generation agency cost?",
+        a: "Most agencies charge a monthly fee, a fee per lead or appointment, or both, plus ad spend. Ours is custom quoted on your niche, monthly ad budget, funnel scope and number of offers. Published campaigns booked appointments from $4.81 to $45 each. See [how much a lead generation agency costs](/blog/how-much-does-a-lead-generation-agency-cost).",
+      },
+      {
+        q: "How do I choose a lead generation agency?",
+        a: "Ask for published results with the ad spend shown, check who owns the ad account and data, ask how fast leads are contacted, and compare on cost per booked appointment and per sale. Every engagement with us carries a 90-day written guarantee.",
+      },
+    ],
+    table: appointmentTable,
+  },
+};

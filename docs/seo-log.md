@@ -787,3 +787,12 @@ Verification: tsc, eslint 0, build, seo:validate PASS (0 required missing), seo:
 - Indexing: nothing changed since 27 Nov; Bing not possible (no key); IndexNow 403 UserForbiddedToAccessSite.
 - Tracker: no rows due (earliest check_on 3 Dec).
 - Changes: none (no fresh data).
+
+## 29 Nov 2026: owner request "leave 7 days rule, daily blog + indexing plan, enhance landing pages, SEO/AEO/GEO"
+- Owner lifted the 7-day rule (HOLD row for title/meta/H1 of 6 pages until 14 Dec kept).
+- Plan: reports/daily-blog-indexing-and-landing-plan-2026-11-29.md (diagnosis of zero AEO/GEO, 30-day blog calendar, indexing workflow, landing page roadmap, owner actions).
+- New post: /blog/best-leads-for-insurance-agents (Gaurav Kapoor; quick answer; 7 question H2s; 2 tables; 6 FAQs; published figures: 2,440 final expense leads at $7.79 from $19,011.31; 55 life insurance leads at about $18 from $990). Linked from /for/insurance-agencies and llms.txt.
+- Landing pages: new "direct answers" section (components/seo/AnswerSection.tsx, content in lib/answer-content.ts): 3-4 question H2s with answer-first speakable paragraphs, plus a published-results table on 7 pages. Pages: /appointment-setting, /pay-per-appointment, /for/insurance-agencies, /hvac-leads, /mortgage-leads, /for/coaches, /for/consultants, /for/med-spas, /for/financial-advisors, /meta-ads-agency, /b2b-lead-generation, /lead-generation-agency.
+- Homepage: removed 21 Suspense wrappers; all sections now in the HTML in reading order (were hidden streamed blocks). Lighthouse mobile local: before 0.55 / 0.67, after 0.68 / 0.63 / 0.58 (no regression beyond noise).
+- Em dashes removed from body copy on /for/coaches, /meta-ads-agency (4), /b2b-lead-generation, /lead-generation-agency.
+Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS (0 broken, 0 orphans), playbook audit 0 issues; 14 pages at 390 px: one H1, FAQPage, no overflow, no em dashes.

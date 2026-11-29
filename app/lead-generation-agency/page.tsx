@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 import Link from "next/link";
 import { cityPages, statePages } from "@/lib/locations";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
@@ -95,7 +97,7 @@ const processSteps = [
 const faqs = [
   {
     q: "Why do businesses choose customer acquisition agencies over traditional lead gen agencies?",
-    a: "Traditional lead generation agencies focus on cheap lead volume—delivering low-intent form fills or cold scraped emails that waste your sales team's hours. Modern customer acquisition agencies engineer end-to-end buyer systems: combining high-converting VSL funnels, broad Meta ad buying, strict financial qualification surveys, and sub-3-minute speed-to-lead nurture to deliver closed revenue rather than vanity metrics.",
+    a: "Traditional lead generation agencies focus on cheap lead volume, delivering low-intent form fills or cold scraped emails that waste your sales team's hours. Modern customer acquisition agencies engineer end-to-end buyer systems: combining high-converting VSL funnels, broad Meta ad buying, strict financial qualification surveys, and sub-3-minute speed-to-lead nurture to deliver closed revenue rather than vanity metrics.",
   },
   {
     q: "What are qualified lead generation services and how do they work?",
@@ -313,6 +315,7 @@ export default function LeadGenAgencyPage() {
         </div>
       </section>
 
+      <AnswerSection content={answerContent["/lead-generation-agency"]} />
       {/* Frequently Asked Questions */}
       <section className="py-16 sm:py-24 border-t border-line bg-panel/40">
         <div className="container-x max-w-4xl">

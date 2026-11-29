@@ -12,6 +12,8 @@ import { CTABanner } from "@/components/ui/CTABanner";
 import { WhatsAppLink } from "@/components/ui/WhatsAppLink";
 import { ProofGallery, type ProofCard } from "@/components/landing/ProofGallery";
 import { LeadEstimator } from "@/components/landing/LeadEstimator";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 
 /**
  * Designed landing page for lead types with published proof (19 Nov 2026):
@@ -281,6 +283,8 @@ export function RichLeadPage(p: RichLeadPageProps) {
             </div>
           </div>
         </section>
+
+        <AnswerSection content={answerContent[p.path]} />
 
         {/* FAQ accordion */}
         <section className={sectionCls}>

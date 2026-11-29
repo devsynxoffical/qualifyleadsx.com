@@ -61,6 +61,131 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  // 29 NOV 2026: daily blog plan, post 1. Query "best leads for insurance agents" / "best leads for insurance agents" (GSC pos 14-25). Figures from lib/case-studies-data.ts (Dd9D3rnSCMT, DJFKW2si8E7) and lib/brand-facts.ts only.
+  {
+    slug: "best-leads-for-insurance-agents",
+    seoTitle: "Best Leads for Insurance Agents (2026 Guide)",
+    title: "Best Leads for Insurance Agents: Exclusive vs Shared, Aged and Live Transfers",
+    description: "The best leads for insurance agents are exclusive and contacted fast. Compare lead types, with published costs: final expense $7.79, life about $18.",
+    publishedAt: "2026-11-29",
+    updatedAt: "2026-11-29",
+    readTime: "8 min read",
+    coverImage: "/images2/showreel/shot_15_calendar_booked.webp",
+    author: {
+      name: "Gaurav Kapoor",
+      role: "Founder & Head of Acquisition, QualifiedLeadsX",
+      avatar: "/images/qualified-leadsx.webp",
+    },
+    category: "Lead Qualification",
+    tags: ["Insurance Leads", "Best Leads for Insurance Agents", "Final Expense Leads", "Life Insurance Leads", "Exclusive Leads"],
+    aeoSummary: {
+      question: "What are the best leads for insurance agents?",
+      answer: "The best leads for insurance agents are exclusive leads from people who asked about cover in the last few minutes, contacted while they are still on their phone. Shared and aged leads cost less per lead but are sold to other agents too, so fewer become policies. In our published campaigns, exclusive final expense leads cost $7.79 each and life insurance leads about $18.",
+      bulletPoints: [
+        "Exclusive beats shared: no race against other agents",
+        "Fresh beats aged: call within minutes, not days",
+        "Published cost per lead: final expense $7.79 (2,440 leads), life insurance about $18 (55 leads)",
+      ],
+    },
+    content: {
+      intro: "Every insurance agent buys or builds leads at some point, and the type you choose decides how much of your week goes into selling versus chasing. This guide compares the main kinds of insurance leads, shows what exclusive leads cost in campaigns we have published, and gives a simple way to judge any lead source on cost per policy rather than cost per lead. If you want leads built for your agency only, see our [lead generation for insurance agents](/for/insurance-agencies).",
+      sections: [
+        {
+          heading: "What Are the Best Leads for Insurance Agents?",
+          body: [
+            "The best leads are exclusive, recent and verified. Exclusive means the lead is sold to you only. Recent means the person filled in the form minutes ago, not last week. Verified means the phone number and basic details have been checked, for example with a one-time code.",
+            "Leads that meet all three are not always the cheapest per lead, but they usually cost the least per policy written, because more of them answer the phone and fewer have already spoken to another agent.",
+          ],
+        },
+        {
+          heading: "Types of Insurance Leads Compared",
+          body: [
+            "Most lead sources fall into five groups. The table compares them on what you actually get and the trade-off you accept.",
+          ],
+          table: {
+            caption: "Insurance lead types at a glance",
+            headers: ["Lead type", "What you get", "Main trade-off"],
+            rows: [
+              ["Exclusive real-time leads", "A new inquiry sold to you only", "Higher price per lead; you must call fast"],
+              ["Shared leads", "The same inquiry sold to several agents", "You race other agents to the phone"],
+              ["Aged leads", "Older inquiries sold at a discount", "Low contact rate; many already bought"],
+              ["Live transfers", "A caller connected to you live", "Highest price per contact; volume depends on the vendor"],
+              ["Your own campaign", "Leads from ads in your own account", "Needs ad spend and fast follow-up, but every lead is yours"],
+            ],
+          },
+        },
+        {
+          heading: "How Much Do Exclusive Insurance Leads Cost?",
+          body: [
+            "Prices vary by product, state, age band and season, so use real campaign numbers rather than vendor price lists. These are the insurance campaigns we have published, each with the spend shown in the original post.",
+          ],
+          table: {
+            caption: "Published insurance lead campaigns",
+            headers: ["Campaign", "Ad spend", "Leads", "Cost per lead"],
+            rows: [
+              ["Final expense, pay-per-lead client (one month)", "$19,011.31", "2,440", "$7.79"],
+              ["Life insurance agents (14 days)", "$990", "55", "About $18"],
+            ],
+          },
+          bulletList: [
+            "See the [2,440 final expense leads case study](/case-studies/Dd9D3rnSCMT).",
+            "See both campaigns with screenshots on our [lead generation for insurance agents](/for/insurance-agencies) page.",
+          ],
+        },
+        {
+          heading: "Are Final Expense Leads Good for New Agents?",
+          body: [
+            "Final expense is often where new agents start, because the policies are simple, buyers are easy to define and leads can be produced in volume. The 2,440-lead campaign above shows that volume is possible at a controlled cost per lead.",
+            "The catch is speed. Final expense prospects often fill in more than one form, so the first agent to call usually wins. For more on this product, see our [final expense leads](/final-expense-leads) page.",
+          ],
+        },
+        {
+          heading: "Why Speed to Lead Decides Which Leads Are Best",
+          body: [
+            "The same lead is worth far more in the first few minutes than the next day. Our system contacts new leads in under 3 minutes by call, SMS and WhatsApp, so the conversation starts while the person still has the form in mind.",
+            "If your current leads look poor, check how long they waited before the first call. For the research behind this, see our [speed to lead statistics](/blog/speed-to-lead-statistics-response-time).",
+          ],
+          keyMetricOrQuote: {
+            metric: "Under 3 minutes",
+            label: "Time to first contact on our appointment setting system",
+          },
+        },
+        {
+          heading: "How to Judge Any Insurance Lead Source",
+          body: [
+            "Use the same five numbers for every vendor or campaign you test, and give each at least a few weeks before deciding:",
+          ],
+          bulletList: [
+            "1. Cost per lead: what you pay per inquiry.",
+            "2. Contact rate: how many leads you actually speak to.",
+            "3. Appointment rate: how many conversations become a booked appointment.",
+            "4. Close rate: how many appointments become a written policy.",
+            "5. Cost per policy: total spend divided by policies written. This is the number that decides which leads are best.",
+          ],
+          calloutBox: {
+            title: "Rule of thumb",
+            content: "A lead that costs twice as much but closes three times as often is the cheaper lead. Compare sources on cost per policy, never on cost per lead alone.",
+          },
+        },
+        {
+          heading: "Should You Buy Insurance Leads or Run Your Own Campaign?",
+          body: [
+            "Buying leads is fast to start and needs no ad skills, which suits agents testing a new product or state. Running your own campaign takes setup, but the leads are exclusive, you control the targeting and questions, and you keep the data. We compare the two in detail in [buy qualified leads vs generating your own](/blog/buy-qualified-leads-vs-generating-your-own).",
+            "If you want a campaign run for you, our [pay per appointment](/pay-per-appointment) model and [appointment setting services](/appointment-setting) contact, qualify and book your leads into your calendar.",
+          ],
+        },
+      ],
+      conclusion: "The best leads for insurance agents are exclusive, fresh and contacted within minutes. Judge every source on cost per policy, not cost per lead. Published campaigns produced exclusive final expense leads at $7.79 and life insurance leads at about $18; see how we build them on our [lead generation for insurance agents](/for/insurance-agencies) page.",
+      faqs: [
+        { q: "What are the best leads for insurance agents?", a: "Exclusive, recent and verified leads that are contacted within minutes. They usually cost more per lead than shared or aged leads but less per policy written." },
+        { q: "Are exclusive insurance leads worth the extra cost?", a: "Usually, yes. A shared lead is sold to several agents, so you compete for the same person. An exclusive lead is yours only, which raises contact and close rates." },
+        { q: "How much do final expense leads cost?", a: "In one published campaign, $19,011.31 in ads produced 2,440 exclusive final expense leads for a pay-per-lead client, $7.79 per lead. Prices vary by state, age band and season.", link: { text: "Final expense leads", href: "/final-expense-leads" } },
+        { q: "How much do life insurance leads cost?", a: "In a published 14-day campaign, $990 in ads produced 55 qualified life insurance leads, about $18 each." },
+        { q: "Are aged insurance leads worth buying?", a: "They are cheap, but contact rates are low and many people have already bought cover. They suit agents with spare calling time, not agents who need appointments this week." },
+        { q: "How fast should I call a new insurance lead?", a: "Within minutes. Our system reaches new leads in under 3 minutes by call, SMS and WhatsApp, while the person still remembers filling in the form." },
+      ],
+    },
+  },
   // 24 NOV 2026: AEO/GEO plan (Gaurav Sir), new guide "appointment setting vs cold calling". Only published figures (lib/case-studies-data.ts, /pay-per-appointment, /appointment-setting).
   {
     slug: "appointment-setting-vs-cold-calling",

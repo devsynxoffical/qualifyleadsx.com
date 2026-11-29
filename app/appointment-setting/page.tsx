@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 import { ShortAnswer } from "@/components/seo/ShortAnswer";
 import Link from "next/link";
 import Image from "next/image";
@@ -765,6 +767,7 @@ export default function AppointmentSettingPage() {
 
       <DeepDive content={appointmentSettingDeepDive} />
 
+      <AnswerSection content={answerContent["/appointment-setting"]} />
       {/* FAQ Section */}
       <section className="py-16 sm:py-24 bg-ink border-t border-line">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">

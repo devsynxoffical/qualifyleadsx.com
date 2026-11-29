@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 import { ShortAnswer } from "@/components/seo/ShortAnswer";
 import Image from "next/image";
 import Link from "next/link";
@@ -436,6 +438,7 @@ export default function ConsultantsLandingPage() {
 
       <DeepDive content={consultantsDeepDive} />
 
+      <AnswerSection content={answerContent["/for/consultants"]} />
       {/* FAQ */}
       <section className="py-20 bg-base/50 border-t border-line">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">

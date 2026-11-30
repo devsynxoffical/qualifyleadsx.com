@@ -24,7 +24,7 @@ import { ProofStack } from "@/components/sections/ProofStack";
 export const metadata: Metadata = {
   title: "VSL Funnel Agency: High-Ticket Video Sales Letter Funnels",
   description:
-    "Premier VSL funnel agency engineering 12-minute video sales letters that pre-sell $3K–$25K offers before the sales call.",
+    "Premier VSL funnel agency engineering 12-minute video sales letters that pre-sell $3K to $25K offers before the sales call.",
   keywords: [
     "vsl funnel agency",
     "video sales letter funnel",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "VSL Funnel Agency: High-Ticket Video Sales Letter Funnels",
     description:
-      "Premier VSL funnel agency engineering 12-minute video sales letters that pre-sell $3K–$25K offers before the sales call.",
+      "Premier VSL funnel agency engineering 12-minute video sales letters that pre-sell $3K to $25K offers before the sales call.",
     url: `${site.url}/vsl-funnels`,
     type: "website",
   },
@@ -58,7 +58,7 @@ const vslStages = [
     step: "02",
     title: "Systemic Problem Deconstruction",
     description:
-      "We explain why your prospect has struggled to scale—shifting blame from their past failures to outdated, fragmented vendor approaches.",
+      "We explain why your prospect has struggled to scale, shifting blame from their past failures to outdated, fragmented vendor approaches.",
   },
   {
     step: "03",
@@ -120,7 +120,7 @@ export default function VslFunnelsPage() {
         name: "VSL Funnel Engineering Agency",
         serviceType: "Video Sales Letter Funnel Architecture",
         description:
-          "Premier VSL funnel agency engineering 12-minute video sales letters that pre-sell $3K–$25K offers before the sales call.",
+          "Premier VSL funnel agency engineering 12-minute video sales letters that pre-sell $3K to $25K offers before the sales call.",
         url: pageUrl,
         provider: orgRef,
         areaServed: TIER1_MARKETS.map((name) => ({ "@type": "Country", name })),
@@ -175,7 +175,7 @@ export default function VslFunnelsPage() {
 
           <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-fog leading-[1.1]">
             VSL Funnel Agency: 12-Minute Pre-Selling for{" "}
-            <span className="text-gradient-lime">$3K–$25K Offers</span>
+            <span className="text-gradient-lime">$3K to $25K Offers</span>
           </h1>
 
           <p className="mt-6 text-base sm:text-lg text-mist leading-relaxed font-sans max-w-3xl mx-auto">

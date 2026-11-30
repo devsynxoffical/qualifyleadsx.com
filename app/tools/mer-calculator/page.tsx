@@ -1,6 +1,9 @@
 "use client";
 
 import { useState } from "react";
+import { PageByline } from "@/components/seo/PageByline";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 import Link from "next/link";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
 import { Nav } from "@/components/layout/Nav";
@@ -50,6 +53,10 @@ export default function MerCalculatorPage() {
     {
       q: "Should MER include agency fees and software?",
       a: "Include every cost that exists only because you market. Most teams include ad spend, agency or media-buyer fees and marketing tools, and leave out sales salaries, which belong in customer acquisition cost (CAC). Whatever you choose, keep the definition the same month to month so the trend is comparable.",
+    },
+    {
+      q: "How do I improve my MER?",
+      a: "Raise revenue per marketing dollar or cut marketing that does not produce sales. Move budget to the ads and offers that bring paying clients, add follow-up so more leads turn into sales, and sell to past buyers. Track MER monthly with the same cost definition so changes reflect real improvement, not accounting.",
     },
   ];
 
@@ -110,8 +117,9 @@ export default function MerCalculatorPage() {
             <span className="font-mono text-xs uppercase tracking-widest text-lime font-bold">Free calculator</span>
           </div>
           <h1 className="font-heading text-4xl sm:text-5xl font-bold tracking-tight text-fog leading-[1.1]">
-            Marketing Efficiency Ratio <span className="text-gradient-lime">(MER) Calculator</span>
+            Marketing Efficiency Ratio <span className="text-gradient-lime">Calculator (MER)</span>
           </h1>
+          <PageByline path="/tools/mer-calculator" className="mt-3 text-center" />
           <p className="mt-4 text-base sm:text-lg text-mist leading-relaxed font-sans max-w-2xl mx-auto">
             See how much revenue every marketing dollar brings in across the whole business, and whether that is enough to cover your margin.
           </p>
@@ -225,6 +233,7 @@ export default function MerCalculatorPage() {
         </div>
       </section>
 
+      <AnswerSection content={answerContent["/tools/mer-calculator"]} />
       <section className="py-16 sm:py-24 border-t border-line bg-panel/40">
         <div className="container-x max-w-4xl">
           <h2 className="text-3xl font-bold text-fog text-center mb-10">Marketing efficiency ratio: FAQs</h2>

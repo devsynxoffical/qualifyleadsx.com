@@ -32,7 +32,7 @@ const featuredArticles = [
     slug: "the-2026-vsl-funnel-blueprint-high-ticket-client-acquisition",
     title: "The 2026 VSL Funnel Blueprint: Book 50+ Calls a Month",
     description:
-      "Why 90-minute webinars are dead and how concise 12-minute VSL funnels with qualification filters convert at 14–18% into booked sales calls.",
+      "Why 90-minute webinars are dead and how concise 12-minute VSL funnels with qualification filters convert at 14 to 18% into booked sales calls.",
     category: "Funnel Strategy",
     readTime: "12 min read",
     date: "Oct 21, 2026",

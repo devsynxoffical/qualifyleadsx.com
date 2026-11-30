@@ -13,7 +13,7 @@ import { appointmentSettingConsultantsDeepDive } from "@/lib/deep-dive-content";
 export const metadata: Metadata = {
   title: { absolute: "Appointment Setting for Consultants: Qualified Calls Only" },
   description:
-    "High-touch appointment setting for management & B2B consultants. Book C-suite decision-makers for $15K–$50K+ advisory engagements with 85%+ show rates.",
+    "High-touch appointment setting for management & B2B consultants. Book C-suite decision-makers for $15K to $50K+ advisory engagements with 85%+ show rates.",
   alternates: {
     canonical: `${site.url}/appointment-setting-for-consultants`,
   },
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "Appointment Setting for Consultants: Qualified Calls Only",
     description:
-      "High-touch appointment setting for management & B2B consultants. Book C-suite decision-makers for $15K–$50K+ advisory engagements with 85%+ show rates.",
+      "High-touch appointment setting for management & B2B consultants. Book C-suite decision-makers for $15K to $50K+ advisory engagements with 85%+ show rates.",
     url: `${site.url}/appointment-setting-for-consultants`,
     siteName: site.name,
     type: "website",
@@ -113,13 +113,13 @@ export default function AppointmentSettingForConsultantsPage() {
                 Quick answer
               </span>
               <p className="text-base sm:text-lg text-paper leading-relaxed">
-                <strong>Appointment setting for consultants</strong> pairs consultative diagnostic triage with white-glove calendar concierge to book C-suite decision-makers for \$15,000–\$50,000+ engagements. Setters verify corporate revenue and operational bottlenecks, securing 15 to 30 executive consultations monthly at 85%+ show rates.
+                <strong>Appointment setting for consultants</strong> pairs consultative diagnostic triage with white-glove calendar concierge to book C-suite decision-makers for \$15,000, \$50,000+ engagements. Setters verify corporate revenue and operational bottlenecks, securing 15 to 30 executive consultations monthly at 85%+ show rates.
               </p>
             </div>
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 my-8">
               <div className="border border-line rounded-lg p-4 bg-paper/5">
-                <div className="text-2xl font-bold text-lime font-mono">15–30</div>
+                <div className="text-2xl font-bold text-lime font-mono">15 to 30</div>
                 <div className="text-xs text-fog mt-1">C-Suite Consultations / Mo</div>
               </div>
               <div className="border border-line rounded-lg p-4 bg-paper/5">

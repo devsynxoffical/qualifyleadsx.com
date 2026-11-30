@@ -13,7 +13,7 @@ import { appointmentSettingAgenciesDeepDive } from "@/lib/deep-dive-content";
 export const metadata: Metadata = {
   title: { absolute: "Appointment Setting for Agencies: Booked Strategy Calls" },
   description:
-    "Scale agency retainers ($3K–$15K/mo) with dedicated appointment setters. Sub-5-minute speed to lead, qualified discovery calls and 82%+ show rates.",
+    "Scale agency retainers ($3K to $15K/mo) with dedicated appointment setters. Sub-5-minute speed to lead, qualified discovery calls and 82%+ show rates.",
   alternates: {
     canonical: `${site.url}/appointment-setting-for-agencies`,
   },
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "Appointment Setting for Agencies: Booked Strategy Calls",
     description:
-      "Scale agency retainers ($3K–$15K/mo) with dedicated appointment setters. Sub-5-minute speed to lead, qualified discovery calls and 82%+ show rates.",
+      "Scale agency retainers ($3K to $15K/mo) with dedicated appointment setters. Sub-5-minute speed to lead, qualified discovery calls and 82%+ show rates.",
     url: `${site.url}/appointment-setting-for-agencies`,
     siteName: site.name,
     type: "website",
@@ -119,7 +119,7 @@ export default function AppointmentSettingForAgenciesPage() {
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 my-8">
               <div className="border border-line rounded-lg p-4 bg-paper/5">
-                <div className="text-2xl font-bold text-lime font-mono">$4.81–$45</div>
+                <div className="text-2xl font-bold text-lime font-mono">$4.81 to $45</div>
                 <div className="text-xs text-fog mt-1">Published Cost per Booked Appointment</div>
               </div>
               <div className="border border-line rounded-lg p-4 bg-paper/5">

@@ -22,7 +22,7 @@ import { ProofStack } from "@/components/sections/ProofStack";
 export const metadata: Metadata = {
   title: "B2B & High-Ticket Marketing Benchmarks 2026",
   description:
-    "2026 marketing benchmarks from our own campaigns: cost per qualified meeting ($120–$250), Meta CPMs, CAC and show-up rates across 30+ industries.",
+    "2026 marketing benchmarks from our own campaigns: cost per qualified meeting ($120 to $250), Meta CPMs, CAC and show-up rates across 30+ industries.",
   keywords: [
     "marketing benchmarks 2026",
     "high ticket marketing benchmarks",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "B2B & High-Ticket Marketing Benchmarks 2026",
     description:
-      "2026 marketing benchmarks from our own campaigns: cost per qualified meeting ($120–$250), Meta CPMs, CAC and show-up rates across 30+ industries.",
+      "2026 marketing benchmarks from our own campaigns: cost per qualified meeting ($120 to $250), Meta CPMs, CAC and show-up rates across 30+ industries.",
     url: `${site.url}/benchmarks`,
     type: "website",
   },
@@ -55,7 +55,7 @@ const benchmarkReports = [
     badge: "Most Cited",
     summary:
       "Comprehensive data breakdown of customer acquisition cost per scheduled strategy session across $3K, $5K, $10K, and $25K offer tiers.",
-    keyNumber: "$90 – $180",
+    keyNumber: "$90 to $180",
     keyLabel: "Industry Average Per Call",
   },
   {
@@ -66,7 +66,7 @@ const benchmarkReports = [
     badge: "Industry Data",
     summary:
       "Analyzed across 30+ B2B verticals: Meta lead generation costs, opt-in rates, and qualified lead conversion ratios.",
-    keyNumber: "$22 – $65",
+    keyNumber: "$22 to $65",
     keyLabel: "Avg CPL for High-Ticket",
   },
   {
@@ -203,7 +203,7 @@ export default function BenchmarksHubPage() {
               What are realistic high ticket marketing benchmarks in 2026?
             </h2>
             <p className="mt-3 text-sm sm:text-base leading-relaxed text-mist">
-              In 2026, high-ticket client acquisition systems for $3,000–$25,000 offers achieve an average cost per lead of $22–$65, cost per qualified booked call of $90–$180, and appointment show rates of 82%–91% when supported by sub-5-minute speed-to-lead automation. High-ticket Meta Ads return an average of 3.8x to 6.4x front-end ROAS.
+              In 2026, high-ticket client acquisition systems for $3,000 to $25,000 offers achieve an average cost per lead of $22 to $65, cost per qualified booked call of $90 to $180, and appointment show rates of 82% to 91% when supported by sub-5-minute speed-to-lead automation. High-ticket Meta Ads return an average of 3.8x to 6.4x front-end ROAS.
             </p>
           </div>
         </div>

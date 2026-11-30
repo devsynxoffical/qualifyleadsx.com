@@ -28,21 +28,21 @@ export const metadata: Metadata = {
 };
 
 const cplData = [
-  { industry: "B2B SaaS (Demo Requests)", cpl: "$85 – $190", bookedCall: "$240 – $480", targetCac: "$1,800 – $4,200" },
-  { industry: "High-Ticket Coaching", cpl: "$32 – $68", bookedCall: "$140 – $260", targetCac: "$800 – $2,100" },
-  { industry: "Executive Consulting", cpl: "$45 – $95", bookedCall: "$180 – $340", targetCac: "$1,200 – $3,500" },
-  { industry: "Financial Advisors / Wealth Mgmt", cpl: "$90 – $210", bookedCall: "$280 – $550", targetCac: "$2,200 – $5,000" },
-  { industry: "Med Spas & Aesthetics", cpl: "$24 – $52", bookedCall: "$65 – $135", targetCac: "$250 – $650" },
-  { industry: "Real Estate Wholesaling & Investing", cpl: "$75 – $180", bookedCall: "$220 – $460", targetCac: "$2,500 – $6,000" },
-  { industry: "Commercial B2B Services", cpl: "$60 – $140", bookedCall: "$210 – $390", targetCac: "$1,500 – $4,000" },
-  { industry: "Legal & High-Stakes Litigation", cpl: "$110 – $280", bookedCall: "$320 – $680", targetCac: "$3,000 – $8,500" },
-  { industry: "Solar & High-Ticket Renewable", cpl: "$45 – $95", bookedCall: "$130 – $240", targetCac: "$900 – $2,200" },
+  { industry: "B2B SaaS (Demo Requests)", cpl: "$85 to $190", bookedCall: "$240 to $480", targetCac: "$1,800 to $4,200" },
+  { industry: "High-Ticket Coaching", cpl: "$32 to $68", bookedCall: "$140 to $260", targetCac: "$800 to $2,100" },
+  { industry: "Executive Consulting", cpl: "$45 to $95", bookedCall: "$180 to $340", targetCac: "$1,200 to $3,500" },
+  { industry: "Financial Advisors / Wealth Mgmt", cpl: "$90 to $210", bookedCall: "$280 to $550", targetCac: "$2,200 to $5,000" },
+  { industry: "Med Spas & Aesthetics", cpl: "$24 to $52", bookedCall: "$65 to $135", targetCac: "$250 to $650" },
+  { industry: "Real Estate Wholesaling & Investing", cpl: "$75 to $180", bookedCall: "$220 to $460", targetCac: "$2,500 to $6,000" },
+  { industry: "Commercial B2B Services", cpl: "$60 to $140", bookedCall: "$210 to $390", targetCac: "$1,500 to $4,000" },
+  { industry: "Legal & High-Stakes Litigation", cpl: "$110 to $280", bookedCall: "$320 to $680", targetCac: "$3,000 to $8,500" },
+  { industry: "Solar & High-Ticket Renewable", cpl: "$45 to $95", bookedCall: "$130 to $240", targetCac: "$900 to $2,200" },
 ];
 
 const faqs = [
   {
     q: "What is considered a good cost per lead (CPL) for high-ticket services?",
-    a: "For high-ticket offers ($3,000 to $25,000), a healthy CPL ranges between $35 and $95 on Meta Ads. However, CPL alone is a vanity metric; the critical indicator is Cost Per Qualified Booked Call ($140–$280).",
+    a: "For high-ticket offers ($3,000 to $25,000), a healthy CPL ranges between $35 and $95 on Meta Ads. However, CPL alone is a vanity metric; the critical indicator is Cost Per Qualified Booked Call ($140 to $280).",
   },
   {
     q: "What is a good cost per lead for a med spa?",
@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: "Why do financial advising and legal have much higher CPLs?",
-    a: "Finance and legal face strict regulatory compliance, Special Ad Category restrictions on Meta, and higher consumer scrutiny. However, high customer lifetime value ($10,000–$50,000+) makes higher CPLs highly profitable.",
+    a: "Finance and legal face strict regulatory compliance, Special Ad Category restrictions on Meta, and higher consumer scrutiny. However, high customer lifetime value ($10,000 to $50,000+) makes higher CPLs highly profitable.",
   },
   {
     q: "How can businesses lower their CPL on Meta Ads?",
@@ -131,7 +131,7 @@ export default function CplByIndustryPage() {
                 Quick answer
               </span>
               <p className="text-base sm:text-lg text-paper leading-relaxed">
-                In 2026, the <strong>average cost per lead (CPL) across high-ticket industries ranges from $24 to $280</strong>. Med spas experience the lowest CPL ($24–$52), high-ticket coaching averages $32–$68, B2B SaaS averages $85–$190, and financial advisory averages $90–$210 based on analysis of over $50M in Meta ad spend.
+                In 2026, the <strong>average cost per lead (CPL) across high-ticket industries ranges from $24 to $280</strong>. Med spas experience the lowest CPL ($24 to $52), high-ticket coaching averages $32 to $68, B2B SaaS averages $85 to $190, and financial advisory averages $90 to $210 based on analysis of over $50M in Meta ad spend.
               </p>
             </div>
 

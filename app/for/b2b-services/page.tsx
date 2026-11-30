@@ -80,7 +80,7 @@ const faqs = [
   },
   {
     q: "Why do you use Meta Ads instead of LinkedIn for B2B services?",
-    a: "LinkedIn CPMs have skyrocketed to $90–$140, whereas Meta Ads offer broad algorithmic targeting at $25–$45 CPMs. B2B founders, CEOs, and executives spend 45+ minutes daily on Instagram and Facebook, allowing us to generate qualified B2B appointments at a fraction of the cost.",
+    a: "LinkedIn CPMs have skyrocketed to $90 to $140, whereas Meta Ads offer broad algorithmic targeting at $25 to $45 CPMs. B2B founders, CEOs, and executives spend 45+ minutes daily on Instagram and Facebook, allowing us to generate qualified B2B appointments at a fraction of the cost.",
   },
   {
     q: "What types of B2B service companies do you partner with?",

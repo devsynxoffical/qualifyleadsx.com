@@ -1,4 +1,7 @@
 import Link from "next/link";
+import { PageByline } from "@/components/seo/PageByline";
+import routeLastmod from "@/lib/route-lastmod.json";
+import { FOUNDER_ID } from "@/lib/schema";
 import { AnswerSection } from "@/components/seo/AnswerSection";
 import { answerContent } from "@/lib/answer-content";
 import type { ReactNode } from "react";
@@ -30,14 +33,30 @@ export type NicheLeadsPageProps = {
   service: { name: string; description: string; audience: string; areaServed?: string[] };
   content: DeepDiveContent;
   faqTitle: string;
+  /** "article" for guides, comparisons and statistics pages (Article schema instead of Service). */
+  schemaKind?: "service" | "article";
 };
 
 export function NicheLeadsPage(p: NicheLeadsPageProps) {
+  const lastmod = (routeLastmod as Record<string, string>)[p.path]?.slice(0, 10);
   const faqs = p.content.faqs;
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
-      {
+      p.schemaKind === "article"
+        ? {
+            "@type": "Article",
+            "@id": `${site.url}${p.path}#article`,
+            headline: p.h1,
+            description: p.service.description,
+            url: `${site.url}${p.path}`,
+            mainEntityOfPage: `${site.url}${p.path}`,
+            author: { "@id": FOUNDER_ID },
+            publisher: { "@id": `${site.url}/#organization` },
+            image: `${site.url}/opengraph-image`,
+            ...(lastmod ? { datePublished: lastmod, dateModified: lastmod } : {}),
+          }
+        : {
         "@type": "Service",
         "@id": `${site.url}${p.path}#service`,
         name: p.service.name,
@@ -46,7 +65,7 @@ export function NicheLeadsPage(p: NicheLeadsPageProps) {
         audience: { "@type": "Audience", audienceType: p.service.audience },
         areaServed: p.service.areaServed ?? ["United States"],
         provider: { "@id": `${site.url}/#organization` },
-      },
+          },
       {
         "@type": "FAQPage",
         "@id": `${site.url}${p.path}#faq`,
@@ -67,7 +86,8 @@ export function NicheLeadsPage(p: NicheLeadsPageProps) {
           <div className="absolute inset-0 bg-radial-glow opacity-60 pointer-events-none" />
           <div className="max-w-5xl mx-auto px-4 sm:px-6 relative z-10">
             <span className="text-lime text-xs font-mono tracking-widest uppercase">{p.eyebrow}</span>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-fog mt-3 mb-6">{p.h1}</h1>
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-fog mt-3 mb-4">{p.h1}</h1>
+            <PageByline path={p.path} className="mb-6" />
 
             <div className="short-answer p-5 rounded-xl border border-lime/30 bg-lime/[0.04] mb-8">
               <span className="text-xs font-mono text-lime uppercase tracking-wider block mb-1">Short answer</span>

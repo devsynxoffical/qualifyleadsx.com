@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "Customer Acquisition Agency for High-Ticket B2B: Done-for-You | QualifiedLeadsX™",
     description:
-      "Premier customer acquisition agency installing done-for-you VSL funnels, Meta Ads, and AI appointment setting. 30–50 qualified calls monthly.",
+      "Premier customer acquisition agency installing done-for-you VSL funnels, Meta Ads, and AI appointment setting. 30 to 50 qualified calls monthly.",
     url: `${site.url}/lead-generation-agency`,
     type: "website",
   },
@@ -137,7 +137,7 @@ export default function LeadGenAgencyPage() {
         name: "Done-For-You Lead Generation Agency",
         serviceType: "B2B Lead Generation & Client Acquisition",
         description:
-          "Premier lead generation agency installing done-for-you VSL funnels, Meta Ads, and AI appointment setting. Get 30–50 qualified calls guaranteed.",
+          "Premier lead generation agency installing done-for-you VSL funnels, Meta Ads, and AI appointment setting. Get 30 to 50 qualified calls guaranteed.",
         url: pageUrl,
         provider: orgRef,
         areaServed: TIER1_MARKETS.map((name) => ({ "@type": "Country", name })),

@@ -28,16 +28,16 @@ export const metadata: Metadata = {
 };
 
 const monthlyCpm = [
-  { quarter: "Q1 (Jan – Mar)", cpm: "$18.40 – $24.80", insight: "Post-holiday advertiser drop-off; optimal time to scale lead generation." },
-  { quarter: "Q2 (Apr – Jun)", cpm: "$22.50 – $31.20", insight: "Steady conversion costs; strong B2B procurement budget deployment." },
-  { quarter: "Q3 (Jul – Sep)", cpm: "$24.10 – $34.50", insight: "Summer auction dip in August, followed by sharp September surge." },
-  { quarter: "Q4 (Oct – Dec)", cpm: "$36.80 – $54.20", insight: "E-commerce BFCM bidding surge drives up auction CPMs by 40-70%." },
+  { quarter: "Q1 (Jan, Mar)", cpm: "$18.40 to $24.80", insight: "Post-holiday advertiser drop-off; optimal time to scale lead generation." },
+  { quarter: "Q2 (Apr, Jun)", cpm: "$22.50 to $31.20", insight: "Steady conversion costs; strong B2B procurement budget deployment." },
+  { quarter: "Q3 (Jul, Sep)", cpm: "$24.10 to $34.50", insight: "Summer auction dip in August, followed by sharp September surge." },
+  { quarter: "Q4 (Oct, Dec)", cpm: "$36.80 to $54.20", insight: "E-commerce BFCM bidding surge drives up auction CPMs by 40-70%." },
 ];
 
 const faqs = [
   {
     q: "What is the average Meta Ads CPM in 2026 for high-ticket services?",
-    a: "The average CPM on Facebook and Instagram for US/UK/CA tier-1 markets ranges between $22 and $36 during Q1–Q3, spiking to $45–$55+ during Q4 holiday competition.",
+    a: "The average CPM on Facebook and Instagram for US/UK/CA tier-1 markets ranges between $22 and $36 during Q1 to Q3, spiking to $45 to $55+ during Q4 holiday competition.",
   },
   {
     q: "Why do CPMs increase dramatically in November and December?",

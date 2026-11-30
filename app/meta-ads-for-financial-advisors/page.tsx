@@ -112,7 +112,7 @@ export default function MetaAdsForFinancialAdvisorsPage() {
                 Quick answer
               </span>
               <p className="text-base sm:text-lg text-paper leading-relaxed">
-                <strong>Facebook ads for financial advisors</strong> generate HNW client consultations ($500K–$5M+ AUM) through educational tax planning and retirement roadmaps that comply with SEC and FINRA rules. By engaging pre-retirees via educational VSL funnels, advisors book 15 to 25 qualified consultations monthly.
+                <strong>Facebook ads for financial advisors</strong> generate HNW client consultations ($500K to $5M+ AUM) through educational tax planning and retirement roadmaps that comply with SEC and FINRA rules. By engaging pre-retirees via educational VSL funnels, advisors book 15 to 25 qualified consultations monthly.
               </p>
             </div>
 

@@ -41,7 +41,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "Why should real estate investors stop buying shared motivated seller leads?",
-    a: "Third-party lead vendors resell the exact same 'motivated seller' lists to 10–25 competing wholesalers and flippers simultaneously. By the time you call, the distressed homeowner has been spammed with dozen aggressive offers. Our proprietary inbound acquisition engine builds your own brand-owned pipeline where 100% of motivated seller inquiries are exclusive to your acquisitions team.",
+    a: "Third-party lead vendors resell the exact same 'motivated seller' lists to 10 to 25 competing wholesalers and flippers simultaneously. By the time you call, the distressed homeowner has been spammed with dozen aggressive offers. Our proprietary inbound acquisition engine builds your own brand-owned pipeline where 100% of motivated seller inquiries are exclusive to your acquisitions team.",
   },
   {
     q: "How do you generate motivated seller leads on Meta without getting flagged?",
@@ -135,7 +135,7 @@ export default function RealEstateInvestorsPage() {
                 Quick answer
               </span>
               <p className="text-base sm:text-lg text-paper leading-relaxed">
-                Rather than buying recycled shared lists from third-party lead brokers, we engineer a <strong>done-for-you acquisition machine to buy and generate exclusive motivated seller leads</strong> directly from Meta and paid social. Paired with sub-90-second phone triage, our system filters for high home equity, urgent timelines (probate, foreclosure, tax liens, landlord fatigue), and books sales-ready acquisition discovery calls at $180–$350 per qualified call.
+                Rather than buying recycled shared lists from third-party lead brokers, we engineer a <strong>done-for-you acquisition machine to buy and generate exclusive motivated seller leads</strong> directly from Meta and paid social. Paired with sub-90-second phone triage, our system filters for high home equity, urgent timelines (probate, foreclosure, tax liens, landlord fatigue), and books sales-ready acquisition discovery calls at $180 to $350 per qualified call.
               </p>
             </div>
 
@@ -152,7 +152,7 @@ export default function RealEstateInvestorsPage() {
                   <ul className="space-y-2 text-sm text-fog/80">
                     <li className="flex items-start gap-2">
                       <span className="text-red-400 font-bold shrink-0">✕</span>
-                      <span>Resold to 10–25 competing local wholesalers simultaneously</span>
+                      <span>Resold to 10 to 25 competing local wholesalers simultaneously</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-red-400 font-bold shrink-0">✕</span>

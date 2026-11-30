@@ -120,7 +120,7 @@ export default function HomeImprovementPage() {
                 Quick answer
               </span>
               <p className="text-base sm:text-lg text-paper leading-relaxed">
-                <strong>Exclusive home improvement leads</strong> generate confirmed in-home sales estimates for contractors specializing in \$10K–\$50K+ projects (roofing, remodeling, HVAC). By replacing shared lead brokers with proprietary Meta ad funnels and phone confirmation triage, contractors secure 80%+ estimate sit rates.
+                <strong>Exclusive home improvement leads</strong> generate confirmed in-home sales estimates for contractors specializing in \$10K, \$50K+ projects (roofing, remodeling, HVAC). By replacing shared lead brokers with proprietary Meta ad funnels and phone confirmation triage, contractors secure 80%+ estimate sit rates.
               </p>
             </div>
 

@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "High Ticket Lead Generation: 30–50 Booked Calls Monthly",
     description:
-      "Done-for-you high ticket lead generation for consultants, coaches, and agencies. 30–50 qualified calls monthly with verified proof.",
+      "Done-for-you high ticket lead generation for consultants, coaches, and agencies. 30 to 50 qualified calls monthly with verified proof.",
     url: `${site.url}/high-ticket-lead-generation`,
     type: "website",
   },

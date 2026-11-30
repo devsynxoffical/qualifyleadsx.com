@@ -68,7 +68,7 @@ const industries = [
     icon: GraduationCap,
     badge: "Coaching & Info",
     description:
-      "Fill your sales calendar with 30–50 high-ticket coaching clients ready to invest $3,000–$15,000 using broad Meta Ads and automated appointment setting.",
+      "Fill your sales calendar with 30 to 50 high-ticket coaching clients ready to invest $3,000 to $15,000 using broad Meta Ads and automated appointment setting.",
     stats: "Avg Program: $5,000 · Show Rate: 88%+ · $203K in 11 Days",
   },
   {
@@ -99,7 +99,7 @@ const industries = [
     badge: "Software & Tech",
     description:
       "Drive qualified enterprise demo bookings and trial activations for high-ACV software platforms with algorithmic Meta Ads and automated setter follow-up.",
-    stats: "High ACV ($5K–$50K) · Sub-$120 Demo Booking Cost",
+    stats: "High ACV ($5K to $50K) · Sub-$120 Demo Booking Cost",
   },
   {
     title: "MedSpas & Aesthetic Clinics",
@@ -219,7 +219,7 @@ export default function IndustryHubPage() {
 
           <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-fog leading-[1.1]">
             Lead Generation by Industry: Proven Funnels for{" "}
-            <span className="text-gradient-lime">$3K–$25K Offers</span>
+            <span className="text-gradient-lime">$3K to $25K Offers</span>
           </h1>
 
           <p className="mt-6 text-base sm:text-lg text-mist leading-relaxed font-sans max-w-3xl mx-auto">

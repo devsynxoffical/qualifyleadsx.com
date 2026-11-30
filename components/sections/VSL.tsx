@@ -61,7 +61,7 @@ export function VSL({
           {/* ── Video Player Frame ── */}
           <div className="group relative mx-auto max-w-5xl overflow-hidden rounded-[28px] border border-lime/20 bg-[#050e08] shadow-[0_20px_60px_rgba(0,0,0,0.8)]">
             
-            {/* Top Masking Strip — Hides YouTube Title & Channel Bar */}
+            {/* Top Masking Strip, Hides YouTube Title & Channel Bar */}
             <div className="pointer-events-none absolute top-0 inset-x-0 z-20 h-16 sm:h-20 bg-gradient-to-b from-[#040c07] via-[#040c07]/95 to-transparent flex items-start justify-between px-6 pt-4">
               <div className="flex items-center gap-2 font-mono text-[11px] font-bold text-lime">
                 <ShieldCheck className="h-4 w-4 text-lime" />
@@ -69,7 +69,7 @@ export function VSL({
               </div>
             </div>
 
-            {/* YouTube Embed Container — Natural fit without zoom distortion */}
+            {/* YouTube Embed Container, Natural fit without zoom distortion */}
             <div className="relative aspect-video w-full overflow-hidden bg-black">
               {isPlaying ? (
                 <iframe

@@ -40,7 +40,7 @@ export default function RoasCalculatorPage() {
     },
     {
       q: "What is a healthy ROAS for high-ticket client acquisition?",
-      a: "For high-ticket offers ($3,000 to $25,000), a front-end ROAS of 3.0x to 5.0x is considered healthy. Because service businesses carry high gross margins (75%–90%), a 4x ROAS produces strong upfront cash flow even before factoring in client retention and lifetime value.",
+      a: "For high-ticket offers ($3,000 to $25,000), a front-end ROAS of 3.0x to 5.0x is considered healthy. Because service businesses carry high gross margins (75% to 90%), a 4x ROAS produces strong upfront cash flow even before factoring in client retention and lifetime value.",
     },
     {
       q: "How does appointment show rate impact ROAS?",
@@ -124,7 +124,7 @@ export default function RoasCalculatorPage() {
               What is Return on Ad Spend (ROAS) for High-Ticket Services?
             </h2>
             <p className="mt-2 text-sm text-mist leading-relaxed font-sans">
-              Return on Ad Spend (ROAS) in high-ticket client acquisition measures total cash collected divided by paid media spend. Unlike transactional e-commerce, high-ticket funnels for $3,000–$25,000 offers operate with multi-stage conversion rates (cost per call, show rate, close rate), typically yielding between 3.5x and 6.5x front-end ROAS when properly qualified.
+              Return on Ad Spend (ROAS) in high-ticket client acquisition measures total cash collected divided by paid media spend. Unlike transactional e-commerce, high-ticket funnels for $3,000 to $25,000 offers operate with multi-stage conversion rates (cost per call, show rate, close rate), typically yielding between 3.5x and 6.5x front-end ROAS when properly qualified.
             </p>
           </div>
         </div>

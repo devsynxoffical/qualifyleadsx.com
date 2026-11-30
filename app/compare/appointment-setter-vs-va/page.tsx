@@ -68,7 +68,7 @@ const faqs = [
   },
   {
     q: "How should an appointment setter be paid?",
-    a: "The most effective structure is a modest base hourly rate ($1,000–$2,000/month or $8–$15/hr) plus a $50–$100 bonus for each qualified appointment that actually shows up, aligning incentives with revenue.",
+    a: "The most effective structure is a modest base hourly rate ($1,000 to $2,000/month or $8 to $15/hr) plus a $50 to $100 bonus for each qualified appointment that actually shows up, aligning incentives with revenue.",
   },
   {
     q: "Can QualifiedLeadsX place and manage appointment setters for us?",

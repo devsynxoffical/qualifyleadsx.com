@@ -13,7 +13,7 @@ import { metaAdsCoachesDeepDive } from "@/lib/deep-dive-content";
 export const metadata: Metadata = {
   title: { absolute: "Facebook Ads for Coaches: Management Best Practices" },
   description:
-    "Scale $5K–$25K coaching offers with Facebook and Instagram ads: discover proven best practices, broad Advantage+ scaling, and sub-$180 booked calls.",
+    "Scale $5K to $25K coaching offers with Facebook and Instagram ads: discover proven best practices, broad Advantage+ scaling, and sub-$180 booked calls.",
   keywords: [
     "facebook ads for coaches",
     "facebook ads management for coaches",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "Facebook Ads for Coaches: Management Best Practices",
     description:
-      "Scale $5K–$25K coaching offers with Facebook and Instagram ads: discover proven best practices, broad Advantage+ scaling, and sub-$180 booked calls.",
+      "Scale $5K to $25K coaching offers with Facebook and Instagram ads: discover proven best practices, broad Advantage+ scaling, and sub-$180 booked calls.",
     url: `${site.url}/meta-ads-for-coaches`,
     siteName: site.name,
     type: "website",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What are the best practices for Facebook ads management for coaches in 2026?",
-    a: "The top best practices for coaching Facebook ads include: 1) Deploy broad algorithmic targeting without restrictive interest layers so Meta's Andromeda AI finds high-intent clients, 2) Use founder-led 60–90 second 'problem-unpacking' direct-to-camera videos rather than generic stock footage, 3) Direct traffic to a 12-minute case-study VSL rather than raw lead forms, 4) Enforce dynamic application qualification ($5,000+ liquid capital checkpoint) before calendar access, and 5) Execute sub-3-minute speed to lead with automated WhatsApp/SMS nurture to achieve 85%+ show-up rates.",
+    a: "The top best practices for coaching Facebook ads include: 1) Deploy broad algorithmic targeting without restrictive interest layers so Meta's Andromeda AI finds high-intent clients, 2) Use founder-led 60 to 90 second 'problem-unpacking' direct-to-camera videos rather than generic stock footage, 3) Direct traffic to a 12-minute case-study VSL rather than raw lead forms, 4) Enforce dynamic application qualification ($5,000+ liquid capital checkpoint) before calendar access, and 5) Execute sub-3-minute speed to lead with automated WhatsApp/SMS nurture to achieve 85%+ show-up rates.",
   },
   {
     q: "What ad budget do coaches need to start scaling on Facebook?",
@@ -52,7 +52,7 @@ const faqs = [
   },
   {
     q: "What creative formats work best for high-ticket coaching on Meta?",
-    a: "Founder-led 'Problem-Unpacking' talking head videos (60–90 seconds) and authentic whiteboard diagram breakdowns consistently beat polished studio commercials, generating 40% cheaper booked calls.",
+    a: "Founder-led 'Problem-Unpacking' talking head videos (60 to 90 seconds) and authentic whiteboard diagram breakdowns consistently beat polished studio commercials, generating 40% cheaper booked calls.",
   },
   {
     q: "What is your average ROAS for business coaching campaigns?",
@@ -126,7 +126,7 @@ export default function MetaAdsForCoachesPage() {
                 Quick answer
               </span>
               <p className="text-base sm:text-lg text-paper leading-relaxed">
-                <strong>Facebook ads for coaches</strong> scale $5,000–$25,000 programs by combining direct-response founder videos, Advantage+ algorithmic broad targeting, and VSL funnels. Delivering booked calls at $140–$220, this system generates qualified discovery calls with buyers pre-sold on your framework.
+                <strong>Facebook ads for coaches</strong> scale $5,000 to $25,000 programs by combining direct-response founder videos, Advantage+ algorithmic broad targeting, and VSL funnels. Delivering booked calls at $140 to $220, this system generates qualified discovery calls with buyers pre-sold on your framework.
               </p>
             </div>
 

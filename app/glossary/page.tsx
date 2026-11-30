@@ -59,7 +59,7 @@ export default function GlossaryPage() {
     mainEntity: { "@id": `${pageUrl}#terms` },
   };
 
-  // Group by first letter for the A–Z index
+  // Group by first letter for the A to Z index
   const groups = sorted.reduce<Record<string, typeof sorted>>((acc, t) => {
     const letter = t.term[0].toUpperCase();
     (acc[letter] ??= []).push(t);

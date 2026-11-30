@@ -128,7 +128,7 @@ export function AppointmentRoiCalculator() {
             {/* Benchmark footnote */}
             <div className="mt-8 pt-5 border-t border-line/60 flex items-center gap-2.5 text-xs text-dim font-mono">
               <ShieldCheck className="w-4 h-4 text-lime shrink-0" />
-              <span>Based on verified $90–$160 cost-per-call metrics across 125+ client accounts.</span>
+              <span>Based on verified $90 to $160 cost-per-call metrics across 125+ client accounts.</span>
             </div>
           </div>
 

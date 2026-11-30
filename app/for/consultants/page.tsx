@@ -144,7 +144,7 @@ export default function ConsultantsLandingPage() {
           </ShortAnswer>
 
           <p className="mt-6 text-lg sm:text-2xl text-mist max-w-3xl mx-auto leading-relaxed">
-            Break free from erratic referral cycles. We install a done-for-you client acquisition pipeline that books 20–40 vetted discovery meetings with C-level executives every month.
+            Break free from erratic referral cycles. We install a done-for-you client acquisition pipeline that books 20 to 40 vetted discovery meetings with C-level executives every month.
           </p>
 
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -159,15 +159,15 @@ export default function ConsultantsLandingPage() {
           {/* Quick Metrics Bar */}
           <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
             <div className="rounded-2xl border border-line bg-panel/70 p-5 backdrop-blur-md">
-              <div className="font-mono text-3xl sm:text-4xl font-bold text-lime">20–40</div>
+              <div className="font-mono text-3xl sm:text-4xl font-bold text-lime">20 to 40</div>
               <div className="text-xs text-mist mt-1 uppercase font-mono">C-Level Calls / Mo</div>
             </div>
             <div className="rounded-2xl border border-line bg-panel/70 p-5 backdrop-blur-md">
-              <div className="font-mono text-3xl sm:text-4xl font-bold text-fog">25–35%</div>
+              <div className="font-mono text-3xl sm:text-4xl font-bold text-fog">25 to 35%</div>
               <div className="text-xs text-mist mt-1 uppercase font-mono">Close Rate</div>
             </div>
             <div className="rounded-2xl border border-line bg-panel/70 p-5 backdrop-blur-md">
-              <div className="font-mono text-3xl sm:text-4xl font-bold text-lime">$10K–$100K</div>
+              <div className="font-mono text-3xl sm:text-4xl font-bold text-lime">$10K to $100K</div>
               <div className="text-xs text-mist mt-1 uppercase font-mono">Engagement Value</div>
             </div>
             <div className="rounded-2xl border border-line bg-panel/70 p-5 backdrop-blur-md">
@@ -262,7 +262,7 @@ export default function ConsultantsLandingPage() {
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-lime shrink-0 mt-0.5" />
-                  <span>Predictable revenue scaling to $100K–$250K/month with absolute clarity.</span>
+                  <span>Predictable revenue scaling to $100K to $250K/month with absolute clarity.</span>
                 </li>
               </ul>
             </div>
@@ -321,7 +321,7 @@ export default function ConsultantsLandingPage() {
               <ShieldCheck className="w-7 h-7 text-lime mb-3" />
               <h4 className="text-xl font-bold text-fog mb-2">Enterprise Lead Gate</h4>
               <p className="text-sm text-mist leading-relaxed">
-                Filter applicants by annual turnover ($1M–$50M+), team size, and immediate readiness to deploy advisory budgets.
+                Filter applicants by annual turnover ($1M to $50M+), team size, and immediate readiness to deploy advisory budgets.
               </p>
             </div>
 

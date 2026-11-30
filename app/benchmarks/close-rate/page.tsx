@@ -10,17 +10,17 @@ import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { ProofStack } from "@/components/sections/ProofStack";
 
 export const metadata: Metadata = {
-  title: "Average High-Ticket Close Rate (2026): 24–31% Benchmarks",
+  title: "Average High-Ticket Close Rate (2026): 24 to 31% Benchmarks",
   description:
-    "Setter-qualified calls close at 24–31% on $5K–$10K offers vs 9–14% for unvetted bookings. 2026 close rate benchmarks for $3K to $25K+ offers.",
+    "Setter-qualified calls close at 24 to 31% on $5K to $10K offers vs 9 to 14% for unvetted bookings. 2026 close rate benchmarks for $3K to $25K+ offers.",
   alternates: {
     canonical: `${site.url}/benchmarks/close-rate`,
   },
   openGraph: {
     images: [defaultOgImage],
-    title: "Average High-Ticket Close Rate (2026): 24–31% Benchmarks",
+    title: "Average High-Ticket Close Rate (2026): 24 to 31% Benchmarks",
     description:
-      "Setter-qualified calls close at 24–31% on $5K–$10K offers vs 9–14% for unvetted bookings. 2026 close rate benchmarks for $3K to $25K+ offers.",
+      "Setter-qualified calls close at 24 to 31% on $5K to $10K offers vs 9 to 14% for unvetted bookings. 2026 close rate benchmarks for $3K to $25K+ offers.",
     url: `${site.url}/benchmarks/close-rate`,
     siteName: site.name,
     type: "article",
@@ -28,10 +28,10 @@ export const metadata: Metadata = {
 };
 
 const closeRateData = [
-  { tier: "$3,000 – $5,000", coldLead: "12% – 16%", setterQualified: "28% – 36%", topPerformer: "42%" },
-  { tier: "$5,000 – $10,000", coldLead: "9% – 14%", setterQualified: "24% – 31%", topPerformer: "38%" },
-  { tier: "$10,000 – $25,000", coldLead: "6% – 10%", setterQualified: "19% – 26%", topPerformer: "32%" },
-  { tier: "$25,000+ Enterprise", coldLead: "4% – 7%", setterQualified: "15% – 22%", topPerformer: "28%" },
+  { tier: "$3,000 to $5,000", coldLead: "12% to 16%", setterQualified: "28% to 36%", topPerformer: "42%" },
+  { tier: "$5,000 to $10,000", coldLead: "9% to 14%", setterQualified: "24% to 31%", topPerformer: "38%" },
+  { tier: "$10,000 to $25,000", coldLead: "6% to 10%", setterQualified: "19% to 26%", topPerformer: "32%" },
+  { tier: "$25,000+ Enterprise", coldLead: "4% to 7%", setterQualified: "15% to 22%", topPerformer: "28%" },
 ];
 
 const faqs = [
@@ -45,7 +45,7 @@ const faqs = [
   },
   {
     q: "How many sales calls does a high-ticket closer need to take per day?",
-    a: "Full-time closers perform best at 3 to 5 qualified 45-minute calls per day (15–25 calls/week). Exceeding 5 calls leads to decision fatigue, diminished empathy, and reduced closing conversion.",
+    a: "Full-time closers perform best at 3 to 5 qualified 45-minute calls per day (15 to 25 calls/week). Exceeding 5 calls leads to decision fatigue, diminished empathy, and reduced closing conversion.",
   },
   {
     q: "What is the single biggest cause of low high-ticket close rates?",

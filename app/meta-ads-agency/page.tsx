@@ -110,7 +110,7 @@ const metaAgencyFaqs = [
   },
   {
     q: "What is the typical Customer Acquisition Cost (CAC) and Cost Per Booked Call on Meta for B2B?",
-    a: "Across our managed high-ticket client accounts ($5K–$25K offers), the average Cost Per Qualified Booked Call ranges from $140 to $260. Because our speed-to-lead and nurture protocols produce an 88%+ show-up rate and a 25% average close rate, typical customer acquisition costs sit between $900 and $1,800, delivering an immediate front-end ROAS of 3.8x to 6.2x.",
+    a: "Across our managed high-ticket client accounts ($5K to $25K offers), the average Cost Per Qualified Booked Call ranges from $140 to $260. Because our speed-to-lead and nurture protocols produce an 88%+ show-up rate and a 25% average close rate, typical customer acquisition costs sit between $900 and $1,800, delivering an immediate front-end ROAS of 3.8x to 6.2x.",
   },
   {
     q: "How does broad targeting work on Meta without wasting budget on irrelevant consumers?",
@@ -276,7 +276,7 @@ export default function MetaAdsAgencyPage() {
               <div className="mt-1 text-xs font-mono uppercase tracking-wider text-mist">Client Revenue Scaled</div>
             </div>
             <div className="p-4 rounded-xl bg-ink/40 border border-line/40">
-              <div className="font-mono text-2xl sm:text-3xl font-bold text-lime">14–18%</div>
+              <div className="font-mono text-2xl sm:text-3xl font-bold text-lime">14 to 18%</div>
               <div className="mt-1 text-xs font-mono uppercase tracking-wider text-mist">Average Funnel CVR</div>
             </div>
             <div className="p-4 rounded-xl bg-ink/40 border border-line/40">
@@ -284,7 +284,7 @@ export default function MetaAdsAgencyPage() {
               <div className="mt-1 text-xs font-mono uppercase tracking-wider text-mist">Call Show-Up Rate</div>
             </div>
             <div className="p-4 rounded-xl bg-ink/40 border border-line/40">
-              <div className="font-mono text-2xl sm:text-3xl font-bold text-lime">$90–$160</div>
+              <div className="font-mono text-2xl sm:text-3xl font-bold text-lime">$90 to $160</div>
               <div className="mt-1 text-xs font-mono uppercase tracking-wider text-mist">Blended Cost Per Call</div>
             </div>
           </div>
@@ -408,7 +408,7 @@ export default function MetaAdsAgencyPage() {
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-line/50 text-xs font-mono text-lime font-medium">
-                Target: 14–18% Booking CVR
+                Target: 14 to 18% Booking CVR
               </div>
             </div>
 

@@ -228,7 +228,7 @@ export default function AboutPage() {
               QualifiedLeadsX™ is a done-for-you client acquisition agency that builds and runs Meta ads, funnels, CRM, and AI follow-up to book qualified sales calls for agency owners, high-ticket coaches, and B2B service businesses doing $10,000+ a month.
             </p>
             <p className="text-base sm:text-lg text-mist leading-relaxed">
-              We started QualifiedLeadsX to fix a broken industry reality: founders are forced to manage fragmented vendors—an ad agency that does not understand landing pages, a copywriter who has never looked at CRM analytics, and appointment setters who let warm leads go cold. We eliminate vendor finger-pointing by engineering, managing, and guaranteeing your entire acquisition system under one roof.
+              We started QualifiedLeadsX to fix a broken industry reality: founders are forced to manage fragmented vendors, an ad agency that does not understand landing pages, a copywriter who has never looked at CRM analytics, and appointment setters who let warm leads go cold. We eliminate vendor finger-pointing by engineering, managing, and guaranteeing your entire acquisition system under one roof.
             </p>
 
             {/* Visual Showcase: Command Center & Architecture */}
@@ -285,7 +285,7 @@ export default function AboutPage() {
                 QualifiedLeadsX was founded in 2022 by <Link href="/about/gaurav-kapoor" className="text-lime underline underline-offset-2">Gaurav Kapoor</Link> after more than 12 years inside the trenches of paid media buying, direct-response copywriting, and performance marketing. Having managed tens of millions in Meta ad spend, a single constant became clear: <strong className="text-fog">traffic alone does not solve client acquisition.</strong>
               </p>
               <p>
-                A high-ticket offer requires a complete ecosystem. When ads drive clicks to a weak offer page, money is burned. When landing pages convert leads but nobody follows up within 5 minutes, 80% of high-intent buyers vanish. By shifting from pure media buying to building end-to-end acquisition infrastructure—combining high-converting VSLs, hyper-targeted Facebook & Instagram campaigns, and sub-5-minute AI follow-up workflows—we engineered a predictable engine that consistently scales clients past $100k/month.
+                A high-ticket offer requires a complete ecosystem. When ads drive clicks to a weak offer page, money is burned. When landing pages convert leads but nobody follows up within 5 minutes, 80% of high-intent buyers vanish. By shifting from pure media buying to building end-to-end acquisition infrastructure, combining high-converting VSLs, hyper-targeted Facebook & Instagram campaigns, and sub-5-minute AI follow-up workflows, we engineered a predictable engine that consistently scales clients past $100k/month.
               </p>
               <p>
                 Today, operated under <strong className="text-fog">Ecom Expertz LLC</strong>, QualifiedLeadsX partners with ambitious high-ticket service businesses across the United States, United Kingdom, Canada, and Australia, delivering qualified sales calls directly into their sales calendars.
@@ -631,7 +631,7 @@ export default function AboutPage() {
               </div>
               <div>
                 <span className="text-dim block mb-1 font-mono text-xs uppercase tracking-wider">Hours</span>
-                <span className="text-mist">Monday to Saturday, 10:00–19:30 IST</span>
+                <span className="text-mist">Monday to Saturday, 10:00 to 19:30 IST</span>
               </div>
               <div className="flex flex-col gap-2">
                 <a href={brandFacts.googleBusinessProfile.mapsUrl} target="_blank" rel="noopener noreferrer" className="text-lime hover:underline">

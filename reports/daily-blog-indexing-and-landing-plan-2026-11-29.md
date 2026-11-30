@@ -47,7 +47,7 @@ Topics come from queries Search Console already shows for the site, and from pub
 | 5 | 3 Dec | How to generate life insurance leads | generate life insurance leads | 55 at about $18 | /for/insurance-agencies |
 | 6 | 4 Dec | Home improvement lead sources compared | home improvement lead sources | 361 at $5.10; 542 at $23.82; 337 appointments | /for/home-improvement |
 | 7 | 5 Dec | How much do solar leads cost? | solar leads cost | 353 at $10.32; 232 in 15 days | /for/solar-companies |
-| 8 | 6 Dec | Pay per lead vs pay per appointment | pay per lead companies | $4.81 to $45 per appointment | /pay-per-appointment |
+| 8 | 6 Dec | How to choose a lead generation agency | how to choose a lead generation agency | published results format, ownership, speed | /lead-generation-agency |
 | 9 | 7 Dec | B2B appointment setting pricing: how quotes work | b2b appointment setting quote | custom quoted; $4.81 to $45 | /appointment-setting |
 | 10 | 8 Dec | MQL vs SQL: what marketing qualified leads are | how to get marketing qualified leads | qualification method | /blog/how-to-qualify-leads |
 | 11 | 9 Dec | Meta ad frequency formula and when it hurts | frequency formula in meta ads | calculator | /tools/ad-frequency-calculator |

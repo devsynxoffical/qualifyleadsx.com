@@ -316,7 +316,7 @@ export default function CaseStudiesPage() {
                   <span className="text-xs uppercase tracking-wider text-mist">Documented Case Studies</span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <span className="font-mono text-2xl font-bold text-lime">$3K–$25K</span>
+                  <span className="font-mono text-2xl font-bold text-lime">$3K to $25K</span>
                   <span className="text-xs uppercase tracking-wider text-mist">High-Ticket Offer Range</span>
                 </div>
               </div>

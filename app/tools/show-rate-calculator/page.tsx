@@ -42,7 +42,7 @@ export default function ShowRateCalculatorPage() {
   const faqs = [
     {
       q: "What is an acceptable appointment show rate for high-ticket sales?",
-      a: "For high-ticket sales calls ($3,000 to $25,000 offers), an acceptable appointment show rate is 80% to 90%. While industry averages hover around 50%–60% due to reliance on passive email notifications, QualifiedLeadsX partners average 88.4% by deploying sub-5-minute automated SMS and WhatsApp confirmations.",
+      a: "For high-ticket sales calls ($3,000 to $25,000 offers), an acceptable appointment show rate is 80% to 90%. While industry averages hover around 50% to 60% due to reliance on passive email notifications, QualifiedLeadsX partners average 88.4% by deploying sub-5-minute automated SMS and WhatsApp confirmations.",
     },
     {
       q: "How does the Show Rate Calculator determine lost revenue?",
@@ -114,7 +114,7 @@ export default function ShowRateCalculatorPage() {
           </h1>
 
           <p className="mt-4 text-base sm:text-lg text-mist leading-relaxed font-sans max-w-2xl mx-auto">
-            Discover how much gross revenue ghosted sales calls are costing your agency or coaching business—and model the financial upside of reaching an 88%+ show rate.
+            Discover how much gross revenue ghosted sales calls are costing your agency or coaching business, and model the financial upside of reaching an 88%+ show rate.
           </p>
 
           {/* Quick Answer Block (AEO Standard) */}

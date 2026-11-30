@@ -298,6 +298,9 @@ export default async function IndividualCaseStudyPage({ params }: PageProps) {
                   <li><Link href="/tools/roas-calculator" className="text-mist hover:text-lime">ROAS & break-even calculator →</Link></li>
                   <li><Link href="/tools/cost-per-booked-call-calculator" className="text-mist hover:text-lime">Cost per booked call calculator →</Link></li>
                   <li><Link href="/benchmarks/cost-per-lead-by-industry" className="text-mist hover:text-lime">Cost per lead by industry →</Link></li>
+                  <li><Link href="/tools/cost-per-lead-calculator" className="text-mist hover:text-lime">Cost per lead calculator →</Link></li>
+                  <li><Link href="/benchmarks/lead-generation-statistics" className="text-mist hover:text-lime">Lead generation statistics →</Link></li>
+                  <li><Link href="/pricing" className="text-mist hover:text-lime">Lead generation pricing →</Link></li>
                 </ul>
               </div>
             </aside>

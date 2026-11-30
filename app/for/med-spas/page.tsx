@@ -25,7 +25,7 @@ import { ProofStack } from "@/components/sections/ProofStack";
 export const metadata: Metadata = {
   title: "Med Spa Lead Generation: High-Ticket Booking Agency",
   description:
-    "Predictable Med Spa lead generation and consultation booking. Fill your treatment calendar with $3K–$10K package clients using Meta Ads and speed to lead.",
+    "Med spa lead generation and consultation booking with Meta ads and speed to lead. Published: 453 appointments at $22.93 that became 247 paying clients.",
   keywords: [
     "med spa lead generation",
     "medspa marketing agency",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "Med Spa Lead Generation: High-Ticket Booking Agency",
     description:
-      "Predictable Med Spa lead generation and consultation booking. Fill your treatment calendar with $3K–$10K package clients using Meta Ads and speed to lead.",
+      "Med spa lead generation and consultation booking with Meta ads and speed to lead. Published: 453 appointments at $22.93 that became 247 paying clients.",
     url: `${site.url}/for/med-spas`,
     type: "website",
   },
@@ -71,7 +71,7 @@ const pillars = [
     icon: CalendarCheck,
     title: "Consultation Deposit Collection Protocol",
     description:
-      "We integrate automated refundable reservation deposits ($50–$100) during scheduling, eliminating no-shows and pushing consultation show rates past 85%.",
+      "We integrate automated refundable reservation deposits ($50 to $100) during scheduling, eliminating no-shows and pushing consultation show rates past 85%.",
   },
 ];
 
@@ -105,7 +105,7 @@ export default function MedSpasPage() {
         name: "Med Spa Lead Generation & Patient Acquisition",
         serviceType: "Aesthetic Clinic Client Acquisition",
         description:
-          "Predictable Med Spa lead generation and consultation booking. Fill your treatment calendar with $3K–$10K package clients using Meta Ads and speed to lead.",
+          "Med spa lead generation and consultation booking with Meta ads and speed to lead. Published: 453 appointments at $22.93 that became 247 paying clients.",
         url: pageUrl,
         provider: orgRef,
         areaServed: TIER1_MARKETS.map((name) => ({ "@type": "Country", name })),

@@ -135,7 +135,7 @@ export function FunnelProof() {
       <Reveal>
         <div className="mx-auto mb-14 grid max-w-3xl grid-cols-1 gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-3">
           {[
-            { value: "6–8 Figure", label: "Clients Under Our Belt" },
+            { value: "6 to 8 Figure", label: "Clients Under Our Belt" },
             { value: "30+", label: "Niches Proven" },
             { value: "12+ Years", label: "Experience" },
           ].map((s) => (

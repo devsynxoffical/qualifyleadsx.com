@@ -132,7 +132,7 @@ export function EmailOptInWidget() {
                   </p>
                 </div>
 
-                {/* Form — Single Email Field Only */}
+                {/* Form, Single Email Field Only */}
                 <form onSubmit={onSubmit} className="mt-6 space-y-4">
                   <input type="text" name="_honey" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
 

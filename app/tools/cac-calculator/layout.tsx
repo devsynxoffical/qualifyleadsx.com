@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 // The calculator page is a client component and cannot export metadata, so it
 // lives here. Without this file the page inherited the homepage's title and
 // canonical ("/"), telling Google it was a duplicate of the homepage.
-const TITLE = "B2B CAC Calculator & Acquisition Benchmarks";
+const TITLE = "CAC Calculator: Customer Acquisition Cost (Free)";
 const DESCRIPTION =
-  "Free B2B customer acquisition cost (CAC) calculator. Enter ad spend, team and tool costs to get blended CAC, payback period and profit margin.";
+  "Free CAC calculator: enter ad spend, team and tool costs and clients won to get blended and media CAC, ROAS and profit per client in seconds.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

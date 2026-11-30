@@ -1,6 +1,9 @@
 "use client";
 
 import { useState } from "react";
+import { PageByline } from "@/components/seo/PageByline";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 import { ShortAnswer } from "@/components/seo/ShortAnswer";
 import Link from "next/link";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
@@ -34,6 +37,10 @@ const faqs = [
   {
     q: "What is the difference between a bid cap and a cost cap?",
     a: "A cost cap controls your average cost per result and lets individual auctions go higher. A bid cap limits the maximum bid in every auction, which gives tighter control but usually much less delivery. Most high-ticket lead generation accounts start with cost cap.",
+  },
+  {
+    q: "What cost per booked appointment should I aim for?",
+    a: "Work it out from your own numbers: the calculator turns offer price, margin, show rate and close rate into a break-even and target cost per client and per booked call. For reference, published campaigns on this site booked appointments for $4.81 to $45 each, depending on industry, offer and market.",
   },
 ];
 
@@ -113,6 +120,7 @@ export default function MetaAdsBidStrategyCalculatorPage() {
           <h1 className="font-heading text-4xl sm:text-5xl font-bold tracking-tight text-fog leading-[1.1]">
             Meta Ads <span className="text-gradient-lime">Bid Strategy Calculator</span>
           </h1>
+          <PageByline path="/tools/meta-ads-bid-strategy-calculator" className="mt-3 text-center" />
           <ShortAnswer>
             A cost cap tells Meta the most you want to pay per result. This calculator works it out from your offer price, margin, show rate and close rate, gives a target and break-even cost per client, and recommends lowest cost, cost cap or bid cap based on Meta&apos;s learning threshold of about 50 conversions a week.
           </ShortAnswer>
@@ -165,6 +173,7 @@ export default function MetaAdsBidStrategyCalculatorPage() {
         </div>
       </section>
 
+      <AnswerSection content={answerContent["/tools/meta-ads-bid-strategy-calculator"]} />
       <section className="py-16 border-t border-line">
         <div className="container-x max-w-3xl space-y-12 text-mist leading-relaxed">
           <div>

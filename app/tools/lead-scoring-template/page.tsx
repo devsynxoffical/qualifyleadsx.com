@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const tiers = [
   {
     tier: "Tier 1: VIP Enterprise Buyer",
-    score: "85 – 100 Points",
+    score: "85 to 100 Points",
     badge: "Direct Closer Route",
     criteria:
       "Doing $50K+/mo revenue, $10,000+ liquid capital allocated, immediate 14-day timeline, primary CEO/Founder decision-maker.",
@@ -55,19 +55,19 @@ const tiers = [
   },
   {
     tier: "Tier 2: Qualified Growth Client",
-    score: "65 – 84 Points",
+    score: "65 to 84 Points",
     badge: "Standard Discovery Route",
     criteria:
-      "Doing $15K–$50K/mo revenue, $5,000+ investment capacity, 30-day timeline, sole or partner decision-maker.",
+      "Doing $15K to $50K/mo revenue, $5,000+ investment capacity, 30-day timeline, sole or partner decision-maker.",
     action: "Standard 30-minute discovery strategy session with assigned senior sales executive.",
     highlight: false,
   },
   {
     tier: "Tier 3: Emerging Pipeline",
-    score: "45 – 64 Points",
+    score: "45 to 64 Points",
     badge: "Nurture / Mastermind Route",
     criteria:
-      "Doing $5K–$15K/mo revenue, limited capital reserves, requires approval or financing support.",
+      "Doing $5K to $15K/mo revenue, limited capital reserves, requires approval or financing support.",
     action: "Routed to 12-minute VSL training vault and automated weekly nurture sequences.",
     highlight: false,
   },

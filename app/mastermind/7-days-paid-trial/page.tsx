@@ -63,7 +63,7 @@ const pillars = [
     icon: DollarSign,
     number: "01",
     title: "Low-Friction Trial Offer Architecture",
-    body: "By packaging your high-value core methodology into a $7–$29 7-day trial, you drastically lower customer acquisition friction while guaranteeing that every lead has active credit card purchasing power.",
+    body: "By packaging your high-value core methodology into a $7 to $29 7-day trial, you drastically lower customer acquisition friction while guaranteeing that every lead has active credit card purchasing power.",
   },
   {
     icon: Target,
@@ -75,7 +75,7 @@ const pillars = [
     icon: Layers,
     number: "03",
     title: "Trial-to-High-Ticket Conversion Runway",
-    body: "During the 7-day trial period, automated onboarding emails, SMS micro-doses, and value milestones walk trial users straight toward booking a $3,000–$10,000 high-ticket strategy session.",
+    body: "During the 7-day trial period, automated onboarding emails, SMS micro-doses, and value milestones walk trial users straight toward booking a $3,000 to $10,000 high-ticket strategy session.",
   },
   {
     icon: Sparkles,
@@ -101,7 +101,7 @@ const implementationSteps = [
   {
     phase: "Phase 1",
     title: "Paid Trial Offer Packaging",
-    desc: "We extract a high-impact fragment of your core system and package it into an irresistible $7–$29 7-day trial offer.",
+    desc: "We extract a high-impact fragment of your core system and package it into an irresistible $7 to $29 7-day trial offer.",
   },
   {
     phase: "Phase 2",
@@ -123,7 +123,7 @@ const implementationSteps = [
 const faqs = [
   {
     q: "Why is a 7-day paid trial better than a free trial or free VSL?",
-    a: "Free trials attract low-intent opt-ins who rarely convert. A paid trial ($7–$29) forces financial commitment, filters out freebie seekers, and trains Meta&apos;s algorithm to target buyers with active credit cards.",
+    a: "Free trials attract low-intent opt-ins who rarely convert. A paid trial ($7 to $29) forces financial commitment, filters out freebie seekers, and trains Meta&apos;s algorithm to target buyers with active credit cards.",
   },
   {
     q: "How does a paid trial self-liquidate ad spend?",
@@ -131,7 +131,7 @@ const faqs = [
   },
   {
     q: "What percentage of paid trial users convert to high-ticket clients?",
-    a: "Across our client base, 25% to 45% of active trial users book a strategy session and transition into core $3,000–$10,000 backend programs.",
+    a: "Across our client base, 25% to 45% of active trial users book a strategy session and transition into core $3,000 to $10,000 backend programs.",
   },
   {
     q: "What software is needed to run a 7-day paid trial funnel?",
@@ -282,7 +282,7 @@ export default function SevenDaysPaidTrialPage() {
                 High-ticket ad spend often creates cash-flow bottlenecks while waiting for sales cycles to complete. A 7-day paid trial front-end solves this problem by collecting immediate credit card revenue upon user opt-in.
               </p>
               <p className="mt-4 text-base leading-relaxed text-mist">
-                Because Meta optimizes for credit card buyers rather than free leads, your ad account acquires a list of verified customers. As trial users experience rapid time-to-value, automated workflows convert 25%–45% of them directly into your core $3K–$10K backend offers.
+                Because Meta optimizes for credit card buyers rather than free leads, your ad account acquires a list of verified customers. As trial users experience rapid time-to-value, automated workflows convert 25% to 45% of them directly into your core $3K to $10K backend offers.
               </p>
             </div>
           </Reveal>

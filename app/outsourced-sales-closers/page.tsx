@@ -15,7 +15,7 @@ import { outsourcedClosersDeepDive } from "@/lib/deep-dive-content";
 export const metadata: Metadata = {
   title: { absolute: "Outsourced Sales Closers: Commission-Based Closers" },
   description:
-    "Hire vetted outsourced sales closers for $3K–$25K high-ticket offers. Commission-aligned sales talent, call audits, and consistent 25%+ close rates.",
+    "Hire vetted outsourced sales closers for $3K to $25K high-ticket offers. Commission-aligned sales talent, call audits, and consistent 25%+ close rates.",
   alternates: {
     canonical: `${site.url}/outsourced-sales-closers`,
   },
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "Outsourced Sales Closers: Commission-Based Closers",
     description:
-      "Hire vetted outsourced sales closers for $3K–$25K high-ticket offers. Commission-aligned sales talent, call audits, and consistent 25%+ close rates.",
+      "Hire vetted outsourced sales closers for $3K to $25K high-ticket offers. Commission-aligned sales talent, call audits, and consistent 25%+ close rates.",
     url: `${site.url}/outsourced-sales-closers`,
     siteName: site.name,
     type: "website",
@@ -63,7 +63,7 @@ export default function OutsourcedSalesClosersPage() {
         "@id": `${site.url}/outsourced-sales-closers#service`,
         name: "Outsourced High-Ticket Sales Closers",
         description:
-          "Elite, commission-aligned sales closers vetted for high-ticket service providers, coaches, and agencies to close $3K–$25K contracts.",
+          "Elite, commission-aligned sales closers vetted for high-ticket service providers, coaches, and agencies to close $3K to $25K contracts.",
         provider: {
           "@type": "Organization",
           name: site.name,
@@ -129,7 +129,7 @@ export default function OutsourcedSalesClosersPage() {
                 <div className="text-xs text-fog mt-1">Average Qualified Close Rate</div>
               </div>
               <div className="border border-line rounded-lg p-4 bg-paper/5">
-                <div className="text-2xl font-bold text-paper font-mono">$3K–$25K</div>
+                <div className="text-2xl font-bold text-paper font-mono">$3K to $25K</div>
                 <div className="text-xs text-fog mt-1">Average Deal Size Handled</div>
               </div>
               <div className="border border-line rounded-lg p-4 bg-paper/5">

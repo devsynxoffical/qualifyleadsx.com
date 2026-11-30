@@ -102,7 +102,7 @@ const faqs = [
   },
   {
     q: "What appointment show rate can I expect with this system?",
-    a: "While industry standard show rates hover around 50%–60%, QualifiedLeadsX clients average an 88.4% show-up rate because leads are confirmed instantly while their purchase motivation is fresh.",
+    a: "While industry standard show rates hover around 50% to 60%, QualifiedLeadsX clients average an 88.4% show-up rate because leads are confirmed instantly while their purchase motivation is fresh.",
   },
   {
     q: "Does speed to lead integrate with my existing CRM?",

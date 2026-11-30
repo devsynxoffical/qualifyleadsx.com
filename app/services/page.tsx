@@ -58,7 +58,7 @@ const serviceOfferings = [
     icon: Target,
     badge: "Core Service",
     description:
-      "Algorithmic broad targeting and direct-response creative testing across Facebook and Instagram to lower client acquisition cost for $3K–$25K offers.",
+      "Algorithmic broad targeting and direct-response creative testing across Facebook and Instagram to lower client acquisition cost for $3K to $25K offers.",
     metrics: "Over $50M+ spend managed · Sub-$150 cost per booked call",
   },
   {
@@ -88,7 +88,7 @@ const serviceOfferings = [
     icon: TrendingUp,
     badge: "Enterprise & High-Ticket",
     description:
-      "Bespoke acquisition funnels built specifically for premium consultancies, high-ticket coaching programs, and $5K–$20K retainer digital agencies.",
+      "Bespoke acquisition funnels built specifically for premium consultancies, high-ticket coaching programs, and $5K to $20K retainer digital agencies.",
     metrics: "Zero tire-kickers · Strict capital qualification gates",
   },
   {
@@ -139,7 +139,7 @@ const serviceOfferings = [
     badge: "Closing Teams",
     description:
       "Trained commission-based remote sales closers integrated directly into your calendar to convert high-ticket qualified strategy calls into collected cash.",
-    metrics: "25%–35% average high-ticket offer closing rate",
+    metrics: "25% to 35% average high-ticket offer closing rate",
   },
   {
     title: "B2B Lead Generation",
@@ -229,7 +229,7 @@ export default function ServicesHubPage() {
 
           <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-fog leading-[1.1]">
             High Ticket Lead Generation Services for{" "}
-            <span className="text-gradient-lime">$3K–$25K Offers</span>
+            <span className="text-gradient-lime">$3K to $25K Offers</span>
           </h1>
 
           <p className="mt-6 text-base sm:text-lg text-mist leading-relaxed font-sans max-w-3xl mx-auto">

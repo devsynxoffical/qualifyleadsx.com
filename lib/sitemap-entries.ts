@@ -98,6 +98,42 @@ export function allSitemapEntries(): MetadataRoute.Sitemap {
       priority: 0.88,
     },
     {
+      url: `${site.url}/tools/cost-per-lead-calculator`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.88,
+    },
+    {
+      url: `${site.url}/benchmarks/lead-generation-statistics`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.88,
+    },
+    {
+      url: `${site.url}/compare/pay-per-lead-vs-pay-per-appointment`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.88,
+    },
+    {
+      url: `${site.url}/compare/exclusive-vs-shared-leads`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.88,
+    },
+    {
+      url: `${site.url}/pricing`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
+      url: `${site.url}/real-estate-leads`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
       url: `${site.url}/tools/mer-calculator`,
       lastModified: now,
       changeFrequency: "monthly",

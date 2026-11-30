@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "Qualified B2B Leads: Enterprise Lead Generation Services",
     description:
-      "Premier B2B lead generation agency building outbound and paid acquisition funnels. Book 30–50 qualified appointments monthly.",
+      "Premier B2B lead generation agency building outbound and paid acquisition funnels. Book 30 to 50 qualified appointments monthly.",
     url: `${site.url}/b2b-lead-generation`,
     type: "website",
   },
@@ -83,11 +83,11 @@ const faqs = [
   ...b2bLeadGenDeepDive.faqs,
   {
     q: "What does a specialized B2B lead generation agency do?",
-    a: "A specialized B2B lead generation agency installs scalable commercial acquisition systems that consistently book qualified corporate decision-makers onto sales calendars. Unlike mass spam email agencies, QualifiedLeadsX combines algorithmic Meta Ads media buying, 12-minute executive VSL funnels, and sub-5-minute appointment setting to generate high-contract B2B appointments ($5,000–$50,000+).",
+    a: "A specialized B2B lead generation agency installs scalable commercial acquisition systems that consistently book qualified corporate decision-makers onto sales calendars. Unlike mass spam email agencies, QualifiedLeadsX combines algorithmic Meta Ads media buying, 12-minute executive VSL funnels, and sub-5-minute appointment setting to generate high-contract B2B appointments ($5,000 to $50,000+).",
   },
   {
     q: "Why does Meta Ads work effectively for B2B lead generation?",
-    a: "Over 80% of business owners and executives check Instagram and Facebook daily. Because Meta Ads auction CPMs ($25–$45) are a fraction of LinkedIn ($90–$140), broad creative targeting delivers executive discovery sessions at significantly lower customer acquisition costs.",
+    a: "Over 80% of business owners and executives check Instagram and Facebook daily. Because Meta Ads auction CPMs ($25 to $45) are a fraction of LinkedIn ($90 to $140), broad creative targeting delivers executive discovery sessions at significantly lower customer acquisition costs.",
   },
   {
     q: "What size B2B companies do your clients target?",
@@ -185,7 +185,7 @@ export default function B2bLeadGenAgencyPage() {
               What does a specialized B2B lead generation agency do?
             </h2>
             <p className="mt-3 text-sm sm:text-base leading-relaxed text-mist">
-              A specialized B2B lead generation agency installs scalable commercial acquisition systems that consistently book qualified corporate decision-makers onto sales calendars. Unlike mass spam email agencies, QualifiedLeadsX combines algorithmic Meta Ads media buying, 12-minute executive VSL funnels, and sub-5-minute appointment setting to generate high-contract B2B appointments ($5,000–$50,000+).
+              A specialized B2B lead generation agency installs scalable commercial acquisition systems that consistently book qualified corporate decision-makers onto sales calendars. Unlike mass spam email agencies, QualifiedLeadsX combines algorithmic Meta Ads media buying, 12-minute executive VSL funnels, and sub-5-minute appointment setting to generate high-contract B2B appointments ($5,000 to $50,000+).
             </p>
           </div>
         </div>

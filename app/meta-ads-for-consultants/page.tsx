@@ -13,7 +13,7 @@ import { metaAdsConsultantsDeepDive } from "@/lib/deep-dive-content";
 export const metadata: Metadata = {
   title: { absolute: "Facebook Ads for Consultants: Proof-Led Campaigns" },
   description:
-    "Generate high-fee B2B consulting engagements ($10K–$50K+). Bespoke Meta ad funnels, executive white-paper VSLs, and verified C-suite consultations.",
+    "Generate high-fee B2B consulting engagements ($10K to $50K+). Bespoke Meta ad funnels, executive white-paper VSLs, and verified C-suite consultations.",
   alternates: {
     canonical: `${site.url}/meta-ads-for-consultants`,
   },
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "Facebook Ads for Consultants: Proof-Led Campaigns",
     description:
-      "Generate high-fee B2B consulting engagements ($10K–$50K+). Bespoke Meta ad funnels, executive white-paper VSLs, and verified C-suite consultations.",
+      "Generate high-fee B2B consulting engagements ($10K to $50K+). Bespoke Meta ad funnels, executive white-paper VSLs, and verified C-suite consultations.",
     url: `${site.url}/meta-ads-for-consultants`,
     siteName: site.name,
     type: "website",
@@ -117,13 +117,13 @@ export default function MetaAdsForConsultantsPage() {
                 Quick answer
               </span>
               <p className="text-base sm:text-lg text-paper leading-relaxed">
-                <strong>Facebook ads for consultants</strong> secure \$10,000–\$50,000+ corporate engagements by using high-authority diagnostic video assets and executive briefing funnels. Operating at 60% lower CPMs than LinkedIn Ads, this system places 15 to 30 qualified stakeholder consultations monthly directly on your calendar.
+                <strong>Facebook ads for consultants</strong> secure \$10,000, \$50,000+ corporate engagements by using high-authority diagnostic video assets and executive briefing funnels. Operating at 60% lower CPMs than LinkedIn Ads, this system places 15 to 30 qualified stakeholder consultations monthly directly on your calendar.
               </p>
             </div>
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 my-8">
               <div className="border border-line rounded-lg p-4 bg-paper/5">
-                <div className="text-2xl font-bold text-lime font-mono">15–30</div>
+                <div className="text-2xl font-bold text-lime font-mono">15 to 30</div>
                 <div className="text-xs text-fog mt-1">Qualified Executive Calls / Mo</div>
               </div>
               <div className="border border-line rounded-lg p-4 bg-paper/5">

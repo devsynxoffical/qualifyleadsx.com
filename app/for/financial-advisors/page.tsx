@@ -65,7 +65,7 @@ const pillars = [
     icon: Target,
     title: "Algorithmic Demographic & Interest Targeting",
     description:
-      "We target mature demographic cohorts (Ages 45–68) approaching retirement milestones, business exit transitions, and liquidity events across Meta platforms.",
+      "We target mature demographic cohorts (Ages 45 to 68) approaching retirement milestones, business exit transitions, and liquidity events across Meta platforms.",
   },
   {
     icon: PhoneCall,

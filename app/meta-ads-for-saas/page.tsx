@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     q: "What is your average cost per completed SaaS demo?",
-    a: "Completed qualified product demos range from $180 to $280 for mid-market SaaS ($5K–$25K ACV), achieving payback periods within 3 to 6 months.",
+    a: "Completed qualified product demos range from $180 to $280 for mid-market SaaS ($5K to $25K ACV), achieving payback periods within 3 to 6 months.",
   },
   ...metaAdsSaasDeepDive.faqs,
 ];

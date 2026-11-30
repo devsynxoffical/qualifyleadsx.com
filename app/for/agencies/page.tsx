@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "Lead Generation for Agencies: Win More Retainer Clients | QualifiedLeadsX™",
     description:
-      "Install a high-converting client acquisition funnel for marketing, software, and creative agencies. Book 35–60 qualified retainer calls every month.",
+      "Install a high-converting client acquisition funnel for marketing, software, and creative agencies. Book 35 to 60 qualified retainer calls every month.",
     url: "/for/agencies",
     type: "website",
   },
@@ -175,7 +175,7 @@ export default function AgenciesLandingPage() {
               <div className="text-xs text-mist mt-1 uppercase font-mono">Agency Client Month (Case Study)</div>
             </div>
             <div className="rounded-2xl border border-line bg-panel/70 p-5 backdrop-blur-md">
-              <div className="font-mono text-3xl sm:text-4xl font-bold text-fog">$5K–$25K</div>
+              <div className="font-mono text-3xl sm:text-4xl font-bold text-fog">$5K to $25K</div>
               <div className="text-xs text-mist mt-1 uppercase font-mono">Monthly Retainer Size</div>
             </div>
             <div className="rounded-2xl border border-line bg-panel/70 p-5 backdrop-blur-md">
@@ -198,7 +198,7 @@ export default function AgenciesLandingPage() {
               The Agency Trap vs Scalable Growth
             </h2>
             <h3 className="text-3xl sm:text-5xl font-bold font-heading text-fog">
-              Why 90% of Agencies Get Stuck at the $30K–$50K/Month Ceiling
+              Why 90% of Agencies Get Stuck at the $30K to $50K/Month Ceiling
             </h3>
           </div>
 
@@ -236,7 +236,7 @@ export default function AgenciesLandingPage() {
               <ul className="space-y-4 text-sm sm:text-base text-fog">
                 <li className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-lime shrink-0 mt-0.5" />
-                  <span>A distinct proprietary mechanism that commands $5K–$25K/mo retainers easily.</span>
+                  <span>A distinct proprietary mechanism that commands $5K to $25K/mo retainers easily.</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-lime shrink-0 mt-0.5" />
@@ -248,7 +248,7 @@ export default function AgenciesLandingPage() {
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-lime shrink-0 mt-0.5" />
-                  <span>Predictable revenue scaling to $100K–$300K/month with stable margins.</span>
+                  <span>Predictable revenue scaling to $100K to $300K/month with stable margins.</span>
                 </li>
               </ul>
             </div>
@@ -289,7 +289,7 @@ export default function AgenciesLandingPage() {
               <TrendingUp className="w-8 h-8 text-lime mb-4" />
               <h4 className="text-xl font-bold text-fog mb-2">Broad Meta Ads Engine</h4>
               <p className="text-sm text-mist leading-relaxed">
-                Targeted direct response video creative tested and scaled to deliver consistent $80–$150 qualified discovery appointments.
+                Targeted direct response video creative tested and scaled to deliver consistent $80 to $150 qualified discovery appointments.
               </p>
             </div>
           </div>

@@ -27,7 +27,7 @@ import { Testimonials } from "@/components/sections/Testimonials";
 export const metadata: Metadata = {
   title: "AI Client Acquisition Mastermind for Agency Owners & Coaches",
   description:
-    "An exclusive private collective of high-ticket coaches, agency owners, and B2B founders scaling past $100K–$500K+/month with Meta Ads and AI pipelines.",
+    "An exclusive private collective of high-ticket coaches, agency owners, and B2B founders scaling past $100K to $500K+/month with Meta Ads and AI pipelines.",
   keywords: [
     "agency mastermind",
     "ai client acquisition mastermind",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "AI Client Acquisition Mastermind for Agency Owners & Coaches",
     description:
-      "An exclusive private collective of high-ticket coaches, agency owners, and B2B founders scaling past $100K–$500K+/month with Meta Ads and AI pipelines.",
+      "An exclusive private collective of high-ticket coaches, agency owners, and B2B founders scaling past $100K to $500K+/month with Meta Ads and AI pipelines.",
     url: "/mastermind",
     type: "website",
   },
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AI Client Acquisition Mastermind for Agency Owners & Coaches",
     description:
-      "An exclusive private collective of high-ticket coaches, agency owners, and B2B founders scaling past $100K–$500K+/month with Meta Ads and AI pipelines.",
+      "An exclusive private collective of high-ticket coaches, agency owners, and B2B founders scaling past $100K to $500K+/month with Meta Ads and AI pipelines.",
   },
 };
 
@@ -75,7 +75,7 @@ const privateMasterminds = [
   {
     tag: "7 Days Paid Trial",
     title: "Self-Liquidating Meta Ads Playbook",
-    description: "How to engineer a $7–$29 paid trial front-end offer that converts cold traffic into paid trial users and self-liquidates Meta ad spend.",
+    description: "How to engineer a $7 to $29 paid trial front-end offer that converts cold traffic into paid trial users and self-liquidates Meta ad spend.",
     url: "/mastermind/7-days-paid-trial",
     badge: "Private Mastermind #02",
   },
@@ -100,7 +100,7 @@ const pillars = [
     icon: Video,
     number: "01",
     title: "Bi-Weekly Live Ad Account Audits",
-    body: "Real-time teardowns of live Meta ad campaigns running $10k–$200k/month spend. Learn what's converting right now in your niche.",
+    body: "Real-time teardowns of live Meta ad campaigns running $10k to $200k/month spend. Learn what's converting right now in your niche.",
   },
   {
     icon: FileCode2,
@@ -135,9 +135,9 @@ const pillars = [
 ];
 
 const forWhom = [
-  "Generating $10K–$100K+/month with a proven high-ticket offer",
+  "Generating $10K to $100K+/month with a proven high-ticket offer",
   "Ready to scale Meta Ads aggressively with 5-6 figure monthly ad budgets",
-  "Has sales capacity to handle 40–100+ pre-qualified calls each month",
+  "Has sales capacity to handle 40 to 100+ pre-qualified calls each month",
   "Values high-level peer networking and direct, raw strategic feedback",
 ];
 
@@ -262,7 +262,7 @@ export default function MastermindPage() {
 
           <Reveal delay={0.1}>
             <p className="mx-auto mt-6 max-w-2xl text-pretty text-base leading-relaxed text-mist sm:text-xl">
-              An elite private collective of high-ticket coaches, consultants, and agency owners scaling past $100K–$500K+/month. Direct access to proven ad frameworks, live campaign breakdowns, and bi-weekly strategic masterminds.
+              An elite private collective of high-ticket coaches, consultants, and agency owners scaling past $100K to $500K+/month. Direct access to proven ad frameworks, live campaign breakdowns, and bi-weekly strategic masterminds.
             </p>
           </Reveal>
 

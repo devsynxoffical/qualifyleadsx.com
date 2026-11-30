@@ -17,7 +17,7 @@ const ROOT = ".next/server/app";
 const PAGES = [
   "/", "/about", "/about/gaurav-kapoor", "/services",
   "/lead-generation-agency", "/high-ticket-lead-generation", "/b2b-lead-generation", "/meta-ads-agency",
-  "/appointment-setting", "/speed-to-lead", "/vsl-funnels", "/whatsapp-lead-nurture", "/crm-automation",
+  "/appointment-setting", "/speed-to-lead", "/crm-automation",
   "/outsourced-sales-closers",
   "/for/agencies", "/for/coaches", "/for/consultants", "/for/b2b-services", "/for/saas", "/for/med-spas",
   "/final-expense-leads", "/pay-per-appointment", "/for/insurance-agencies", "/hvac-leads", "/mortgage-leads", "/for/solar-companies", "/for/real-estate-investors", "/for/home-improvement",
@@ -28,12 +28,15 @@ const PAGES = [
   "/compare/appointment-setter-vs-va", "/compare/qualifiedleadsx-alternatives",
   "/case-studies/b2b-agency-scaling-846k", "/case-studies/med-spa-marketing-agency-639k",
   "/case-studies/nyc-med-spa-rf-microneedling-74k", "/case-studies/florida-hvac-65k-cash-collected",
-  "/case-studies/mva-personal-injury-leads-8810", "/case-studies/b2b-technology-agency-71k",
+  "/case-studies/b2b-technology-agency-71k",
   "/blog/b2b-client-acquisition-cost-cac-benchmarks-2026", "/blog/how-much-does-meta-ads-cost",
   "/blog/how-much-does-a-lead-generation-agency-cost", "/blog/speed-to-lead-statistics-response-time",
   "/blog/buy-qualified-leads-vs-generating-your-own", "/blog/facebook-ads-agency-vs-in-house-media-buyer",
-  "/blog/high-ticket-lead-generation-strategies", "/blog/how-to-hire-an-appointment-setter",
   "/blog/facebook-ads-for-hvac-companies", "/blog/cost-per-acquisition-vs-cost-per-lead",
+  // 30 Nov 2026 additions
+  "/pricing", "/real-estate-leads", "/benchmarks/lead-generation-statistics", "/tools/cost-per-lead-calculator",
+  "/compare/pay-per-lead-vs-pay-per-appointment", "/compare/exclusive-vs-shared-leads",
+  "/blog/best-leads-for-insurance-agents", "/blog/how-much-do-hvac-leads-cost",
 ];
 
 const decode = (s) =>

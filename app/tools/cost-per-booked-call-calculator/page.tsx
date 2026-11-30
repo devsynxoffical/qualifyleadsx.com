@@ -1,6 +1,9 @@
 "use client";
 
 import { useState } from "react";
+import { PageByline } from "@/components/seo/PageByline";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 import Link from "next/link";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
 import { Nav } from "@/components/layout/Nav";
@@ -32,20 +35,28 @@ export default function CostPerBookedCallCalculatorPage() {
 
   const faqs = [
     {
-      q: "What is cost per qualified meeting?",
-      a: "Cost per qualified meeting (also called cost per booked call or cost per appointment) is your ad spend divided by the number of sales meetings booked with leads who passed qualification. It is a better measure than cost per lead for high-ticket offers, because only qualified meetings can turn into revenue. This calculator shows the most you can afford to pay per qualified meeting.",
+      q: "What is cost per booked call?",
+      a: "Cost per booked call is your ad spend divided by the number of qualified sales calls it booked. It is also called cost per qualified meeting or cost per appointment. It is a better measure than cost per lead for offers sold on a call, because only booked calls with qualified prospects can turn into revenue.",
     },
     {
-      q: "What is an acceptable cost per booked call for high-ticket offers?",
-      a: "For offers priced between $3,000 and $10,000+, a cost per booked call of $90 to $180 is typical in 2026. If your show rate is 85% and close rate is 25%, each booked call is worth approximately $1,062 in expected revenue, meaning a $150 cost per call delivers massive front-end margins.",
+      q: "How do you calculate the most you can pay per booked call?",
+      a: "Multiply your offer price by your show rate and your close rate to get the revenue one booked call is worth on average. Then decide how much of that you want to keep as margin. Example: a $5,000 offer, 80% show rate and 25% close rate makes each booked call worth $1,000 in expected revenue.",
     },
     {
-      q: "How does the Cost Per Booked Call Calculator work?",
-      a: "The calculator multiplies your appointment show rate by your closing rate to determine your conversion probability per booked call. It then divides your offer price by the required calls to establish your break-even cost per call, and factors in your target profit margin to calculate your maximum allowable ad spend per booking.",
+      q: "What do booked calls cost in published campaigns?",
+      a: "Published campaigns on this site booked appointments for $4.81 to $45 each: 337 remodeling appointments in New York at $4.81, 140 HVAC appointments in New Jersey at $13.97, 453 med spa appointments at $22.93 and 125 HVAC appointments in Florida at $45. Costs vary by industry, offer and market.",
+    },
+    {
+      q: "How does the cost per booked call calculator work?",
+      a: "Enter your offer price, show rate, close rate and target margin. The calculator works out how much one booked call is worth on average, your break-even cost per call, and a target cost per call that keeps your margin. Use the target number as the goal for your ads and appointment setting.",
     },
     {
       q: "How can I reduce my cost per booked call?",
-      a: "To lower cost per call: (1) Deploy broad creative testing on Meta Ads to lower click costs, (2) Upgrade to a 12-minute VSL funnel that pre-sells your mechanism, and (3) Optimize intake forms so only high-intent buyers reach your calendar.",
+      a: "Contact every lead within minutes, ask qualifying questions in the form so only fits are booked, book on the first conversation and test new ad angles every week. Most of the gap between cheap and expensive booked calls comes from follow-up speed and how clearly the offer and questions are written.",
+    },
+    {
+      q: "Why does show rate change what I can pay per call?",
+      a: "A booked call only has value if the prospect shows up. At a 50% show rate, half your booked calls are worth nothing. Raising show rate with instant confirmation and SMS and WhatsApp reminders raises what each booked call is worth; our appointment setting system averages an 88.3% call show-up rate.",
     },
   ];
 
@@ -104,9 +115,10 @@ export default function CostPerBookedCallCalculatorPage() {
           </div>
 
           <h1 className="font-heading text-4xl sm:text-5xl font-bold tracking-tight text-fog leading-[1.1]">
-            Cost Per Booked Call{" "}
-            <span className="text-gradient-lime">&amp; Qualified Meeting Calculator</span>
+            Cost Per Booked Call Calculator{" "}
+            <span className="text-gradient-lime">for Qualified Meetings</span>
           </h1>
+          <PageByline path="/tools/cost-per-booked-call-calculator" className="mt-3 text-center" />
 
           <p className="mt-4 text-base sm:text-lg text-mist leading-relaxed font-sans max-w-2xl mx-auto">
             Determine your maximum allowable cost per sales appointment and break-even thresholds based on offer pricing, show rate, and closing rate.
@@ -118,10 +130,10 @@ export default function CostPerBookedCallCalculatorPage() {
               Quick answer
             </span>
             <h2 className="mt-1 text-lg font-bold text-fog">
-              What is a Cost Per Booked Call Calculator?
+              How much can you pay per booked call?
             </h2>
-            <p className="mt-2 text-sm text-mist leading-relaxed font-sans">
-              Cost per booked call (also called cost per qualified meeting or cost per appointment) is your ad spend divided by the qualified sales meetings it produced. A cost per booked call calculator models how much ad spend your business can afford to invest per scheduled sales appointment while maintaining target profit margins. By factoring in your offer price, appointment show rate, and sales close rate, it calculates your exact break-even cost per call and recommended target cost per call.
+            <p className="aeo-answer mt-2 text-sm text-mist leading-relaxed font-sans">
+              Cost per booked call is ad spend divided by the qualified sales calls it booked. The most you can afford is offer price multiplied by show rate and close rate, minus the margin you want to keep. Published campaigns on this site booked calls for $4.81 to $45 each.
             </p>
           </div>
         </div>
@@ -265,6 +277,7 @@ export default function CostPerBookedCallCalculatorPage() {
 
       <ProofStack variant="compact" />
 
+      <AnswerSection content={answerContent["/tools/cost-per-booked-call-calculator"]} />
       {/* Frequently Asked Questions */}
       <section className="py-16 sm:py-24 border-t border-line bg-panel/40">
         <div className="container-x max-w-4xl">

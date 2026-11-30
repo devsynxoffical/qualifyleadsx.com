@@ -10,7 +10,7 @@
  *   page1_queries_28d, new_queries
  * and prints queries seen for the first time since the previous run
  * (stored in reports/seo-known-queries.json), plus striking-distance
- * queries (positions 5–20) to work on next.
+ * queries (positions 5 to 20) to work on next.
  */
 import { readFileSync, writeFileSync, existsSync, appendFileSync } from "node:fs";
 import { createSign } from "node:crypto";
@@ -102,7 +102,7 @@ if (!firstRun) {
     console.log(`  ${String(r.impressions).padStart(3)} impr  pos ${r.position.toFixed(1).padStart(5)}  ${r.keys[0]}  ->  ${pg ? path(pg.keys[1]) : "?"}`);
   }
 }
-console.log("\nStriking distance (positions 5–20), work these next:");
+console.log("\nStriking distance (positions 5 to 20), work these next:");
 for (const r of pageQuery.filter((x) => x.position >= 5 && x.position <= 20).sort((a, b) => b.impressions - a.impressions).slice(0, 20)) {
   console.log(`  ${String(r.impressions).padStart(3)} impr  pos ${r.position.toFixed(1).padStart(5)}  ${r.keys[0]}  ->  ${path(r.keys[1])}`);
 }

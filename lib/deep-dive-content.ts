@@ -2,10 +2,10 @@
  * Long-form content for indexed industry and service pages (Nov 9 content
  * upgrade, Site Growth Playbook templates). Every number comes from the
  * site's own benchmark pages or named case studies:
- *   /benchmarks/cost-per-booked-call  $90–$180 per qualified booked call ($3K–$25K offers)
- *   /benchmarks/close-rate            24–31% setter-qualified vs 9–14% unvetted ($5K–$10K)
+ *   /benchmarks/cost-per-booked-call  $90 to $180 per qualified booked call ($3K to $25K offers)
+ *   /benchmarks/close-rate            24 to 31% setter-qualified vs 9 to 14% unvetted ($5K to $10K)
  *   /benchmarks/show-rate             58.2% with email-only confirmations
- *   /benchmarks/meta-ads-cpm          ~$24.50 tier-1 average; Q4 $36.80–$54.20
+ *   /benchmarks/meta-ads-cpm          ~$24.50 tier-1 average; Q4 $36.80 to $54.20
  */
 export type DeepDiveItem = { title: string; text: string };
 export type DeepDiveSection = {
@@ -28,7 +28,7 @@ export const agenciesDeepDive: DeepDiveContent = {
     eyebrow: "Client acquisition for agencies",
     title: "How marketing agencies win retainer clients predictably",
     paragraphs: [
-      "Most marketing agencies win clients through referrals and the founder's network. That works until about $30K–$50K a month, then growth stalls because referrals arrive when they arrive, not when you have capacity. QualifiedLeadsX is a client acquisition agency for agencies: we build and run the Meta ads, the case-study funnel, the application filter and the follow-up that put qualified retainer prospects on your calendar every week.",
+      "Most marketing agencies win clients through referrals and the founder's network. That works until about $30K to $50K a month, then growth stalls because referrals arrive when they arrive, not when you have capacity. QualifiedLeadsX is a client acquisition agency for agencies: we build and run the Meta ads, the case-study funnel, the application filter and the follow-up that put qualified retainer prospects on your calendar every week.",
       "It is the same system we run for coaches and consultants, adapted to how agencies sell. Your buyer has usually been burned by an agency before, so proof matters more than promises, and one closed retainer has to pay for weeks of ad spend. Below is how we handle both. (Not an agency yourself? See our [customer acquisition agency](/lead-generation-agency) service for coaches, consultants and B2B firms.)",
     ],
   },
@@ -40,7 +40,7 @@ export const agenciesDeepDive: DeepDiveContent = {
         { title: "Referrals don't scale with headcount", text: "When you hire a new account manager you need two or three new retainers within weeks. Referral flow doesn't respond to your hiring plan; paid acquisition does." },
         { title: "Cold email deliverability keeps getting worse", text: "Inbox providers keep tightening sending rules, so cold email now needs secondary domains, warm-up tools and constant list cleaning. Inbound buyers who raise their hand convert at much higher rates. See [cold outreach vs paid traffic](/blog/cold-outreach-vs-paid-traffic-high-ticket-b2b)." },
         { title: "Your buyers are already on Meta", text: "Owners of coaching businesses, clinics, ecommerce brands and local service firms use Facebook and Instagram every day. Broad targeting with strong creative finds them more cheaply than LinkedIn for most agency offers; tier-1 CPMs averaged about $24.50 in 2026 ([Meta ads CPM benchmarks](/benchmarks/meta-ads-cpm))." },
-        { title: "One retainer pays for a lot of testing", text: "A qualified booked call for a $3,000–$5,000 monthly retainer usually costs $95–$160 in our accounts ([cost per booked call benchmarks](/benchmarks/cost-per-booked-call)). Two or three closed retainers cover a month of spend many times over." },
+        { title: "One retainer pays for a lot of testing", text: "A qualified booked call for a $3,000 to $5,000 monthly retainer usually costs $95 to $160 in our accounts ([cost per booked call benchmarks](/benchmarks/cost-per-booked-call)). Two or three closed retainers cover a month of spend many times over." },
       ],
     },
     {
@@ -82,7 +82,7 @@ export const agenciesDeepDive: DeepDiveContent = {
       numbered: true,
       items: [
         { title: "Selling services instead of outcomes", text: "\"SEO, ads and web design\" gives the buyer nothing to picture. A niche and a result do." },
-        { title: "Sending cold traffic straight to a calendar", text: "Without an application step, unvetted bookings close at only 9–14% on $5K–$10K offers, against 24–31% for setter-qualified calls ([close rate benchmarks](/benchmarks/close-rate))." },
+        { title: "Sending cold traffic straight to a calendar", text: "Without an application step, unvetted bookings close at only 9 to 14% on $5K to $10K offers, against 24 to 31% for setter-qualified calls ([close rate benchmarks](/benchmarks/close-rate))." },
         { title: "Replying the next day", text: "An application left overnight is usually lost to the next agency the prospect talks to. Reply in under 5 minutes." },
         { title: "Running two or three ads", text: "Creative burns out within weeks. Agencies need the same creative pipeline they sell to clients." },
         { title: "Judging on cost per lead", text: "Cheap leads that never book cost more than expensive leads that close. Track cost per booked call and cost per signed retainer; model yours with the [CAC calculator](/tools/cac-calculator)." },
@@ -91,7 +91,7 @@ export const agenciesDeepDive: DeepDiveContent = {
   ],
   faqs: [
     { q: "How do marketing agencies get clients without referrals?", a: "Run a paid channel you control: Meta ads to a case-study funnel, an application that filters by budget and fit, and follow-up within 5 minutes that books qualified prospects onto your calendar. It replaces waiting for referrals with a weekly flow you can scale with headcount. A full-service customer acquisition agency runs all of these steps for you." },
-    { q: "How much does it cost to acquire an agency client with Meta ads?", a: "In our accounts a qualified booked call for a $3,000–$5,000 monthly retainer usually costs $95–$160. At a 25% close rate that is roughly $380–$640 in ad spend per signed retainer. Your numbers depend on offer, niche and proof; the CAC calculator on this site lets you model them." },
+    { q: "How much does it cost to acquire an agency client with Meta ads?", a: "In our accounts a qualified booked call for a $3,000 to $5,000 monthly retainer usually costs $95 to $160. At a 25% close rate that is roughly $380 to $640 in ad spend per signed retainer. Your numbers depend on offer, niche and proof; the CAC calculator on this site lets you model them." },
     { q: "Should an agency use LinkedIn or Meta ads to get clients?", a: "For agencies that sell to owner-led small and mid-size businesses, Meta usually books calls at a lower cost because the audience is larger and CPMs are lower. LinkedIn can make sense for agencies that only sell to enterprise marketing teams with large deal sizes." },
   ],
 };
@@ -111,7 +111,7 @@ export const coachesDeepDive: DeepDiveContent = {
       title: "Why organic content and DMs stop scaling",
       items: [
         { title: "Content grows slowly and unevenly", text: "Organic reach rises and falls with the algorithm. Paid acquisition gives you a number you can plan around: booked calls per week at a known cost." },
-        { title: "DMs fill the calendar with the wrong people", text: "Outbound DMs book calls with people who were curious, not ready. Without a filter, unvetted calls close at roughly 9–14% on $5K–$10K offers ([close rate benchmarks](/benchmarks/close-rate))." },
+        { title: "DMs fill the calendar with the wrong people", text: "Outbound DMs book calls with people who were curious, not ready. Without a filter, unvetted calls close at roughly 9 to 14% on $5K to $10K offers ([close rate benchmarks](/benchmarks/close-rate))." },
         { title: "Bought lead lists don't work for high-ticket coaching", text: "Shared or purchased coaching leads have never heard of you, have often been sold to several coaches, and rarely book. Coaches selling $3K+ programs need leads who chose them." },
         { title: "No-shows quietly kill revenue", text: "With email-only confirmations, the average show rate for high-ticket sales calls is 58.2% ([show rate benchmarks](/benchmarks/show-rate)). Fast SMS and WhatsApp follow-up lifts it substantially." },
       ],
@@ -134,10 +134,10 @@ export const coachesDeepDive: DeepDiveContent = {
       table: {
         head: ["Metric", "Typical range", "Where it comes from"],
         rows: [
-          ["Cost per qualified booked call", "$95–$130 for ~$3K offers; $120–$160 for ~$5K offers", "[Cost per booked call benchmarks](/benchmarks/cost-per-booked-call)"],
-          ["Close rate on setter-qualified calls", "28–36% ($3K–$5K); 24–31% ($5K–$10K)", "[Close rate benchmarks](/benchmarks/close-rate)"],
+          ["Cost per qualified booked call", "$95 to $130 for ~$3K offers; $120 to $160 for ~$5K offers", "[Cost per booked call benchmarks](/benchmarks/cost-per-booked-call)"],
+          ["Close rate on setter-qualified calls", "28 to 36% ($3K to $5K); 24 to 31% ($5K to $10K)", "[Close rate benchmarks](/benchmarks/close-rate)"],
           ["Show rate, email-only confirmations", "58.2% average", "[Show rate benchmarks](/benchmarks/show-rate)"],
-          ["Meta CPM, tier-1 countries", "~$24.50 average; $36.80–$54.20 in Q4", "[Meta ads CPM benchmarks](/benchmarks/meta-ads-cpm)"],
+          ["Meta CPM, tier-1 countries", "~$24.50 average; $36.80 to $54.20 in Q4", "[Meta ads CPM benchmarks](/benchmarks/meta-ads-cpm)"],
         ],
       },
       note: "Want your own numbers? Use the [cost per booked call calculator](/tools/cost-per-booked-call-calculator).",
@@ -156,7 +156,7 @@ export const coachesDeepDive: DeepDiveContent = {
   ],
   faqs: [
     { q: "Where can I buy coaching leads?", a: "You can buy shared lead lists, but for coaching programs above about $3,000 they rarely convert: the people have never heard of you and are often sold to several coaches. Most high-ticket coaches get better results generating their own leads with Meta ads, a VSL and an application, so every lead has already chosen them." },
-    { q: "How much does a booked sales call cost for a coaching program?", a: "In our managed accounts a qualified booked call for a ~$3,000 coaching offer averages $95–$130, and $120–$160 for ~$5,000 offers. Your cost depends on offer, niche, creative and how strictly you qualify." },
+    { q: "How much does a booked sales call cost for a coaching program?", a: "In our managed accounts a qualified booked call for a ~$3,000 coaching offer averages $95 to $130, and $120 to $160 for ~$5,000 offers. Your cost depends on offer, niche, creative and how strictly you qualify." },
   ],
 };
 
@@ -177,7 +177,7 @@ export const consultantsDeepDive: DeepDiveContent = {
         { title: "Referrals are lumpy", text: "Referral volume follows your past clients' calendars, not your capacity. A paid channel lets you add conversations when the bench empties." },
         { title: "Decision-makers ignore cold outreach", text: "Senior buyers receive dozens of cold emails a week. Inbound buyers who watched your briefing and applied are already halfway to yes. See [cold outreach vs paid traffic](/blog/cold-outreach-vs-paid-traffic-high-ticket-b2b)." },
         { title: "Long sales cycles need nurture", text: "Consulting decisions often take weeks. Email, SMS and WhatsApp nurture keep you present while the prospect gets internal sign-off. See [WhatsApp marketing for consultants](/blog/whatsapp-marketing-for-consultants)." },
-        { title: "Enterprise calls cost more, but are worth more", text: "Larger consulting offers typically run $180–$280 per attended call in our accounts ([cost per booked call benchmarks](/benchmarks/cost-per-booked-call)). One signed engagement covers that many times over." },
+        { title: "Enterprise calls cost more, but are worth more", text: "Larger consulting offers typically run $180 to $280 per attended call in our accounts ([cost per booked call benchmarks](/benchmarks/cost-per-booked-call)). One signed engagement covers that many times over." },
       ],
     },
     {
@@ -196,7 +196,7 @@ export const consultantsDeepDive: DeepDiveContent = {
       eyebrow: "Opportunities",
       title: "Where consultants find demand",
       items: [
-        { title: "Problem-led angles", text: "Lead with the painful, specific problem (\"margin leaking from manual ops in 50–200 person firms\"), not with your title." },
+        { title: "Problem-led angles", text: "Lead with the painful, specific problem (\"margin leaking from manual ops in 50 to 200 person firms\"), not with your title." },
         { title: "Diagnostic offers", text: "A fixed-price diagnostic or workshop is an easy first yes and a natural bridge to a retainer." },
         { title: "Retargeting with long-form proof", text: "Prospects who watched your briefing respond to detailed case studies and founder interviews in retargeting." },
         { title: "Search phrases to support with content", text: "\"How to find consulting clients\", \"consulting lead generation\" and industry-specific problem searches are worth matching with guides on your site." },
@@ -216,7 +216,7 @@ export const consultantsDeepDive: DeepDiveContent = {
   ],
   faqs: [
     { q: "How do consultants get clients without referrals?", a: "The most reliable non-referral channel for consultants is inbound: targeted ads or content that reach decision-makers, a short briefing that explains your method, and an application that confirms budget and authority before a call is booked. It produces a steady flow of conversations you can plan capacity around." },
-    { q: "What does it cost to book a call with a consulting decision-maker?", a: "In our managed accounts, larger consulting and enterprise offers typically cost $180–$280 per attended call. Smaller $3K–$5K offers run lower. The cost per signed engagement is what to compare against your fee." },
+    { q: "What does it cost to book a call with a consulting decision-maker?", a: "In our managed accounts, larger consulting and enterprise offers typically cost $180 to $280 per attended call. Smaller $3K to $5K offers run lower. The cost per signed engagement is what to compare against your fee." },
   ],
 };
 
@@ -257,9 +257,9 @@ export const appointmentSettingDeepDive: DeepDiveContent = {
         head: ["Metric", "Benchmark", "Source"],
         rows: [
           ["Show rate with email-only confirmations", "58.2% average", "[Show rate benchmarks](/benchmarks/show-rate)"],
-          ["Close rate, unvetted bookings ($5K–$10K offers)", "9–14%", "[Close rate benchmarks](/benchmarks/close-rate)"],
-          ["Close rate, setter-qualified calls ($5K–$10K offers)", "24–31%", "[Close rate benchmarks](/benchmarks/close-rate)"],
-          ["Cost per qualified booked call ($3K–$25K offers)", "$90–$180", "[Cost per booked call benchmarks](/benchmarks/cost-per-booked-call)"],
+          ["Close rate, unvetted bookings ($5K to $10K offers)", "9 to 14%", "[Close rate benchmarks](/benchmarks/close-rate)"],
+          ["Close rate, setter-qualified calls ($5K to $10K offers)", "24 to 31%", "[Close rate benchmarks](/benchmarks/close-rate)"],
+          ["Cost per qualified booked call ($3K to $25K offers)", "$90 to $180", "[Cost per booked call benchmarks](/benchmarks/cost-per-booked-call)"],
         ],
       },
       note: "Model your own show rate with the [show rate calculator](/tools/show-rate-calculator).",
@@ -300,7 +300,7 @@ export const highTicketDeepDive: DeepDiveContent = {
           ["Funnel", "Lead form or checkout", "VSL or case-study page, application, booking"],
           ["Follow-up", "Email sequence", "Reply in under 5 minutes by SMS, WhatsApp, call"],
           ["Qualification", "Little or none", "Budget, authority and timeline before booking"],
-          ["Typical close rate", "Not applicable", "24–31% on setter-qualified calls for $5K–$10K offers ([benchmarks](/benchmarks/close-rate))"],
+          ["Typical close rate", "Not applicable", "24 to 31% on setter-qualified calls for $5K to $10K offers ([benchmarks](/benchmarks/close-rate))"],
         ],
       },
     },
@@ -328,9 +328,9 @@ export const highTicketDeepDive: DeepDiveContent = {
       table: {
         head: ["Offer size", "Cost per attended call", "Setter-qualified close rate"],
         rows: [
-          ["~$3,000", "$95–$130", "28–36%"],
-          ["~$5,000", "$120–$160", "24–31% ($5K–$10K)"],
-          ["$10,000+", "$180–$280", "19–26% ($10K–$25K)"],
+          ["~$3,000", "$95 to $130", "28 to 36%"],
+          ["~$5,000", "$120 to $160", "24 to 31% ($5K to $10K)"],
+          ["$10,000+", "$180 to $280", "19 to 26% ($10K to $25K)"],
         ],
       },
       note: "From our [cost per booked call](/benchmarks/cost-per-booked-call) and [close rate](/benchmarks/close-rate) benchmarks. Model your own with the [cost per booked call calculator](/tools/cost-per-booked-call-calculator). We work remotely with clients in the US, UK, Canada and Australia.",
@@ -370,8 +370,8 @@ export const speedToLeadDeepDive: DeepDiveContent = {
         head: ["First response", "What it usually means"],
         rows: [
           ["Under 5 minutes", "Lead is still on their phone and thinking about you. Highest contact and booking rates."],
-          ["10–30 minutes", "Contact rate drops sharply; many leads are now talking to a competitor."],
-          ["1–4 hours", "Lead has moved on; most attempts go to voicemail."],
+          ["10 to 30 minutes", "Contact rate drops sharply; many leads are now talking to a competitor."],
+          ["1 to 4 hours", "Lead has moved on; most attempts go to voicemail."],
           ["24+ hours", "Lead is effectively cold. Expect low contact and show rates."],
         ],
       },
@@ -557,7 +557,7 @@ export const lawFirmsMetaDeepDive: DeepDiveContent = {
       eyebrow: "Results",
       title: "What Meta ads have produced for law firms",
       items: [
-        { title: "MVA client: $388,000 from $20,324 in 30 days", text: "The client had been buying leads at $150–$180 each. Its own campaign produced 1,079 phone-verified leads at $18.94, a 62% show rate (669 attended), a 29% close rate (194 clients) at about $2,000 per client, for $388,000 in revenue and a 19.09x return on ad spend." },
+        { title: "MVA client: $388,000 from $20,324 in 30 days", text: "The client had been buying leads at $150 to $180 each. Its own campaign produced 1,079 phone-verified leads at $18.94, a 62% show rate (669 attended), a 29% close rate (194 clients) at about $2,000 per client, for $388,000 in revenue and a 19.09x return on ad spend." },
         { title: "Texas personal injury firm: 530 verified leads in 7 days", text: "$14,270 in spend, $26.90 per lead, every lead confirmed by an SMS code (OTP) so the phone number belongs to a real person." },
         { title: "387 exclusive MVA appointments in 24 days", text: "At $19.62 per appointment, with no shared or recycled leads." },
         { title: "8,810 MVA leads at $7.61", text: "A pay-per-lead agency campaign focused on accidents from the last 30 days. [Read the case study](/case-studies/mva-personal-injury-leads-8810) or see how we generate [exclusive personal injury leads](/personal-injury-leads)." },
@@ -577,7 +577,7 @@ export const lawFirmsMetaDeepDive: DeepDiveContent = {
     },
   ],
   faqs: [
-    { q: "How much do MVA leads cost on Facebook?", a: "In our recent law firm campaigns, phone-verified MVA leads cost between $7.61 and $26.90, against the $150–$180 per lead one client was paying a lead vendor before. Cost depends on state, targeting and how strictly leads are qualified." },
+    { q: "How much do MVA leads cost on Facebook?", a: "In our recent law firm campaigns, phone-verified MVA leads cost between $7.61 and $26.90, against the $150 to $180 per lead one client was paying a lead vendor before. Cost depends on state, targeting and how strictly leads are qualified." },
     { q: "Are Facebook ads allowed for personal injury law firms?", a: "Yes. Law firms can advertise on Meta as long as ads follow Meta's advertising policies and the state bar's advertising rules, for example avoiding guaranteed outcomes. We build creative around those rules." },
   ],
 };
@@ -1099,7 +1099,7 @@ export const b2bLeadGenDeepDive: DeepDiveContent = {
     },
     {
       q: "Why do B2B companies choose paid social over cold email in 2026?",
-      a: "Google and Yahoo deliverability updates (DMARC, spam rate thresholds under 0.3%) have severely disrupted mass cold email. Meta Ads offer broad algorithmic targeting at $25–$45 CPMs, reaching decision-makers during high-intent visual attention and driving inbound inquiries with zero domain blacklisting risk.",
+      a: "Google and Yahoo deliverability updates (DMARC, spam rate thresholds under 0.3%) have severely disrupted mass cold email. Meta Ads offer broad algorithmic targeting at $25 to $45 CPMs, reaching decision-makers during high-intent visual attention and driving inbound inquiries with zero domain blacklisting risk.",
     },
     {
       q: "What contract sizes does this B2B lead generation engine best support?",

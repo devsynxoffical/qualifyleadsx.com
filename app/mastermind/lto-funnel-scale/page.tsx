@@ -62,7 +62,7 @@ const pillars = [
     icon: DollarSign,
     number: "01",
     title: "$847K Gross Revenue Architecture",
-    body: "By positioning a high-value Low-Ticket Offer (LTO) on the front end, we created a massive buyer acquisition pipeline that systematically upsells clients into $3,000–$15,000 high-ticket retainers.",
+    body: "By positioning a high-value Low-Ticket Offer (LTO) on the front end, we created a massive buyer acquisition pipeline that systematically upsells clients into $3,000 to $15,000 high-ticket retainers.",
   },
   {
     icon: BarChart3,
@@ -74,7 +74,7 @@ const pillars = [
     icon: ShoppingBag,
     number: "03",
     title: "Order Bumps & 1-Click Upsell Maximizers",
-    body: "Front-end offers alone are rarely enough at scale. Adding strategic order bumps ($17–$37) and 1-click post-purchase upsells ($97–$297) lifted our Average Order Value (AOV) from $27 to $84.",
+    body: "Front-end offers alone are rarely enough at scale. Adding strategic order bumps ($17 to $37) and 1-click post-purchase upsells ($97 to $297) lifted our Average Order Value (AOV) from $27 to $84.",
   },
   {
     icon: Rocket,
@@ -86,7 +86,7 @@ const pillars = [
     icon: Zap,
     number: "05",
     title: "Creative Volatility & Fatigue Suppression",
-    body: "To sustain $255K+ in spend, our media team launched 15–20 new ad variations weekly. Hook variations, UGC teardowns, and visual proof ads kept frequency low and click-through rates high.",
+    body: "To sustain $255K+ in spend, our media team launched 15 to 20 new ad variations weekly. Hook variations, UGC teardowns, and visual proof ads kept frequency low and click-through rates high.",
   },
   {
     icon: Layers,
@@ -100,7 +100,7 @@ const implementationSteps = [
   {
     phase: "Phase 1",
     title: "LTO & Upsell Stack Engineering",
-    desc: "We construct the core $27–$37 front-end offer, order bump, and 1-click upsell sequence designed for maximum AOV.",
+    desc: "We construct the core $27 to $37 front-end offer, order bump, and 1-click upsell sequence designed for maximum AOV.",
   },
   {
     phase: "Phase 2",
@@ -115,18 +115,18 @@ const implementationSteps = [
   {
     phase: "Phase 4",
     title: "Backend High-Ticket Retainer Upsell",
-    desc: "Automated CRM sequences and phone sales teams transition front-end buyers into $3,000–$15,000 high-ticket clients.",
+    desc: "Automated CRM sequences and phone sales teams transition front-end buyers into $3,000 to $15,000 high-ticket clients.",
   },
 ];
 
 const faqs = [
   {
     q: "What is an LTO (Low-Ticket Offer) funnel?",
-    a: "An LTO funnel sells a low-friction front-end product ($27–$47) with order bumps and upsells to acquire customers at profit, before pitching high-ticket backend programs ($3K–$15K).",
+    a: "An LTO funnel sells a low-friction front-end product ($27 to $47) with order bumps and upsells to acquire customers at profit, before pitching high-ticket backend programs ($3K to $15K).",
   },
   {
     q: "How did you scale ad spend to $255K without ROAS dropping?",
-    a: "By combining high-velocity creative testing (15–20 new ads per week) with dynamic CBO budget allocation and custom server-side CAPI conversion signals.",
+    a: "By combining high-velocity creative testing (15 to 20 new ads per week) with dynamic CBO budget allocation and custom server-side CAPI conversion signals.",
   },
   {
     q: "Why are order bumps and 1-click upsells essential for LTO scaling?",
@@ -392,7 +392,7 @@ export default function LtoFunnelScalePage() {
           <Reveal>
             <h2 className="mx-auto max-w-3xl text-3xl font-bold tracking-tight text-white sm:text-5xl">
               Want Us to Scale Your Funnel to{" "}
-              <span className="text-lime">$500K–$1M+?</span>
+              <span className="text-lime">$500K to $1M+?</span>
             </h2>
             <p className="mx-auto mt-6 max-w-xl text-base text-mist sm:text-lg">
               We engineer high-converting sales funnels, ad creatives, automations, and scaling systems for high-growth founders.

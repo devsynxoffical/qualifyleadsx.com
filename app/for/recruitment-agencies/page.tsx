@@ -11,7 +11,7 @@ import { ProofStack } from "@/components/sections/ProofStack";
 export const metadata: Metadata = {
   title: "Recruitment Agency Leads | QualifiedLeadsX",
   description:
-    "Client acquisition for executive search & staffing firms. Book hiring managers and HR directors with open requisitions for $15K–$40K placement contracts.",
+    "Client acquisition for executive search & staffing firms. Book hiring managers and HR directors with open requisitions for $15K to $40K placement contracts.",
   // Noindexed until upgraded with real data (audit/programmatic_decisions.csv, 13 Nov 2026).
   robots: { index: false, follow: true },
   alternates: {
@@ -118,7 +118,7 @@ export default function RecruitmentAgenciesPage() {
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 my-8">
               <div className="border border-line rounded-lg p-4 bg-paper/5">
-                <div className="text-2xl font-bold text-lime font-mono">15–30</div>
+                <div className="text-2xl font-bold text-lime font-mono">15 to 30</div>
                 <div className="text-xs text-fog mt-1">Corporate Client Calls / Mo</div>
               </div>
               <div className="border border-line rounded-lg p-4 bg-paper/5">

@@ -23,7 +23,7 @@ import { ProofStack } from "@/components/sections/ProofStack";
 export const metadata: Metadata = {
   title: "Cost Per Booked Call & Qualified Meeting Benchmarks [2026]",
   description:
-    "Verified 2026 cost per booked call and cost per qualified meeting benchmarks across $3K–$25K tiers from $50M+ in ad spend. Compare acquisition costs.",
+    "Verified 2026 cost per booked call and cost per qualified meeting benchmarks across $3K to $25K tiers from $50M+ in ad spend. Compare acquisition costs.",
   keywords: [
     "cost per qualified meeting",
     "cost per booked call",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "Cost Per Booked Call & Qualified Meeting Benchmarks [2026]",
     description:
-      "Verified 2026 cost per booked call and cost per qualified meeting benchmarks across $3K–$25K tiers from $50M+ in ad spend. Compare acquisition costs.",
+      "Verified 2026 cost per booked call and cost per qualified meeting benchmarks across $3K to $25K tiers from $50M+ in ad spend. Compare acquisition costs.",
     url: `${site.url}/benchmarks/cost-per-booked-call`,
     type: "website",
   },
@@ -49,35 +49,35 @@ export const metadata: Metadata = {
 
 const tierBenchmarks = [
   {
-    tier: "$3,000 – $4,500 Offer",
-    avgCost: "$95 – $130",
+    tier: "$3,000 to $4,500 Offer",
+    avgCost: "$95 to $130",
     showRate: "86.2%",
     closeRate: "26.4%",
-    expectedRoas: "6.2x – 8.5x",
+    expectedRoas: "6.2x to 8.5x",
     notes: "High conversion velocity, rapid 14-day sales cycles.",
   },
   {
-    tier: "$5,000 – $7,500 Offer",
-    avgCost: "$120 – $165",
+    tier: "$5,000 to $7,500 Offer",
+    avgCost: "$120 to $165",
     showRate: "88.4%",
     closeRate: "24.1%",
-    expectedRoas: "5.5x – 7.2x",
+    expectedRoas: "5.5x to 7.2x",
     notes: "Standard high-ticket coaching & agency sweet spot.",
   },
   {
-    tier: "$10,000 – $15,000 Offer",
-    avgCost: "$175 – $240",
+    tier: "$10,000 to $15,000 Offer",
+    avgCost: "$175 to $240",
     showRate: "84.5%",
     closeRate: "21.8%",
-    expectedRoas: "4.8x – 6.5x",
+    expectedRoas: "4.8x to 6.5x",
     notes: "Requires 2-call closing framework and case studies.",
   },
   {
     tier: "$20,000+ Enterprise Contract",
-    avgCost: "$240 – $380",
+    avgCost: "$240 to $380",
     showRate: "82.0%",
     closeRate: "18.5%",
-    expectedRoas: "4.2x – 5.8x",
+    expectedRoas: "4.2x to 5.8x",
     notes: "Longer multi-stakeholder corporate evaluation cycles.",
   },
 ];
@@ -85,11 +85,11 @@ const tierBenchmarks = [
 const faqs = [
   {
     q: "What is the average cost per qualified meeting in B2B and high-ticket sales?",
-    a: "In 2026, the average cost per qualified meeting ranges between $120 and $250 for high-ticket service contracts ($5K to $50K). Unlike raw cost-per-lead (CPL) which averages $25–$65 on Meta, a qualified meeting accounts for strict budget qualification ($1M+ ARR or liquid funds), decision authority, and confirmed calendar attendance.",
+    a: "In 2026, the average cost per qualified meeting ranges between $120 and $250 for high-ticket service contracts ($5K to $50K). Unlike raw cost-per-lead (CPL) which averages $25 to $65 on Meta, a qualified meeting accounts for strict budget qualification ($1M+ ARR or liquid funds), decision authority, and confirmed calendar attendance.",
   },
   {
     q: "What is an acceptable cost per booked call in 2026?",
-    a: "Across more than $50M+ in managed Meta ad spend, the 2026 average cost per qualified booked call for high-ticket offers ($3,000–$25,000) ranges between $90 and $180. Cost per call varies by offer tier: $3,000 offers average $95–$130, $5,000 offers average $120–$160, and $10,000+ enterprise consulting offers average $180–$280 per attended call.",
+    a: "Across more than $50M+ in managed Meta ad spend, the 2026 average cost per qualified booked call for high-ticket offers ($3,000 to $25,000) ranges between $90 and $180. Cost per call varies by offer tier: $3,000 offers average $95 to $130, $5,000 offers average $120 to $160, and $10,000+ enterprise consulting offers average $180 to $280 per attended call.",
   },
   {
     q: "How does offer price influence cost per booked call?",
@@ -178,7 +178,7 @@ export default function CostPerBookedCallBenchmarkPage() {
               What is a good cost per booked call in 2026?
             </h2>
             <p className="mt-3 text-sm sm:text-base leading-relaxed text-mist">
-              Across more than $50M+ in managed Meta ad spend, the 2026 average cost per qualified booked call for high-ticket offers ($3,000–$25,000) ranges between $90 and $180. Cost per call varies by offer tier: $3,000 offers average $95–$130, $5,000 offers average $120–$160, and $10,000+ enterprise consulting offers average $180–$280 per attended call.
+              Across more than $50M+ in managed Meta ad spend, the 2026 average cost per qualified booked call for high-ticket offers ($3,000 to $25,000) ranges between $90 and $180. Cost per call varies by offer tier: $3,000 offers average $95 to $130, $5,000 offers average $120 to $160, and $10,000+ enterprise consulting offers average $180 to $280 per attended call.
             </p>
           </div>
         </div>

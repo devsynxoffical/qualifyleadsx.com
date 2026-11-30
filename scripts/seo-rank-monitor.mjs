@@ -13,10 +13,10 @@
  *   - queries that moved 3+ positions up or down
  *   - new and lost queries
  *   - pages: impressions, clicks and position change
- *   - striking distance (positions 4–20) with the page that ranks
+ *   - striking distance (positions 4 to 20) with the page that ranks
  * It also appends one row per run to reports/rank-monitor.csv.
  *
- * Note: Search Console data lags 1–3 days, so two runs 12 hours apart can
+ * Note: Search Console data lags 1 to 3 days, so two runs 12 hours apart can
  * show the same data. The report says so when the latest day has not moved.
  */
 import { readFileSync, writeFileSync, existsSync, appendFileSync, mkdirSync, readdirSync } from "node:fs";
@@ -142,7 +142,7 @@ for (const [k, v] of Object.entries(snap.pages).sort((a, b) => b[1].i - a[1].i).
   const o = prev?.pages[k];
   L.push(`| ${k} | ${v.i}${o ? d(v.i, o.i) : ""} | ${v.c} | ${v.p} | ${o ? r1(o.p - v.p) : "new"} |`);
 }
-L.push("", "## Striking distance (positions 4–20)");
+L.push("", "## Striking distance (positions 4 to 20)");
 const sd = Object.entries(snap.pairs).filter(([, v]) => v.p >= 4 && v.p <= 20).sort((a, b) => b[1].i - a[1].i);
 for (const [k, v] of sd.slice(0, 25)) {
   const [pg, qq] = k.split("\t");

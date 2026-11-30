@@ -66,7 +66,7 @@ const EXACT: Record<string, string> = {
 export function cleanTitle(title: string | undefined | null): string {
   if (!title) return "";
   return title
-    .replace(/\s*[|–—-]\s*(?:QualifiedLeadsX|QLX)\b.*$/i, "")
+    .replace(/\s*[|, , -]\s*(?:QualifiedLeadsX|QLX)\b.*$/i, "")
     .replace(/™/g, "")
     .replace(/\s+/g, " ")
     .trim();

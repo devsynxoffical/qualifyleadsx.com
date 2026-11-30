@@ -11,7 +11,7 @@ import { ProofStack } from "@/components/sections/ProofStack";
 export const metadata: Metadata = {
   title: "Online Fitness Coach Clients | QualifiedLeadsX",
   description:
-    "Scale high-ticket online fitness coaching ($2.5K–$6K offers). Book 30–60 qualified transformation clients monthly with Meta ads and automated DM setters.",
+    "Lead generation for online fitness coaches with Meta ads, funnels and setters. Published: $203,941 in 11 days from one fitness coaching funnel.",
   alternates: {
     canonical: `${site.url}/for/fitness-coaches`,
   },
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "Online Fitness Coach Clients | QualifiedLeadsX",
     description:
-      "Scale high-ticket online fitness coaching ($2.5K–$6K offers). Book 30–60 qualified transformation clients monthly with Meta ads and automated DM setters.",
+      "Lead generation for online fitness coaches with Meta ads, funnels and setters. Published: $203,941 in 11 days from one fitness coaching funnel.",
     url: `${site.url}/for/fitness-coaches`,
     siteName: site.name,
     type: "website",
@@ -55,7 +55,7 @@ export default function FitnessCoachesPage() {
         "@id": `${site.url}/for/fitness-coaches#service`,
         name: "Client Acquisition for High-Ticket Fitness Coaches",
         description:
-          "Turnkey lead generation funnels, Meta ad campaigns, and Instagram DM appointment setting for online transformation coaches selling $2.5K–$6K programs.",
+          "Turnkey lead generation funnels, Meta ad campaigns, and Instagram DM appointment setting for online transformation coaches selling $2.5K to $6K programs.",
         provider: {
           "@type": "Organization",
           name: site.name,

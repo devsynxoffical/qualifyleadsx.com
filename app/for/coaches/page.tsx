@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "Lead Generation for Coaches: Client Acquisition Funnels | QualifiedLeadsX™",
     description:
-      "Install a high-converting VSL funnel and Meta ads machine to book 30–50 qualified coaching sales calls on autopilot.",
+      "Install a high-converting VSL funnel and Meta ads machine to book 30 to 50 qualified coaching sales calls on autopilot.",
     url: "/for/coaches",
     type: "website",
   },
@@ -81,7 +81,7 @@ export default function CoachesLandingPage() {
     name: "High-Ticket Coaching Client Acquisition System",
     serviceType: "Lead Generation & Client Acquisition Funnels",
     description:
-      "Done-for-you client acquisition funnel installation for high-ticket coaches scaling past $50K–$100K/month.",
+      "Done-for-you client acquisition funnel installation for high-ticket coaches scaling past $50K to $100K/month.",
   };
 
   const faqSchema = {
@@ -144,7 +144,7 @@ export default function CoachesLandingPage() {
           </ShortAnswer>
 
           <p className="mt-6 text-lg sm:text-2xl text-mist max-w-3xl mx-auto leading-relaxed">
-            Eliminate low-ticket tire-kickers and the organic social media treadmill. We install a complete done-for-you client acquisition system engineered for $3K–$25K coaching programs.
+            Eliminate low-ticket tire-kickers and the organic social media treadmill. We install a complete done-for-you client acquisition system engineered for $3K to $25K coaching programs.
           </p>
 
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -159,7 +159,7 @@ export default function CoachesLandingPage() {
           {/* Quick Metrics Bar */}
           <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
             <div className="rounded-2xl border border-line bg-panel/70 p-5 backdrop-blur-md">
-              <div className="font-mono text-3xl sm:text-4xl font-bold text-lime">30–50</div>
+              <div className="font-mono text-3xl sm:text-4xl font-bold text-lime">30 to 50</div>
               <div className="text-xs text-mist mt-1 uppercase font-mono">Calls / Month</div>
             </div>
             <div className="rounded-2xl border border-line bg-panel/70 p-5 backdrop-blur-md">
@@ -167,11 +167,11 @@ export default function CoachesLandingPage() {
               <div className="text-xs text-mist mt-1 uppercase font-mono">Show-Up Rate</div>
             </div>
             <div className="rounded-2xl border border-line bg-panel/70 p-5 backdrop-blur-md">
-              <div className="font-mono text-3xl sm:text-4xl font-bold text-lime">$3K–$25K</div>
+              <div className="font-mono text-3xl sm:text-4xl font-bold text-lime">$3K to $25K</div>
               <div className="text-xs text-mist mt-1 uppercase font-mono">Target Offer Size</div>
             </div>
             <div className="rounded-2xl border border-line bg-panel/70 p-5 backdrop-blur-md">
-              <div className="font-mono text-3xl sm:text-4xl font-bold text-fog">14–21 Days</div>
+              <div className="font-mono text-3xl sm:text-4xl font-bold text-fog">14 to 21 Days</div>
               <div className="text-xs text-mist mt-1 uppercase font-mono">Deployment Speed</div>
             </div>
           </div>
@@ -216,7 +216,7 @@ export default function CoachesLandingPage() {
           <div className="mt-10 grid gap-5 md:grid-cols-3">
             <div className="rounded-2xl border border-line bg-panel p-6">
               <h3 className="text-lg font-bold font-heading text-fog">High ticket coaching</h3>
-              <p className="mt-2 text-sm leading-relaxed text-mist">For $3K–$25K programs, prospects are qualified on goal, budget and timeline before a discovery call is booked, so you sell on the call instead of filtering.</p>
+              <p className="mt-2 text-sm leading-relaxed text-mist">For $3K to $25K programs, prospects are qualified on goal, budget and timeline before a discovery call is booked, so you sell on the call instead of filtering.</p>
             </div>
             <div className="rounded-2xl border border-line bg-panel p-6">
               <h3 className="text-lg font-bold font-heading text-fog">Low-ticket first, then high ticket</h3>
@@ -292,7 +292,7 @@ export default function CoachesLandingPage() {
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-lime shrink-0 mt-0.5" />
-                  <span>Predictable $50K–$150K/month client acquisition on complete autopilot.</span>
+                  <span>Predictable $50K to $150K/month client acquisition on complete autopilot.</span>
                 </li>
               </ul>
             </div>
@@ -331,7 +331,7 @@ export default function CoachesLandingPage() {
                 <div className="font-mono text-3xl font-bold text-lime mb-2">01</div>
                 <h4 className="text-lg font-bold text-fog mb-2">Offer & Angle Dial-In</h4>
                 <p className="text-sm text-mist leading-relaxed">
-                  We position your coaching program around an undeniable, high-ROI transformation that justifies a $5K–$25K price point.
+                  We position your coaching program around an undeniable, high-ROI transformation that justifies a $5K to $25K price point.
                 </p>
               </div>
             </div>

@@ -16,7 +16,7 @@ export const servicesMenu: MenuGroup = {
     { label: "Done-for-You Lead Generation", href: "/lead-generation-agency", desc: "Ads, funnel, follow-up and booking, run for you" },
     { label: "Meta Ads Agency", href: "/meta-ads-agency", desc: "Facebook and Instagram ads for high-ticket offers" },
     { label: "AI Speed to Lead", href: "/speed-to-lead", desc: "Every lead contacted within minutes" },
-    { label: "High-Ticket Lead Generation", href: "/high-ticket-lead-generation", desc: "Booked calls for $3K–$25K offers" },
+    { label: "High-Ticket Lead Generation", href: "/high-ticket-lead-generation", desc: "Booked calls for $3K to $25K offers" },
   ],
   all: [
     { label: "All services", href: "/services" },

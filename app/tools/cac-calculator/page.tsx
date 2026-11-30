@@ -1,6 +1,9 @@
 "use client";
 
 import { useState } from "react";
+import { PageByline } from "@/components/seo/PageByline";
+import { AnswerSection } from "@/components/seo/AnswerSection";
+import { answerContent } from "@/lib/answer-content";
 import Link from "next/link";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
 import { Nav } from "@/components/layout/Nav";
@@ -36,24 +39,28 @@ export default function CacCalculatorPage() {
 
   const faqs = [
     {
-      q: "What is Customer Acquisition Cost (CAC)?",
-      a: "Customer Acquisition Cost (CAC) is the total marketing and sales expenditure required to acquire a single paying customer. It includes paid advertising spend, software tools, CRM subscriptions, and sales team commissions divided by total customers acquired in a given period.",
+      q: "What is customer acquisition cost (CAC)?",
+      a: "Customer acquisition cost is the total amount you spend on sales and marketing divided by the number of new paying clients won in the same period. It tells you what one new client really costs, so you can check it against what that client pays you. Track it monthly and use the same cost definition every time.",
     },
     {
-      q: "What is a good CAC for high-ticket coaching or consulting?",
-      a: "In high-ticket client acquisition ($3,000 to $10,000+ offers), an acceptable blended CAC is generally 15% to 25% of your front-end contract value. For example, spending $750 to acquire a $5,000 client yields an extraordinary 6.6x return.",
+      q: "How do you calculate CAC?",
+      a: "Add up ad spend, marketing tools, setter and closer costs and any agency fees for a period, then divide by the clients won in that period. Example: $5,000 in ads plus $500 in tools plus $2,000 in team costs is $7,500. If that won 8 clients, blended CAC is $7,500 divided by 8, or $938.",
     },
     {
-      q: "What is the benchmark CAC for B2B companies in 2026?",
-      a: "For B2B service firms and commercial consultancies ($5K to $50K contract sizes), a healthy benchmark CAC is 15% to 25% of annual contract value (ACV). B2B professional services average $750–$1,800 CAC, B2B SaaS averages $1,200–$3,500 CAC, and high-ticket B2B agencies average $600–$1,400 per retained client.",
+      q: "What is the difference between media CAC and blended CAC?",
+      a: "Media CAC divides ad spend only by new clients. Blended CAC divides every acquisition cost, including tools, setters, closers and fees, by new clients. Media CAC shows how efficient the ads are; blended CAC shows what a client really costs the business. Use blended CAC when you decide what you can afford to spend.",
     },
     {
-      q: "What is the difference between Pure Media CAC and Blended CAC?",
-      a: "Pure Media CAC only measures ad spend per closed client (Ad Spend / Customers). Blended CAC (Fully-Loaded) includes appointment setter salaries, closer commissions, and CRM software, giving you a complete picture of net margins.",
+      q: "What is a good CAC?",
+      a: "A good CAC is one your client value pays back with profit to spare. Compare CAC with the gross profit from one client, not with another company's number. In one published campaign, a med spa spent $10,387 in ads and won 247 paying clients, a media CAC of about $42 per client.",
     },
     {
-      q: "How can I lower my Customer Acquisition Cost?",
-      a: "To lower CAC without reducing ad spend: (1) Increase appointment show rate with sub-5-minute speed to lead, (2) Deploy a 12-minute VSL to pre-sell prospects before sales calls, and (3) Use broad algorithmic Meta Ads targeting to lower cost per lead.",
+      q: "How can I lower customer acquisition cost?",
+      a: "Most savings come after the lead arrives. Contact every lead within minutes, book qualified prospects straight into the calendar, send reminders so booked calls show up, and move budget to the ads that produce clients rather than cheap leads. Our appointment setting system averages an 88.3% call show-up rate.",
+    },
+    {
+      q: "How is CAC different from cost per lead?",
+      a: "Cost per lead counts every form fill, including people who never answer or never buy. CAC counts only paying clients. A campaign can have a low cost per lead and a high CAC if few leads convert, so judge lead sources on CAC and cost per booked call, not cost per lead alone.",
     },
   ];
 
@@ -112,9 +119,10 @@ export default function CacCalculatorPage() {
           </div>
 
           <h1 className="font-heading text-4xl sm:text-5xl font-bold tracking-tight text-fog leading-[1.1]">
-            Customer Acquisition Cost (CAC) Calculator for{" "}
-            <span className="text-gradient-lime">High-Ticket Offers</span>
+            CAC Calculator:{" "}
+            <span className="text-gradient-lime">Customer Acquisition Cost</span>
           </h1>
+          <PageByline path="/tools/cac-calculator" className="mt-3 text-center" />
 
           <p className="mt-4 text-base sm:text-lg text-mist leading-relaxed font-sans max-w-2xl mx-auto">
             Calculate your true blended customer acquisition cost and evaluate front-end margins against verified industry benchmarks.
@@ -126,10 +134,10 @@ export default function CacCalculatorPage() {
               Quick answer
             </span>
             <h2 className="mt-1 text-lg font-bold text-fog">
-              What is Customer Acquisition Cost (CAC)?
+              How do you calculate customer acquisition cost?
             </h2>
-            <p className="mt-2 text-sm text-mist leading-relaxed font-sans">
-              Customer Acquisition Cost (CAC) is the total marketing and sales expenditure required to acquire a single paying customer. It includes paid advertising spend, software tools, CRM subscriptions, and sales team commissions divided by total customers acquired in a given period. High-ticket offers ($3K–$25K) typically aim for a CAC between 15% and 25% of contract value.
+            <p className="aeo-answer mt-2 text-sm text-mist leading-relaxed font-sans">
+              Customer acquisition cost (CAC) is total sales and marketing spend divided by the number of new clients it won in the same period. Blended CAC includes ad spend, tools and team costs; media CAC uses ad spend only. Example: $7,500 spent to win 8 clients is a blended CAC of $938.
             </p>
           </div>
         </div>
@@ -292,6 +300,7 @@ export default function CacCalculatorPage() {
 
       <ProofStack variant="compact" />
 
+      <AnswerSection content={answerContent["/tools/cac-calculator"]} />
       {/* Frequently Asked Questions */}
       <section className="py-16 sm:py-24 border-t border-line bg-panel/40">
         <div className="container-x max-w-4xl">

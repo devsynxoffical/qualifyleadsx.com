@@ -92,7 +92,7 @@ export default function DfyVsDwyPage() {
         "@id": `${site.url}/compare/done-for-you-vs-done-with-you-lead-generation#article`,
         headline: "Done-For-You (DFY) vs Done-With-You (DWY) Lead Generation: The Definitive Comparison",
         description:
-          "Analyze the trade-offs between hiring a DFY agency vs joining a DWY coaching program for scaling $3K–$25K high-ticket offers.",
+          "Analyze the trade-offs between hiring a DFY agency vs joining a DWY coaching program for scaling $3K to $25K high-ticket offers.",
         author: {
           "@type": "Organization",
           name: site.name,
@@ -153,7 +153,7 @@ export default function DfyVsDwyPage() {
                 Quick answer
               </span>
               <p className="text-base sm:text-lg text-paper leading-relaxed">
-                <strong>Done-For-You (DFY) lead generation</strong> is optimal for established businesses ($20K+/mo) because specialists handle media buying, copy, CRM tech, and setter qualification with under 2 hours of founder time weekly. <strong>Done-With-You (DWY)</strong> suits early-stage founders with more time than capital, but requires 15–25 hours per week of technical execution.
+                <strong>Done-For-You (DFY) lead generation</strong> is optimal for established businesses ($20K+/mo) because specialists handle media buying, copy, CRM tech, and setter qualification with under 2 hours of founder time weekly. <strong>Done-With-You (DWY)</strong> suits early-stage founders with more time than capital, but requires 15 to 25 hours per week of technical execution.
               </p>
             </div>
 

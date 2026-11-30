@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "Why do cheap $49 Botox discount ads fail med spas?",
-    a: "Heavy discounting attracts low-loyalty bargain hunters who rarely buy high-margin body contouring or laser treatments. We engineer high-ticket treatment bundle campaigns ($1,800–$4,500) focused on lasting outcomes, attracting affluent patients who rebook for years.",
+    a: "Heavy discounting attracts low-loyalty bargain hunters who rarely buy high-margin body contouring or laser treatments. We engineer high-ticket treatment bundle campaigns ($1,800 to $4,500) focused on lasting outcomes, attracting affluent patients who rebook for years.",
   },
   {
     q: "How do you achieve 80%+ consultation show rates for med spas?",
@@ -117,7 +117,7 @@ export default function MetaAdsForMedSpasPage() {
                 Quick answer
               </span>
               <p className="text-base sm:text-lg text-paper leading-relaxed">
-                <strong>Facebook ads for med spas</strong> fill clinical schedules with premium aesthetic patients ($1,500–$5,000 treatment packages) by targeting affluent local women and men with provider-led outcome videos. Backed by sub-45-second front-desk automation, clinics achieve 82%+ consultation attendance.
+                <strong>Facebook ads for med spas</strong> fill clinical schedules with premium aesthetic patients ($1,500 to $5,000 treatment packages) by targeting affluent local women and men with provider-led outcome videos. Backed by sub-45-second front-desk automation, clinics achieve 82%+ consultation attendance.
               </p>
             </div>
 

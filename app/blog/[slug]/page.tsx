@@ -581,7 +581,7 @@ export default async function BlogPostPage({ params }: Props) {
                 <div className="space-y-3 text-xs font-mono">
                   <div className="flex items-center justify-between border-b border-line/40 pb-2">
                     <span className="text-mist">Video Duration:</span>
-                    <span className="text-white font-bold">10–14 Minutes</span>
+                    <span className="text-white font-bold">10 to 14 Minutes</span>
                   </div>
                   <div className="flex items-center justify-between border-b border-line/40 pb-2">
                     <span className="text-mist">View Completion:</span>
@@ -589,7 +589,7 @@ export default async function BlogPostPage({ params }: Props) {
                   </div>
                   <div className="flex items-center justify-between border-b border-line/40 pb-2">
                     <span className="text-mist">Target CVR:</span>
-                    <span className="text-white font-bold">14% – 18%</span>
+                    <span className="text-white font-bold">14% to 18%</span>
                   </div>
                   <div className="flex items-center justify-between border-b border-line/40 pb-2">
                     <span className="text-mist">Show-Up Rate:</span>
@@ -597,7 +597,7 @@ export default async function BlogPostPage({ params }: Props) {
                   </div>
                   <div className="flex items-center justify-between">
                     <span className="text-mist">Blended CAC:</span>
-                    <span className="text-white font-bold">$90 – $160 / call</span>
+                    <span className="text-white font-bold">$90 to $160 / call</span>
                   </div>
                 </div>
               </div>

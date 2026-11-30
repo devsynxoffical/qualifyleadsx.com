@@ -484,4 +484,126 @@ export const answerContent: Record<string, AnswerContent> = {
       source: SRC,
     },
   },
+  "/tools/cac-calculator": {
+    eyebrow: "CAC calculator: formula, example and how to improve",
+    items: [
+      {
+        q: "What is the CAC formula?",
+        a: "Blended CAC = (ad spend + tools + team costs + fees) divided by new clients won in the same period. Media CAC = ad spend divided by new clients. Use blended CAC to decide what you can afford, and media CAC to judge the ads themselves.",
+      },
+      {
+        q: "Worked example: what does one client cost?",
+        a: "Say you spend $5,000 on ads, $500 on tools and $2,000 on setter and closer time in a month, and win 8 clients at $4,500 each. Total cost is $7,500, so blended CAC is $938 and media CAC is $625. Revenue is $36,000, a 7.2 ROAS on ad spend, leaving $28,500 after acquisition costs.",
+      },
+      {
+        q: "How do you lower CAC without cutting ad spend?",
+        a: "Raise the share of leads that become clients. Contact every lead within minutes, qualify before booking, send reminders so calls show up and move budget to the ads that produce clients. See how we do this in our [appointment setting services](/appointment-setting), or work backwards from your offer with the [cost per booked call calculator](/tools/cost-per-booked-call-calculator).",
+        more: ["Compare CAC with lifetime value in the [LTV to CAC ratio calculator](/tools/ltv-cac-calculator), work out lead costs with the [cost per lead calculator](/tools/cost-per-lead-calculator), and see how we quote in [lead generation pricing](/pricing)."],
+      },
+    ],
+    table: {
+      title: "Published campaigns: ad spend per client",
+      head: ["Campaign", "Ad spend", "Clients or jobs", "Ad spend per client"],
+      rows: [
+        ["Med spa, 3 New York clinics", "$10,387", "247 paying clients", "About $42"],
+        ["HVAC company, New Jersey", "$1,956", "12 installs", "About $163"],
+      ],
+      source: SRC,
+    },
+  },
+  "/tools/cost-per-booked-call-calculator": {
+    eyebrow: "Cost per booked call: formula, example and how to improve",
+    items: [
+      {
+        q: "What is the cost per booked call formula?",
+        a: "Cost per booked call = ad spend divided by qualified sales calls booked. Value of a booked call = offer price multiplied by show rate and close rate. Your break-even cost per call is the value of a booked call; your target is that value minus the margin you want to keep.",
+      },
+      {
+        q: "Worked example: how much can I pay per call?",
+        a: "With a $5,000 offer, an 80% show rate and a 25% close rate, each booked call is worth $5,000 x 0.8 x 0.25 = $1,000 in expected revenue. If you want to keep 70% of revenue after acquisition costs, your target cost per booked call is $300 and your break-even is $1,000.",
+      },
+      {
+        q: "How do you lower your cost per booked call?",
+        a: "Reach new leads within minutes, ask the qualifying questions in the form, book on the first conversation and confirm instantly. Our system makes first contact in under 3 minutes. If you want calls booked for you, see [pay per appointment lead generation](/pay-per-appointment) and our [appointment setting services](/appointment-setting).",
+        more: ["See how booked calls convert in the [show rate calculator](/tools/show-rate-calculator) and the [cost per booked call benchmarks](/benchmarks/cost-per-booked-call). Deciding how to buy? Read [pay per lead vs pay per appointment](/compare/pay-per-lead-vs-pay-per-appointment)."],
+      },
+    ],
+    table: appointmentTable,
+  },
+  "/tools/mer-calculator": {
+    eyebrow: "MER calculator: formula, example and how to improve",
+    items: [
+      {
+        q: "What is the marketing efficiency ratio formula?",
+        a: "MER = total revenue divided by total marketing spend for the same period. Break-even MER = 1 divided by gross margin. If your MER is above break-even, marketing as a whole is paying for itself before fixed costs.",
+      },
+      {
+        q: "Worked example: is my marketing profitable?",
+        a: "A business collects $120,000 in a month and spends $28,000 on ads, agency fees and marketing tools. MER is 120,000 divided by 28,000, or 4.29. With a 70% gross margin, break-even MER is 1 divided by 0.7, or 1.43, so marketing returns about three times what it needs to break even.",
+      },
+      {
+        q: "How do you improve MER?",
+        a: "Cut spend that does not lead to sales, move budget to the offers and ads that bring paying clients, and add follow-up so more leads convert. Compare channel results with the [ROAS calculator](/tools/roas-calculator) and see what a client costs with the [CAC calculator](/tools/cac-calculator). For a done-for-you system, see our [Meta ads agency](/meta-ads-agency) page and published [lead generation statistics](/benchmarks/lead-generation-statistics).",
+      },
+    ],
+    table: {
+      title: "Published campaigns: revenue per ad dollar (ad spend only)",
+      head: ["Campaign", "Ad spend", "Revenue or cash collected", "Return on ad spend"],
+      rows: [
+        ["HVAC company, New Jersey", "$1,956", "$38,400", "19.63"],
+        ["HVAC company, Florida", "$5,628", "$65,872 net", "12.70"],
+        ["Coaching community at $97 a month (19 days)", "$22,774", "$57,577", "2.53"],
+      ],
+      source: "Source: published campaigns on this site. These figures count ad spend only; MER also includes fees and tools, so your MER will be lower than ROAS on the same campaign.",
+    },
+  },
+  "/tools/meta-ads-bid-strategy-calculator": {
+    eyebrow: "Bid strategy calculator: formula, example and how to improve",
+    items: [
+      {
+        q: "How is the Meta ads cost cap calculated?",
+        a: "Start from what one client is worth: offer price multiplied by gross margin. Divide by your close rate to get the most you can pay per showed call, then multiply by show rate for the most per booked call. Enter a cost cap near your target, below break-even, so profit is left over.",
+      },
+      {
+        q: "Worked example: what cost cap should I set?",
+        a: "A $5,000 offer at a 60% margin leaves $3,000 per client. With a 25% close rate you can pay up to $750 per showed call, and with an 80% show rate up to $600 per booked call. If you want to keep half of that, set a target of about $300 per booked call.",
+      },
+      {
+        q: "How do you get more results from the same budget?",
+        a: "Give Meta enough conversions to learn, about 50 per ad set per week, by optimizing for an earlier event such as a lead when budgets are small. Test new creative often, and improve follow-up so more leads become booked calls. See our [Meta ads agency](/meta-ads-agency), the [Meta ads budget calculator](/tools/meta-ads-budget-calculator) and the [cost per lead calculator](/tools/cost-per-lead-calculator).",
+      },
+    ],
+    table: appointmentTable,
+  },
+  "/tools/cost-per-lead-calculator": {
+    eyebrow: "Cost per lead: formula, example and how to improve",
+    items: [
+      {
+        q: "What is the cost per lead formula?",
+        a: "Cost per lead = ad spend divided by leads. Cost per booked appointment = ad spend divided by booked calls. Cost per client = ad spend divided by new paying clients. Use the same date range for every number so the ratios line up.",
+      },
+      {
+        q: "Worked example: what do leads, calls and clients cost?",
+        a: "A campaign spends $3,000, brings 150 leads, books 30 calls and wins 6 clients. Cost per lead is $20, cost per booked appointment is $100 and cost per client is $500. That means 20% of leads booked a call and 4% became clients.",
+      },
+      {
+        q: "How do you improve cost per lead without losing quality?",
+        a: "Test several ad angles, write a specific offer, keep the form short but ask the questions that matter, and verify phone numbers. Then contact every lead within minutes so the leads you pay for turn into calls. See [exclusive vs shared leads](/compare/exclusive-vs-shared-leads), our [lead generation statistics](/benchmarks/lead-generation-statistics) and the [cost per lead by industry](/benchmarks/cost-per-lead-by-industry) benchmarks.",
+        more: ["Want leads built and booked for you? See our [lead generation agency](/lead-generation-agency), [pay per appointment](/pay-per-appointment) and [real estate leads](/real-estate-leads) pages, or how we quote in [lead generation pricing](/pricing)."],
+      },
+    ],
+    table: {
+      title: "Published cost per lead by campaign",
+      head: ["Campaign", "Ad spend", "Leads", "Cost per lead"],
+      rows: [
+        ["Final expense insurance (one month)", "$19,011.31", "2,440", "$7.79"],
+        ["Solar, California and Texas (5 days)", "$3,642.68", "353 OTP-verified", "$10.32"],
+        ["Luxury condos (5 days)", "$798", "69 qualified", "$11.57"],
+        ["HVAC client", "$14,548", "630 OTP-verified", "$23.09"],
+        ["Mortgage lender, Texas", "$19,725", "823 OTP-verified", "$23.97"],
+        ["Motivated home sellers (7 days)", "$4,397", "157", "$28"],
+      ],
+      source: SRC,
+    },
+  },
 };

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 // Client-component page; metadata lives here (see /tools/roas-calculator/layout.tsx).
 // Demand: GSC 17 Nov, "marketing efficiency ratio calculator" pos 18 on /tools.
-const TITLE = "Marketing Efficiency Ratio (MER) Calculator";
+const TITLE = "Marketing Efficiency Ratio Calculator (MER, Free)";
 const DESCRIPTION =
   "Free MER calculator: divide total revenue by total marketing spend, then compare it with your break-even MER from gross margin. Includes MER vs ROAS.";
 

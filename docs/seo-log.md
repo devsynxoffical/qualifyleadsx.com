@@ -809,3 +809,4 @@ Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS (0 broken,
 - Links: from /hvac-leads answer section; to /hvac-leads, /appointment-setting, /case-studies/florida-hvac-65k-cash-collected, /blog/facebook-ads-for-hvac-companies, /blog/buy-qualified-leads-vs-generating-your-own. Added to llms.txt guides.
 - Checks: tsc, eslint 0, build, seo:validate PASS, seo:links PASS (0 broken), playbook audit (only the known HOLD title on /lead-generation-agency); 390 px: one H1, title 59, description 143, FAQPage, no overflow, no em dashes.
 - Indexing: Bing key missing (not submitted); Google: owner manual request.
+- 30 Nov: /blog/how-much-do-hvac-leads-cost verified live (200, in sitemap-content.xml, linked from /hvac-leads). IndexNow 403. Owner, request in Search Console: /blog/how-much-do-hvac-leads-cost.

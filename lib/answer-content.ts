@@ -107,6 +107,7 @@ export const answerContent: Record<string, AnswerContent> = {
       {
         q: "How much do HVAC leads cost?",
         a: "In our published HVAC campaigns, verified leads cost from $4.68 to $23.09 each. One campaign produced 630 OTP-verified HVAC leads from $14,548 ($23.09 each); another produced 326 leads in 26 days at $4.68 in a competitive local market.",
+        more: ["See the full breakdown in [how much do HVAC leads cost](/blog/how-much-do-hvac-leads-cost)."],
       },
       {
         q: "Do Facebook ads work for HVAC companies?",

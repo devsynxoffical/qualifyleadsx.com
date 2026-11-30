@@ -61,6 +61,126 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  // 30 NOV 2026: daily blog plan, post 2. Query cluster "hvac leads cost" / "how much do hvac leads cost". Figures from the published HVAC campaigns on /hvac-leads (lib/case-studies-data.ts) only.
+  {
+    slug: "how-much-do-hvac-leads-cost",
+    seoTitle: "How Much Do HVAC Leads Cost? (2026 Data)",
+    title: "How Much Do HVAC Leads Cost? Published Costs per Lead and per Appointment",
+    description: "HVAC leads cost $4.68 to $23.09 each in our published Meta campaigns, and booked appointments $13.97 to $45. See the data and cost per install.",
+    publishedAt: "2026-11-30",
+    updatedAt: "2026-11-30",
+    readTime: "7 min read",
+    coverImage: "/images2/showreel/shot_09_ad_telemetry.webp",
+    author: {
+      name: "Gaurav Kapoor",
+      role: "Founder & Head of Acquisition, QualifiedLeadsX",
+      avatar: "/images/qualified-leadsx.webp",
+    },
+    category: "Paid Advertising",
+    tags: ["HVAC Leads", "HVAC Lead Cost", "HVAC Marketing", "Cost per Lead", "Booked Appointments"],
+    aeoSummary: {
+      question: "How much do HVAC leads cost?",
+      answer: "In our published Meta ads campaigns, HVAC leads cost between $4.68 and $23.09 each, and booked HVAC appointments cost between $13.97 and $45. The cost that matters most is cost per install: one New Jersey company spent $1,956, booked 140 appointments and made 12 installs worth $38,400.",
+      bulletPoints: [
+        "Cost per lead: $4.68 to $23.09 in published campaigns",
+        "Cost per booked appointment: $13.97 to $45",
+        "Judge leads on cost per install, not cost per lead",
+      ],
+    },
+    content: {
+      intro: "HVAC owners ask what leads should cost before they spend a dollar on ads. Vendor price lists vary widely and rarely show what happens after the lead arrives. This guide uses only HVAC campaigns we have published, with the spend shown, so you can see the cost per lead, the cost per booked appointment and the revenue that followed. If you want leads built for your company only, see our [HVAC leads](/hvac-leads) page.",
+      sections: [
+        {
+          heading: "How Much Do HVAC Leads Cost per Lead?",
+          body: [
+            "Across our published HVAC campaigns, the cost per lead ranged from $4.68 to $23.09. The low end came from a competitive local market over 26 days; the high end from a larger campaign where every lead was verified with a one-time code before it reached the client.",
+            "Verification raises the cost per lead but removes fake numbers and accidental sign-ups, so the sales team spends its time on real homeowners.",
+          ],
+          table: {
+            caption: "Published HVAC lead campaigns",
+            headers: ["Campaign", "Ad spend", "Leads", "Cost per lead"],
+            rows: [
+              ["Competitive local market (26 days)", "Not stated", "326", "$4.68"],
+              ["New HVAC client (5 days)", "$606", "55 qualified", "$11.02"],
+              ["HVAC client, OTP-verified", "$14,548", "630", "$23.09"],
+            ],
+          },
+        },
+        {
+          heading: "How Much Does a Booked HVAC Appointment Cost?",
+          body: [
+            "A lead is a name and number. A booked appointment is a homeowner who answered the qualifying questions and agreed to a visit. In our published HVAC campaigns, booked appointments cost between $13.97 and $45 each.",
+          ],
+          table: {
+            caption: "Published HVAC appointment campaigns",
+            headers: ["Campaign", "Ad spend", "Booked appointments", "Cost per appointment", "Outcome"],
+            rows: [
+              ["HVAC company, New Jersey", "$1,956", "140", "$13.97", "12 installs, $38,400 revenue"],
+              ["HVAC company, Florida", "$5,628", "125", "$45", "$65,872 net cash collected"],
+            ],
+          },
+          bulletList: [
+            "Read the [Florida HVAC case study](/case-studies/florida-hvac-65k-cash-collected).",
+          ],
+        },
+        {
+          heading: "What Is the Right Way to Judge HVAC Lead Cost?",
+          body: [
+            "Cost per lead on its own can mislead. The Florida campaign above had the highest cost per appointment ($45) and still collected $65,872 net from $5,628 in ads, a 12.70 ROAS. The New Jersey campaign turned $1,956 into $38,400 in installs, a 19.63 ROAS.",
+            "Track five numbers for every source: cost per lead, contact rate, cost per booked appointment, show rate and cost per install. The cheapest lead is the one with the lowest cost per install.",
+          ],
+          keyMetricOrQuote: {
+            metric: "19.63 ROAS",
+            label: "New Jersey HVAC campaign: $1,956 in ads, $38,400 in installs",
+          },
+        },
+        {
+          heading: "Why Do HVAC Lead Costs Vary So Much?",
+          body: [
+            "Four things move the price more than anything else:",
+          ],
+          bulletList: [
+            "1. Market: competition for the same homeowners raises ad costs in busy metro areas.",
+            "2. Offer: a clear, specific offer such as a tune-up or replacement quote gets more responses than a generic ad.",
+            "3. Qualification: every extra question or a one-time code check raises cost per lead but lowers wasted calls.",
+            "4. Season: demand for cooling and heating peaks at different times, and ad prices follow.",
+          ],
+        },
+        {
+          heading: "Should You Buy HVAC Leads or Run Your Own Ads?",
+          body: [
+            "Lead marketplaces often sell the same homeowner to several contractors, so you race competitors to the phone. Leads from your own Meta campaign are exclusive to your company and you keep the data. We compare the two in [buy qualified leads vs generating your own](/blog/buy-qualified-leads-vs-generating-your-own).",
+            "For the ad side, including creative and targeting, read [Facebook ads for HVAC companies](/blog/facebook-ads-for-hvac-companies).",
+          ],
+        },
+        {
+          heading: "How Do You Lower the Cost per HVAC Install?",
+          body: [
+            "Most of the savings come after the lead arrives, not from cheaper clicks:",
+          ],
+          bulletList: [
+            "Call or message every lead within minutes; our system makes first contact in under 3 minutes.",
+            "Book the visit on the first call and confirm it instantly.",
+            "Send SMS and WhatsApp reminders before the appointment; our appointment setting system averages an 88.3% call show-up rate.",
+            "Report cost per install every week and move budget to the ads and offers that produce installs, not just leads.",
+          ],
+          calloutBox: {
+            title: "Rule of thumb",
+            content: "If one install is worth several thousand dollars, a $45 booked appointment that turns into a job is cheap. Judge the whole path from ad to install.",
+          },
+        },
+      ],
+      conclusion: "In our published campaigns, HVAC leads cost $4.68 to $23.09 and booked appointments $13.97 to $45, with the best campaigns returning 12.70 to 19.63 times their ad spend. Judge every source on cost per install. To have leads built and booked for your company only, see our [HVAC leads](/hvac-leads) page or our [appointment setting services](/appointment-setting).",
+      faqs: [
+        { q: "How much do HVAC leads cost?", a: "In our published Meta campaigns, HVAC leads cost between $4.68 and $23.09 each, depending on the market and whether leads were verified with a one-time code." },
+        { q: "How much does a booked HVAC appointment cost?", a: "Published HVAC campaigns booked appointments for $13.97 (New Jersey, 140 appointments from $1,956) and $45 (Florida, 125 appointments from $5,628).", link: { text: "HVAC leads", href: "/hvac-leads" } },
+        { q: "Are cheap HVAC leads worth it?", a: "Only if they turn into installs. Compare sources on cost per install, not cost per lead. A higher-priced verified lead that books and shows up is often cheaper per job." },
+        { q: "Do Facebook ads work for HVAC companies?", a: "Yes, with a qualifying form and fast follow-up. A New Jersey HVAC company turned $1,956 in Meta ads into 140 appointments, 12 installs and $38,400 in revenue." },
+        { q: "Are your HVAC leads exclusive?", a: "Yes. Every lead comes from a campaign run for your company in your own ad account, so it is never sold to another contractor." },
+        { q: "How fast should I call a new HVAC lead?", a: "Within minutes. Our system reaches new leads in under 3 minutes by call, SMS and WhatsApp, while the homeowner still has the problem in mind." },
+      ],
+    },
+  },
   // 29 NOV 2026: daily blog plan, post 1. Query "best leads for insurance agents" / "best leads for insurance agents" (GSC pos 14-25). Figures from lib/case-studies-data.ts (Dd9D3rnSCMT, DJFKW2si8E7) and lib/brand-facts.ts only.
   {
     slug: "best-leads-for-insurance-agents",

@@ -803,3 +803,9 @@ Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS (0 broken,
 - Owner lifted the 7-day rule on 29 Nov, so landing page batch 2 from the plan was done: direct-answer sections (question H2s, speakable answers, published-results tables on 6 pages) on /final-expense-leads, /for/agencies, /high-ticket-lead-generation, /speed-to-lead, /outsourced-sales-closers, /for/real-estate-investors, /for/home-improvement, /for/solar-companies. Questions already present in a page's FAQ were left out to avoid duplicates. /for/agencies FAQ em dash removed.
 - Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS (0 broken), playbook audit 0; 8 pages at 390 px: one H1, FAQPage, no overflow, no em dashes.
 - 29 Nov batch 2 verified live (/final-expense-leads, /for/agencies, /for/real-estate-investors, /for/solar-companies answer sections). Owner, request in Search Console: the 8 batch 2 URLs.
+
+## 30 Nov 2026: daily blog post 2
+- New post: /blog/how-much-do-hvac-leads-cost (target: how much do HVAC leads cost / hvac leads cost). Quick answer; 6 question H2s; 2 tables; 6 FAQs; Gaurav Kapoor. Proof: published HVAC campaigns only (630 at $23.09 from $14,548; 326 at $4.68; 55 at $11.02 from $606; NJ 140 appointments from $1,956, 12 installs, $38,400; FL 125 appointments from $5,628, $65,872 net).
+- Links: from /hvac-leads answer section; to /hvac-leads, /appointment-setting, /case-studies/florida-hvac-65k-cash-collected, /blog/facebook-ads-for-hvac-companies, /blog/buy-qualified-leads-vs-generating-your-own. Added to llms.txt guides.
+- Checks: tsc, eslint 0, build, seo:validate PASS, seo:links PASS (0 broken), playbook audit (only the known HOLD title on /lead-generation-agency); 390 px: one H1, title 59, description 143, FAQPage, no overflow, no em dashes.
+- Indexing: Bing key missing (not submitted); Google: owner manual request.

@@ -810,3 +810,10 @@ Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS (0 broken,
 - Checks: tsc, eslint 0, build, seo:validate PASS, seo:links PASS (0 broken), playbook audit (only the known HOLD title on /lead-generation-agency); 390 px: one H1, title 59, description 143, FAQPage, no overflow, no em dashes.
 - Indexing: Bing key missing (not submitted); Google: owner manual request.
 - 30 Nov: /blog/how-much-do-hvac-leads-cost verified live (200, in sitemap-content.xml, linked from /hvac-leads). IndexNow 403. Owner, request in Search Console: /blog/how-much-do-hvac-leads-cost.
+
+## Run 25: 30 Nov 2026 08:44 UTC (14:13 IST run)
+- Search Console and Bing not measured: both key files still missing.
+- Bots unchanged: Googlebot, OAI-SearchBot, PerplexityBot, ClaudeBot, browser 200; Bingbot 403, GPTBot 429.
+- Indexing: Bing not possible (no key); IndexNow 403. Changed since last owner list: /blog/how-much-do-hvac-leads-cost, /hvac-leads (owner: request in Search Console).
+- Tracker: no rows due (earliest 3 Dec).
+- Changes: none this run (daily post 2 published earlier today; no fresh data to justify more).

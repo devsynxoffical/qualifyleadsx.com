@@ -1,64 +1,65 @@
 URL,Page type,Primary keyword,Unique words,Total words,Internal links in,Problems,Action
-/,core,Done-for-You Lead Generation and Appointments,2071,2868,173,none,keep
-/about,company/legal,About : $50M+ Meta Ads Managed,1268,1301,173,none,keep
-/about/gaurav-kapoor,company/legal,Gaurav Kapoor: Founder of,505,587,173,none,keep
-/appointment-setting,core,Appointment Setting Services That Book Sales Calls,1886,2432,173,none,keep
-/appointment-setting-for-agencies,industry,Appointment Setting for Agencies: Booked Strategy Calls,551,880,173,none,keep
-/appointment-setting-for-consultants,industry,Appointment Setting for Consultants: Qualified Calls Only,458,787,173,none,keep
-/b2b-lead-generation,core,Qualified B2B Leads: Enterprise Lead Generation Services,1227,1942,173,none,keep
-/benchmarks,free tool,B2B & High-Ticket Marketing Benchmarks 2026,500,931,173,none,keep
-/benchmarks/close-rate,free tool,Average High-Ticket Close Rate (2026): 24 to 31% Benchmarks,331,438,173,none,keep
-/benchmarks/cost-per-booked-call,free tool,Cost Per Booked Call & Qualified Meeting Benchmarks [2026],439,931,173,none,keep
-/benchmarks/cost-per-lead-by-industry,free tool,Cost Per Lead by Industry 2026 Benchmarks,448,555,173,none,keep
-/benchmarks/lead-generation-statistics,free tool,Lead Generation Statistics (2026): Published Results,941,1002,47,none,keep
-/benchmarks/meta-ads-cpm,free tool,Meta Ads CPM Benchmarks 2026,272,385,173,thin (272 unique words),improve
-/benchmarks/show-rate,free tool,Appointment Show Rate Benchmarks 2026,347,838,173,none,keep
-/blog,blog,B2B Client Acquisition & Meta Ads Blog,942,1805,173,none,keep
+/,core,Done-for-You Lead Generation and Appointments,2071,2868,188,none,keep
+/about,company/legal,About : $50M+ Meta Ads Managed,1268,1301,188,none,keep
+/about/gaurav-kapoor,company/legal,Gaurav Kapoor: Founder of,505,587,188,none,keep
+/appointment-setting,core,Appointment Setting Services That Book Sales Calls,1890,2436,188,none,keep
+/appointment-setting-for-agencies,industry,Appointment Setting for Agencies: Booked Strategy Calls,551,880,188,none,keep
+/appointment-setting-for-consultants,industry,Appointment Setting for Consultants: Qualified Calls Only,458,787,188,none,keep
+/b2b-appointment-setting,core,B2B Appointment Setting: Qualified Sales Meetings,576,657,6,none,keep
+/b2b-lead-generation,core,Qualified B2B Leads: Enterprise Lead Generation Services,1231,1946,188,none,keep
+/benchmarks,free tool,B2B & High-Ticket Marketing Benchmarks 2026,500,931,188,none,keep
+/benchmarks/close-rate,free tool,Average High-Ticket Close Rate (2026): 24 to 31% Benchmarks,325,438,188,none,keep
+/benchmarks/cost-per-booked-call,free tool,Cost Per Booked Call & Qualified Meeting Benchmarks [2026],439,931,188,none,keep
+/benchmarks/cost-per-lead-by-industry,free tool,Cost Per Lead by Industry 2026 Benchmarks,442,555,188,none,keep
+/benchmarks/lead-generation-statistics,free tool,Lead Generation Statistics (2026): Published Results,941,1008,49,none,keep
+/benchmarks/meta-ads-cpm,free tool,Meta Ads CPM Benchmarks 2026,272,385,188,thin (272 unique words),improve
+/benchmarks/show-rate,free tool,Appointment Show Rate Benchmarks 2026,353,838,188,none,keep
+/blog,blog,B2B Client Acquisition & Meta Ads Blog,942,1805,188,none,keep
 /blog/ai-whatsapp-lead-nurture-pipeline-high-ticket,blog,AI WhatsApp Lead Nurture for High-Ticket Calls,638,1476,16,none,keep
 /blog/appointment-setter-compensation-models,blog,Appointment Setter Compensation Models Guide,314,1156,9,none,keep
-/blog/appointment-setting-vs-cold-calling,blog,Appointment Setting vs Cold Calling: Which Is Better?,957,1843,16,none,keep
+/blog/appointment-setting-vs-cold-calling,blog,Appointment Setting vs Cold Calling: Which Is Better?,961,1847,17,none,keep
 /blog/automated-lead-qualification-system-high-ticket,blog,Automated Lead Qualification System for B2B,784,1638,17,none,keep
-/blog/b2b-appointment-setting-vs-in-house-sdr-teams,blog,B2B Appointment Setting vs In-House SDR: Cost & ROI (2026),1457,2326,18,none,keep
+/blog/b2b-appointment-setting-vs-in-house-sdr-teams,blog,B2B Appointment Setting vs In-House SDR: Cost & ROI (2026),1461,2326,21,none,keep
 /blog/b2b-client-acquisition-cost-cac-benchmarks-2026,blog,B2B CAC Benchmarks 2026: Cost to Acquire a Client,1328,2193,22,none,keep
 /blog/b2b-roas-benchmarks-qualified-appointment-generation,blog,B2B ROAS Benchmarks by Industry (2026),1685,2558,22,none,keep
 /blog/b2b-sales-closer-job-description,blog,High-Ticket Sales Closer Job Description Template,264,1105,8,thin (264 unique words),improve
-/blog/best-leads-for-insurance-agents,blog,Best Leads for Insurance Agents (2026 Guide),1186,2057,18,none,keep
-/blog/buy-qualified-leads-vs-generating-your-own,blog,Buying Qualified Leads vs Generating Your Own (2026),1306,2178,22,none,keep
-/blog/category/funnel-strategy,blog,Funnel Strategy Guides for High-Ticket Offers,115,613,173,thin (115 unique words),improve
-/blog/category/lead-qualification,blog,Lead Qualification & Appointment Guides,217,824,173,thin (217 unique words),improve
-/blog/category/paid-advertising,blog,Meta & Facebook Ads Guides for B2B,122,668,173,thin (122 unique words),improve
-/blog/category/scaling-economics,blog,"Scaling, CAC & ROAS Benchmark Guides",106,633,173,thin (106 unique words),improve
-/blog/cold-outreach-vs-paid-traffic-high-ticket-b2b,blog,Cold Outreach vs Paid Traffic for B2B,721,1579,17,none,keep
+/blog/best-leads-for-insurance-agents,blog,Best Leads for Insurance Agents (2026 Guide),1186,2057,20,none,keep
+/blog/buy-qualified-leads-vs-generating-your-own,blog,Buying Qualified Leads vs Generating Your Own (2026),1306,2178,26,none,keep
+/blog/category/funnel-strategy,blog,Funnel Strategy Guides for High-Ticket Offers,115,613,188,thin (115 unique words),improve
+/blog/category/lead-qualification,blog,Lead Qualification & Appointment Guides,217,824,188,thin (217 unique words),improve
+/blog/category/paid-advertising,blog,Meta & Facebook Ads Guides for B2B,122,668,188,thin (122 unique words),improve
+/blog/category/scaling-economics,blog,"Scaling, CAC & ROAS Benchmark Guides",106,633,188,thin (106 unique words),improve
+/blog/cold-outreach-vs-paid-traffic-high-ticket-b2b,blog,Cold Outreach vs Paid Traffic for B2B,721,1579,18,none,keep
 /blog/cost-per-acquisition-vs-cost-per-lead,blog,Cost Per Acquisition vs Cost Per Lead (CPA vs CPL),761,1599,14,none,keep
-/blog/facebook-ads-agency-vs-in-house-media-buyer,blog,Facebook Ads Agency vs Hiring an In-House Media Buyer,1928,2816,15,none,keep
-/blog/facebook-ads-for-hvac-companies,blog,Facebook Ads for HVAC Companies: Real Numbers & 12.7x ROAS,981,1860,12,none,keep
+/blog/facebook-ads-agency-vs-in-house-media-buyer,blog,Facebook Ads Agency vs Hiring an In-House Media Buyer,1933,2821,16,none,keep
+/blog/facebook-ads-for-hvac-companies,blog,Facebook Ads for HVAC Companies: Real Numbers & 12.7x ROAS,986,1849,13,none,keep
 /blog/high-ticket-funnel-examples,blog,5 High-Ticket Funnel Examples: Proven Funnel Blueprints,271,1119,51,thin (271 unique words),improve
 /blog/high-ticket-lead-generation-strategies,blog,High-Ticket Lead Generation Strategies: 7 Proven Models,311,1142,14,none,keep
 /blog/high-ticket-sales-how-to-get-high-ticket-clients,blog,High Ticket Sales: How to Get High-Ticket Clients (2026),2555,3424,59,none,keep
 /blog/high-ticket-sales-training-framework,blog,High Ticket Sales Training: Closer & Qualification Framework,1363,2202,17,none,keep
-/blog/how-much-do-hvac-leads-cost,blog,How Much Do HVAC Leads Cost? (2026 Data),1011,1893,10,none,keep
+/blog/how-much-do-hvac-leads-cost,blog,How Much Do HVAC Leads Cost? (2026 Data),1010,1882,12,none,keep
 /blog/how-much-does-a-lead-generation-agency-cost,blog,How Much Does a Lead Gen Agency Cost in 2026?,2205,3077,19,none,keep
-/blog/how-much-does-meta-ads-cost,blog,How Much Does Meta Ads Cost in 2026? Budget & CPM Guide,2044,2903,12,none,keep
-/blog/how-to-get-coaching-clients,blog,How to Get Coaching Clients (2026): 6 Proven Ways,1131,1974,11,none,keep
-/blog/how-to-hire-an-appointment-setter,blog,"How to Hire an Appointment Setter: Scorecard, Pay & Ramp-Up",915,1789,7,none,keep
-/blog/how-to-increase-show-rate,blog,How to Increase Show Rate: 80%+ Attendance Guide,274,1113,13,thin (274 unique words),improve
-/blog/how-to-qualify-leads,blog,How to Qualify Leads and Get Marketing Qualified Leads,1038,1871,21,none,keep
+/blog/how-much-does-meta-ads-cost,blog,How Much Does Meta Ads Cost in 2026? Budget & CPM Guide,2049,2908,13,none,keep
+/blog/how-to-get-coaching-clients,blog,How to Get Coaching Clients (2026): 6 Proven Ways,1137,1974,11,none,keep
+/blog/how-to-hire-an-appointment-setter,blog,"How to Hire an Appointment Setter: Scorecard, Pay & Ramp-Up",915,1789,8,none,keep
+/blog/how-to-increase-show-rate,blog,How to Increase Show Rate: 80%+ Attendance Guide,274,1113,17,thin (274 unique words),improve
+/blog/how-to-qualify-leads,blog,How to Qualify Leads and Get Marketing Qualified Leads,1038,1871,22,none,keep
 /blog/how-to-write-a-vsl-script-12-minute-structure,blog,How to Write a VSL Script: The 12-Minute Structure,2214,3055,20,none,keep
 /blog/meta-ads-for-coaches-guide,blog,Meta Ads for Coaches Guide: Scale to $100K/Mo,609,1454,9,none,keep
 /blog/meta-ads-for-high-ticket-b2b-broad-targeting,blog,Facebook Ads Targeting for High-Ticket Products,1441,2318,20,none,keep
 /blog/meta-advantage-plus-for-b2b,blog,Meta Advantage+ for B2B: Broad Targeting Guide,328,1192,20,none,keep
 /blog/scaling-from-100k-to-500k-coaching,blog,Scale Coaching Business: $100K to $500K/Mo,338,1180,20,none,keep
 /blog/speed-to-lead,blog,How to Improve Speed to Lead: Sub-5-Minute Playbook,1501,2339,7,none,keep
-/blog/speed-to-lead-statistics-response-time,blog,Speed to Lead Statistics (2026): Response Time Benchmarks,1953,2804,22,none,keep
+/blog/speed-to-lead-statistics-response-time,blog,Speed to Lead Statistics (2026): Response Time Benchmarks,1953,2804,29,none,keep
 /blog/the-2026-vsl-funnel-blueprint-high-ticket-client-acquisition,blog,VSL Funnel Blueprint 2026: Book 50+ Calls,1284,2114,26,none,keep
 /blog/vsl-script-template-high-ticket,blog,High-Ticket VSL Script Template & Blueprint,300,1140,6,none,keep
 /blog/whatsapp-marketing-for-consultants,blog,WhatsApp Marketing for Consultants (2026),237,1068,10,thin (237 unique words),improve
-/blog/why-leads-dont-show-up,blog,Why Leads Don't Show Up: Fix No-Shows (2026),314,1147,10,none,keep
-/book-your-call,company/legal,Book Your Free Strategy Call,337,407,173,none,keep
-/book-your-call/schedule,company/legal,Pick a Time for Your Free Strategy Call,147,147,173,noindex,keep (noindex)
-/case-studies,company/legal (proof),125+ Real Client Case Studies & Scaling Proof,3603,4319,173,none,keep
+/blog/why-leads-dont-show-up,blog,Why Leads Don't Show Up: Fix No-Shows (2026),314,1147,13,none,keep
+/book-your-call,company/legal,Book Your Free Strategy Call,337,407,188,none,keep
+/book-your-call/schedule,company/legal,Pick a Time for Your Free Strategy Call,147,147,188,noindex,keep (noindex)
+/case-studies,company/legal (proof),125+ Real Client Case Studies & Scaling Proof,3603,4319,188,none,keep
 /case-studies/C7v8CbIPJaJ,company/legal (proof),"1,956 Client Results Case Study",172,713,0,noindex,keep (noindex)
-/case-studies/C7v8ZyxNAOa,company/legal (proof),"HVAC Case Study: $65,872 Net Cash, 12.7 ROAS",534,1084,0,canonical points to /case-studies/florida-hvac-65k-cash-collected,keep (canonicalised)
+/case-studies/C7v8ZyxNAOa,company/legal (proof),"HVAC Case Study: $65,872 Net Cash, 12.7 ROAS",539,1084,0,canonical points to /case-studies/florida-hvac-65k-cash-collected,keep (canonicalised)
 /case-studies/C_IHS-Fy9Pg,company/legal (proof),228 Client Results Case Study,259,800,0,noindex,keep (noindex)
 /case-studies/DK2tpecTDVQ,company/legal (proof),"$69,652 Client Results Case Study",103,651,0,noindex,keep (noindex)
 /case-studies/DM3mUZsSNEJ,company/legal (proof),$99/Month Offer: $86K and 810 Members,176,717,0,canonical points to /case-studies/agency-backend-continuity-86k,keep (canonicalised)
@@ -88,46 +89,56 @@ URL,Page type,Primary keyword,Unique words,Total words,Internal links in,Problem
 /case-studies/Dfrv-GDSHhw,company/legal (proof),196 Client Results Case Study,105,646,0,noindex,keep (noindex)
 /case-studies/DfuDbu2S7qc,company/legal (proof),2 Client Results Case Study,237,778,0,noindex,keep (noindex)
 /case-studies/agency-backend-continuity-86k,company/legal (proof),$99/Month Offer: $86K and 810 Members,176,717,14,thin (176 unique words),improve
-/case-studies/b2b-agency-scaling-846k,company/legal (proof),Agency Case Study: $846K and 235 Clients,408,949,173,none,keep
-/case-studies/b2b-technology-agency-71k,company/legal (proof),"AI SaaS Case Study: $71,934 in 24 Days",366,906,10,none,keep
+/case-studies/b2b-agency-scaling-846k,company/legal (proof),Agency Case Study: $846K and 235 Clients,408,949,188,none,keep
+/case-studies/b2b-technology-agency-71k,company/legal (proof),"AI SaaS Case Study: $71,934 in 24 Days",366,906,12,none,keep
 /case-studies/commercial-services-86k,company/legal (proof),"Low-Ticket Offer Case Study: $86,275",244,788,42,thin (244 unique words),improve
 /case-studies/digital-media-agency-157k,company/legal (proof),"LTO Funnel Case Study: $157,184 Revenue",177,723,45,thin (177 unique words),improve
-/case-studies/executive-consulting-150k,company/legal (proof),"$150,348 in 5 Days: LTO to High-Ticket",356,903,48,none,keep
-/case-studies/florida-hvac-65k-cash-collected,company/legal (proof),"HVAC Case Study: $65,872 Net Cash, 12.7 ROAS",534,1084,173,none,keep
-/case-studies/high-ticket-coaching-203k,company/legal (proof),"Fitness Funnel: $203,941 in 11 Days",186,729,173,thin (186 unique words),improve
+/case-studies/executive-consulting-150k,company/legal (proof),"$150,348 in 5 Days: LTO to High-Ticket",356,903,49,none,keep
+/case-studies/florida-hvac-65k-cash-collected,company/legal (proof),"HVAC Case Study: $65,872 Net Cash, 12.7 ROAS",539,1084,188,none,keep
+/case-studies/high-ticket-coaching-203k,company/legal (proof),"Fitness Funnel: $203,941 in 11 Days",186,729,188,thin (186 unique words),improve
 /case-studies/high-ticket-funnel-79k,company/legal (proof),"$79,070 in 17 Days: Booking Funnel Case",245,785,6,thin (245 unique words),improve
-/case-studies/med-spa-marketing-agency-639k,company/legal (proof),Med Spa Agency: $639K in Two Months,365,906,173,none,keep
+/case-studies/med-spa-marketing-agency-639k,company/legal (proof),Med Spa Agency: $639K in Two Months,365,906,188,none,keep
 /case-studies/mva-personal-injury-leads-8810,company/legal (proof),"MVA Leads Case Study: 8,810 Leads at $7.61",386,931,7,none,keep
-/case-studies/nyc-med-spa-rf-microneedling-74k,company/legal (proof),"Med Spa Case Study: $74,100 From $10K Ads",525,1065,173,none,keep
+/case-studies/nyc-med-spa-rf-microneedling-74k,company/legal (proof),"Med Spa Case Study: $74,100 From $10K Ads",525,1065,188,none,keep
 /case-studies/strategic-consulting-85k,company/legal (proof),Agency Client Case Study: $85K Month,359,904,10,none,keep
-/compare/appointment-setter-vs-va,core,Appointment Setter vs Virtual Assistant (VA): Which to Hire,696,1035,173,none,keep
-/compare/done-for-you-vs-done-with-you-lead-generation,core,Done For You vs Done With You Lead Gen,381,720,173,none,keep
-/compare/exclusive-vs-shared-leads,core,Exclusive vs Shared Leads: Which Costs Less?,668,729,4,4 internal links in,add links
-/compare/meta-ads-vs-google-ads-high-ticket,core,Meta Ads vs Google Ads for High-Ticket Offers,382,721,173,none,keep
-/compare/pay-per-lead-vs-pay-per-appointment,core,Pay Per Lead vs Pay Per Appointment: Which Wins?,664,730,3,3 internal links in,add links
-/compare/qualifiedleadsx-alternatives,core,Alternatives: Lead Gen Agencies Compared,441,774,173,none,keep
-/crm-automation,core,CRM Automation for Coaches,364,689,173,none,keep
-/disclaimer,company/legal,Earnings Disclaimer,104,104,173,noindex,keep (noindex)
-/final-expense-leads,core,Final Expense & Burial Insurance Leads (Exclusive),893,983,173,none,keep
-/for,industry,Lead Generation by Industry,720,1151,173,none,keep
-/for/agencies,industry,Lead Generation for Agencies: Win More Retainer Clients,1860,2462,173,none,keep
-/for/b2b-services,industry,Lead Generation for Consultancies & B2B Service Firms,491,1205,173,none,keep
-/for/coaches,industry,Lead Generation for Coaches: Client Acquisition Funnels,1581,2159,173,none,keep
-/for/consultants,industry,Lead Generation for Consultants: B2B Client Acquisition,1303,1846,173,none,keep
-/for/course-creators,industry,Course Creator Lead Generation,407,744,173,none,keep
-/for/financial-advisors,industry,Lead Generation for Financial Advisors,600,1305,173,none,keep
-/for/fitness-coaches,industry,Online Fitness Coach Clients,410,739,173,none,keep
-/for/home-improvement,industry,Home Improvement Leads,455,809,173,none,keep
-/for/insurance-agencies,industry,Lead Generation for Insurance Agents: Exclusive Leads,1227,1333,173,none,keep
-/for/med-spas,industry,Med Spa Lead Generation: High-Ticket Booking Agency,630,1340,173,none,keep
-/for/real-estate-investors,industry,Buy Motivated Seller Leads: Off-Market Real Estate Deals,1057,1410,173,none,keep
+/compare/appointment-setter-vs-va,core,Appointment Setter vs Virtual Assistant (VA): Which to Hire,696,1035,188,none,keep
+/compare/done-for-you-vs-done-with-you-lead-generation,core,Done For You vs Done With You Lead Gen,381,720,188,none,keep
+/compare/exclusive-vs-shared-leads,core,Exclusive vs Shared Leads: Which Costs Less?,668,735,5,none,keep
+/compare/meta-ads-vs-google-ads-high-ticket,core,Meta Ads vs Google Ads for High-Ticket Offers,382,721,188,none,keep
+/compare/pay-per-lead-vs-pay-per-appointment,core,Pay Per Lead vs Pay Per Appointment: Which Wins?,664,736,3,3 internal links in,add links
+/compare/qualifiedleadsx-alternatives,core,Alternatives: Lead Gen Agencies Compared,435,774,188,none,keep
+/crm-automation,core,CRM Automation for Coaches,364,689,188,none,keep
+/disclaimer,company/legal,Earnings Disclaimer,104,104,188,noindex,keep (noindex)
+/final-expense-leads,core,Final Expense & Burial Insurance Leads (Exclusive),899,983,188,none,keep
+/for,industry,Lead Generation by Industry,720,1151,188,none,keep
+/for/agencies,industry,Lead Generation for Agencies: Win More Retainer Clients,1860,2461,188,none,keep
+/for/auto-dealers,industry,Automotive Marketing: Booked Test Drives and Appointments,506,567,6,none,keep
+/for/b2b-services,industry,Lead Generation for Consultancies & B2B Service Firms,491,1204,188,none,keep
+/for/chiropractors,industry,Chiropractic Marketing: New Patient Appointments,584,679,7,none,keep
+/for/coaches,industry,Lead Generation for Coaches: Client Acquisition Funnels,1586,2159,188,none,keep
+/for/construction,industry,Construction Marketing: Booked Estimates From Meta Ads,538,653,8,none,keep
+/for/consultants,industry,Lead Generation for Consultants: B2B Client Acquisition,1303,1845,188,none,keep
+/for/course-creators,industry,Course Creator Lead Generation,407,744,188,none,keep
+/for/electricians,industry,Electrician Marketing: Booked Jobs From Meta Ads,473,572,8,none,keep
+/for/financial-advisors,industry,Lead Generation for Financial Advisors,598,1303,188,none,keep
+/for/fitness-coaches,industry,Online Fitness Coach Clients,410,739,188,none,keep
+/for/home-care,industry,Home Care Marketing: Client Inquiries and Assessments,611,672,7,none,keep
+/for/home-improvement,industry,Home Improvement Leads,455,809,188,none,keep
+/for/hvac,industry,HVAC Marketing Agency: Booked Installs From Meta Ads,559,672,10,none,keep
+/for/insurance-agencies,industry,Lead Generation for Insurance Agents: Exclusive Leads,1227,1333,188,none,keep
+/for/manufacturers,industry,Manufacturing Marketing: Qualified Buyer Meetings,546,607,10,none,keep
+/for/med-spas,industry,Med Spa Lead Generation: High-Ticket Booking Agency,644,1338,188,none,keep
+/for/medical-practices,industry,Medical Marketing Agency: New Patient Bookings,528,643,7,none,keep
+/for/orthodontists,industry,Orthodontic Marketing: Booked Consultations,554,649,7,none,keep
+/for/pest-control,industry,Pest Control Marketing: Booked Service Calls,603,702,7,none,keep
+/for/real-estate-investors,industry,Buy Motivated Seller Leads: Off-Market Real Estate Deals,1057,1410,188,none,keep
 /for/recruitment-agencies,industry,Recruitment Agency Leads,217,542,10,noindex,keep (noindex)
-/for/saas,industry,B2B SaaS Lead Generation & Demo Booking Agency,497,1213,173,none,keep
-/for/solar-companies,industry,"Solar Appointment Setting: Exclusive, Pre-Qualified Leads",913,1261,173,none,keep
-/glossary,blog,Client Acquisition Glossary (29 Terms),1360,2201,173,none,keep
-/high-ticket-lead-generation,core,High Ticket Lead Generation: 30–50 Booked Calls Monthly,1209,1933,173,none,keep
-/hvac-leads,core,HVAC Leads: Exclusive Homeowner Leads and Appointments,1250,1376,173,none,keep
-/lead-generation-agency,core,Customer Acquisition Agency for High-Ticket B2B: Done-for-You,1531,2300,173,title 61 chars,shorten title
+/for/saas,industry,B2B SaaS Lead Generation & Demo Booking Agency,497,1212,188,none,keep
+/for/solar-companies,industry,"Solar Appointment Setting: Exclusive, Pre-Qualified Leads",913,1261,188,none,keep
+/glossary,blog,Client Acquisition Glossary (29 Terms),1360,2201,188,none,keep
+/high-ticket-lead-generation,core,High Ticket Lead Generation: 30–50 Booked Calls Monthly,1209,1933,188,none,keep
+/hvac-leads,core,HVAC Leads: Exclusive Homeowner Leads and Appointments,1250,1376,188,none,keep
+/lead-generation-agency,core,Customer Acquisition Agency for High-Ticket B2B: Done-for-You,1536,2300,188,title 61 chars,shorten title
 /lead-generation-agency/atlanta-ga,core,"Lead Generation Agency in Atlanta, GA",652,751,3,3 internal links in,add links
 /lead-generation-agency/chicago-il,core,"Lead Generation Agency in Chicago, IL",672,771,3,3 internal links in,add links
 /lead-generation-agency/dallas-tx,core,"Lead Generation Agency in Dallas, TX",686,770,5,same keyword as /lead-generation-agency/houston-tx,merge or differentiate
@@ -138,38 +149,42 @@ URL,Page type,Primary keyword,Unique words,Total words,Internal links in,Problem
 /lead-generation-agency/new-york-ny,core,"Lead Generation Agency in New York, NY",799,902,3,3 internal links in,add links
 /lead-generation-agency/tampa-fl,core,"Lead Generation Agency in Tampa, FL",610,711,5,same keyword as /lead-generation-agency/miami-fl,merge or differentiate
 /lead-generation-agency/texas,core,Lead Generation Agency in Texas,632,710,4,same keyword as /lead-generation-agency/florida; 4 internal links in,merge or differentiate + add links
-/mastermind,core,AI Client Acquisition Mastermind for Agency Owners & Coaches,611,1270,173,none,keep
-/mastermind/7-days-paid-trial,core,7 Days Paid Trial Funnel Breakdown,729,1258,173,none,keep
-/mastermind/hidden-facebook-interest,core,AI Client Acquisition Mastermind: 6-Week Meta Ads Program,1494,2007,173,none,keep
-/mastermind/lto-funnel-scale,core,How We Scaled an LTO Funnel to $847K,698,1227,173,none,keep
-/mastermind/personal-injury-facebook-ads,core,Facebook Ads for Personal Injury Lawyers: Sniper Method,865,1317,173,none,keep
-/meta-ads-agency,core,Meta Ads Agency for B2B & High-Ticket ($50M+ Managed Spend),1388,1983,173,none,keep
-/meta-ads-for-coaches,industry,Facebook Ads for Coaches: Management Best Practices,629,958,173,none,keep
-/meta-ads-for-consultants,industry,Facebook Ads for Consultants: Proof-Led Campaigns,501,830,173,none,keep
-/meta-ads-for-financial-advisors,industry,Facebook Ads for Financial Advisors,246,571,173,noindex,keep (noindex)
-/meta-ads-for-med-spas,industry,Meta & Facebook Ads for Med Spas: Real Booking Results,534,864,173,none,keep
-/meta-ads-for-saas,industry,Facebook Ads for SaaS: Real Results and Playbook,528,857,173,none,keep
-/mortgage-leads,core,"Mortgage Leads: Exclusive, OTP-Verified Borrower Leads",1155,1268,173,none,keep
-/outsourced-sales-closers,core,Outsourced Sales Closers: Commission-Based Closers,885,1210,173,none,keep
-/pay-per-appointment,core,Pay Per Appointment Lead Generation,1148,1296,173,none,keep
-/pricing,core,Lead Generation Pricing: How Our Quotes Work,808,886,49,none,keep
-/privacy,company/legal,Privacy Policy,210,210,173,noindex,keep (noindex)
-/real-estate-leads,core,Real Estate Leads for Agents: Exclusive Buyer Leads,860,921,4,4 internal links in,add links
-/services,core,"Client Acquisition Services: Meta Ads, VSL & Setters",700,1135,173,none,keep
-/speed-to-lead,core,Speed to Lead Automation: Reply to Leads in Under 5 Minutes,1057,1759,173,none,keep
-/terms,company/legal,Terms of Service,169,169,173,noindex,keep (noindex)
-/tools,free tool,Lead Generation Calculator & Free Marketing Tools,809,1245,173,none,keep
-/tools/ad-frequency-calculator,free tool,Ad Frequency Calculator for Facebook & Meta Ads,487,957,173,none,keep
-/tools/cac-calculator,free tool,CAC Calculator: Customer Acquisition Cost (Free),747,1297,173,none,keep
-/tools/cost-per-booked-call-calculator,free tool,Cost Per Booked Call Calculator (Free),751,1313,173,none,keep
-/tools/cost-per-lead-calculator,free tool,"Cost Per Lead Calculator (Free): CPL, CPA and CAC",724,1223,48,none,keep
-/tools/lead-conversion-rate-calculator,free tool,Lead Conversion Rate Calculator (Free),694,1194,173,none,keep
-/tools/lead-scoring-template,free tool,Lead Scoring Template: Free High-Ticket Scoring Rubric,565,1063,173,none,keep
-/tools/ltv-cac-calculator,free tool,LTV to CAC Ratio Calculator,304,798,173,none,keep
-/tools/mer-calculator,free tool,"Marketing Efficiency Ratio Calculator (MER, Free)",780,1260,173,none,keep
-/tools/meta-ads-bid-strategy-calculator,free tool,Meta Ads Bid Strategy Calculator (Cost Cap),1023,1588,173,none,keep
-/tools/meta-ads-budget-calculator,free tool,Meta Ads Budget Calculator (Free),851,1353,173,none,keep
-/tools/roas-calculator,free tool,ROAS & Break-Even ROAS Calculator,345,847,173,none,keep
-/tools/show-rate-calculator,free tool,Show-Up Rate & No-Show Cost Calculator,309,808,173,none,keep
-/vsl-funnels,core,VSL Funnel Agency: High-Ticket Video Sales Letter Funnels,547,1257,173,none,keep
-/whatsapp-lead-nurture,core,WhatsApp Lead Nurturing,411,736,173,none,keep
+/life-insurance-leads,core,"Life Insurance Leads: Exclusive, From Your Own Campaign",519,628,3,3 internal links in,add links
+/mastermind,core,AI Client Acquisition Mastermind for Agency Owners & Coaches,611,1270,188,none,keep
+/mastermind/7-days-paid-trial,core,7 Days Paid Trial Funnel Breakdown,729,1258,188,none,keep
+/mastermind/hidden-facebook-interest,core,AI Client Acquisition Mastermind: 6-Week Meta Ads Program,1494,2007,188,none,keep
+/mastermind/lto-funnel-scale,core,How We Scaled an LTO Funnel to $847K,698,1227,188,none,keep
+/mastermind/personal-injury-facebook-ads,core,Facebook Ads for Personal Injury Lawyers: Sniper Method,865,1317,188,none,keep
+/mca-leads,core,MCA Leads: Exclusive Merchant Cash Advance Leads,511,600,3,3 internal links in,add links
+/meta-ads-agency,core,Meta Ads Agency for B2B & High-Ticket ($50M+ Managed Spend),1393,1988,188,none,keep
+/meta-ads-for-coaches,industry,Facebook Ads for Coaches: Management Best Practices,629,958,188,none,keep
+/meta-ads-for-consultants,industry,Facebook Ads for Consultants: Proof-Led Campaigns,501,830,188,none,keep
+/meta-ads-for-financial-advisors,industry,Facebook Ads for Financial Advisors,246,571,188,noindex,keep (noindex)
+/meta-ads-for-med-spas,industry,Meta & Facebook Ads for Med Spas: Real Booking Results,534,864,188,none,keep
+/meta-ads-for-saas,industry,Facebook Ads for SaaS: Real Results and Playbook,528,857,188,none,keep
+/mortgage-leads,core,"Mortgage Leads: Exclusive, OTP-Verified Borrower Leads",1155,1268,188,none,keep
+/outsourced-sales-closers,core,Outsourced Sales Closers: Commission-Based Closers,885,1210,188,none,keep
+/paid-social-agency,core,Paid Media Agency for Paid Social on Facebook and Instagram,572,691,3,3 internal links in,add links
+/pay-per-appointment,core,Pay Per Appointment Lead Generation,1148,1296,188,none,keep
+/pricing,core,Lead Generation Pricing: How Our Quotes Work,808,892,49,none,keep
+/privacy,company/legal,Privacy Policy,210,210,188,noindex,keep (noindex)
+/real-estate-leads,core,Real Estate Leads for Agents: Exclusive Buyer Leads,860,927,4,4 internal links in,add links
+/sales-outsourcing,core,"Sales Outsourcing: Setters and Closers, Done for You",543,630,4,4 internal links in,add links
+/services,core,"Client Acquisition Services: Meta Ads, VSL & Setters",700,1135,188,none,keep
+/speed-to-lead,core,Speed to Lead Automation: Reply to Leads in Under 5 Minutes,1065,1756,188,none,keep
+/terms,company/legal,Terms of Service,169,169,188,noindex,keep (noindex)
+/tools,free tool,Lead Generation Calculator & Free Marketing Tools,809,1245,188,none,keep
+/tools/ad-frequency-calculator,free tool,Ad Frequency Calculator for Facebook & Meta Ads,487,957,188,none,keep
+/tools/cac-calculator,free tool,CAC Calculator: Customer Acquisition Cost (Free),747,1297,188,none,keep
+/tools/cost-per-booked-call-calculator,free tool,Cost Per Booked Call Calculator (Free),751,1313,188,none,keep
+/tools/cost-per-lead-calculator,free tool,"Cost Per Lead Calculator (Free): CPL, CPA and CAC",724,1229,48,none,keep
+/tools/lead-conversion-rate-calculator,free tool,Lead Conversion Rate Calculator (Free),694,1194,188,none,keep
+/tools/lead-scoring-template,free tool,Lead Scoring Template: Free High-Ticket Scoring Rubric,565,1063,188,none,keep
+/tools/ltv-cac-calculator,free tool,LTV to CAC Ratio Calculator,304,798,188,none,keep
+/tools/mer-calculator,free tool,"Marketing Efficiency Ratio Calculator (MER, Free)",780,1260,188,none,keep
+/tools/meta-ads-bid-strategy-calculator,free tool,Meta Ads Bid Strategy Calculator (Cost Cap),1023,1588,188,none,keep
+/tools/meta-ads-budget-calculator,free tool,Meta Ads Budget Calculator (Free),851,1353,188,none,keep
+/tools/roas-calculator,free tool,ROAS & Break-Even ROAS Calculator,345,847,188,none,keep
+/tools/show-rate-calculator,free tool,Show-Up Rate & No-Show Cost Calculator,309,808,188,none,keep
+/vsl-funnels,core,VSL Funnel Agency: High-Ticket Video Sales Letter Funnels,547,1258,188,none,keep
+/whatsapp-lead-nurture,core,WhatsApp Lead Nurturing,411,736,188,none,keep

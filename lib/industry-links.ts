@@ -21,6 +21,17 @@ export const industryPages: { slug: string; label: string }[] = [
   { slug: "recruitment-agencies", label: "Recruitment Agencies" },
   { slug: "home-improvement", label: "Home Improvement" },
   { slug: "solar-companies", label: "Solar Companies" },
+  // 1 Dec 2026: High-Volume Keyword Plan, Stage 2 industry pages
+  { slug: "hvac", label: "HVAC Companies" },
+  { slug: "construction", label: "Construction Companies" },
+  { slug: "electricians", label: "Electricians" },
+  { slug: "pest-control", label: "Pest Control Companies" },
+  { slug: "medical-practices", label: "Medical Practices" },
+  { slug: "chiropractors", label: "Chiropractors" },
+  { slug: "orthodontists", label: "Orthodontists" },
+  { slug: "home-care", label: "Home Care Agencies" },
+  { slug: "manufacturers", label: "Manufacturers" },
+  { slug: "auto-dealers", label: "Auto Dealers" },
 ];
 
 /** /meta-ads-for-[slug] pages */

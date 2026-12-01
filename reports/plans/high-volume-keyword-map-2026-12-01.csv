@@ -1,0 +1,130 @@
+Tier,Group,Page,Action,Keyword,Keyword role,Monthly searches (US),Difficulty,Note
+A,Core services,/lead-generation-agency,Retarget,lead gen agency,Main,1600,14,"Title now leads with ""Customer Acquisition Agency"""
+A,Core services,/meta-ads-agency,Retarget,facebook ads agency,Main,5400,28,"Title now leads with ""Meta Ads Agency"" (1,000)"
+A,Core services,/meta-ads-agency,Retarget,facebook advertising agency,Secondary,3600,17,
+A,Core services,/meta-ads-agency,Retarget,facebook ad agency,Secondary,2400,35,
+A,Core services,/meta-ads-agency,Retarget,meta ads agency,Secondary,1000,24,
+A,Core services,/appointment-setting,Keep,appointment setting services,Main,1000,5,
+A,Core services,/appointment-setting,Keep,appointment setter,Secondary,1900,17,
+A,Core services,/outsourced-sales-closers,Retarget,high ticket closer,Main,1000,30,
+A,Core services,/outsourced-sales-closers,Retarget,remote closer,Secondary,1900,27,
+A,Core services,/speed-to-lead,Keep,speed to lead,Main,2400,31,
+A,Core services,/services,Retarget,client acquisition,Main,1600,31,"Title is right, H1 uses a different phrase"
+A,Leads by industry,/real-estate-leads,Retarget,real estate lead generation,Main,2400,34,"""real estate leads"" is difficulty 43"
+A,Leads by industry,/real-estate-leads,Retarget,buyer leads,Secondary,1300,34,
+A,Leads by industry,/real-estate-leads,Retarget,marketing for realtors,Secondary,1000,27,
+A,Leads by industry,/real-estate-leads,Retarget,real estate lead generation companies,Secondary,1000,32,
+A,Leads by industry,/for/real-estate-investors,Retarget,real estate investor leads,Main,1600,10,"Title now leads with ""Buy Motivated Seller Leads"" (880)"
+A,Leads by industry,/for/solar-companies,Retarget,solar leads,Main,1600,21,"Title now leads with ""Solar Appointment Setting"" (under 1,000)"
+A,Leads by industry,/final-expense-leads,Keep,final expense leads,Main,1300,17,
+A,Leads by industry,/hvac-leads,Keep,hvac leads,Main,1300,15,
+A,Leads by industry,/hvac-leads,Keep,hvac lead generation,Secondary,1300,15,
+A,Leads by industry,/mortgage-leads,Keep,mortgage leads,Main,1000,22,
+A,Leads by industry,/mortgage-leads,Keep,mortgage marketing,Secondary,1600,24,
+A,Leads by industry,/for/home-improvement,Keep,home improvement leads,Main,1000,20,Already at position 44 for a related search
+A,Leads by industry,/for/home-improvement,Keep,home improvement lead generation,Secondary,1000,17,
+A,Leads by industry,/for/insurance-agencies,Retarget,insurance marketing,Main,1300,30,"Keep the ""insurance leads"" wording too: 1,600 searches, difficulty 36, already at position 57"
+A,Marketing by industry,/for/med-spas,Retarget,med spa marketing,Main,1000,26,
+A,Marketing by industry,/for/med-spas,Retarget,med spa marketing agency,Secondary,1300,27,
+A,Marketing by industry,/for/saas,Retarget,saas marketing agency,Main,2900,8,Lowest difficulty of any big keyword found
+A,Marketing by industry,/for/saas,Retarget,saas marketing,Secondary,2900,34,
+A,Marketing by industry,/for/saas,Retarget,saas lead generation,Secondary,1000,24,
+A,Marketing by industry,/for/saas,Retarget,b2b saas marketing,Secondary,1000,32,
+A,Marketing by industry,/for/financial-advisors,Retarget,financial advisor marketing,Main,1300,26,
+A,Marketing by industry,/for/fitness-coaches,Retarget,fitness marketing,Main,1000,28,
+A,Leads by industry,/life-insurance-leads,New,life insurance leads,Main,1900,24,
+A,Leads by industry,/mca-leads,New,mca leads,Main,1900,24,Merchant cash advance
+A,Marketing by industry,/for/law-firms,New,law firm marketing,Main,6600,33,
+A,Marketing by industry,/for/law-firms,New,marketing for law firms,Secondary,1600,33,
+A,Marketing by industry,/for/dentists,New,dental marketing,Main,5400,27,
+A,Marketing by industry,/for/dentists,New,marketing for dentists,Secondary,1900,20,
+A,Marketing by industry,/for/medical-practices,New,medical marketing agency,Main,4400,17,
+A,Marketing by industry,/for/construction,New,construction marketing,Main,2900,23,
+A,Marketing by industry,/for/construction,New,construction leads,Secondary,1300,34,
+A,Marketing by industry,/for/hvac,New,hvac marketing agency,Main,2900,24,Links to /hvac-leads
+A,Marketing by industry,/for/small-business,New,small business marketing agency,Main,2900,29,
+A,Marketing by industry,/for/small-business,New,marketing agency for small business,Secondary,1600,16,
+A,Marketing by industry,/for/small-business,New,local marketing agency,Secondary,1600,17,
+A,Marketing by industry,/for/franchises,New,franchise marketing,Main,2400,32,
+A,Marketing by industry,/for/franchises,New,franchise marketing agency,Secondary,1600,27,
+A,Marketing by industry,/for/contractors,New,contractor marketing,Main,1900,34,
+A,Marketing by industry,/for/home-services,New,home services marketing,Main,1900,32,Hub page for the trade pages
+A,Marketing by industry,/for/lawn-care,New,lawn care marketing,Main,1900,26,
+A,Marketing by industry,/for/plumbers,New,plumber marketing,Main,1600,26,
+A,Marketing by industry,/for/pest-control,New,pest control marketing,Main,1600,6,
+A,Marketing by industry,/for/plastic-surgeons,New,plastic surgery marketing,Main,1600,31,
+A,Marketing by industry,/for/manufacturers,New,manufacturing marketing,Main,1600,22,
+A,Marketing by industry,/for/manufacturers,New,industrial marketing,Secondary,1600,31,
+A,Marketing by industry,/for/auto-dealers,New,automotive marketing,Main,1600,24,
+A,Marketing by industry,/for/chiropractors,New,chiropractic marketing,Main,1300,13,
+A,Marketing by industry,/for/electricians,New,electrician marketing,Main,1300,23,
+A,Marketing by industry,/for/senior-living,New,senior living marketing,Main,1300,25,
+A,Marketing by industry,/for/senior-living,New,assisted living marketing,Secondary,1000,4,
+A,Marketing by industry,/for/fintech,New,fintech marketing agency,Main,1300,27,
+A,Marketing by industry,/for/home-care,New,home care marketing,Main,1000,12,
+A,Marketing by industry,/for/orthodontists,New,orthodontic marketing,Main,1000,13,
+A,Marketing by industry,/for/veterinarians,New,veterinary marketing,Main,1000,27,
+A,Core services,/b2b-marketing-agency,New,b2b digital marketing agency,Main,5400,33,
+A,Core services,/paid-social-agency,New,paid media agency,Main,2900,23,
+A,Core services,/paid-social-agency,New,paid social agency,Secondary,1900,21,
+A,Core services,/sales-outsourcing,New,sales outsourcing,Main,1900,16,
+A,Core services,/sales-outsourcing,New,outsourced sales,Secondary,1000,34,
+A,Core services,/demand-generation-agency,New,demand generation agency,Main,1600,30,
+A,Core services,/demand-generation-agency,New,demand gen agency,Secondary,1300,28,
+A,Core services,/local-lead-generation,New,local lead generation,Main,1600,28,
+A,Core services,/outbound-lead-generation,New,outbound lead generation,Main,1600,33,
+A,Core services,/inbound-lead-generation,New,inbound lead generation,Main,1300,31,
+A,Core services,/b2b-appointment-setting,New,b2b appointment setting,Main,1000,23,
+A,Core services,/white-label-facebook-ads,New,white label facebook ads,Main,1000,17,For agency clients
+B,Guides,/blog/high-ticket-sales-how-to-get-high-ticket-clients,Keep,high ticket sales,Main,18100,33,Biggest keyword in the plan
+B,Guides,/blog/high-ticket-sales-how-to-get-high-ticket-clients,Keep,what is high ticket sales,Secondary,6600,29,
+B,Guides,/blog/how-to-qualify-leads,Retarget,lead qualification,Main,1600,24,
+B,Guides,/blog/buy-qualified-leads-vs-generating-your-own,Retarget,buy leads,Main,1300,35,
+B,Guides,/blog/scaling-from-100k-to-500k-coaching,Retarget,coaching business,Main,2900,34,
+B,Guides,/blog/cold-calling,New,cold calling,Main,8100,27,
+B,Guides,/blog/cold-calling,New,what is cold calling,Secondary,4400,31,
+B,Guides,/blog/cold-calling,New,cold calling tips,Secondary,1000,27,
+B,Guides,/blog/telemarketing,New,telemarketing,Main,8100,27,
+B,Guides,/blog/telemarketing,New,telemarketing services,Secondary,1000,31,
+B,Guides,/blog/smma,New,smma,Main,6600,28,"Audience is agency owners, who are QLX buyers"
+B,Guides,/blog/sales-pitch-examples,New,sales pitch examples,Main,5400,31,
+B,Guides,/blog/sales-email-templates,New,sales email templates,Main,3600,13,
+B,Guides,/blog/sales-email-templates,New,email outreach,Secondary,1300,33,
+B,Guides,/blog/inside-sales,New,inside sales,Main,3600,32,
+B,Guides,/blog/direct-response-marketing,New,direct response marketing,Main,2900,33,
+B,Guides,/blog/discovery-call,New,discovery call,Main,2400,19,
+B,Guides,/blog/mql-vs-sql,New,mql vs sql,Main,2400,33,"Covers the ""qualified lead"" topic"
+B,Guides,/blog/mql-vs-sql,New,mql,Secondary,2400,8,
+B,Guides,/blog/sales-call,New,sales call,Main,1900,16,
+B,Guides,/blog/outbound-sales,New,outbound sales,Main,1600,30,
+B,Guides,/blog/sales-prospecting-tools,New,sales prospecting tools,Main,1600,30,
+B,Guides,/blog/lead-generation-ideas,New,lead generation ideas,Main,1300,28,
+B,Guides,/blog/b2b-lead-generation-strategies,New,b2b lead generation strategies,Main,1300,35,
+B,Guides,/blog/lead-generation-specialist,New,lead generation specialist,Main,1300,27,
+B,Guides,/blog/objection-handling,New,objection handling,Main,1300,35,
+B,Guides,/blog/sales-closing-techniques,New,sales closing techniques,Main,1000,24,
+B,Glossary,/glossary/bant,New,bant,Main,4400,33,
+B,Glossary,/glossary/sdr,New,sales development representative,Main,3600,15,
+B,Glossary,/glossary/sdr,New,bdr meaning,Secondary,2900,30,
+B,Glossary,/glossary/cpl,New,cpl meaning,Main,3600,27,
+B,Glossary,/glossary/cpl,New,what is cpl,Secondary,1000,20,
+B,Glossary,/glossary/icp,New,icp marketing,Main,1300,27,
+B,Tools and lists,/tools/sales-commission-calculator,New,commission calculator,Main,2900,25,For setter and closer pay
+B,Tools and lists,/blog/top-digital-marketing-agencies,New,top digital marketing agencies,Main,2900,35,The page type that works for LYFE Marketing
+B,Tools and lists,/blog/top-advertising-agencies,New,top advertising agencies,Main,1600,25,Same
+C,City lists,/blog/top-marketing-agencies-los-angeles,New,digital marketing agency los angeles,Main,1600,29,
+C,City lists,/blog/top-marketing-agencies-los-angeles,New,marketing agency los angeles,Secondary,1300,28,
+C,City lists,/blog/top-marketing-agencies-san-diego,New,digital marketing agency san diego,Main,1600,27,
+C,City lists,/blog/top-marketing-agencies-san-diego,New,marketing agency san diego,Secondary,1000,22,
+C,City lists,/blog/top-marketing-agencies-phoenix,New,digital marketing agency phoenix,Main,1300,23,
+C,City lists,/blog/top-marketing-agencies-phoenix,New,marketing agency phoenix,Secondary,1000,17,
+C,City lists,/blog/top-marketing-agencies-miami,New,digital marketing agency miami,Main,1300,32,
+C,City lists,/blog/top-marketing-agencies-nashville,New,marketing agency nashville,Main,1000,27,
+C,Company reviews,/compare/lusha-alternatives,New,lusha,Main,12100,31,Brand search
+C,Company reviews,/compare/opcity-review,New,opcity,Main,2900,21,Brand search
+C,Company reviews,/compare/callbox-alternatives,New,callbox,Main,2400,13,Brand search
+C,Company reviews,/compare/lead-forensics-alternatives,New,lead forensics,Main,2400,24,Brand search
+C,Company reviews,/compare/ringba-alternatives,New,ringba,Main,2400,29,Brand search
+C,Company reviews,/compare/ylopo-review,New,ylopo,Main,2400,31,Brand search
+C,Company reviews,/compare/legalmatch-review,New,legalmatch,Main,1900,33,Brand search
+C,Company reviews,/compare/datalot-review,New,datalot,Main,1600,32,Brand search

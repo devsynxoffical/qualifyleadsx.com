@@ -165,6 +165,12 @@ export function BookingForm({ source, defaultNiche }: BookingFormProps = {}) {
       onSubmit={onSubmit}
       className="panel rounded-3xl border-line-strong p-6 sm:p-8"
       data-cursor="text"
+      // 4 Dec 2026: declarative WebMCP annotation so in-browser agents can fill this form for the user.
+      {...{
+        toolname: "request_strategy_call",
+        tooldescription:
+          "Request a free 30-minute strategy call with QualifiedLeadsX. Fields: name, email, phone (optional), company, industry (niche) and a short message about the offer and goals. The user reviews and submits.",
+      }}
     >
       <input type="text" name="_honey" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
 

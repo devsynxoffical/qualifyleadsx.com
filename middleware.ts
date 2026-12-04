@@ -50,6 +50,18 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(url, 301);
   }
 
+  // 4 Dec 2026 (agent readiness): serve the Markdown version of a page when an agent asks
+  // for it with `Accept: text/markdown`. Files are generated at build time by scripts/build-markdown.mjs.
+  const accept = request.headers.get("accept") || "";
+  const path = request.nextUrl.pathname.replace(/\/+$/, "") || "/";
+  if (/text\/markdown/i.test(accept) && !path.startsWith("/md/") && !path.startsWith("/api/") && !/\.[a-z0-9]+$/i.test(path)) {
+    const url = request.nextUrl.clone();
+    url.pathname = path === "/" ? "/index.md" : `/md${path}.md`;
+    const res = NextResponse.rewrite(url);
+    res.headers.set("Vary", "Accept");
+    return res;
+  }
+
   return NextResponse.next();
 }
 

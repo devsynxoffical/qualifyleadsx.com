@@ -203,7 +203,9 @@ export default function Home() {
           Start with our <Link href="/lead-generation-agency" className="text-lime underline-offset-2 hover:underline">qualified lead generation services</Link>,{" "}
           <Link href="/b2b-lead-generation" className="text-lime underline-offset-2 hover:underline">qualified B2B leads</Link>,{" "}
           <Link href="/appointment-setting" className="text-lime underline-offset-2 hover:underline">appointment setting services</Link> or{" "}
-          <Link href="/high-ticket-lead-generation" className="text-lime underline-offset-2 hover:underline">high-ticket lead generation</Link>.
+          <Link href="/high-ticket-lead-generation" className="text-lime underline-offset-2 hover:underline">high-ticket lead generation</Link>. Questions?{" "}
+          <Link href="/contact" className="text-lime underline-offset-2 hover:underline">Contact us</Link> or read{" "}
+          <Link href="/about" className="text-lime underline-offset-2 hover:underline">about QualifiedLeadsX</Link>.
         </p>
       </section>
       {/* 29 Nov 2026: Suspense wrappers removed so every section is in the HTML in reading

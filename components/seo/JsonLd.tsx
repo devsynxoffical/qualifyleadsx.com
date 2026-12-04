@@ -20,17 +20,20 @@ export function JsonLd() {
     description:
       "QualifiedLeadsX is a done-for-you client acquisition agency that builds and runs Meta ads, funnels, CRM and AI follow-up to book qualified sales calls for agency owners, high-ticket coaches and B2B service businesses doing $10,000+ a month.",
     email: site.email,
+    telephone: brandFacts.googleBusinessProfile.office.telephone,
     contactPoint: [
       {
         "@type": "ContactPoint",
         contactType: "sales",
         email: site.email,
+        telephone: brandFacts.googleBusinessProfile.office.telephone,
         url: `${site.url}${brandFacts.bookingPath}`,
         availableLanguage: ["English"],
       },
       {
         "@type": "ContactPoint",
         contactType: "customer support",
+        telephone: brandFacts.googleBusinessProfile.office.telephone,
         url: `https://wa.me/${brandFacts.whatsappNumber}`,
         availableLanguage: ["English"],
       },

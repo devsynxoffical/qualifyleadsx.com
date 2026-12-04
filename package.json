@@ -17,7 +17,7 @@
     "seo:bots": "node scripts/check-bot-access.mjs",
     "seo:bing": "node scripts/bing-webmaster.mjs",
     "seo:audit": "node scripts/seo-audit.mjs",
-    "postbuild": "node scripts/build-llms-full.mjs"
+    "postbuild": "node scripts/build-llms-full.mjs && node scripts/build-markdown.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

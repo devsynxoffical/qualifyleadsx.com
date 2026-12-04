@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { WebMcpTools } from "@/components/seo/WebMcpTools";
 import "./globals.css";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
 import { CustomCursor } from "@/components/providers/CustomCursor";
@@ -120,6 +121,7 @@ export default function RootLayout({
         <SiteEvents />
         <MetaPixel />
         <JsonLd />
+        <WebMcpTools />
         <NoiseOverlay />
         <ScrollProgress />
         <CustomCursor />

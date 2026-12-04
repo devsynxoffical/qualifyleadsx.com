@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "qualifiedleadsx",
+    "title": "QualifiedLeadsX",
+    "version": "1.0.0"
+  },
+  "name": "qualifiedleadsx",
+  "description": "Read-only facts about QualifiedLeadsX, a done-for-you lead generation and appointment setting agency: services, pricing model, contact details, published campaign results and a page search.",
+  "documentationUrl": "https://www.qualifiedleadsx.com/llms.txt",
+  "iconUrl": "https://www.qualifiedleadsx.com/icon.svg",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://www.qualifiedleadsx.com/mcp"
+  },
+  "endpoints": [
+    { "url": "https://www.qualifiedleadsx.com/mcp", "transport": "streamable-http" }
+  ],
+  "capabilities": {
+    "tools": { "listChanged": false }
+  },
+  "authentication": { "required": false },
+  "tools": [
+    { "name": "get_business_facts", "description": "Facts about QualifiedLeadsX: services, pricing model, guarantee, contact details, phone, office and how to book a call." },
+    { "name": "get_published_results", "description": "Published campaign results with ad spend and cost per lead or appointment, optionally filtered by industry." },
+    { "name": "search_pages", "description": "Find the most relevant qualifiedleadsx.com pages for a topic, service or industry." }
+  ]
+}

@@ -224,6 +224,12 @@ export function allSitemapEntries(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${site.url}/contact`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${site.url}/tools/mer-calculator`,
       lastModified: now,
       changeFrequency: "monthly",

@@ -90,6 +90,8 @@ Key facts:
 - [How to get marketing qualified leads](https://www.qualifiedleadsx.com/blog/how-to-qualify-leads): MQL vs SQL, lead scoring and qualification checklist
 
 ## Contact
+- [Contact page](https://www.qualifiedleadsx.com/contact): email, phone and WhatsApp +91 96256 95456, office address and hours
+- Agent access: Markdown of any page with `Accept: text/markdown` (homepage: https://www.qualifiedleadsx.com/index.md); read-only MCP server at https://www.qualifiedleadsx.com/mcp (server card: https://www.qualifiedleadsx.com/.well-known/mcp/server-card.json)
 - Email: hello@qualifiedleadsx.com
 - Book a free 30-minute strategy call: https://www.qualifiedleadsx.com/book-your-call
 - [About the company](https://www.qualifiedleadsx.com/about)

@@ -1,0 +1,60 @@
+---
+title: "Average High-Ticket Close Rate (2026): 24 to 31% Benchmarks"
+description: "Setter-qualified calls close at 24 to 31% on $5K to $10K offers vs 9 to 14% for unvetted bookings. 2026 close rate benchmarks for $3K to $25K+ offers."
+url: https://www.qualifiedleadsx.com/benchmarks/close-rate
+---
+
+# High Ticket Close Rate Benchmarks
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+Quick answer The **average high-ticket close rate for setter-qualified calls is 24% to 31%** on offers between $3,000 and $10,000. In contrast, unvetted calendar bookings close at only 9% to 14%. Pre-call qualification and VSL homework double closing efficiency and save over 15 hours of closer time weekly.
+To see what a close rate is worth, compare lifetime value with acquisition cost in the [LTV to CAC ratio calculator](https://www.qualifiedleadsx.com/tools/ltv-cac-calculator).
+[Hire Vetted Sales Closers](https://www.qualifiedleadsx.com/outsourced-sales-closers) [Model Close Rate Economics →](https://www.qualifiedleadsx.com/tools/cost-per-booked-call-calculator)
+
+## Close Rates by Offer Tier: Cold vs Setter-Qualified
+
+| | Offer Price Tier | Unvetted Cold Leads | Setter-Qualified Calls | Top Decile Closers
+| $3,000 to $5,000 | 12% to 16% | 28% to 36% | 42%
+| $5,000 to $10,000 | 9% to 14% | 24% to 31% | 38%
+| $10,000 to $25,000 | 6% to 10% | 19% to 26% | 32%
+| $25,000+ Enterprise | 4% to 7% | 15% to 22% | 28%
+12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
+Edgar 2:04
+0 1 / 0 3
+“Edgar Landed A New Agency Client At A $1500/ Month MRR Deal For 3 Months ($4,500) At A $7 Lead Cost”
+
+### Edgar
+
+Agency Founder · High-Ticket Client
+
+## Frequently Asked Questions
+
+### What is a good close rate for high-ticket sales calls?
+
+On pre-qualified sales calls (where budget, decision-maker status, and timeline are verified by a setter), a healthy closing rate is 22% to 28%. When taking unvetted calendar bookings, close rates drop below 10-12% due to unqualified prospects and no-shows.
+
+### How does pre-call qualification increase closing percentages?
+
+Setter qualification filters out uncapitalized leads before they touch the closer's calendar and delivers targeted pre-call assets (VSL, case studies, proof decks). Prospects enter the call already sold on the mechanism.
+
+### How many sales calls does a high-ticket closer need to take per day?
+
+Full-time closers perform best at 3 to 5 qualified 45-minute calls per day (15 to 25 calls/week). Exceeding 5 calls leads to decision fatigue, diminished empathy, and reduced closing conversion.
+
+### What is the single biggest cause of low high-ticket close rates?
+
+The number one cause is selling on the first call to someone who has never consumed your proof content. Requiring prospects to watch a 10-minute VSL before booking increases close rates by up to 12 percentage points.
+
+### What close rates do published campaigns show?
+
+Two published examples: a New York med spa turned 303 attended appointments into 247 paying clients (about 82% of those who showed), and a New Jersey HVAC company turned 140 booked appointments into 12 installs worth $38,400. Close rate depends heavily on the offer, price and how the call is run.
+Limited spots each month
+
+### Let's install the system that books your calendar by this week.
+
+Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
+[Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
+No commitment required 90-day written guarantee
+
+---
+Site index for agents: https://www.qualifiedleadsx.com/llms.txt
+Book a free strategy call: https://www.qualifiedleadsx.com/book-your-call

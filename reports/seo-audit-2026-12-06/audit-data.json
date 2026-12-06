@@ -1,0 +1,2206 @@
+{
+ "meta": {
+  "domain": "qualifiedleadsx.com",
+  "url": "https://www.qualifiedleadsx.com/",
+  "audit_date": "2026-12-06",
+  "pages_crawled": 162,
+  "html_pages": 162,
+  "sitemap_urls": 154,
+  "data_sources": [
+   "render_page (raw)",
+   "crawl_site",
+   "sitemap_discovery",
+   "transport_check",
+   "page_checks",
+   "content_quality",
+   "Lighthouse 12/13 (lab, mobile)",
+   "Playwright",
+   "WebSearch",
+   "Semrush export (owner, 1 Dec 2026)",
+   "Google Search Console export (19 to 25 Nov 2026, stored snapshots)"
+  ],
+  "unavailable": [
+   "GSC API (key missing)",
+   "GA4",
+   "CrUX field data",
+   "DataForSEO",
+   "Moz",
+   "Common Crawl (proxy 403)",
+   "Off-site profile fetches (blocked)"
+  ]
+ },
+ "summary": {
+  "health_score": 70.5,
+  "business_type": "Agency / B2B services (done-for-you lead generation and appointment setting)",
+  "top_findings": [
+   "Authority: Authority Score 2; 99% of 2,200 referring domains rated 0 to 10, 41% on .shop/.store/.website, network marked Suspicious; Google likely ignores these links, so money pages have no ranking power",
+   "Search intent mismatch: head terms (lead generation agency, facebook ads agency) are dominated by directories and 'best agencies' lists; QLX appeared in 0 of 13 result sets and 0 of 4 AI category queries",
+   "Trust gaps: inconsistent figures (88.3% show rate vs 67%/48% in case studies; $4.81 to $45 vs $90 to $180 per call), unsupported totals ($150M+, $50M+, 125+), no public reviews",
+   "Cannibalization at title/anchor level across homepage, /lead-generation-agency, /services, /high-ticket-lead-generation, /b2b-lead-generation; /meta-ads-agency vs /paid-social-agency",
+   "Bingbot and Applebot get 403 from Hostinger bot protection (ChatGPT search and Copilot depend on Bing)"
+  ],
+  "quick_wins": [
+   "Allow verified Bingbot and Applebot in Hostinger hPanel bot protection",
+   "Retitle /lead-generation-agency and /meta-ads-agency to the search wording after the 14 Dec HOLD",
+   "Reconcile show-rate and cost-per-call figures and label sources",
+   "Add HSTS and security headers in next.config.ts",
+   "Fix /case-studies/Dd9D3rnSCMT thin teaser page",
+   "Point 'B2B appointment setting' anchors to /b2b-appointment-setting"
+  ]
+ },
+ "categories": [
+  {
+   "name": "Technical SEO",
+   "score": 87,
+   "weight": 22,
+   "what_works": [
+    "All 162 crawled pages return 200; no broken internal links, no redirect chains, no orphans, no duplicate titles, descriptions or H1s (crawl-summary.json)",
+    "Every HTML page has a self-referencing canonical on the www HTTPS host (161/161; the remaining URL is a CSV download with no canonical, which is expected)",
+    "Sitemap index (sitemap.xml) is valid and holds 4 child sitemaps with 154 URLs. Every URL returns 200, is on the canonical host and has no trailing slash, and every URL carries <lastmod> (dates 2026-10-21 to 2026-12-04, varied rather than all identical). No changefreq or priority noise. No noindexed page is included",
+    "Site depth is shallow: 86 pages at depth 1, 73 at depth 2, 2 at depth 3",
+    "Server-side rendered (Next.js 15.5.22 static prerender, x-nextjs-prerender: 1, x-nextjs-cache: HIT). With JavaScript disabled the page keeps the same title, canonical and H1 and keeps 99.8% or more of the words (e.g. homepage 3,023 vs 3,028 words), with the same JSON-LD block count (9/9/7/7/9) on all 5 key pages. No rendering dependence",
+    "Meta robots on key pages: 'index, follow' plus googlebot max-image-preview:large, max-snippet:-1. No X-Robots-Tag conflicts",
+    "Canonical host consolidation works: https apex -> www (301, 1 hop); http www -> https (301, 1 hop); trailing-slash URLs 308 to the slashless form; wrong-case URL returns 404 (not soft-200); utm query variant returns 200 with a self canonical to the clean URL",
+    "Brotli/gzip compression on HTML (541 KB to 64 KB); hashed static assets and images served with Cache-Control: public, max-age=31536000, immutable",
+    "Valid viewport meta, no horizontal scroll at 412 px, no intrusive interstitials or dialogs on load (Playwright)",
+    "IndexNow is set up: key file /qlx2026indexnow8f7d9e4a3b2c1f0e.txt returns 200, and scripts/submit-indexnow.mjs exists in the repo",
+    "robots.txt is valid (200), allows search and AI-search crawlers, and only blocks /api/ and /mcp",
+    "No mixed content; lang=en, doctype, UTF-8 charset; 1 H1 per page, no heading-level skips on key pages; no missing alt text (the one empty alt is the Meta Pixel noscript 1x1 image, which is correct)"
+   ],
+   "findings": [
+    {
+     "title": "No Strict-Transport-Security (HSTS) header",
+     "severity": "Medium",
+     "description": "transport_check.py finding hsts-missing on https://www.qualifiedleadsx.com/. Live response headers contain only content-security-policy: upgrade-insecure-requests; there is no strict-transport-security header. next.config.ts headers() sets no security headers.",
+     "recommendation": "Add `Strict-Transport-Security: max-age=31536000; includeSubDomains` to every route through next.config.ts headers() (source '/:path*'). Consider preload only after confirming every subdomain serves HTTPS. Note that HTTPS is a lightweight ranking signal and HSTS itself is a security and trust matter, not a ranking factor.",
+     "effort": "Low (under 1 hour)",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -sI https://www.qualifiedleadsx.com/ | grep -i strict-transport-security"
+    },
+    {
+     "title": "Other security headers missing or weak (X-Content-Type-Options, framing, Referrer-Policy, Permissions-Policy, CSP)",
+     "severity": "Low",
+     "description": "transport_check.py: nosniff-missing (Low), clickjacking-protection-missing (Low; no X-Frame-Options and no frame-ancestors), referrer-policy-missing (Info), permissions-policy-missing (Info), csp-weak (Low; the CSP is only 'upgrade-insecure-requests': no script-src/default-src, object-src or base-uri).",
+     "recommendation": "In the same headers() block add `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `X-Frame-Options: SAMEORIGIN` (or CSP `frame-ancestors 'self'`), and a minimal `Permissions-Policy` (e.g. camera=(), microphone=(), geolocation=()). Extend the CSP with `object-src 'none'; base-uri 'self'` first; a full script-src policy needs testing against GTM, Meta Pixel and YouTube.",
+     "effort": "Low (1-2 hours plus CSP testing)",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-run transport_check.py and confirm the findings list has only Info items"
+    },
+    {
+     "title": "http://qualifiedleadsx.com takes 2 redirect hops to reach the canonical host",
+     "severity": "Low",
+     "description": "curl: http://qualifiedleadsx.com/ -> 301 -> https://qualifiedleadsx.com/ (served by LiteSpeed, HTTP/1.1) -> 301 -> https://www.qualifiedleadsx.com (Next.js) -> 200. Other variants take one hop: http://www -> https://www (301); https://apex -> https://www (301); /appointment-setting/ -> /appointment-setting (308).",
+     "recommendation": "Make the first hop go straight to the final host: in Hostinger (hPanel force-HTTPS / LiteSpeed .htaccess rewrite in front of the Node app), send http://qualifiedleadsx.com/* directly to https://www.qualifiedleadsx.com/* with a 301. Keep the app-level apex->www rule as a fallback. Low impact: Google follows up to 10 hops, and backlinks to the http apex are probably few.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sIL http://qualifiedleadsx.com/ | grep -iE '^(HTTP|location)' should show one 301 to https://www.qualifiedleadsx.com/"
+    },
+    {
+     "title": "Images without width/height attributes on 4 of 5 key pages",
+     "severity": "Low",
+     "description": "page_checks.py images-missing-dimensions: homepage 23 of 90 images (including the YouTube cover https://img.youtube.com/vi/e5za2tPu7ZI/maxresdefault.jpg and testimonial screenshots), /appointment-setting 13 of 16, /meta-ads-agency 4 of 7, /for/insurance-agencies 2 of 5. Lab CLS was 0 on every run (Lighthouse and Playwright), so the containers already reserve space and nothing shifts today.",
+     "recommendation": "Add width/height (or a fixed aspect-ratio wrapper) to the listed images, mainly `fill` next/image instances and the raw <img> YouTube cover. This prevents CLS from coming back when layouts change.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "page_checks.py shows no images-missing-dimensions finding; Lighthouse CLS stays at 0"
+    },
+    {
+     "title": "First content image lazy-loaded on /for/insurance-agencies",
+     "severity": "Low",
+     "description": "page_checks.py first-image-lazy-loaded: loading=\"lazy\" on /_next/image?url=%2Fcase-studies%2Fimages%2FDd9D3rnSCMT.jpg&w=3840&q=75. The Playwright LCP on this page was a text paragraph (p.short-answer), so this image is not the LCP element at mobile size. It also requests a 3840w source.",
+     "recommendation": "If the image sits above the fold on any breakpoint, drop lazy loading or set `priority`, and give it a realistic `sizes` value so 3840w is never chosen.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "page_checks.py no longer reports first-image-lazy-loaded"
+    },
+    {
+     "title": "Homepage DOM and markup are heavy: 3,508 nodes, 303 inline SVGs, 41% of HTML is class attributes",
+     "severity": "Medium",
+     "description": "page_checks.py: homepage 3,508 DOM nodes (Lighthouse dom-size 3,528); other key pages 1,297-1,528. Homepage HTML is 541,526 bytes uncompressed (64,511 bytes gzip on the wire): class attributes 224 KB (41.4%), 303 inline <svg> 118 KB (21.7%), RSC payload (self.__next_f.push) 93 KB (17.1%), JSON-LD 16 KB (3.0%). Well inside Googlebot's 2 MB HTML fetch limit; the first RSC script starts at byte 448,628. On /appointment-setting (320,666 bytes) the RSC payload is 42.9% and class attributes 24.2%. wide-dom-node: <body> has 69-86 direct children on all key pages.",
+     "recommendation": "Not an indexing risk. Reduce for rendering cost (see Performance): reuse SVG icons via a sprite/<use> or a smaller set of icon components instead of 303 inline copies, virtualise or trim repeated testimonial and logo-marquee blocks, and move long repeated Tailwind class strings into components or @apply classes. Keep primary content and JSON-LD near the top of the document as now.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Homepage Lighthouse dom-size under about 1,500-2,000; HTML under about 300 KB uncompressed"
+    },
+    {
+     "title": "Small tap targets on mobile (non-inline controls)",
+     "severity": "Low",
+     "description": "Playwright at Pixel 7 (412 px): carousel dots 'Go to slide 1/2/3' on /lead-generation-agency measure 32x4 and 12x4 px; an unlabeled 330x8 px control on /for/insurance-agencies. Footer links on /meta-ads-agency (Privacy 39x16, Terms 33x16, RSS 22x16). Most other sub-24 px hits are inline text links in paragraphs, which WCAG 2.5.8 exempts.",
+     "recommendation": "Give slider dots at least a 24x24 px hit area (padding around a small visual dot) and add an accessible label to the 8 px control. Space footer links 8 px or more apart, or make them 24 px tall.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lighthouse accessibility target-size audit passes on the three pages"
+    },
+    {
+     "title": "Small text on homepage mobile",
+     "severity": "Info",
+     "description": "Playwright: 137 of 840 text elements on the homepage compute below 12 px at 412 px width (42/631 on /appointment-setting, 24-29 on other key pages). The viewport meta is correct (width=device-width, initial-scale=1) and there is no horizontal page scroll (scrollWidth equals clientWidth, 412) on all 5 pages.",
+     "recommendation": "Review the sub-12 px labels (badges, captions, stats). 12 px or more is a readability guideline, not a Google requirement.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-run the Playwright font-size count"
+    },
+    {
+     "title": "Indexable-looking pages carry noindex: confirm it is intentional",
+     "severity": "Info",
+     "description": "Crawled pages missing from the sitemap all serve <meta name=\"robots\" content=\"noindex, follow\"> with self canonicals: /for/recruitment-agencies, /meta-ads-for-financial-advisors, /case-studies/Dd9D3rnSCMT, /book-your-call/schedule, /privacy, /terms, /disclaimer. The sitemap leaves them out, which is consistent. /for/recruitment-agencies and /meta-ads-for-financial-advisors are service landing pages and are still linked internally.",
+     "recommendation": "Confirm the two service pages are noindexed deliberately (e.g. thin or paused). If so, consider removing internal links to them or 301ing them to a stronger sibling, as earlier pages were (next.config.ts redirects). If not, remove noindex and add them to sitemap-industries.xml.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -s URL | grep -o '<meta name=\"robots\"[^>]*>'"
+    },
+    {
+     "title": "Title over 60 characters and OG title mismatch on /lead-generation-agency",
+     "severity": "Info",
+     "description": "page_checks.py title-too-long: 'Customer Acquisition Agency for High-Ticket B2B: Done-for-You' (61 chars). og:title differs ('... | QualifiedLeadsX(TM)'). It is the only title over 60 characters among 162 crawled pages.",
+     "recommendation": "Shorten by a few characters. It is a display heuristic, not a limit; on-page specialists own the wording.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Crawl shows no title over 60 characters"
+    },
+    {
+     "title": "robots.txt: redundant Host directive, sitemap declared twice, Content-Signal vs Allow mismatch",
+     "severity": "Info",
+     "description": "robots.txt ends with `Host: https://www.qualifiedleadsx.com` (Yandex-only, ignored by Google). sitemap-locations.xml is declared in robots.txt and also listed inside sitemap.xml (the index). Every group sets `Content-Signal: ai-train=no` yet explicitly allows training crawlers GPTBot, CCBot, Google-Extended and Applebot-Extended.",
+     "recommendation": "Harmless as is. If the intent is truly no training, Disallow GPTBot, CCBot, Google-Extended, Applebot-Extended and Bytespider. Their search and citability counterparts (OAI-SearchBot, Claude-SearchBot, PerplexityBot, Googlebot, Applebot) are separate tokens and stay allowed. Content-Signal is a voluntary signal. Defer that decision to the GEO specialist.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Fetch /robots.txt"
+    }
+   ]
+  },
+  {
+   "name": "Content Quality",
+   "score": 58,
+   "weight": 23,
+   "what_works": [
+    "Industry pages are genuinely differentiated (24 pages, mean 5-gram Jaccard 0.063) and honest: 'No pest control case study yet', 'Built from our home services campaigns'.",
+    "/benchmarks/lead-generation-statistics is a model page: every figure tied to a named published campaign with spend, and explicitly 'campaign results, not industry averages'.",
+    "Answer-first intros with a 'Source:' line and results tables on industry/lead-type pages (e.g. /for/hvac, /hvac-leads, /mortgage-leads) are highly citable.",
+    "Published campaign numbers are internally consistent where checked (HVAC 140 appts x $13.97 = $1,956; med spa 453 x $22.93 = $10,387, 247 clients, $74,100; Florida HVAC $71,500 - $5,628 = $65,872, ROAS 12.70).",
+    "Transparent business details: legal entity, New Delhi office with hours and map, earnings disclaimer, 'results vary' language.",
+    "No templated metadata (metadata_template.py templated_ratio 0.0, 0 duplicate titles/descriptions/H1s across 162 URLs); content_quality.py found no filler or AI-pattern hits on 21 of 22 sampled pages."
+   ],
+   "findings": [
+    {
+     "title": "Same metrics carry different numbers on different pages (show rate, cost per booked call, CPL)",
+     "severity": "High",
+     "description": "Show rate: '88.3% call show-up rate' on 17 pages (e.g. /appointment-setting, /b2b-appointment-setting, /sales-outsourcing); '88.4%' on /benchmarks/show-rate and /benchmarks/cost-per-booked-call; '82%+' (/appointment-setting-for-agencies desc), '85%+' (/appointment-setting-for-consultants desc), '80%+' (/crm-automation, /for/solar-companies). Published case studies show 67% (/case-studies/nyc-med-spa-rf-microneedling-74k: 303 of 453) and 48% (/case-studies/florida-hvac-65k-cash-collected: 60 of 125). Cost per booked call: money pages lead with 'from $4.81 to $45 per booked call in published campaigns' (/, /appointment-setting, /pay-per-appointment, /pricing, all 10 city pages), while /benchmarks/cost-per-booked-call says the '2026 average cost per qualified booked call ... ranges between $90 and $180' and its FAQ says 'Unqualified $30 booked calls typically result from zero-friction native Meta lead forms ... Over 70% of these leads fail to attend or have zero budget'. Same page contradicts itself: /benchmarks/cost-per-booked-call intro '$5,000 offers average $120 to $160 ... $10,000+ ... $180 to $280' vs its own table '$120 to $165', '$175 to $240' ($10K-15K) and '$240 to $380' ($20K+); FAQ 'cost per qualified meeting ranges between $120 and $250'. /benchmarks/cost-per-lead-by-industry: med spa booked call '$65 to $135', solar CPL '$45 to $95', real estate investing CPL '$75 to $180' vs /benchmarks/lead-generation-statistics published campaigns: med spa $22.93 per appointment, solar $10.32 per lead, motivated sellers $28 per lead. WhatsApp nurture: '35% More High-Ticket Calls' (/blog/ai-whatsapp-lead-nurture-pipeline-high-ticket H1) vs 'Convert 42% more booked calls' (/whatsapp-lead-nurture description). /benchmarks/show-rate: 'cross-industry average ... 58.2% when relying on standard email confirmations' vs table 'Email Confirmations Only (Industry Baseline) 52.4%'.",
+     "recommendation": "Create one facts register (show rate, cost per appointment range, CPL by industry, speed-to-lead SLA) and render every page from it. Either source the benchmark tables (n campaigns, date range, spend, definition of 'qualified') or reframe them as campaign results like /benchmarks/lead-generation-statistics already does. Replace the single '88.3%' claim with the measured range and its basis. Remove the '$30 booked calls are unqualified' FAQ or reconcile it with the $4.81-$45 published results.",
+     "effort": "Medium",
+     "surface": "Benchmarks, service pages, city pages, blog",
+     "verify_check": "grep the rendered site for '88.3%', '88.4%', '$90 and $180', '$30 booked calls'; each metric should resolve to one stated value or a sourced range."
+    },
+    {
+     "title": "Unsupported aggregate proof claims ($150M+, $50M+, 125+ verified case studies)",
+     "severity": "High",
+     "description": "'$150M+' appears on 21 sampled pages, often as 'Verified' ('$150M+ VERIFIED RESULTS', '$150M+ in verified high-ticket client volume', compare/qualifiedleadsx-alternatives 'Verified Track Record: $150M+ client revenue generated', /blog/vsl-script-template-high-ticket 'template behind $150M+ in client revenue'). No page explains how it is calculated. '$50M+' managed Meta spend on 43 pages (title of /about and /meta-ads-agency); /about body also says 'tens of millions' and 'over $50M in directed Meta ad spend' - consistent but unsourced. '125+ verified/documented case studies' on 57 pages; /about FAQ: 'over 125 documented client case studies, including 77 video breakdowns'. The site has 14 case-study URLs and the /case-studies hub links to 13. Benchmark pages claim 'Aggregated from over $50M+ in managed Meta advertising spend across 125+ client accounts' with no methodology, sample size or date range, yet are marked up as schema.org Dataset.",
+     "recommendation": "Either publish the substantiation (how $150M is counted: client-reported revenue? which period? how many accounts) or drop 'verified'. Change '125+ case studies' to what is publicly viewable (e.g. '14 written case studies and N video breakdowns') or publish the library. Add a methodology box to each benchmark page.",
+     "effort": "Low-Medium",
+     "surface": "Sitewide (hero stats, about, benchmarks, blog)",
+     "verify_check": "Every aggregate number links to a methodology note; count of case studies on hub matches claim."
+    },
+    {
+     "title": "Guarantee and volume-promise wording is inconsistent and reads as an outcome promise",
+     "severity": "High",
+     "description": "Footer on 134 sampled pages: 'No commitment required 90-day written guarantee'; H2 'The 90-day written guarantee: we take the risk.' on 28 pages; homepage FAQ 'Do you guarantee results? Yes. Every engagement comes with a 90-day written guarantee.' /terms section 4: 'Certain engagements include a written 90-day guarantee' (not every engagement). /pricing defines it as 'no management fee until [agreed milestones] are' met. Case-study FAQs say 'no result is guaranteed'; footer says 'Results vary. Not a guarantee of income.' '30-50 calls a month' still in: title of /high-ticket-lead-generation ('High Ticket Lead Generation: 30-50 Booked Calls Monthly') and its description; /lead-generation-agency description ('book 30-50 qualified sales calls a month. 90-day guarantee.'); /for/coaches description ('30-50 qualified sales calls a month'); /for/coaches body 'Fill your sales calendar with 30 to 50 high-ticket coaching clients' (clients, not calls); /for index body. Scarcity line 'Spots are extremely limited each month.' on 28 pages.",
+     "recommendation": "Use one guarantee sentence everywhere that matches the Terms ('Engagements on [plan] include a written 90-day milestone guarantee: if agreed milestones are not met by day 90, we waive the management fee until they are') and link it to the Terms section. Remove '30-50 calls/clients a month' from titles, descriptions and copy unless it is a measured typical range with a basis. Drop unsubstantiated scarcity lines.",
+     "effort": "Low",
+     "surface": "Footer component, homepage FAQ, /high-ticket-lead-generation, /lead-generation-agency, /for/coaches, /for",
+     "verify_check": "grep '30\u201350', '30 to 50', 'every engagement' and 'we take the risk' return 0 or text identical to the Terms definition."
+    },
+    {
+     "title": "'391%' speed-to-lead statistic is attributed to 'MIT research' and to a 5-vs-30-minute comparison",
+     "severity": "Medium",
+     "description": "9 pages carry '391%' (e.g. /speed-to-lead description 'Increase sales call booking rates by 391%', /blog/speed-to-lead description 'lifts contact rates by 391%', /speed-to-lead stat card 'Under 5 Minutes 391% Conversion Boost'). One page states 'MIT research proves that contacting an inbound lead within 5 minutes results in a 391% increase in conversion rates compared to waiting 30 minutes'; another uses it as '391% higher qualification and booking rate'. The same number is described as contact rate, conversion rate and booking rate. No citation link. The widely circulated 391% figure is usually traced to a lead-management vendor study about calling within the first minute, not to MIT or a 5-vs-30-minute comparison (verify against the primary source before republishing).",
+     "recommendation": "Find the primary source, quote it exactly (metric, window, sample) with a link, or remove it. Do not present it as a QualifiedLeadsX result ('Increase booking rates by 391% with AI speed to lead').",
+     "effort": "Low",
+     "surface": "/speed-to-lead, /blog/speed-to-lead, /blog/speed-to-lead-statistics-response-time, /appointment-setting, /services, /whatsapp-lead-nurture",
+     "verify_check": "Each 391% mention has an outbound citation and consistent metric definition."
+    },
+    {
+     "title": "Broken auto-generated case study /case-studies/Dd9D3rnSCMT",
+     "severity": "High",
+     "description": "Title '2,440 Client Results Case Study' (31 chars), description 'How this client generated 2,440 with Meta ads...'. Body is a single teaser line: 'While most people are complaining about rising lead costs...'. The FAQ answer to 'What did QualifiedLeadsX do for this client?' is the same truncated line (also in FAQPage JSON-LD). Slug is an Instagram shortcode; 5-gram Jaccard 0.84 with /case-studies/agency-backend-continuity-86k; 94% of its shingles are shared case-study boilerplate. In sitemap, 3 inlinks. The underlying result (2,440 final-expense leads at $7.79) already has a proper home on /final-expense-leads.",
+     "recommendation": "301 to /final-expense-leads (or rewrite as 'Final expense case study: 2,440 leads at $7.79' with a descriptive slug) and add a guard in the case-study generator that blocks publishing when the narrative is under ~150 words.",
+     "effort": "Low",
+     "surface": "Case studies",
+     "verify_check": "URL returns 301 or a page with >300 unique words and a descriptive title."
+    },
+    {
+     "title": "Case studies are template-heavy with 1-3 sentences of unique narrative",
+     "severity": "Medium",
+     "description": "14 case studies: mean 5-gram Jaccard 0.573, max 0.842; median 80% of each page's shingles appear on at least half of the other case studies. Main content after extraction is 425-513 words for 8 of 14 (e.g. /case-studies/digital-media-agency-157k 455, /case-studies/commercial-services-86k 460); most of it is the 'More case study breakdowns' list and a shared 3-question FAQ. 'Original post' links go to the agency's own Instagram reel (e.g. instagram.com/reel/C7v8ZyxNAOa on the Florida HVAC case); clients unnamed; Article markup has no datePublished. 6 of 14 case studies are low-ticket/LTO/continuity funnels ($99/month offer, '$86,275 low-ticket offer'), which conflicts with the 'exclusively high-ticket' positioning (see C7).",
+     "recommendation": "Give each case study a fixed structure with unique substance: client profile (industry, offer price, market), starting point and baseline metrics, what was built (ads, funnel, qualification questions), timeline, full funnel numbers, what did not work, and a named client quote or permission note. Add publication dates. Move the related-studies block below the narrative so it does not dominate.",
+     "effort": "Medium",
+     "surface": "/case-studies/*",
+     "verify_check": "Re-run 5-gram similarity: mean below 0.3 and each page with 400+ unique words."
+    },
+    {
+     "title": "Positioning contradicts the page inventory (exclusively high-ticket B2B vs home-services, insurance and MCA leads)",
+     "severity": "Medium",
+     "description": "/about: 'We do not work with pre-revenue ideas or low-ticket ecommerce ... ($2,000 to $25,000+ deal sizes)'; same page FAQ: 'We specialize exclusively in high-ticket B2B service providers ... offers priced between $3,000 and $25,000+' ($2,000 vs $3,000 on one page). Site also targets /for/pest-control, /for/chiropractors, /for/orthodontists, /for/electricians, /final-expense-leads ($7.79 leads), /mca-leads, /life-insurance-leads, /real-estate-leads; homepage H1 is 'for Service Businesses'. Organization description in JSON-LD: 'for agency owners, high-ticket coaches and B2B service businesses doing $10,000+ a month'.",
+     "recommendation": "Pick the entity statement that matches the business you actually run (it appears to be 'customer acquisition for service businesses that sell on a call or visit, from home services to high-ticket B2B') and use it verbatim on About, homepage, Organization schema and founder bio. Remove 'exclusively' claims.",
+     "effort": "Low",
+     "surface": "/about, homepage, Organization JSON-LD",
+     "verify_check": "About, homepage hero and Organization.description state the same audience and deal-size range."
+    },
+    {
+     "title": "10 thin blog posts with unsourced statistics",
+     "severity": "Medium",
+     "description": "Main-content word counts: /blog/whatsapp-marketing-for-consultants 246, /blog/b2b-sales-closer-job-description 270, /blog/how-to-increase-show-rate 283, /blog/high-ticket-funnel-examples 287, /blog/high-ticket-lead-generation-strategies 307, /blog/vsl-script-template-high-ticket 311, /blog/why-leads-dont-show-up 311, /blog/appointment-setter-compensation-models 312, /blog/meta-advantage-plus-for-b2b 333, /blog/scaling-from-100k-to-500k-coaching 348. Example claims without sources: 'WhatsApp achieves 98% open rates and 50%+ reply rates', 'Corporate executives who ignore email marketing respond to personalized WhatsApp messages within 10 minutes' (/blog/whatsapp-marketing-for-consultants); 'Meta Advantage+ ... drives 40% cheaper B2B booked calls' (/blog/meta-advantage-plus-for-b2b description). Publishing velocity: 36 posts dated Sep-Nov 2026, 24 of them in November 2026. Titles promise 'complete guide'/'5 proven blueprints' that the body does not deliver (e.g. 'High-Ticket Funnel Examples: 5 Proven Blueprints' at 287 words).",
+     "recommendation": "Expand each of the 10 to a real guide using the agency's own campaign data (as /blog/how-much-do-hvac-leads-cost does), or merge into stronger posts: show-rate posts -> /blog/how-to-increase-show-rate + /benchmarks/show-rate; VSL template -> /blog/how-to-write-a-vsl-script-12-minute-structure; WhatsApp consultants -> /whatsapp-lead-nurture. Cite or remove third-party stats.",
+     "effort": "Medium",
+     "surface": "/blog",
+     "verify_check": "No indexable post under ~800 words of main content; every statistic has a source line."
+    },
+    {
+     "title": "Thin E-E-A-T layer: one named person, anonymous teams, weakly linked contact page",
+     "severity": "Medium",
+     "description": "Only named staff member is the founder. /about lists 'Media Buying Team', 'Creative & Copy Guild', 'Systems & AI Engineering' with no names. Blog bylines pair Gaurav Kapoor with 'QualifiedLeadsX(TM) Research Team', 'Strategy Team', 'Sales Leadership', 'Operations Team'. /about/gaurav-kapoor: 686 words, only external proof is a LinkedIn link; the 'Which client results has his team documented?' section renders no list in the main text; no prior employers, certifications, talks or photos referenced. /contact has 1 internal inlink (crawl) and 206 words; /privacy 278 words; /terms 246 words; /disclaimer 171 words. Business is operated from New Delhi (shown transparently on /contact and /about) with a US legal address in Sheridan, WY for Ecom Expertz LLC; phone/WhatsApp is +91. City pages say 'Lead Generation Agency in Atlanta/Chicago/...'. This is disclosed, but the US address should be clearly labelled as the registered (non-office) address. Footer links to Clutch, Trustpilot, Crunchbase, Sortlist and AgencySpotter profiles; their existence and review counts could not be verified from this environment (TO CONFIRM).",
+     "recommendation": "Add named team members (role, years, LinkedIn) for media buying, setters and copy; expand the founder page with verifiable career history, platforms certifications, interviews/podcasts and a list of the case studies he led; drop anonymous 'Team' bylines. Link /contact in the header or footer. Expand privacy policy to cover lead/CRM data, SMS/WhatsApp consent and processors. Embed third-party review counts only if the profiles exist.",
+     "effort": "Medium",
+     "surface": "/about, /about/gaurav-kapoor, blog bylines, footer, legal pages",
+     "verify_check": "Contact page has sitewide inlinks; at least 3 named practitioners with bios; footer review profiles resolve 200 with reviews."
+    },
+    {
+     "title": "City pages are honest but carry no local proof; low internal link support",
+     "severity": "Low",
+     "description": "10 city/state pages: mean 5-gram Jaccard 0.105 (max 0.178 Houston~Texas), boilerplate share ~17%. Each cites Census figures and says e.g. 'We have not published an Atlanta case study yet, so these are national results'. Inlinks: Denver 2, Atlanta 3, Chicago 3, Houston 3, New York 3, Florida 4, Miami 4, Texas 4, Dallas 5, Tampa 5. All share 'every engagement includes a 90-day written guarantee' and the $4.81-$45 range.",
+     "recommendation": "Keep only markets where you can show local clients or a local angle (NY med spa, NJ HVAC, Texas mortgage, Florida HVAC already exist: lead with them on NY, Texas/Houston/Dallas, Florida/Tampa/Miami). Consider noindexing or consolidating Denver/Atlanta/Chicago until local proof exists. Link state pages to their city pages and from the matching case studies.",
+     "effort": "Low",
+     "surface": "/lead-generation-agency/*",
+     "verify_check": "Each indexable city page features at least one in-market result or is consolidated."
+    },
+    {
+     "title": "Regulatory-sensitive claims without substantiation",
+     "severity": "Low",
+     "description": "/meta-ads-for-financial-advisors: 'FINRA & SEC compliant Facebook and Instagram ads' and 'FINRA/SEC compliant lead acquisition'. /for/solar-companies description: 'Credit-checked ($650+ FICO)' homeowners; body 'Homeowner FICO Pre-Check'. /meta-ads-for-med-spas: 'sub-45s speed to lead' vs sitewide 'under 3 minutes' / 'sub-5-minute' (14 different speed claims: 'sub-5-minute' 74x, 'under 3 minutes' 41x, 'within 60 seconds' 12x, 'within 180 seconds' 12x, 'within 90 seconds', 'within 3 seconds').",
+     "recommendation": "Reword to 'built with your compliance team's review' (financial advisors) and describe how credit qualification is done (self-reported vs soft pull). Standardise the speed-to-lead SLA to one number with how it is measured.",
+     "effort": "Low",
+     "surface": "/meta-ads-for-financial-advisors, /for/solar-companies, speed claims sitewide",
+     "verify_check": "Compliance claims reference a process; one SLA figure sitewide."
+    },
+    {
+     "title": "'QualifiedLeadsX Alternatives' page names no alternatives",
+     "severity": "Low",
+     "description": "/compare/qualifiedleadsx-alternatives compares 'Traditional PPC Agency', 'Cold Email Agency', 'Full In-House Team' only; repeats '$150M+ client revenue generated' and 'Spots are extremely limited each month'; 5-gram Jaccard 0.24-0.26 with other compare pages.",
+     "recommendation": "Either name real alternative providers/models with fair, sourced comparisons (see seo-competitor-pages standards) or retitle to 'Lead generation agency vs PPC agency vs in-house team'.",
+     "effort": "Low",
+     "surface": "/compare/qualifiedleadsx-alternatives",
+     "verify_check": "Title matches content; claims sourced."
+    }
+   ]
+  },
+  {
+   "name": "On-Page SEO",
+   "score": 66,
+   "weight": 20,
+   "what_works": [
+    "0 duplicate titles, descriptions or H1s across 162 URLs; every page has exactly one H1.",
+    "Titles 35-61 chars and descriptions 110-160 chars on all pages except 3 legal pages; metadata_template.py templated_ratio 0.0, no shared CTA phrases.",
+    "Descriptions lead with concrete numbers and buyer terms ('HVAC leads cost $4.68 to $23.09 each...').",
+    "Industry pages map cleanly to '[industry] marketing / lead generation' queries with honest scoping.",
+    "Self-referencing canonicals on all 161 HTML URLs; no orphan pages."
+   ],
+   "findings": [
+    {
+     "title": "Core head terms split across homepage, /lead-generation-agency, /services, /high-ticket-lead-generation, /b2b-lead-generation and /for/b2b-services",
+     "severity": "High",
+     "description": "Homepage title 'Done-for-You Lead Generation and Appointments | QLX', H2s 'Lead generation agency FAQ.', 'Lead generation agency for service based businesses...'; homepage WebPage JSON-LD name 'Lead Generation Agency for High-Ticket Offers - QualifiedLeadsX'. /lead-generation-agency: slug says 'lead generation agency' but title is 'Customer Acquisition Agency for High-Ticket B2B: Done-for-You' (61 chars) and H1 'Customer Acquisition Agency for High-Ticket B2B & Coaches'; the sitewide nav links it with anchor 'Done-for-You Lead Generation' (64x) - the homepage's own title phrase. /services H1 'High Ticket Lead Generation Services for $3K to $25K Offers' vs /high-ticket-lead-generation H1 'High Ticket Lead Generation for $3,000 to $25,000+ Offers' (near-identical). /b2b-lead-generation H1 'B2B Lead Generation Agency for High-Ticket Contracts' vs /for/b2b-services H1 'B2B Service Lead Generation for High-Ticket Commercial Contracts' (4-gram Jaccard 0.170, highest in cluster). Body overlap is low (4-gram Jaccard 0.04-0.17), so this is intent/title/anchor cannibalization rather than duplicate content.",
+     "recommendation": "Adopt the keyword map in this file: one primary query per URL, title/H1/slug/nav anchor all aligned to it, and cross-links using the target's exact query as anchor. Check GSC 'Pages' per query for these terms to confirm which URL Google prefers before retitling.",
+     "effort": "Low-Medium",
+     "surface": "Homepage, nav, 6 money pages",
+     "verify_check": "For each head query, exactly one URL has it in title+H1; nav anchor for /lead-generation-agency equals its H1 topic; GSC shows one URL per query after 4-8 weeks."
+    },
+    {
+     "title": "Appointment-setting cluster: anchors send 'B2B appointment setting' to the wrong page; overlapping setter pages",
+     "severity": "High",
+     "description": "32 internal links with anchor 'B2B appointment setting' point to /appointment-setting; /b2b-appointment-setting has 10 inlinks total (8 body anchors 'B2B appointment setting (services)'). /sales-outsourcing ('appointment setters who book qualified calls and closers who run them. 88.3% call show-up rate', 16 inlinks) overlaps /appointment-setting and /outsourced-sales-closers. /appointment-setting-for-agencies ~ /appointment-setting-for-consultants 4-gram Jaccard 0.233, and both overlap /for/agencies and /for/consultants intent. /pay-per-appointment is a distinct pricing-model intent (OK) but shares the '$4.81 to $45' lead and FAQ themes with /appointment-setting.",
+     "recommendation": "Re-point 'B2B appointment setting' anchors to /b2b-appointment-setting (or 301 that page into /appointment-setting and drop the anchor). Merge /sales-outsourcing into /outsourced-sales-closers. Make the -for-agencies/-for-consultants pages clearly about the setter service (scripts, setter KPIs, call types) and cross-link from /for/agencies and /for/consultants.",
+     "effort": "Low",
+     "surface": "Internal links, 3-5 pages",
+     "verify_check": "Anchor audit: 'B2B appointment setting' -> /b2b-appointment-setting only."
+    },
+    {
+     "title": "Meta/paid-social and Meta-ads-for-X vs /for/X duplication of intent",
+     "severity": "Medium",
+     "description": "/meta-ads-agency (607 internal links, title 'Meta Ads Agency for B2B & High-Ticket ($50M+ Managed Spend)') vs /paid-social-agency (11 inlinks, 'Paid Media Agency for Paid Social on Facebook and Instagram'): same service, same platforms. /meta-ads-for-med-spas vs /for/med-spas 4-gram Jaccard 0.254; parallel pairs for coaches, consultants, financial advisors and SaaS (/meta-ads-for-* and /for/*), plus /blog/meta-ads-for-coaches-guide and /meta-ads-for-coaches.",
+     "recommendation": "301 /paid-social-agency to /meta-ads-agency unless it is rebuilt around non-Meta paid social. Frame /meta-ads-for-X as channel playbooks ('Facebook ads for med spas: campaign structure, creative, CPMs') and /for/X as the done-for-you service; link each pair both ways with distinct anchors. Merge /blog/meta-ads-for-coaches-guide into /meta-ads-for-coaches or make it purely educational.",
+     "effort": "Low-Medium",
+     "surface": "Paid social pages",
+     "verify_check": "No two indexable URLs share the same primary query in title/H1."
+    },
+    {
+     "title": "Insurance and HVAC clusters: hub and spokes reuse the same headline numbers; key spokes under-linked",
+     "severity": "Medium",
+     "description": "/for/insurance-agencies description cites '2,440 final expense leads at $7.79 each and life insurance leads at about $18'; the same two figures headline /final-expense-leads, /life-insurance-leads, /blog/best-leads-for-insurance-agents and the broken /case-studies/Dd9D3rnSCMT. /life-insurance-leads: 5 inlinks, 807 words; /final-expense-leads: 153 links (nav). /for/hvac ('HVAC marketing agency'): 13 links vs /hvac-leads 154; same '140 appointments ... $1,956' headline on both.",
+     "recommendation": "Hub (/for/insurance-agencies) targets 'insurance lead generation / leads for insurance agents' and links to each lead type with exact-match anchors; spokes own their lead-type query; blog stays informational and links to spokes. Give /for/hvac and /life-insurance-leads in-content links from related pages and case studies.",
+     "effort": "Low",
+     "surface": "Insurance, HVAC pages",
+     "verify_check": "Spokes have >=15 contextual inlinks; hub descriptions do not reuse spoke headline numbers."
+    },
+    {
+     "title": "'30-50 booked calls a month' promise still in titles/descriptions",
+     "severity": "Medium",
+     "description": "Title /high-ticket-lead-generation: 'High Ticket Lead Generation: 30-50 Booked Calls Monthly'; description: '30-50 pre-sold, qualified sales calls a month'. Description /lead-generation-agency: '...book 30-50 qualified sales calls a month. 90-day guarantee.' Description /for/coaches: '...30-50 qualified sales calls a month from clients ready to invest.'",
+     "recommendation": "Replace with evidence-led copy (see fixes/04-titles-and-descriptions.csv).",
+     "effort": "Low",
+     "surface": "Metadata",
+     "verify_check": "No title/description contains '30\u201350' or '30 to 50'."
+    },
+    {
+     "title": "Commercial spokes rely on very few internal links while 83 pages sit in the sitewide nav/footer",
+     "severity": "Medium",
+     "description": "From crawl-summary inlinks: /contact 1, /lead-generation-agency/denver-co 2, atlanta/chicago/houston/new-york 3, florida/miami/texas 4, dallas/tampa 5; /compare/pay-per-lead-vs-pay-per-appointment 3; /real-estate-leads 4; /life-insurance-leads 5; /mca-leads 5; /compare/exclusive-vs-shared-leads 5; /case-studies/high-ticket-funnel-79k 6; /for/auto-dealers 6; /for/chiropractors, /for/home-care, /for/medical-practices, /for/orthodontists, /for/pest-control 7; /b2b-appointment-setting 10; /paid-social-agency 11. Meanwhile 83 URLs receive 150+ links each (43 URLs have 11 or fewer) from global navigation/footer, flattening internal PageRank signals.",
+     "recommendation": "Trim the footer to hubs (Services, Industries, Lead types, Locations, Resources, Contact) and add contextual links: industry hub -> every /for/* page; /lead-generation-agency -> all city pages; state pages -> their cities; lead-type pages <- related /for/* and blog posts; case studies -> the matching industry/city page.",
+     "effort": "Medium",
+     "surface": "Navigation, footer, hub pages",
+     "verify_check": "Re-crawl: no indexable commercial page under 10 inlinks; /contact linked sitewide."
+    },
+    {
+     "title": "Weak or malformed H1s on hub/landing pages",
+     "severity": "Low",
+     "description": "/case-studies H1 'The numbers don't lie. Here is the proof.' (no topic term); /blog H1 'Our Blogs & Scaling Guides'; /book-your-call H1 \"Let's build the funnel that fills your calendar with calls\". /mastermind/hidden-facebook-interest H1 renders concatenated: 'AI Client Acquisition Mastermind by QualifiedLeadsXBuild a Predictable Client Acquisition System.Attract ideal clients. Scale profitably.' (missing spaces between child elements). /mastermind/personal-injury-facebook-ads H1 is a 25-word sentence.",
+     "recommendation": "H1s: 'Lead Generation Case Studies: Client Results With Ad Spend', 'Client Acquisition Blog: Meta Ads, Funnels and Appointment Setting'; fix the mastermind H1 markup so only the program name is the H1.",
+     "effort": "Low",
+     "surface": "Hub pages",
+     "verify_check": "Rendered H1 text is a single descriptive phrase per page."
+    },
+    {
+     "title": "Inconsistent brand suffix and thin legal-page metadata",
+     "severity": "Low",
+     "description": "Title suffixes across 161 pages: none 116, '| QualifiedLeadsX' 26, '| QualifiedLeadsX(TM)' 11, '| QLX' 3, '- QualifiedLeadsX' 2, '| Mastermind' 2. /disclaimer, /privacy, /terms titles 14-19 chars, descriptions 48-58 chars.",
+     "recommendation": "Pick one optional suffix ('| QualifiedLeadsX') and apply only where length allows; drop the TM symbol in titles.",
+     "effort": "Low",
+     "surface": "Metadata",
+     "verify_check": "Single suffix pattern sitewide."
+    },
+    {
+     "title": "Homepage intro and differentiator copy server-rendered at opacity:0",
+     "severity": "Low",
+     "description": "parse_html.py hidden_text on homepage: 2,135 chars via inline_style, e.g. 'The Done-For-You Client Acquisition System QualifiedLeadsX is a customer acquisition agency for service businesses...' inside style=\"opacity:0;transform:translateY(36px)\" (animation initial state). Not a spam pattern, but key definitional copy depends on JS to become visible.",
+     "recommendation": "Render first-viewport definitional text visible by default and animate with CSS that degrades to visible (or use whileInView only below the fold).",
+     "effort": "Low",
+     "surface": "Homepage",
+     "verify_check": "View source / no-JS render shows the intro paragraph visible."
+    }
+   ]
+  },
+  {
+   "name": "Schema / Structured Data",
+   "score": 70,
+   "weight": 10,
+   "what_works": [
+    "All 140 pages' JSON-LD parses; @context https://schema.org; absolute URLs; no placeholder text.",
+    "Consistent entity hub: #organization, #website, #office-delhi (ProfessionalService with geo, hasMap, openingHours matching /contact), founder Person @id reused as BlogPosting author with sameAs LinkedIn/YouTube.",
+    "No self-serving AggregateRating/Review markup despite testimonials.",
+    "FAQPage text matches visible text on every page checked (640/640).",
+    "BlogPosting includes datePublished/dateModified, speakable, breadcrumb; BreadcrumbList present on 136 pages; Service nodes on service and industry pages."
+   ],
+   "findings": [
+    {
+     "title": "BreadcrumbList repeats 'Home' twice on 69 pages",
+     "severity": "Medium",
+     "description": "e.g. /case-studies/florida-hvac-65k-cash-collected: position 1 'Home' -> https://www.qualifiedleadsx.com, position 2 'Home' -> https://www.qualifiedleadsx.com/, then 'Case Studies', then page. Same pattern on all case studies, compare pages, benchmarks children, /b2b-appointment-setting, /crm-automation, /final-expense-leads, newer /for/* pages (69 of 140 sampled).",
+     "recommendation": "Generate breadcrumbs from a single source: Home (no trailing-slash duplicate) -> section -> page. See fixes/schema-breadcrumb-case-study.jsonld.",
+     "effort": "Low",
+     "surface": "Breadcrumb component",
+     "verify_check": "Rich Results Test: no repeated item; JSON-LD has unique names/URLs per position."
+    },
+    {
+     "title": "Duplicate, unlinked and fictional Organization nodes in author/publisher",
+     "severity": "Medium",
+     "description": "Case studies and compare pages: Article author and publisher are inline {'@type':'Organization','name':'QualifiedLeadsX'} without @id (52 such nodes on 18 pages), creating a second, contentless QualifiedLeadsX entity beside https://www.qualifiedleadsx.com/#organization. All 36 blog posts list a second author of type Organization named 'QualifiedLeadsX(TM) Research Team' (18), 'Strategy Team' (6), 'Sales Leadership' (4), 'Operations Team' (3), 'Funnel Engineering Team', 'Copywriting Team'; 3 posts list 'Gaurav Kapoor' as both Person and Organization. Blog publisher node repeats the full Organization (name, logo, sameAs) inline with the same @id; its sameAs list differs from the sitewide node (omits Google Maps CID and Facebook group).",
+     "recommendation": "author: [{'@id':'https://www.qualifiedleadsx.com/about#founder'}] (add real Person nodes for other named writers); publisher: {'@id':'https://www.qualifiedleadsx.com/#organization'}. Remove 'Team' organizations from author.",
+     "effort": "Low",
+     "surface": "Article/BlogPosting templates",
+     "verify_check": "Only one Organization entity named QualifiedLeadsX per page graph; no Organization in author arrays."
+    },
+    {
+     "title": "Article on 18 pages has no datePublished/dateModified (4 also no image)",
+     "severity": "Medium",
+     "description": "All 14 /case-studies/* and 4 /compare/* (appointment-setter-vs-va, done-for-you-vs-done-with-you-lead-generation, meta-ads-vs-google-ads-high-ticket, qualifiedleadsx-alternatives) emit Article without dates; separate WebPage node carries dateModified (e.g. 2026-11-30) instead.",
+     "recommendation": "Add datePublished (original result date) and dateModified to the Article node, and show the date visibly. Add image to the 4 compare Articles.",
+     "effort": "Low",
+     "surface": "Case study and compare templates",
+     "verify_check": "Rich Results Test Article: no missing-date warnings."
+    },
+    {
+     "title": "VideoObject uploadDate is a placeholder on 85 of 88 videos",
+     "severity": "Medium",
+     "description": "85 VideoObject nodes use uploadDate '2026-09-15T00:00:00+00:00' (homepage training ItemList, testimonial ItemList, case-study videos), including testimonials whose descriptions reference earlier campaigns; only 3 have distinct dates (2025-06-12, 2025-06-16, 2026-11-14).",
+     "recommendation": "Use each video's real first-publication date (Instagram/YouTube post date or file date); omit the video from markup if unknown.",
+     "effort": "Low",
+     "surface": "Video data source",
+     "verify_check": "uploadDate values vary and match the original posts."
+    },
+    {
+     "title": "Organization sameAs mixes the founder's personal profile and unverified directory profiles",
+     "severity": "Low",
+     "description": "Sitewide Organization sameAs includes https://www.linkedin.com/in/gauravecom/ (a person) and https://www.facebook.com/groups/qualifiedleadsx (a group), plus Clutch, Crunchbase, Trustpilot, Sortlist and AgencySpotter URLs that could not be verified from this environment.",
+     "recommendation": "Keep the LinkedIn /in/ URL on the Person node only; add a LinkedIn company page if one exists. Keep only directory profiles that resolve and are claimed.",
+     "effort": "Low",
+     "surface": "Organization node",
+     "verify_check": "Each sameAs URL returns 200 and represents the organization."
+    },
+    {
+     "title": "Two page nodes with one @id and different types on 16 pages",
+     "severity": "Low",
+     "description": "/contact: WebPage and ContactPage both '@id ...contact#webpage'; /services: CollectionPage + WebPage; /about/gaurav-kapoor: ProfilePage (#profile) + WebPage (#webpage); also /appointment-setting, /benchmarks, /blog, /book-your-call, /case-studies, /for, /for/agencies, /for/coaches, /for/consultants, /mastermind, /meta-ads-agency, /tools, /tools/lead-scoring-template.",
+     "recommendation": "Emit one page node per URL with the most specific type (ContactPage, CollectionPage, ProfilePage) and put dateModified/breadcrumb on it.",
+     "effort": "Low",
+     "surface": "Page-level schema component",
+     "verify_check": "Exactly one WebPage-family node per URL."
+    },
+    {
+     "title": "FAQPage on 131 of 140 pages (640 Q&As): no rich-result benefit and repeats unsupported claims",
+     "severity": "Info",
+     "description": "Google retired FAQ rich results for all sites on 7 May 2026. All FAQ text matches visible text (good). Some FAQ answers carry claims flagged in content.md, e.g. homepage 'Do you guarantee results? Yes. Every engagement comes with a 90-day written guarantee' (Terms: 'Certain engagements'), /case-studies/Dd9D3rnSCMT answer 'While most people are complaining about rising lead costs...'.",
+     "recommendation": "No urgency to remove. Prioritise keeping FAQ answers accurate; consider trimming FAQPage to pages where Q&A is the main content.",
+     "effort": "Low",
+     "surface": "FAQ component",
+     "verify_check": "FAQ answers align with Terms and facts register."
+    },
+    {
+     "title": "Dataset markup on benchmark pages lacks provenance fields",
+     "severity": "Low",
+     "description": "5 Dataset nodes (/benchmarks/close-rate, /cost-per-booked-call, /cost-per-lead-by-industry, /meta-ads-cpm, /show-rate): missing license, temporalCoverage, distribution; 2 also missing creator. The underlying figures have no methodology (see content C1/C2).",
+     "recommendation": "Add creator {'@id':'#organization'}, temporalCoverage, variableMeasured, measurementTechnique and license once the methodology is published; otherwise remove Dataset and keep Article/WebPage.",
+     "effort": "Low",
+     "surface": "Benchmarks",
+     "verify_check": "Dataset passes Google Dataset Search validation with methodology linked."
+    },
+    {
+     "title": "Minor entity inconsistencies",
+     "severity": "Low",
+     "description": "Homepage WebPage name 'Lead Generation Agency for High-Ticket Offers - QualifiedLeadsX' differs from the title 'Done-for-You Lead Generation and Appointments | QLX'; WebPage @id 'https://www.qualifiedleadsx.com/' vs url without trailing slash. Organization.address is the Sheridan, WY legal address while the ProfessionalService department is New Delhi; this mirrors the visible About page (fine) but label the WY address as registered address in visible text. Offer nodes in hasOfferCatalog have priceCurrency but no price (custom quote) - acceptable, no rich result targeted.",
+     "recommendation": "Generate WebPage.name from the page title; normalise URL form in @id and url.",
+     "effort": "Low",
+     "surface": "Homepage schema",
+     "verify_check": "WebPage.name equals <title> sans suffix."
+    }
+   ]
+  },
+  {
+   "name": "Performance (CWV)",
+   "score": 68,
+   "weight": 10,
+   "what_works": [
+    "CLS is 0 on every Lighthouse run and every Playwright page load (5 pages)",
+    "TTFB is fast (226-259 ms in Lighthouse): static prerendered HTML served from cache (x-nextjs-cache: HIT, s-maxage=31536000)",
+    "HTML compresses well (541 KB to 64.5 KB on /), and text compression, minification, legacy-JS and duplicated-JS audits all pass",
+    "The homepage LCP resource is a small (31 KB) WebP that is preloaded with fetchPriority=high and a mobile media query",
+    "Static assets are immutable and cached for 1 year (uses-long-cache-ttl passes); offscreen images are lazy-loaded (offscreen-images passes)",
+    "AVIF/WebP is enabled for next/image; font-display passes",
+    "Inner service pages are much lighter than the homepage (512 KiB vs 885 KiB, about 1,500 vs 3,500 DOM nodes)"
+   ],
+   "findings": [
+    {
+     "title": "Homepage mobile LCP needs improvement and TBT is high (lab)",
+     "severity": "High",
+     "description": "Lighthouse mobile on /: performance 64 and 61; LCP 3,532 and 3,668 ms (needs improvement band 2.5-4.0 s); TBT 948 and 1,050 ms; FCP 2,437 and 2,423 ms; Speed Index 4,515 and 4,659 ms; TTI 6,710 and 6,628 ms; CLS 0. The LCP resource (hero-wave-mobile.webp, 31 KB) is preloaded with high priority, and TTFB is 227 ms, so most of the LCP time is render delay behind main-thread work, not image download. LCP subparts could not be computed because the Lighthouse trace audit errored.",
+     "recommendation": "Cut the main-thread work before first render (next findings): load GSAP, three.js and Lenis only after LCP or user interaction (dynamic import with ssr:false plus requestIdleCallback or IntersectionObserver), or drop them on mobile. Consider making the hero a plain <img>/next/image with priority rather than a CSS background on a sticky h-screen 'Flowscroll' container, so it can paint before the scroll-animation JS hydrates.",
+     "effort": "Medium (1-3 days)",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lighthouse mobile on / (median of 3 or more runs): LCP 2.5 s or less, TBT 200 ms or less; then CrUX LCP p75 once data exists"
+    },
+    {
+     "title": "Heavy animation libraries ship on every page: three.js, Lenis and GSAP",
+     "severity": "High",
+     "description": "package.json depends on three@0.143, lenis, gsap and motion. The live chunk /_next/static/chunks/1494-0cd79416a5968d32.js (104,165 bytes transfer, the largest script) contains three.js and Lenis and loads on both / and /appointment-setting. Chunk c15bf2b0-bfa95b308e62c6cc.js (GSAP) costs 2,211 ms of CPU on / and 2,157 ms on /appointment-setting (bootup-time). Total script transfer is about 382-385 KB on both pages (23-24 requests). Unused JS flagged: chunk 3873 wastes 24 KB on / and 38 KB on /appointment-setting.",
+     "recommendation": "Scope three.js to the one component that needs it via next/dynamic so it is not in a shared chunk. Replace Lenis smooth-scroll on touch devices (native scrolling is better for INP and scroll jank). Replace simple GSAP reveals with CSS transitions or animation-timeline, or with the already-installed motion library, but not both. Run `next build` with @next/bundle-analyzer to confirm which routes pull 1494 and c15bf2b0.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lighthouse: total JS transfer under about 250 KB on /appointment-setting; chunk with 'three' absent from pages without 3D"
+    },
+    {
+     "title": "Main-thread work of 3-10 s on mobile, dominated by script, style and layout",
+     "severity": "High",
+     "description": "mainthread-work-breakdown on / run 1: Script Evaluation 3,083 ms, Other 2,556 ms, Style & Layout 2,513 ms, Rendering 604 ms (total 9,001 ms; run 2 10,109 ms). /appointment-setting: 6,436 ms and 3,097 ms. Longest task: 841 ms from chunk 1255-31f47ebe9b12c7e5.js on /. Homepage DOM is 3,528 nodes (Lighthouse) with 303 inline SVGs and 90 images, which drives the 2.5 s style and layout cost. /appointment-setting run variance (TBT 531 vs 82 ms) shows CPU noise in the test container, so treat single runs with caution.",
+     "recommendation": "Shrink the homepage DOM: collapse duplicated logo-marquee and testimonial sets (render one copy and animate with CSS), use an SVG sprite instead of 303 inline SVGs, lazy-render below-fold sections (content-visibility: auto on long sections, or client components that mount on intersection). Avoid layout-triggering scroll handlers (sticky h-screen sections driven by JS).",
+     "effort": "Medium-High",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lighthouse mainthread-work-breakdown under about 4 s and dom-size under about 1,500-2,000 on /"
+    },
+    {
+     "title": "FCP about 2.4 s on mobile across both pages",
+     "severity": "Medium",
+     "description": "FCP 2,377-2,437 ms on all 4 runs despite TTFB of 226-259 ms. Each page loads one render-blocking stylesheet /_next/static/css/30445ed76bb471de.css (22.4 KB transfer, VeryHigh priority). The Lighthouse render-blocking audit errored, so its exact blocking time is unknown.",
+     "recommendation": "Test Next's experimental inlineCss (or critters-style critical CSS) for the 22 KB Tailwind bundle, and confirm fonts use next/font with display:swap (font-display audit passed). Keep the GTM preload (<link rel=preload ... gtag/js>) but make sure gtag runs with strategy='afterInteractive' or 'lazyOnload'; preloading a third-party script competes with the hero for bandwidth.",
+     "effort": "Low-Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lighthouse FCP 1.8 s or less on mobile"
+    },
+    {
+     "title": "Homepage preloads assets that are not the LCP element",
+     "severity": "Medium",
+     "description": "Homepage <head> preloads (a) the header logo /_next/image?url=/images/qualified-leadsx.webp at w=1080 (1x) and w=2048 (2x), although it renders at h-4/h-5 (16-20 px tall, intrinsic 1000x444); (b) a third-party image https://img.youtube.com/vi/e5za2tPu7ZI/maxresdefault.jpg (the VSL cover, a raw <img> below the hero, and the largest YouTube thumbnail size); (c) the gtag script. /appointment-setting preloads appointment-setting-hero.jpg (mobile picks w=750, 29 KB), but its LCP is a text paragraph.",
+     "recommendation": "Remove `priority` from the header logo or give it `sizes='120px'` (or set width/height to its real rendered size) so it fetches about 200-300 px wide. Drop the YouTube thumbnail preload and use a self-hosted, sized WebP/AVIF poster through next/image with lazy loading (or a lite-youtube facade). Keep the hero-wave-mobile.webp preload, which is correct.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "View-source of / shows a single image preload (the hero); Lighthouse network shows the logo under about 10 KB"
+    },
+    {
+     "title": "Video poster JPGs are not optimized (about 109 KiB savings on the homepage)",
+     "severity": "Medium",
+     "description": "Lighthouse modern-image-formats on /: 109 KiB potential savings from raw JPG posters that bypass next/image: /testimonials/69624f63f8a93b76e0751a55-poster.jpg (101,606 bytes transfer, 40.5 KB savings), /training/fb-agency-client-256-to-4k-poster.jpg (76,278 bytes), /training/fb-mva-agency-deep-dive-poster.jpg (47,523 bytes), /training/DPHgI7fEuIA-poster.jpg (45,390 bytes), /training/fb-dwy-client-reaction-poster.jpg. Images make up 436 KB of the 885 KiB homepage total (20 requests).",
+     "recommendation": "Convert the posters to AVIF/WebP at the displayed size (about 400-800 px wide), or render them through next/image (AVIF/WebP is already enabled in next.config.ts). Use preload='none' on the <video> elements.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lighthouse modern-image-formats passes; homepage image bytes under about 250 KB"
+    },
+    {
+     "title": "/appointment-setting LCP is just above 2.5 s; hero image slightly oversized",
+     "severity": "Low",
+     "description": "/appointment-setting: performance 78 and 91, LCP 2,807 and 2,746 ms (just above the 2.5 s good threshold), TBT 531 and 82 ms, CLS 0, 512 KiB transfer. uses-responsive-images flags 17 KiB.",
+     "recommendation": "The same JS reductions as on the homepage will bring LCP under 2.5 s, because the LCP is text and waits on the main thread. Tighten `sizes` on the hero image.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lighthouse LCP 2.5 s or less on /appointment-setting"
+    },
+    {
+     "title": "Real-world performance not measured: no field data, third-party tags blocked in the lab",
+     "severity": "Info",
+     "description": "No CrUX/PSI data was available. The lab runs could not load www.googletagmanager.com (gtag G-QQLRYFBWPL), connect.facebook.net (fbevents.js) or img.youtube.com (the sandbox egress proxy refused them, status -1), so third-party CPU and bytes are missing from every number above. Real-user TBT/INP and LCP will likely be somewhat worse.",
+     "recommendation": "Check CrUX in PageSpeed Insights or Search Console's Core Web Vitals report for origin and URL-level LCP, INP and CLS at p75. Load the Meta Pixel and gtag through Partytown or with strategy='lazyOnload' where attribution allows.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "PageSpeed Insights field section for https://www.qualifiedleadsx.com/ shows p75 LCP, INP and CLS"
+    }
+   ]
+  },
+  {
+   "name": "AI Search Readiness",
+   "score": 68,
+   "weight": 10,
+   "what_works": [
+    "Content is server-rendered (3,698 words without JS) and served as Markdown via Accept: text/markdown with Vary: Accept, plus .md siblings",
+    "robots.txt has named groups for every major search and AI crawler with Content-Signal search=yes, ai-input=yes, ai-train=no; no search crawler blocked",
+    "Googlebot, OAI-SearchBot, ChatGPT-User, Claude-SearchBot, PerplexityBot and Google-Extended all receive 200",
+    "Key pages open with a 'Short answer' block (40-70 words), question H2s, comparison tables, a 'By ... led by Gaurav Kapoor' byline and 'Last updated November 30, 2026'",
+    "Original first-party benchmark data with a source line and explicit citation permission",
+    "Organization schema with legalName, founder, sameAs, foundingDate; separate ProfessionalService for New Delhi office; VideoObject and FAQPage",
+    "llms.txt (15.6 KB) and llms-full.txt present; no hidden or AI-directed manipulative instructions found in llms files or homepage",
+    "Crawl: 162 pages all 200, no ai_directive_pages, no broken links",
+    "Lighthouse 13.5.0 Agentic Browsing 3/3 (mobile): accessibility tree clean, CLS 0, llms.txt valid",
+    "Server-rendered HTML, real buttons/anchors, 68 landmarks, no div-onclick widgets, all inputs labelled",
+    "Markdown content negotiation with Vary: Accept and .md siblings",
+    "Content-Signal in every robots group; private paths (/api/, /mcp) not relied on for security",
+    "Working, read-only, unauthenticated MCP server with server card; WebMCP booking tool navigates rather than submitting on the user's behalf",
+    "Real 404s for unknown URLs (no catch-all 200)"
+   ],
+   "findings": [
+    {
+     "title": "Bingbot and Applebot user agents receive HTTP 403 on every URL, including robots.txt and sitemap.xml",
+     "severity": "High",
+     "description": "curl with bingbot/2.0 UA: / 403, /llms.txt 403, /benchmarks/cost-per-booked-call 403, /robots.txt 403, /sitemap.xml 403 (787-byte Hostinger LiteSpeed 'Access to this resource on the server is denied!'). Applebot UA identical. Googlebot, OAI-SearchBot, PerplexityBot, ClaudeBot get 200. Tests used unverified UA strings from a non-vendor IP.",
+     "recommendation": "In hPanel (Security / bot protection) or via Hostinger support, allow verified Bingbot, adidxbot and Applebot (verify by reverse DNS/IP list, not UA). Then confirm with Bing Webmaster Tools URL Inspection 'Live URL' and Crawl Control. ChatGPT search and Copilot depend on Bing's index; Applebot feeds Siri/Spotlight.",
+     "effort": "Low (settings/support ticket)",
+     "surface": "Hosting (Hostinger hPanel)",
+     "verify_check": "BWT Live URL inspection returns 200 for /, /robots.txt, /llms.txt; re-run the UA matrix (bingbot, Applebot rows)."
+    },
+    {
+     "title": "Brand searches do not return qualifiedleadsx.com; only thin directory profiles appear",
+     "severity": "High",
+     "description": "WebSearch 'QualifiedLeadsX' and 'QualifiedLeadsX reviews': top sources agencyspotter.com and techbehemoths.com; domain not cited; 'site:qualifiedleadsx.com' returned no pages from the domain. 0/4 category and use-case queries mention the brand.",
+     "recommendation": "Treat as an entity-authority gap: submit sitemap in Bing Webmaster Tools and IndexNow once GEO-01 is fixed; earn mentions on pages that already rank for category queries (Clutch/DesignRush appointment-setting lists, roundup articles like those cited); publish the benchmark data as a citable study that others reference.",
+     "effort": "Medium-High (ongoing)",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Re-run the same 6 queries on 2027-01-05; target appeared=true and domain_cited=true for both brand queries."
+    },
+    {
+     "title": "No public reviews anywhere; review searches surface lookalike companies",
+     "severity": "High",
+     "description": "Agency Spotter 0 reviews/0.0; TechBehemoths no reviews; Trustpilot sameAs profile not surfaced; search returns Trustpilot pages for qclleads.com and buyqualifiedleads.com.",
+     "recommendation": "Collect verified reviews from real clients on Clutch (verified interviews), Trustpilot and Google Business Profile; never incentivise or fabricate. Link these profiles from /about and the case studies.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Search 'QualifiedLeadsX reviews' returns a profile with >0 reviews."
+    },
+    {
+     "title": "Conflicting location facts across profiles (New York vs New Delhi vs Wyoming)",
+     "severity": "Medium",
+     "description": "Agency Spotter (per search summary) lists New York primary location; site schema lists New Delhi office and Sheridan WY registered address; llms.txt says the company has no offices in US city-page locations. AI summary concluded 'actual base is unclear'.",
+     "recommendation": "Edit Agency Spotter (and any other directory) so locations read: office New Delhi, India; registered address Ecom Expertz LLC, Sheridan WY; serves US/UK/CA/AU remotely. Use the same wording everywhere.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Brand WebSearch summary no longer mentions New York."
+    },
+    {
+     "title": "Cost-per-appointment figures conflict across key pages",
+     "severity": "Medium",
+     "description": "llms.txt and /compare/pay-per-lead-vs-pay-per-appointment: '$4.81 to $45 per booked appointment'; /benchmarks/cost-per-booked-call: '$90 and $180' average. The benchmarks page answer block and table also disagree ($120-160 vs $120-165; $180-280 vs $175-240/$240-380).",
+     "recommendation": "Scope each figure in the sentence AI will quote (e.g. 'local home-service campaigns: $4.81-$45; high-ticket $3K-$25K offers: $90-$180'). Make the benchmarks answer block match its own table exactly.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep both pages and llms.txt for the ranges; numbers identical and scoped."
+    },
+    {
+     "title": "Headline claims an AI could misquote as a guarantee",
+     "severity": "Low",
+     "description": "Homepage hero: 'Double Your Revenue Within The Next 90 Days Or We'll Continue Working For You At No Management Fee Until We Do.' Elsewhere the guarantee is tied to 'mutually agreed growth milestones'. Homepage also says 'we consistently scale agency owners and coaches past $100K/month' without a source.",
+     "recommendation": "Align the hero with the written guarantee wording; link the $100K/month claim to a case study or remove it.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Homepage hero text matches llms.txt guarantee line."
+    },
+    {
+     "title": "Entity profiles incomplete: no LinkedIn company page, founder name ambiguous",
+     "severity": "Medium",
+     "description": "sameAs lists only the founder's personal LinkedIn (/in/gauravecom). 'QualifiedLeadsX Gaurav Kapoor' search returns ~10 unrelated Gaurav Kapoor profiles. No Wikidata, Reddit or YouTube mentions found.",
+     "recommendation": "Create a LinkedIn company page and add it to sameAs; make the founder's LinkedIn headline name QualifiedLeadsX; add TechBehemoths to sameAs if claimed; put the YouTube channel link in every video description back to the canonical domain.",
+     "effort": "Low-Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Brand+founder search returns the right LinkedIn profile."
+    },
+    {
+     "title": "GPTBot UA rate-limited (429) on all content",
+     "severity": "Info",
+     "description": "GPTBot/1.3 UA: 429 with empty body on /, /llms.txt, deep page; robots.txt 200. robots.txt + Content-Signal say ai-train=no, so this matches stated policy. Does not affect ChatGPT Search (OAI-SearchBot 200).",
+     "recommendation": "None needed if training opt-out is intended; otherwise allow in Hostinger bot protection. Prefer a 403 or robots Disallow over 429 for a deliberate block so the signal is unambiguous.",
+     "effort": "Low",
+     "surface": "Hosting",
+     "verify_check": "UA matrix GPTBot row."
+    },
+    {
+     "title": "Off-site profiles could not be verified from this session",
+     "severity": "Info",
+     "description": "clutch.co, crunchbase.com, trustpilot.com, sortlist.com, agencyspotter.com, youtube.com, linkedin.com, maps.google.com failed DNS (session network allowlist); Facebook/Instagram return login walls.",
+     "recommendation": "Owner should manually confirm each sameAs URL loads, shows 'QualifiedLeadsX', the same description, and links to https://www.qualifiedleadsx.com.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Manual check of 11 sameAs URLs."
+    },
+    {
+     "title": "WAF returns 403 to bingbot and Applebot user agents and 429 to GPTBot",
+     "severity": "High",
+     "description": "Hostinger LiteSpeed 403 (787 bytes) on /, /robots.txt, /llms.txt, deep page for bingbot/2.0 and Applebot UAs; GPTBot/1.3 gets 429 on content, 200 on robots.txt. Unverified traffic only.",
+     "recommendation": "Allow verified search bots (reverse DNS / published IP ranges) in Hostinger bot protection; keep GPTBot block only if intended (ai-train=no). Confirm in BWT Live URL test and server logs.",
+     "effort": "Low",
+     "surface": "Hosting",
+     "verify_check": "agentic_check.py --ua-matrix plus curl matrix; BWT Live URL 200."
+    },
+    {
+     "title": "WebMCP registered only on legacy navigator.modelContext",
+     "severity": "Low",
+     "description": "agentic_check webmcp-entry-point: navigator_modelContext true, document_modelContext false.",
+     "recommendation": "Feature-detect document.modelContext first and fall back to navigator.modelContext. WebMCP is a draft (vendor matrix dates apply); optional enhancement.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "agentic_check.py webmcp-entry-point = pass."
+    },
+    {
+     "title": "/mcp tools lack annotations",
+     "severity": "Low",
+     "description": "tools/list response has no annotations field; WebMCP copies set readOnlyHint true.",
+     "recommendation": "Add annotations {readOnlyHint:true, openWorldHint:false} to the three server tools so MCP clients can skip confirmation prompts safely.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "POST tools/list shows annotations."
+    },
+    {
+     "title": "llms.txt format hygiene",
+     "severity": "Info",
+     "description": "Lighthouse pass; format_notes: duplicate link (line 41 repeats line 31), items with link not at start (lines 42, 43, 47), list items without links in H2 sections (44, 48), malformed bare URL line 49.",
+     "recommendation": "Start each H2 list item with [name](url); move prose into the preamble before the first H2.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "agentic_check.py llms-txt format_notes empty."
+    },
+    {
+     "title": "Lighthouse desktop and WebMCP tool audits not measured",
+     "severity": "Info",
+     "description": "PSI quota 429; headless Chrome 158 exposed no WebMCP API so webmcp-registered-tools was N/A.",
+     "recommendation": "Re-run lighthouse_agentic.py --strategy both with a Google API key, and in a WebMCP-enabled Chrome, to list registered tools.",
+     "effort": "Low",
+     "surface": "Audit tooling",
+     "verify_check": "lighthouse_agentic.py output."
+    }
+   ]
+  },
+  {
+   "name": "Images",
+   "score": 84,
+   "weight": 5,
+   "what_works": [
+    "All 94 unique content images have alt text; tracking pixel correctly uses alt=''",
+    "AVIF served via next/image (103 probed) and WebP for static assets; no probed image over 200 KB",
+    "srcset + sizes on next/image components; native loading=lazy + decoding=async below the fold",
+    "Hero image preloaded with fetchPriority=high; lab CLS 0",
+    "Descriptive alts on people/funnel screenshots (e.g. 'Jason - Roofing Ads funnel screenshot'); og:image 1200x630 with og:image:alt"
+   ],
+   "findings": [
+    {
+     "title": "Generic numbered alt text on proof screenshots",
+     "severity": "Low",
+     "description": "9 images alt='Verified client output screenshot 1'..'9' (/QualifiedScreenshots/web/client-result-0N.webp); also 'Client funnel preview', 'Performance snapshot'.",
+     "recommendation": "Describe what each screenshot shows, e.g. 'Meta Ads Manager: 453 med spa appointments at $22.93 cost per result'. Gives image search and AI multimodal systems the fact, not a label.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "parse_html.py: no alt matching 'screenshot \\d+'."
+    },
+    {
+     "title": "Alt text written in Unicode math-bold characters",
+     "severity": "Low",
+     "description": "/case-studies: alt '\ud835\udc6f\ud835\udc90\ud835\udc98 \ud835\udc82 \ud835\udc7a\ud835\udc8a\ud835\udc8e\ud835\udc91\ud835\udc8d\ud835\udc86 \ud835\udc6d\ud835\udc96\ud835\udc8f\ud835\udc8f\ud835\udc86\ud835\udc8d \ud835\udc6b\ud835\udc86\ud835\udc8d\ud835\udc8a\ud835\udc97\ud835\udc86\ud835\udc93\ud835\udc86\ud835\udc85 \ud835\udc82 20.3\ud835\udc7f \ud835\udc79\ud835\udc76\ud835\udc68\ud835\udc7a...' (copied from an Instagram caption). Screen readers read each glyph as a math symbol; search engines may not normalise it.",
+     "recommendation": "Normalise to plain text (NFKC) when importing captions into alt/titles; also review other caption-derived alts that open with hooks like 'Alright, this is wild...'.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "No characters in U+1D400-U+1D7FF in alt attributes."
+    },
+    {
+     "title": "Third-party YouTube thumbnail preloaded on homepage without dimensions",
+     "severity": "Low",
+     "description": "<link rel=preload as=image href=https://img.youtube.com/vi/e5za2tPu7ZI/maxresdefault.jpg>; <img> has no width/height/loading. Size not verifiable (host blocked here); maxresdefault JPEGs are typically large and not AVIF/WebP.",
+     "recommendation": "Self-host the VSL poster as AVIF/WebP via next/image with explicit sizes, or use i.ytimg.com/vi_webp/<id>/hqdefault.webp; drop the preload unless it is the LCP element on desktop.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lighthouse LCP element and 'Properly size images' audits."
+    },
+    {
+     "title": "Plain <img> elements without width/height on homepage marquee",
+     "severity": "Info",
+     "description": "18 /images2/random/cropped/*.webp images (9 duplicated for marquee) lack width/height; parents are sized (h-full w-full) and Lighthouse lab CLS = 0.",
+     "recommendation": "Add width/height (or aspect-ratio) for robustness; mark the duplicated marquee copies aria-hidden with alt='' so screen readers do not read each image twice.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "parse_html.py no_dims count on /."
+    },
+    {
+     "title": "Very wide srcset candidates (w=3840) for card thumbnails",
+     "severity": "Info",
+     "description": "Case-study card images expose srcset up to w=3840 (largest probed 146 KB AVIF). With sizes set, browsers pick smaller candidates, so real transfer is lower.",
+     "recommendation": "Constrain next.config images.deviceSizes / imageSizes for card components to the maximum rendered width x2.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Network panel on /case-studies at 1440px."
+    }
+   ]
+  }
+ ],
+ "keyword_opportunities": {
+  "data_source": "WebSearch (zero-paid-tool fallback)",
+  "items": [
+   {
+    "keyword": "appointment setting services",
+    "cluster": "appointment setting",
+    "intent": "commercial",
+    "est_difficulty": "High",
+    "opportunity": "Low (short term)",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "directory/listicle-dominated",
+     "vendor service pages minority"
+    ],
+    "recommended_action": "Keep service page; earn placement on Clutch/DesignRush/BND/Belkins-style listicles that hold the SERP",
+    "target_url": "https://www.qualifiedleadsx.com/appointment-setting",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "lead generation agency",
+    "cluster": "lead generation",
+    "intent": "commercial",
+    "est_difficulty": "Very high",
+    "opportunity": "Low (short term)",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "directory/listicle-dominated",
+     "Upwork/Clutch/DesignRush"
+    ],
+    "recommended_action": "Retitle page to the target term (currently 'Customer Acquisition Agency'); pursue listicle inclusion",
+    "target_url": "https://www.qualifiedleadsx.com/lead-generation-agency",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "facebook ads agency",
+    "cluster": "paid social",
+    "intent": "commercial",
+    "est_difficulty": "Very high",
+    "opportunity": "Low (short term)",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "directory/listicle-dominated",
+     "WebFX/HawkSEM service pages"
+    ],
+    "recommended_action": "Add 'Facebook Ads Agency' to title/H1 of /meta-ads-agency (currently Meta-only wording)",
+    "target_url": "https://www.qualifiedleadsx.com/meta-ads-agency",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "pay per appointment lead generation",
+    "cluster": "pricing models",
+    "intent": "commercial/informational",
+    "est_difficulty": "Medium-high",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "guides/glossaries dominate",
+     "Belkins holds 4 results"
+    ],
+    "recommended_action": "Expand /pay-per-appointment with a definition/billing-rules/pros-cons/pricing explainer section",
+    "target_url": "https://www.qualifiedleadsx.com/pay-per-appointment",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "how much do appointment setting services cost",
+    "cluster": "pricing models",
+    "intent": "commercial investigation",
+    "est_difficulty": "Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "cost guides",
+     "Belkins/SalesBread/Martal/Instantly guides"
+    ],
+    "recommended_action": "Create dedicated cost guide (gap: only lead-gen-agency cost post exists)",
+    "target_url": "NEW: /blog/appointment-setting-cost",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "appointment setting pricing models",
+    "cluster": "pricing models",
+    "intent": "commercial investigation",
+    "est_difficulty": "Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "vendor guides"
+    ],
+    "recommended_action": "Merge into the appointment setting cost guide",
+    "target_url": "NEW: /blog/appointment-setting-cost",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "lead generation vs appointment setting",
+    "cluster": "appointment setting",
+    "intent": "informational",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium-high",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "vendor guides (Abstrakt, SalesRoads, Belkins, Prospeo)"
+    ],
+    "recommended_action": "New comparison page under /compare",
+    "target_url": "NEW: /compare/lead-generation-vs-appointment-setting",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "pay per lead vs pay per appointment",
+    "cluster": "pricing models",
+    "intent": "commercial investigation",
+    "est_difficulty": "Medium-low",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "vendor guides"
+    ],
+    "recommended_action": "Existing page has only 3 internal inlinks and 896 words; deepen and link from /pay-per-appointment and /pricing",
+    "target_url": "https://www.qualifiedleadsx.com/compare/pay-per-lead-vs-pay-per-appointment",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "exclusive hvac leads",
+    "cluster": "hvac",
+    "intent": "transactional",
+    "est_difficulty": "Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "lead vendors",
+     "pages.dev/parasite pages",
+     "radio-station parasite pages"
+    ],
+    "recommended_action": "Strengthen /hvac-leads with cost-per-booked-install data and HVAC case study proof",
+    "target_url": "https://www.qualifiedleadsx.com/hvac-leads",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "exclusive vs shared hvac leads",
+    "cluster": "hvac",
+    "intent": "commercial investigation",
+    "est_difficulty": "Low-medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "vendor blogs (Elevarus)"
+    ],
+    "recommended_action": "Add HVAC section/table to exclusive-vs-shared compare page",
+    "target_url": "https://www.qualifiedleadsx.com/compare/exclusive-vs-shared-leads",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "how much do hvac leads cost",
+    "cluster": "hvac",
+    "intent": "commercial investigation",
+    "est_difficulty": "Low-medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "vendor cost guides"
+    ],
+    "recommended_action": "Existing post; add internal links from /hvac-leads and /for/hvac",
+    "target_url": "https://www.qualifiedleadsx.com/blog/how-much-do-hvac-leads-cost",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "facebook ads for hvac companies",
+    "cluster": "hvac",
+    "intent": "commercial investigation",
+    "est_difficulty": "Low",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [],
+    "recommended_action": "Existing post; link to Florida HVAC case study",
+    "target_url": "https://www.qualifiedleadsx.com/blog/facebook-ads-for-hvac-companies",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "exclusive mortgage leads",
+    "cluster": "mortgage",
+    "intent": "transactional",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "LeadPops, bntouch, Elevarus vendor pages"
+    ],
+    "recommended_action": "Add evaluation checklist + cost-per-funded-loan math",
+    "target_url": "https://www.qualifiedleadsx.com/mortgage-leads",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "exclusive vs shared mortgage leads",
+    "cluster": "mortgage",
+    "intent": "commercial investigation",
+    "est_difficulty": "Low-medium",
+    "opportunity": "Medium-high",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "vendor blogs",
+     "trade press (NMP)"
+    ],
+    "recommended_action": "Mortgage-specific section on compare page",
+    "target_url": "https://www.qualifiedleadsx.com/compare/exclusive-vs-shared-leads",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "final expense leads exclusive",
+    "cluster": "insurance",
+    "intent": "transactional",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "Fiverr gigs",
+     "IMO programs (Ritter)"
+    ],
+    "recommended_action": "Add TCPA/exclusivity/refund-terms proof; few strong pages compete",
+    "target_url": "https://www.qualifiedleadsx.com/final-expense-leads",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "lead generation for insurance agents",
+    "cluster": "insurance",
+    "intent": "commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "unknown",
+    "serp_features": [],
+    "recommended_action": "Keep; link to best-leads-for-insurance-agents post",
+    "target_url": "https://www.qualifiedleadsx.com/for/insurance-agencies",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "lead generation for coaches",
+    "cluster": "coaches",
+    "intent": "informational",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "how-to guides dominate (Paperbell, AWeber, GetResponse)"
+    ],
+    "recommended_action": "SERP wants guides: target with /blog/how-to-get-coaching-clients style guide; keep /for/coaches as conversion page",
+    "target_url": "https://www.qualifiedleadsx.com/blog/how-to-get-coaching-clients",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "facebook ads for coaches",
+    "cluster": "coaches",
+    "intent": "commercial investigation",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "unknown",
+    "serp_features": [],
+    "recommended_action": "Consolidate /meta-ads-for-coaches and /blog/meta-ads-for-coaches-guide (likely cannibalising)",
+    "target_url": "https://www.qualifiedleadsx.com/meta-ads-for-coaches",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "belkins alternatives",
+    "cluster": "comparison",
+    "intent": "commercial investigation",
+    "est_difficulty": "Low-medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "G2 compare pages",
+     "vendor vs pages"
+    ],
+    "recommended_action": "New alternatives page (competitors publish vs pages; QLX only has 'qualifiedleadsx alternatives')",
+    "target_url": "NEW: /compare/belkins-alternatives",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "b2b appointment setting vs in-house sdr",
+    "cluster": "appointment setting",
+    "intent": "commercial investigation",
+    "est_difficulty": "Low-medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "unknown",
+    "serp_features": [],
+    "recommended_action": "Existing post; add cost calculator embed",
+    "target_url": "https://www.qualifiedleadsx.com/blog/b2b-appointment-setting-vs-in-house-sdr-teams",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "best appointment setting companies",
+    "cluster": "appointment setting",
+    "intent": "commercial",
+    "est_difficulty": "High",
+    "opportunity": "Low (owned) / High (earned)",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not seen in WebSearch top results",
+    "serp_features": [
+     "directory/listicle-dominated"
+    ],
+    "recommended_action": "Not winnable with own page at AS 2; pitch for inclusion in ranking listicles (Belkins, Inquirer, BND)",
+    "target_url": "EARNED: third-party listicles",
+    "data_source": "websearch_fallback"
+   },
+   {
+    "keyword": "appointment setting for consultants",
+    "cluster": "appointment setting",
+    "intent": "commercial",
+    "est_difficulty": "Low",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "unknown",
+    "serp_features": [],
+    "recommended_action": "Existing page; low word count (917); add case study",
+    "target_url": "https://www.qualifiedleadsx.com/appointment-setting-for-consultants",
+    "data_source": "websearch_fallback"
+   }
+  ]
+ },
+ "paa_and_questions": {
+  "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+  "items": [
+   {
+    "question": "What are appointment setting services?",
+    "source_type": "inferred_question",
+    "intent": "informational",
+    "funnel_stage": "awareness",
+    "answered_on_site": true,
+    "target_url": "https://www.qualifiedleadsx.com/appointment-setting",
+    "serp_format": "paragraph/list",
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)"
+   },
+   {
+    "question": "How much do appointment setting services cost per appointment?",
+    "source_type": "inferred_question",
+    "intent": "commercial",
+    "funnel_stage": "consideration",
+    "answered_on_site": false,
+    "target_url": "NEW: /blog/appointment-setting-cost",
+    "serp_format": "paragraph/list",
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)"
+   },
+   {
+    "question": "Is outsourcing appointment setting worth it?",
+    "source_type": "inferred_question",
+    "intent": "commercial",
+    "funnel_stage": "consideration",
+    "answered_on_site": false,
+    "target_url": "NEW: /blog/appointment-setting-cost",
+    "serp_format": "paragraph/list",
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)"
+   },
+   {
+    "question": "What is the difference between lead generation and appointment setting?",
+    "source_type": "inferred_question",
+    "intent": "informational",
+    "funnel_stage": "awareness",
+    "answered_on_site": false,
+    "target_url": "NEW: /compare/lead-generation-vs-appointment-setting",
+    "serp_format": "paragraph/list",
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)"
+   },
+   {
+    "question": "How does pay per appointment lead generation work?",
+    "source_type": "inferred_question",
+    "intent": "informational",
+    "funnel_stage": "consideration",
+    "answered_on_site": true,
+    "target_url": "https://www.qualifiedleadsx.com/pay-per-appointment",
+    "serp_format": "paragraph/list",
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)"
+   },
+   {
+    "question": "Do you pay per booked appointment or per held (attended) appointment?",
+    "source_type": "inferred_question",
+    "intent": "commercial",
+    "funnel_stage": "decision",
+    "answered_on_site": null,
+    "target_url": "https://www.qualifiedleadsx.com/pay-per-appointment",
+    "serp_format": "paragraph/list",
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)"
+   },
+   {
+    "question": "What counts as a qualified appointment?",
+    "source_type": "inferred_question",
+    "intent": "informational",
+    "funnel_stage": "consideration",
+    "answered_on_site": null,
+    "target_url": "https://www.qualifiedleadsx.com/pay-per-appointment",
+    "serp_format": "paragraph/list",
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)"
+   },
+   {
+    "question": "Pay per lead vs pay per appointment: which is better?",
+    "source_type": "inferred_question",
+    "intent": "commercial",
+    "funnel_stage": "consideration",
+    "answered_on_site": true,
+    "target_url": "https://www.qualifiedleadsx.com/compare/pay-per-lead-vs-pay-per-appointment",
+    "serp_format": "paragraph/list",
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)"
+   },
+   {
+    "question": "Are exclusive leads worth the higher price than shared leads?",
+    "source_type": "inferred_question",
+    "intent": "commercial",
+    "funnel_stage": "consideration",
+    "answered_on_site": true,
+    "target_url": "https://www.qualifiedleadsx.com/compare/exclusive-vs-shared-leads",
+    "serp_format": "paragraph/list",
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)"
+   },
+   {
+    "question": "How much do exclusive HVAC leads cost?",
+    "source_type": "inferred_question",
+    "intent": "commercial",
+    "funnel_stage": "consideration",
+    "answered_on_site": true,
+    "target_url": "https://www.qualifiedleadsx.com/blog/how-much-do-hvac-leads-cost",
+    "serp_format": "paragraph/list",
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)"
+   },
+   {
+    "question": "How much does a Facebook ads agency charge per month?",
+    "source_type": "inferred_question",
+    "intent": "commercial",
+    "funnel_stage": "consideration",
+    "answered_on_site": null,
+    "target_url": "https://www.qualifiedleadsx.com/blog/facebook-ads-agency-vs-in-house-media-buyer",
+    "serp_format": "paragraph/list",
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)"
+   },
+   {
+    "question": "How do I choose a lead generation agency?",
+    "source_type": "inferred_question",
+    "intent": "commercial",
+    "funnel_stage": "consideration",
+    "answered_on_site": false,
+    "target_url": "https://www.qualifiedleadsx.com/lead-generation-agency",
+    "serp_format": "paragraph/list",
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)"
+   },
+   {
+    "question": "Belkins vs Callbox: which is better?",
+    "source_type": "autocomplete_or_forum",
+    "intent": "commercial",
+    "funnel_stage": "decision",
+    "answered_on_site": false,
+    "target_url": "NEW: /compare/belkins-alternatives",
+    "serp_format": "paragraph/list",
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)"
+   },
+   {
+    "question": "Are final expense leads from Fiverr/live transfers legitimate and TCPA compliant?",
+    "source_type": "autocomplete_or_forum",
+    "intent": "commercial",
+    "funnel_stage": "decision",
+    "answered_on_site": false,
+    "target_url": "https://www.qualifiedleadsx.com/final-expense-leads",
+    "serp_format": "paragraph/list",
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)"
+   }
+  ]
+ },
+ "competitor_comparison": {
+  "selection_method": "Domains appearing most often across 13 category WebSearch result sets (appointment setting services, lead generation agency, pay per appointment, facebook ads agency, appointment setting cost, lead gen vs appointment setting) plus owner-named Semrush competitors",
+  "competitors": [
+   {
+    "domain": "belkins.io",
+    "semrush_authority_score": 41,
+    "seen_in": "appointment setting services, pay per appointment (4 URLs), appointment setting cost, lead gen agency (named), lead gen vs appointment setting",
+    "landing_pages": "Dedicated /pay-per-appointment service page + matching blog guide",
+    "depth": "Pricing-models guide, vs pages (belkins-vs-callbox), 'best appointment setting companies' listicle",
+    "proof": "G2 4.8/5 from 93 reviews (per G2 compare page via WebSearch)",
+    "assets": "Serves .md versions of pages (LLM-readable)",
+    "pricing_clarity": "Explains setup fee + per-appointment model publicly"
+   },
+   {
+    "domain": "webfx.com",
+    "semrush_authority_score": null,
+    "seen_in": "lead generation agency (2 URLs), facebook ads agency (2 URLs)",
+    "landing_pages": "Dedicated lead-gen agency and Facebook advertising agency pages",
+    "depth": "Own 'best facebook advertising companies' listicle",
+    "proof": "Cited #1 in third-party listicles",
+    "assets": "n/a observed",
+    "pricing_clarity": "Starting price cited in listicles ($975/month per third-party guide)"
+   },
+   {
+    "domain": "lyfemarketing.com",
+    "semrush_authority_score": 48,
+    "semrush_referring_domains": 10600,
+    "semrush_traffic": 65600,
+    "seen_in": "facebook ads agency listicles (fitsmallbusiness)",
+    "landing_pages": "n/a observed directly",
+    "depth": "n/a",
+    "proof": "Trustpilot 4/5 from 101 reviews",
+    "assets": "n/a",
+    "pricing_clarity": "$650/month cited in listicle"
+   },
+   {
+    "domain": "qualifiedleadsx.com",
+    "semrush_authority_score": 2,
+    "seen_in": "none of the 13 result sets",
+    "landing_pages": "Has pages for every money term (162 URLs) incl. /pay-per-appointment, /appointment-setting",
+    "depth": "Many 650-1,000-word templated industry/city pages",
+    "proof": "Self-published case studies; directory profiles with no reviews observed",
+    "assets": "10 calculators/tools, benchmarks",
+    "pricing_clarity": "Custom quote only; per-call figures ($4.81) repeated sitewide"
+   }
+  ]
+ },
+ "content_gaps": [
+  {
+   "topic": "Appointment setting cost / pricing models guide",
+   "gap_type": "missing page",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Every competitor in the SERP has one (Belkins, SalesBread, Martal, SalesRoads); high commercial intent",
+   "recommended_format": "Cost guide with pricing-model table + calculator embed",
+   "priority": "P1",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Lead generation vs appointment setting",
+   "gap_type": "missing page",
+   "funnel_stage": "awareness",
+   "why_it_matters": "Core category question; 5+ vendor pages rank",
+   "recommended_format": "Comparison page",
+   "priority": "P1",
+   "effort": "Low"
+  },
+  {
+   "topic": "Third-party reviews (Clutch/G2/Trustpilot)",
+   "gap_type": "proof gap",
+   "funnel_stage": "decision",
+   "why_it_matters": "Belkins/Callbox/LYFE show 90-230 reviews; QLX directory profiles show none; listicles select from review platforms",
+   "recommended_format": "Review collection campaign",
+   "priority": "P1",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Listicle/directory inclusion for head terms",
+   "gap_type": "SERP presence gap",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Head-term SERPs are 80%+ listicles/directories; being listed is the only near-term route to those queries",
+   "recommended_format": "Outreach/PR, directory profiles",
+   "priority": "P1",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Competitor alternatives / vs pages (Belkins, Callbox, LYFE)",
+   "gap_type": "missing page",
+   "funnel_stage": "decision",
+   "why_it_matters": "Competitors publish vs pages; lower-difficulty bottom-funnel queries",
+   "recommended_format": "Alternatives pages with honest comparison table",
+   "priority": "P2",
+   "effort": "Low"
+  },
+  {
+   "topic": "Pay-per-appointment explainer depth (booked vs held, qualification criteria, refunds)",
+   "gap_type": "depth gap",
+   "funnel_stage": "consideration",
+   "why_it_matters": "SERP for the term is mostly guides/glossaries",
+   "recommended_format": "Expand existing service page with explainer section",
+   "priority": "P2",
+   "effort": "Low"
+  },
+  {
+   "topic": "Exclusive vs shared leads per vertical (HVAC, mortgage, insurance)",
+   "gap_type": "depth gap",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Vertical SERPs are weak (vendor blogs, parasite pages); winnable long-tail",
+   "recommended_format": "Vertical sections or spokes off the compare page",
+   "priority": "P2",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Topical focus: prune/merge thin industry and city pages",
+   "gap_type": "quality/sprawl",
+   "funnel_stage": "all",
+   "why_it_matters": "About 35 'for/' and city pages of 650-1,000 words on a site with no authority dilute topical signals; city pages with no local presence risk doorway classification",
+   "recommended_format": "Consolidate; noindex or merge weakest",
+   "priority": "P1",
+   "effort": "Medium"
+  }
+ ],
+ "ai_readiness": {
+  "summary": "Agent-ready infrastructure in place (llms.txt, Markdown, MCP, WebMCP, Content-Signal; Lighthouse Agentic 3/3 mobile) but zero brand presence in AI and web results and Bingbot/Applebot blocked.",
+  "score": 68,
+  "agentic_fraction": "3/3 (mobile)",
+  "llms_txt": "Present",
+  "crawlers": [
+   {
+    "ua": "Googlebot",
+    "governs": "Google Search, AI Overviews, AI Mode",
+    "robots": "allowed",
+    "http": {
+     "/": 200,
+     "/llms.txt": 200,
+     "/benchmarks/cost-per-booked-call": 200
+    }
+   },
+   {
+    "ua": "Bingbot",
+    "governs": "Bing index -> ChatGPT search grounding, Copilot",
+    "robots": "allowed",
+    "http": {
+     "/": 403,
+     "/llms.txt": 403,
+     "/benchmarks/cost-per-booked-call": 403,
+     "/robots.txt": 403,
+     "/sitemap.xml": 403
+    }
+   },
+   {
+    "ua": "GPTBot",
+    "governs": "OpenAI training only",
+    "robots": "allowed (Content-Signal ai-train=no)",
+    "http": {
+     "/": 429,
+     "/llms.txt": 429,
+     "/benchmarks/cost-per-booked-call": 429,
+     "/robots.txt": 200
+    }
+   },
+   {
+    "ua": "OAI-SearchBot",
+    "governs": "ChatGPT Search citability",
+    "robots": "allowed",
+    "http": {
+     "/": 200,
+     "/llms.txt": 200,
+     "/benchmarks/cost-per-booked-call": 200
+    }
+   },
+   {
+    "ua": "ChatGPT-User",
+    "governs": "user-triggered ChatGPT fetch",
+    "robots": "allowed",
+    "http": {
+     "/": 200,
+     "/llms.txt": 200,
+     "/benchmarks/cost-per-booked-call": 200
+    }
+   },
+   {
+    "ua": "ClaudeBot",
+    "governs": "Anthropic training only",
+    "robots": "allowed (ai-train=no)",
+    "http": {
+     "/": 200,
+     "/llms.txt": 200,
+     "/benchmarks/cost-per-booked-call": 200
+    }
+   },
+   {
+    "ua": "Claude-SearchBot",
+    "governs": "Claude search citability",
+    "robots": "allowed",
+    "http": {
+     "/": 200
+    }
+   },
+   {
+    "ua": "PerplexityBot",
+    "governs": "Perplexity search",
+    "robots": "allowed",
+    "http": {
+     "/": 200,
+     "/llms.txt": 200,
+     "/benchmarks/cost-per-booked-call": 200
+    }
+   },
+   {
+    "ua": "Google-Extended",
+    "governs": "Gemini/Vertex training and grounding (not Google Search)",
+    "robots": "allowed (ai-train=no)",
+    "http": {
+     "/": 200,
+     "/llms.txt": 200,
+     "/benchmarks/cost-per-booked-call": 200
+    }
+   },
+   {
+    "ua": "Applebot",
+    "governs": "Siri/Spotlight/Safari search",
+    "robots": "allowed",
+    "http": {
+     "/": 403,
+     "/llms.txt": 403,
+     "/benchmarks/cost-per-booked-call": 403,
+     "/robots.txt": 403
+    }
+   }
+  ]
+ },
+ "assistant_visibility": {
+  "label": "Search & Entity Grounding Check (WebSearch Proxy)",
+  "disclaimer": "Point-in-time, US-only WebSearch results; AI and search answers vary by model, session and location. Directional only; no numeric platform visibility scores were measured.",
+  "tested_date": "2026-12-06",
+  "recheck_date": "2027-01-05",
+  "queries": [
+   {
+    "query": "QualifiedLeadsX",
+    "query_type": "Brand",
+    "appeared": true,
+    "domain_cited": false,
+    "sources_cited": [
+     "agencyspotter.com/qualifiedleadsx",
+     "techbehemoths.com/company/qualifiedleadsx",
+     "agencyspotter.com/qualifiedleadsx/projects"
+    ],
+    "factual_errors": "Summary states 'Listings show a New York primary location and a Wyoming headquarters address, so the company's actual base is unclear' (site says New Delhi office + Sheridan WY registered address). TechBehemoths rate '$30-$70/hour' (aggregator estimate). Agency Spotter 0.0 rating, 0 reviews."
+   },
+   {
+    "query": "QualifiedLeadsX reviews",
+    "query_type": "Brand",
+    "appeared": true,
+    "domain_cited": false,
+    "sources_cited": [
+     "techbehemoths.com",
+     "agencyspotter.com/qualifiedleadsx/reviews",
+     "ca.trustpilot.com/review/qclleads.com (different company)",
+     "trustpilot buyqualifiedleads.com (different company)"
+    ],
+    "factual_errors": "'I found no client reviews for QualifiedLeadsX itself'; confusion risk with similarly named Trustpilot entities (qclleads.com, buyqualifiedleads.com). The sameAs Trustpilot URL did not surface."
+   },
+   {
+    "query": "best appointment setting agency",
+    "query_type": "Category",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "usa.inquirer.net",
+     "belkins.io (blog + .md)",
+     "clutch.co directory pages",
+     "designrush.com"
+    ],
+    "factual_errors": "None observed"
+   },
+   {
+    "query": "done for you lead generation agency",
+    "query_type": "Category",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "fullenrich.com",
+     "adspyder.io",
+     "clicksgeek.com",
+     "martal.ca",
+     "skylinesocial.com",
+     "cleverly.co",
+     "upwork.com",
+     "sales-mind.ai (.md)",
+     "tomba.io",
+     "agencies.semrush.com"
+    ],
+    "factual_errors": "None observed"
+   },
+   {
+    "query": "pay per appointment lead generation",
+    "query_type": "Use-Case",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "belkins.io (incl. .md variants)",
+     "leadshook.com",
+     "taboola.com",
+     "saleshandy.com",
+     "callingagency.com",
+     "cleverly.co",
+     "saleshive.com",
+     "socialbloom.io"
+    ],
+    "factual_errors": "None observed"
+   },
+   {
+    "query": "how much does appointment setting cost per booked call",
+    "query_type": "Use-Case",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "martal.ca",
+     "belkins.io",
+     "instantly.ai",
+     "salesroads.com",
+     "salescaptain.io",
+     "tomba.io",
+     "clutch.co",
+     "fiverr.com"
+    ],
+    "factual_errors": "None observed"
+   }
+  ],
+  "extra_checks": [
+   "'site:qualifiedleadsx.com' returned no pages from the domain in this search backend",
+   "'QualifiedLeadsX Gaurav Kapoor' on youtube/linkedin/facebook/instagram returned only unrelated Gaurav Kapoor LinkedIn profiles",
+   "Reddit/YouTube/Wikidata brand search: nothing found"
+  ]
+ },
+ "offsite_entity": {
+  "matrix": [
+   {
+    "platform": "Clutch",
+    "url": "https://clutch.co/profile/qualifiedleadsx",
+    "resolves": "not verified (clutch.co blocked by session network)",
+    "links_to_site": "unknown",
+    "name_match": "unknown",
+    "facts_status": "unverified",
+    "notes": "clutch.co-restricted WebSearch found no QualifiedLeadsX profile"
+   },
+   {
+    "platform": "Crunchbase",
+    "url": "https://www.crunchbase.com/organization/qualifiedleadsx",
+    "resolves": "not verified (blocked)",
+    "links_to_site": "unknown",
+    "name_match": "unknown",
+    "facts_status": "unverified",
+    "notes": "Domain-restricted search surfaced only 'Qualified Leads', 'Quality Leads', 'Qleads' (other companies)"
+   },
+   {
+    "platform": "Trustpilot",
+    "url": "https://www.trustpilot.com/review/qualifiedleadsx.com",
+    "resolves": "not verified (blocked)",
+    "links_to_site": "unknown",
+    "name_match": "unknown",
+    "facts_status": "no reviews surfaced",
+    "notes": "Search surfaces lookalikes qclleads.com, buyqualifiedleads.com, qualifiedleadsnetwork.com"
+   },
+   {
+    "platform": "Sortlist",
+    "url": "https://www.sortlist.com/agency/qualifiedleadsx",
+    "resolves": "indexed (seen via WebSearch); direct fetch blocked",
+    "links_to_site": "unknown",
+    "name_match": "yes",
+    "facts_status": "partial match",
+    "notes": "Per search summary: operated by Ecom Expertz LLC, Sheridan WY address, founded 2022-01-01; appears under 'Digital Strategy Consultants in Wyoming'"
+   },
+   {
+    "platform": "Agency Spotter",
+    "url": "https://www.agencyspotter.com/qualifiedleadsx",
+    "resolves": "indexed (top result for brand query); direct fetch blocked",
+    "links_to_site": "unknown",
+    "name_match": "yes",
+    "facts_status": "CONTRADICTION",
+    "notes": "Per search summary: New York primary location + Wyoming HQ; 0 reviews, 0.0 rating, 10-49 staff"
+   },
+   {
+    "platform": "Google Business Profile",
+    "url": "https://maps.google.com/maps?cid=12897087509369850560",
+    "resolves": "not verified (blocked)",
+    "links_to_site": "unknown",
+    "name_match": "unknown",
+    "facts_status": "unverified",
+    "notes": "Site schema ties it to the New Delhi office"
+   },
+   {
+    "platform": "Facebook page",
+    "url": "https://www.facebook.com/qualifiedleadsx/",
+    "resolves": "200 -> login wall",
+    "links_to_site": "unknown",
+    "name_match": "unknown",
+    "facts_status": "unverified",
+    "notes": "Login wall blocks unauthenticated fetch"
+   },
+   {
+    "platform": "Facebook group",
+    "url": "https://www.facebook.com/groups/qualifiedleadsx",
+    "resolves": "200 -> login wall",
+    "links_to_site": "unknown",
+    "name_match": "unknown",
+    "facts_status": "unverified",
+    "notes": ""
+   },
+   {
+    "platform": "Instagram",
+    "url": "https://www.instagram.com/qualifiedleadsx/",
+    "resolves": "429 -> login redirect",
+    "links_to_site": "unknown",
+    "name_match": "unknown",
+    "facts_status": "unverified",
+    "notes": ""
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/@QualifiedLeadsX",
+    "resolves": "not verified (blocked)",
+    "links_to_site": "unknown",
+    "name_match": "unknown",
+    "facts_status": "unverified",
+    "notes": "Channel did not surface in YouTube-restricted brand search"
+   },
+   {
+    "platform": "LinkedIn (founder)",
+    "url": "https://www.linkedin.com/in/gauravecom/",
+    "resolves": "not verified (blocked)",
+    "links_to_site": "unknown",
+    "name_match": "unknown",
+    "facts_status": "unverified",
+    "notes": "Personal profile only; no LinkedIn company page in sameAs. Name search returns many unrelated Gaurav Kapoor profiles (disambiguation risk)"
+   },
+   {
+    "platform": "TechBehemoths (not in sameAs)",
+    "url": "https://techbehemoths.com/company/qualifiedleadsx",
+    "resolves": "indexed",
+    "links_to_site": "unknown",
+    "name_match": "yes",
+    "facts_status": "partial",
+    "notes": "Founded 2022, Gaurav Kapoor, Ecom Expertz LLC, 10-49 staff, auto-estimated $30-70/hr, 0 reviews"
+   }
+  ],
+  "fact_contradictions": [
+   "Location: site = New Delhi office (ProfessionalService schema, GBP) + Sheridan WY registered address (Organization schema); Agency Spotter (per search summary) = New York primary location.",
+   "Cost per booked appointment: llms.txt and /compare/pay-per-lead-vs-pay-per-appointment publish '$4.81 to $45 per booked appointment'; /benchmarks/cost-per-booked-call says the 2026 average is '$90 and $180' per qualified booked call. Different segments, but neither page scopes the other, so an AI can quote either as 'QualifiedLeadsX cost per appointment'.",
+   "Benchmarks page internal mismatch: answer block says $5,000 offers '$120 to $160' and $10,000+ '$180 to $280'; the table on the same page says '$120 to $165', '$175 to $240' ($10-15K) and '$240 to $380' ($20K+).",
+   "'125+ documented client case studies' (llms.txt) vs '125+ client accounts' (benchmarks source line).",
+   "'12+ Years Experience' badge site-wide next to 'Founded 2022' (it is the founder's experience; badge does not say so).",
+   "Homepage hero 'Double Your Revenue Within The Next 90 Days Or We'll Continue Working For You At No Management Fee' vs guarantee elsewhere: 'if mutually agreed growth milestones are not reached'."
+  ]
+ },
+ "fix_kit": {
+  "fixes_dir": "fixes/",
+  "unconfirmed_facts": [
+   "Existence and review counts of Clutch, Trustpilot, Crunchbase, Sortlist and AgencySpotter profiles (egress blocked)",
+   "Basis of '$150M+ client revenue' and '$50M+ managed spend'",
+   "Whether 125+ case studies exist beyond the 14 pages",
+   "Primary source of the 391% statistic",
+   "Exact guarantee contract terms per plan",
+   "Real upload dates of the 88 videos",
+   "Whether Clutch/Crunchbase/Trustpilot/Sortlist/AgencySpotter profiles exist",
+   "Original publication dates of each case study",
+   "Whether a LinkedIn company page exists"
+  ],
+  "files": [
+   {
+    "filename": "04-titles-and-descriptions.csv",
+    "type": "csv",
+    "title": "Titles and descriptions",
+    "target": "Page metadata",
+    "impact": "High",
+    "effort": "Low",
+    "ready_to_paste": true
+   },
+   {
+    "filename": "schema-breadcrumb-case-study.jsonld",
+    "type": "jsonld",
+    "title": "Breadcrumb fix",
+    "target": "Case study and blog templates",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": true
+   },
+   {
+    "filename": "schema-blogposting-author-publisher.jsonld",
+    "type": "jsonld",
+    "title": "BlogPosting author/publisher",
+    "target": "Blog template",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": true
+   },
+   {
+    "filename": "05-copy-and-offsite.md",
+    "type": "md",
+    "title": "Figure reconciliation and directory text",
+    "target": "Site copy and profiles",
+    "impact": "High",
+    "effort": "Medium",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "README.md",
+    "type": "md",
+    "title": "Deployment checklist and TO CONFIRM",
+    "target": "Owner",
+    "impact": "High",
+    "effort": "Low",
+    "ready_to_paste": false
+   }
+  ]
+ },
+ "supplementary": {
+  "backlinks": {
+   "semrush_summary": {
+    "data_source": "semrush (owner export, 2026-12-01)",
+    "authority_score": 2,
+    "referring_domains": 2200,
+    "backlinks": 2300,
+    "rd_rated_0_10_pct": 99,
+    "rd_rated_11_20": 4,
+    "rd_rated_51_60": 1,
+    "spam_tld_domains_shop_store_website": 907,
+    "spam_tld_pct": 41,
+    "domains_linking_homepage": 1998,
+    "network_graph": "Suspicious",
+    "keywords_ranked": 12,
+    "best_position": 44
+   },
+   "health": "INSUFFICIENT DATA (0/7 factors scored from scoreable sources; Semrush summary used as owner-provided evidence)",
+   "name": "Backlinks & Authority (supplementary)",
+   "findings": [
+    {
+     "title": "Link profile is almost entirely low-quality, pattern-built spam; it contributes no usable authority",
+     "severity": "Critical",
+     "description": "Semrush export 1 Dec 2026 (owner-provided): Authority Score 2; 2,200 referring domains / 2,300 backlinks (about 1 link per domain, typical of auto-generated spam blasts) 99% of referring domains rated 0-10; only 4 rated 11-20 and 1 rated 51-60 907 referring domains (41%) are .shop/.store/.website TLDs 1,998 of 2,200 domains (about 91%) link only to the homepage Semrush network graph flagged 'Suspicious' Anchors such as 'high quality ... online cheap' and 'reliable contextual ... seo results' are commercial spam-template anchors unrelated to lead generation The only real third-party citations found by WebSearch are directory profiles (Clutch, Agency Spotter, TechBehemoths, Sortlist, Crunchbase, ZoomInfo); the directory pages seen showed no reviews",
+     "recommendation": "Treat the site as having effectively zero earned link authority. Google's link-spam systems mostly neutralise links like these, so they neither help nor (usually) actively hurt; the problem is that there is nothing else underneath. Stop any link package that may be producing them, and put effort into earned, relevant links: reviews on Clutch/G2/DesignRush, inclusion in 'best appointment setting / lead generation / Facebook ads agency' listicles that rank for the money terms, podcast/guest features, data-led PR from the /benchmarks pages, partner/client links.",
+     "effort": "High (ongoing)",
+     "surface": "off-page",
+     "verify_check": "Semrush Backlink Audit + GSC Links report (Top linking sites) re-checked monthly: count of referring domains rated over 20 and count of branded/naked anchors should rise; Authority Score should move off 2."
+    },
+    {
+     "title": "Manual-action risk: low-to-moderate, unknown until GSC Manual Actions is checked",
+     "severity": "High",
+     "description": "Pattern (mass homepage links, spam TLD cluster, keyword-stuffed commercial anchors, 'Suspicious' network) matches what Google's link-spam policy describes No GSC Manual Actions data was provided; this audit could not check it Whether the links were bought (an 'SEO package') or are third-party/negative-SEO spam is unknown; that determines the risk",
+     "recommendation": "Owner to open GSC > Security & Manual Actions > Manual actions today. If 'Unnatural links to your site' is present, a disavow + reconsideration request is required. If none, the main risk is algorithmic (links ignored, and possible site-level trust dampening if the links were bought). Ask whoever did SEO whether a link package was purchased.",
+     "effort": "Low (15 min check)",
+     "surface": "off-page / Google Search Console",
+     "verify_check": "GSC Manual actions page reads 'No issues detected'."
+    },
+    {
+     "title": "Disavow review: recommended as a scoped review only, not an automatic action",
+     "severity": "Medium",
+     "description": "Google's guidance: disavow is meant for links you (or someone for you) built that could cause a manual action; most spam links are ignored automatically 907 .shop/.store/.website domains + spam anchors give a clear, domain-level candidate set",
+     "recommendation": "If a manual action exists OR the owner confirms a link package was purchased: (1) export all referring domains from Semrush Backlink Audit AND GSC Links (GSC is the authoritative list); (2) whitelist real citations (Clutch, Sortlist, Agency Spotter, TechBehemoths, Crunchbase, social profiles, the single 51-60 domain after manual review); (3) mark domain-level candidates: spam TLD cohort, domains whose only link is a homepage link with spam-template anchors, domains with zero topical relevance; (4) spot-check 30-50 by hand; (5) build a domain: format file; (6) owner reviews and uploads via the Disavow links tool themselves. Expect no ranking gain from disavow alone. Nothing was submitted in this audit.",
+     "effort": "Medium (4-6 hours review)",
+     "surface": "off-page",
+     "verify_check": "Reviewed disavow file kept in version control with date; GSC Manual actions clear; no legit directory domains in the file."
+    },
+    {
+     "title": "Authority gap vs SERP competitors is about 20x-plus",
+     "severity": "Critical",
+     "description": "QLX: AS 2, about 2,200 mostly spam RDs, ranks for 12 keywords (best position 44) lyfemarketing.com AS 48 / 10,600 RDs / 65,600 traffic; belkins.io AS 41; callboxinc.com AS 39; clicksgeek.com AS 35 (Semrush) Belkins appears in 4 of 6 category WebSearch result sets checked (appointment setting services, lead gen agency, pay per appointment, appointment setting cost); QLX appeared in none",
+     "recommendation": "Do not expect head-term rankings (appointment setting services, lead generation agency, facebook ads agency) in the next 6-12 months. Win long-tail/niche queries (industry + leads, cost/comparison questions) where page relevance can beat authority, and get onto the third-party listicles that already rank.",
+     "effort": "High",
+     "surface": "off-page",
+     "verify_check": "Semrush Organic Research: keyword count beyond 12 and positions in top 20 for niche terms."
+    },
+    {
+     "title": "Homepage outbound links are clean (no reciprocal/link-exchange footprint)",
+     "severity": "Info",
+     "description": "raw/homepage.html external links: facebook.com (2), instagram, linkedin, maps.google, clutch.co, crunchbase, sortlist, agencyspotter; no paid/footer link blocks",
+     "recommendation": "No action.",
+     "effort": "None",
+     "surface": "on-page",
+     "verify_check": "Re-run outbound link extraction after future template changes."
+    },
+    {
+     "title": "Free backlink data sources unavailable in this environment",
+     "severity": "Info",
+     "description": "commoncrawl_graph.py failed for all 5 domains: proxy 403 to data.commoncrawl.org/index.commoncrawl.org verify_backlinks.py: DNS resolution failed for all sampled sources (techbehemoths.com, agencyspotter.com), status 'error' = could not check, not lost domain_history.py: whois unavailable (TCP/43) No Moz/Bing/Keywords Everywhere/DataForSEO keys configured (Tier 0)",
+     "recommendation": "Re-run with Moz free API key or the GSC Links export for a scoreable profile. Backlink Health Score: INSUFFICIENT DATA.",
+     "effort": "Low",
+     "surface": "tooling",
+     "verify_check": "backlinks_auth.py --check shows tier >= 1."
+    }
+   ],
+   "what_works": []
+  },
+  "sxo": {
+   "keywords": [
+    {
+     "keyword": "appointment setting services",
+     "qlx_url": "https://www.qualifiedleadsx.com/appointment-setting",
+     "qlx_page_type": "Service landing page (2,533 words; Service/FAQPage/ProfessionalService schema)",
+     "results_classified": 13,
+     "serp_mix": {
+      "directory/marketplace (Clutch x2, DesignRush, IndiaMART)": 4,
+      "guide/editorial/listicle (Capterra, Business News Daily, Inquirer, Programming Insider, 360connect, Belkins listicle)": 5,
+      "vendor service page (iQor, TeleDirect, Sales Focus)": 4
+     },
+     "dominant_type": "Fragmented: guides/listicles about 38%, directories about 31%, service pages about 31%",
+     "verdict": "PARTIALLY ALIGNED (service page is a valid but minority type)",
+     "severity": "Medium",
+     "notes": "Service pages that rank belong to large call-centre brands. Editorial results answer cost, pricing model and how to choose questions, which the QLX page only partly covers.",
+     "recommendation": "Keep the page. Add a short 'how pricing works / what a booked vs held appointment is / how to choose a provider' block with a table. Main lever: get listed on Clutch/DesignRush with reviews and pitch the listicles."
+    },
+    {
+     "keyword": "lead generation agency",
+     "qlx_url": "https://www.qualifiedleadsx.com/lead-generation-agency",
+     "qlx_page_type": "Service landing page titled 'Customer Acquisition Agency for High-Ticket B2B: Done-for-You' (2,173 words)",
+     "results_classified": 17,
+     "serp_mix": {
+      "directory (Upwork x2, DesignRush x2, Clutch x2, Gartner Digital Markets)": 7,
+      "listicle 'best agencies' (influencermarketinghub x2, Single Grain x2, Leadfeeder, SoftwareTestingHelp, Directive)": 7,
+      "guide (Programming Insider)": 1,
+      "vendor service page (WebFX x2)": 2
+     },
+     "dominant_type": "Directory + listicle about 82% (strong consensus)",
+     "verdict": "MISMATCH for page type, plus a keyword mismatch in the title/H1",
+     "severity": "High",
+     "notes": "Users searching this term want to compare agencies. Google serves directories and 'best of' lists. A single agency's service page with AS 2 cannot displace these. The page title does not contain 'lead generation agency'.",
+     "recommendation": "Retitle to 'Lead Generation Agency for Service Businesses ...'. Pursue inclusion in the ranking listicles/directories. Use the page for long-tail variants (lead generation agency for HVAC/insurance/coaches) with links from /for/* pages."
+    },
+    {
+     "keyword": "pay per appointment lead generation",
+     "qlx_url": "https://www.qualifiedleadsx.com/pay-per-appointment",
+     "qlx_page_type": "Service landing page (1,588 words) + supporting /compare/pay-per-lead-vs-pay-per-appointment (896 words, 3 internal inlinks)",
+     "results_classified": 16,
+     "serp_mix": {
+      "guide/blog/glossary (Belkins blog x2, LeadsHook, Taboola, Cleverly, Medium, SalesHive glossary, SocialBloom x2)": 9,
+      "vendor service page (Belkins x2, Calling Agency, SalesHive, Single Grain)": 5,
+      "directory/marketplace (Saleshandy agencies, Contra)": 2
+     },
+     "dominant_type": "Informational guide about 56% (mixed)",
+     "verdict": "PARTIAL MISMATCH (SERP leans to explainers; Belkins ranks with both a guide and a service page)",
+     "severity": "Medium",
+     "notes": "Best realistic target among the four because the SERP has smaller vendors (SocialBloom, LeadsHook, Cleverly) and few directories.",
+     "recommendation": "Put a guide-style explainer on /pay-per-appointment (definition, booked vs held billing, qualification criteria, pros/cons, price ranges, who it fits) or publish a companion guide and link it both ways with the compare page."
+    },
+    {
+     "keyword": "facebook ads agency",
+     "qlx_url": "https://www.qualifiedleadsx.com/meta-ads-agency",
+     "qlx_page_type": "Service landing page titled 'Meta Ads Agency for B2B & High-Ticket' (1,891 words); 'Facebook' absent from title/H1; /paid-social-agency also competes (869 words)",
+     "results_classified": 10,
+     "serp_mix": {
+      "listicle (influencermarketinghub x2, TechnologyAdvice x2, WebFX listicle, FitSmallBusiness)": 6,
+      "directory (Clutch x2)": 2,
+      "vendor service page (WebFX, HawkSEM)": 2
+     },
+     "dominant_type": "Listicle + directory 80% (strong consensus)",
+     "verdict": "MISMATCH (page type + query wording)",
+     "severity": "High",
+     "notes": "Listicles compare price (e.g. LYFE $650/mo, WebFX from $975/mo per third-party guides). QLX shows no public price, and its page targets 'Meta' wording. Two QLX pages (meta-ads-agency, paid-social-agency) split the intent.",
+     "recommendation": "Add 'Facebook Ads Agency' to the title/H1 of /meta-ads-agency. Merge /paid-social-agency into it with a 301. Show a starting price or price range. Pitch FitSmallBusiness/TechnologyAdvice-type listicles."
+    }
+   ],
+   "name": "Search Experience (supplementary)",
+   "findings": [
+    {
+     "title": "Head-term SERPs want agency comparisons (directories/listicles), not a single agency's service page",
+     "severity": "High",
+     "description": "'lead generation agency' about 82% and 'facebook ads agency' 80% directory/listicle; 'appointment setting services' fragmented (service pages about 31%)",
+     "recommendation": "Earn placement on the ranking third-party pages (reviews on Clutch/DesignRush/G2, listicle outreach); target own pages at long-tail and vertical variants",
+     "effort": "Medium",
+     "surface": "SERP intent",
+     "verify_check": "QLX appears on at least 3 of the third-party URLs ranking for these terms"
+    },
+    {
+     "title": "Title/H1 wording does not match two money queries",
+     "severity": "High",
+     "description": "/lead-generation-agency = 'Customer Acquisition Agency...'; /meta-ads-agency = 'Meta Ads Agency...' (no 'Facebook')",
+     "recommendation": "Align title/H1 to the query wording and keep the niche qualifier in the subtitle",
+     "effort": "Low",
+     "surface": "on-page",
+     "verify_check": "Re-crawl titles; GSC impressions for the exact queries"
+    },
+    {
+     "title": "Pay-per-appointment SERP is explainer-led; QLX page is sales-led",
+     "severity": "Medium",
+     "description": "About 9 of 16 results are guides/glossaries; Belkins ranks with both formats",
+     "recommendation": "Add an explainer section or companion guide; strengthen internal links to the compare page (3 inlinks today)",
+     "effort": "Low",
+     "surface": "content format",
+     "verify_check": "GSC position for 'pay per appointment' queries"
+    },
+    {
+     "title": "Intent split between overlapping pages",
+     "severity": "Medium",
+     "description": "/meta-ads-agency vs /paid-social-agency; /lead-generation-agency vs /high-ticket-lead-generation vs /services (overlapping H1s)",
+     "recommendation": "One canonical page per intent; 301 or merge the rest",
+     "effort": "Low",
+     "surface": "architecture",
+     "verify_check": "GSC: one URL per query in Performance > Pages"
+    },
+    {
+     "title": "Trust and pricing signals that SERP competitors show are missing",
+     "severity": "Medium",
+     "description": "Listicles quote competitor prices ($650/mo LYFE, $975/mo WebFX) and review counts (Belkins G2 4.8/93); QLX is custom-quote only and directory profiles showed no reviews",
+     "recommendation": "Publish starting price or price range; collect third-party reviews; show review badges on money pages",
+     "effort": "Medium",
+     "surface": "UX/E-E-A-T",
+     "verify_check": "Pricing range visible on /pricing and money pages; at least 10 Clutch/G2 reviews"
+    },
+    {
+     "title": "Money head terms are owned by directories and listicles; a site with AS 2 cannot win them with its own pages near-term",
+     "severity": "Critical",
+     "description": "WebSearch: 'lead generation agency' and 'facebook ads agency' result sets are about 80% directories/listicles (Clutch, Upwork, DesignRush, influencermarketinghub, technologyadvice, fitsmallbusiness); service pages only from WebFX/HawkSEM/Belkins-tier brands",
+     "recommendation": "Shift effort to (a) getting listed on those pages and (b) long-tail commercial-investigation and vertical lead terms",
+     "effort": "Medium",
+     "surface": "SERP/strategy",
+     "verify_check": "GSC: impressions/clicks on non-brand long-tail queries over the next 90 days"
+    },
+    {
+     "title": "QLX is invisible across all 13 category result sets checked",
+     "severity": "High",
+     "description": "qualifiedleadsx.com appeared in none of the 13 WebSearch result sets; Semrush: 12 ranking keywords, best position 44; GSC avg position about 38",
+     "recommendation": "See KW-1 and BL-1",
+     "effort": "High",
+     "surface": "SERP",
+     "verify_check": "Semrush Organic Positions count of top-20 keywords"
+    },
+    {
+     "title": "Topical sprawl: 162 URLs spanning about 30 verticals, 10 city pages, mastermind and course content",
+     "severity": "High",
+     "description": "crawl-summary.json: /for/* (about 25 verticals from orthodontists to pest control to manufacturers), /lead-generation-agency/{10 cities}, HVAC/mortgage/MCA/final-expense/real-estate lead pages, /mastermind/* incl. personal-injury Facebook ads; most vertical pages are 650-1,000 words",
+     "recommendation": "Pick 3-4 core verticals that have case-study proof (HVAC, med spa, coaches/consultants, insurance) and build depth there; merge or noindex verticals without proof; noindex or merge city pages unless there is real local presence",
+     "effort": "Medium",
+     "surface": "content architecture",
+     "verify_check": "Indexed page count in GSC vs impressions per page"
+    },
+    {
+     "title": "Keyword-to-page misalignment on money pages",
+     "severity": "High",
+     "description": "/lead-generation-agency title/H1 = 'Customer Acquisition Agency for High-Ticket B2B'; /meta-ads-agency never says 'Facebook Ads Agency' in title/H1; 'facebook ads agency' appears only in a blog post title",
+     "recommendation": "Align title/H1 to the target query wording while keeping the niche qualifier",
+     "effort": "Low",
+     "surface": "on-page",
+     "verify_check": "Crawl: title contains target term; GSC query-to-page mapping"
+    },
+    {
+     "title": "Flat sitewide linking: 83 of 162 pages receive 160 internal links each",
+     "severity": "Medium",
+     "description": "crawl-summary.json inlinks distribution: 160 inlinks on 83 pages (mega-menu/footer links everything); key compare page /compare/pay-per-lead-vs-pay-per-appointment has 3 inlinks",
+     "recommendation": "Reduce global nav to core hubs; use contextual hub-and-spoke links (cost guide -> pricing -> pay-per-appointment -> compare pages)",
+     "effort": "Medium",
+     "surface": "internal links",
+     "verify_check": "Re-crawl: inlinks concentrated on hubs; no money page under 10 contextual inlinks"
+    },
+    {
+     "title": "Missing high-intent comparison/cost content that competitors rank with",
+     "severity": "Medium",
+     "description": "See content_gap_matrix (appointment setting cost, lead gen vs appointment setting, competitor alternatives)",
+     "recommendation": "Publish P1 gaps first",
+     "effort": "Medium",
+     "surface": "content",
+     "verify_check": "Pages indexed and earning impressions in GSC within 60 days"
+    }
+   ],
+   "what_works": []
+  }
+ },
+ "limitations": [
+  "Google Search Console API key unavailable since 26 Nov; latest GSC data used is the stored 19 to 25 Nov snapshot",
+  "No CrUX field data; performance is lab-only and excludes third-party scripts blocked by the sandbox proxy",
+  "Common Crawl, backlink source pages and off-site directory profiles could not be fetched from this environment",
+  "WebSearch result order approximates Google rankings; no paid keyword tool, so keyword volumes are null unless from the owner's Semrush export",
+  "Crawler tests used vendor user-agent strings from a non-vendor IP"
+ ],
+ "recheck": {
+  "target_date": "2027-01-05",
+  "checks": [
+   "Re-run the 6 assistant/WebSearch queries",
+   "Re-test Bingbot/Applebot/GPTBot status codes",
+   "Lighthouse mobile on / and /appointment-setting",
+   "GSC: impressions, clicks, positions for money pages",
+   "Semrush Authority Score and referring domains rated 20+"
+  ]
+ },
+ "action_plan": {
+  "phases": [
+   {
+    "name": "Phase 1: Critical Fixes",
+    "timeframe": "Week 1",
+    "items": [
+     {
+      "task": "Allow verified Bingbot and Applebot in Hostinger bot protection",
+      "priority": "High",
+      "surface": "Hosting/DNS",
+      "effort": "Low"
+     },
+     {
+      "task": "Check Search Console Manual actions; stop any paid link package",
+      "priority": "Critical",
+      "surface": "Off-Site Accounts",
+      "effort": "Low"
+     },
+     {
+      "task": "Reconcile show-rate, cost-per-call and total figures site-wide",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Medium"
+     },
+     {
+      "task": "Fix thin case study and B2B appointment setting anchors",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low"
+     }
+    ]
+   },
+   {
+    "name": "Phase 2: High-Impact Improvements",
+    "timeframe": "Weeks 2-3",
+    "items": [
+     {
+      "task": "Retitle /lead-generation-agency and /meta-ads-agency to search wording (after 14 Dec)",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low"
+     },
+     {
+      "task": "Consolidate head-term cannibalization",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Medium"
+     },
+     {
+      "task": "Security headers and schema fixes",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low"
+     },
+     {
+      "task": "Load animation libraries only where used",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Medium"
+     }
+    ]
+   },
+   {
+    "name": "Phase 3: Content & Authority",
+    "timeframe": "Month 2",
+    "items": [
+     {
+      "task": "10+ verified reviews on Clutch, G2 and Google",
+      "priority": "Critical",
+      "surface": "Off-Site Accounts",
+      "effort": "Medium"
+     },
+     {
+      "task": "Listicle and directory inclusion for head terms",
+      "priority": "Critical",
+      "surface": "Off-Site Accounts",
+      "effort": "Medium"
+     },
+     {
+      "task": "30 to 50 real referring domains rated 20+",
+      "priority": "Critical",
+      "surface": "Off-Site Accounts",
+      "effort": "High"
+     },
+     {
+      "task": "Appointment setting cost guide and lead gen vs appointment setting page",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Medium"
+     },
+     {
+      "task": "Focus on verticals with proof; merge or noindex thin verticals and city pages",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Medium"
+     }
+    ]
+   },
+   {
+    "name": "Phase 4: Monitoring & Iteration",
+    "timeframe": "Ongoing",
+    "items": [
+     {
+      "task": "30-day recheck on 5 January 2027",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low"
+     }
+    ]
+   }
+  ]
+ },
+ "artifacts": {
+  "findings_dir": "findings/",
+  "screenshots_dir": "screenshots/",
+  "fixes_dir": "fixes/"
+ }
+}

@@ -79,7 +79,7 @@ _Scores are heuristics from claude-seo checks, not Google-internal signals. Audi
   - Description /lead-generation-agency: '...book 30-50 qualified sales calls a month. 90-day guarantee.'
   - Description /for/coaches: '...30-50 qualified sales calls a month from clients ready to invest.'
 - **Recommendation:** Replace with evidence-led copy (see fixes/04-titles-and-descriptions.csv).
-- **Verify:** No title/description contains '30–50' or '30 to 50'.
+- **Verify:** No title/description contains '30 to 50' or '30 to 50'.
 
 ### O6. Commercial spokes rely on very few internal links while 83 pages sit in the sitewide nav/footer
 

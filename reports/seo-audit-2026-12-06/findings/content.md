@@ -80,7 +80,7 @@ Industry pages are not templated; city pages are lightly templated; case studies
   - '30-50 calls a month' still in: title of /high-ticket-lead-generation ('High Ticket Lead Generation: 30-50 Booked Calls Monthly') and its description; /lead-generation-agency description ('book 30-50 qualified sales calls a month. 90-day guarantee.'); /for/coaches description ('30-50 qualified sales calls a month'); /for/coaches body 'Fill your sales calendar with 30 to 50 high-ticket coaching clients' (clients, not calls); /for index body.
   - Scarcity line 'Spots are extremely limited each month.' on 28 pages.
 - **Recommendation:** Use one guarantee sentence everywhere that matches the Terms ('Engagements on [plan] include a written 90-day milestone guarantee: if agreed milestones are not met by day 90, we waive the management fee until they are') and link it to the Terms section. Remove '30-50 calls/clients a month' from titles, descriptions and copy unless it is a measured typical range with a basis. Drop unsubstantiated scarcity lines.
-- **Verify:** grep '30–50', '30 to 50', 'every engagement' and 'we take the risk' return 0 or text identical to the Terms definition.
+- **Verify:** grep '30 to 50', '30 to 50', 'every engagement' and 'we take the risk' return 0 or text identical to the Terms definition.
 
 ### C4. '391%' speed-to-lead statistic is attributed to 'MIT research' and to a 5-vs-30-minute comparison
 

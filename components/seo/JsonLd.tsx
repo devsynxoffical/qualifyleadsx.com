@@ -104,7 +104,7 @@ export function JsonLd() {
       "https://www.instagram.com/qualifiedleadsx/",
       "https://www.youtube.com/@QualifiedLeadsX",
       "https://www.facebook.com/groups/qualifiedleadsx",
-      "https://www.linkedin.com/in/gauravecom/",
+      "https://www.linkedin.com/company/qualifiedleadsx",
     ],
   };
 

@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/geo-experts
 ---
 
 # GEO Experts: Generative Engine Optimization
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor)
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 7, 2026
 Short answer Generative engine optimization (GEO) is the work of getting a business named and cited in answers from AI assistants such as ChatGPT, Gemini, Perplexity and Google AI Overviews. QualifiedLeadsX checks that AI crawlers can reach your site, makes your facts consistent and easy to quote, and builds the third-party reviews and mentions these systems rely on. AI answers change often and cannot be guaranteed, so we test a fixed set of prompts every month.
 [Book a GEO strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See all services →](https://www.qualifiedleadsx.com/services)
 Generative engine optimization

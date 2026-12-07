@@ -23,7 +23,7 @@ export const site = {
   socials: [
     { label: "Facebook", href: "https://www.facebook.com/qualifiedleadsx/" },
     { label: "Instagram", href: "https://www.instagram.com/qualifiedleadsx/" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/gauravecom/" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/company/qualifiedleadsx" },
     { label: "YouTube", href: "https://www.youtube.com/@QualifiedLeadsX" },
   ],
 } as const;

@@ -56,7 +56,7 @@ export const brandFacts = {
     "https://www.agencyspotter.com/qualifiedleadsx",
     "https://www.facebook.com/qualifiedleadsx/",
     "https://www.instagram.com/qualifiedleadsx/",
-    "https://www.linkedin.com/in/gauravecom/",
+    "https://www.linkedin.com/company/qualifiedleadsx",
     "https://www.youtube.com/@QualifiedLeadsX",
   ],
   bookingPath: "/book-your-call",

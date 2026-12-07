@@ -32,6 +32,9 @@ export const coreServices: Link[] = [
   { href: "/sales-outsourcing", label: "Sales outsourcing" },
   { href: "/b2b-appointment-setting", label: "B2B appointment setting services" },
   { href: "/paid-social-agency", label: "Paid media agency (paid social)" },
+  { href: "/seo-experts", label: "SEO experts" },
+  { href: "/aeo-experts", label: "AEO experts (answer engine optimization)" },
+  { href: "/geo-experts", label: "GEO experts (generative engine optimization)" },
 ];
 
 export const tools: Link[] = [
@@ -68,6 +71,9 @@ const serviceNeighbours: Record<string, string[]> = {
   "/whatsapp-lead-nurture": ["/speed-to-lead", "/appointment-setting", "/crm-automation", "/outsourced-sales-closers", "/vsl-funnels", "/lead-generation-agency"],
   "/crm-automation": ["/speed-to-lead", "/whatsapp-lead-nurture", "/appointment-setting", "/b2b-lead-generation", "/meta-ads-agency", "/lead-generation-agency"],
   "/outsourced-sales-closers": ["/sales-outsourcing", "/appointment-setting", "/high-ticket-lead-generation", "/speed-to-lead", "/whatsapp-lead-nurture", "/lead-generation-agency"],
+  "/seo-experts": ["/aeo-experts", "/geo-experts", "/lead-generation-agency", "/appointment-setting", "/meta-ads-agency", "/crm-automation"],
+  "/aeo-experts": ["/seo-experts", "/geo-experts", "/lead-generation-agency", "/appointment-setting", "/speed-to-lead", "/vsl-funnels"],
+  "/geo-experts": ["/seo-experts", "/aeo-experts", "/lead-generation-agency", "/b2b-lead-generation", "/appointment-setting", "/meta-ads-agency"],
   "/sales-outsourcing": ["/outsourced-sales-closers", "/appointment-setting", "/b2b-appointment-setting", "/speed-to-lead", "/crm-automation", "/lead-generation-agency"],
   "/b2b-appointment-setting": ["/appointment-setting", "/b2b-lead-generation", "/sales-outsourcing", "/speed-to-lead", "/crm-automation", "/meta-ads-agency"],
   "/paid-social-agency": ["/meta-ads-agency", "/vsl-funnels", "/lead-generation-agency", "/appointment-setting", "/speed-to-lead", "/b2b-lead-generation"],

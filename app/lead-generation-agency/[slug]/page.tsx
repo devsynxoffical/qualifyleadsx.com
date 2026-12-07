@@ -47,10 +47,13 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
   if (!l) notFound();
   const path = `/lead-generation-agency/${l.slug}`;
   const url = `${site.url}${path}`;
+  const inName = l.inName ?? l.name;
   const area =
     l.kind === "city"
-      ? { "@type": "City", name: `${l.name}, ${l.stateName}` }
-      : { "@type": "State", name: l.stateName };
+      ? { "@type": "City", name: `${l.name}, ${l.country ?? l.stateName}` }
+      : l.kind === "country"
+        ? { "@type": "Country", name: l.name }
+        : { "@type": "State", name: l.stateName };
 
   const schema = {
     "@context": "https://schema.org",
@@ -58,7 +61,7 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
       {
         "@type": "Service",
         "@id": `${url}#service`,
-        name: `Lead generation agency in ${l.name}`,
+        name: `Lead generation agency in ${inName}`,
         serviceType: "Lead generation and appointment setting",
         description: l.description,
         url,
@@ -91,7 +94,7 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
           <div className="pointer-events-none absolute inset-0 bg-radial-glow opacity-60" />
           <div className="relative z-10 mx-auto max-w-5xl px-4 sm:px-6">
             <span className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-lime">
-              <MapPin className="h-3.5 w-3.5" /> {l.kind === "city" ? `${l.name}, ${l.region}` : l.stateName}
+              <MapPin className="h-3.5 w-3.5" /> {l.kind === "city" ? `${l.name}, ${l.region}` : l.kind === "country" ? l.name : l.stateName}
             </span>
             <h1 className="mt-3 text-4xl font-bold tracking-tight text-fog sm:text-5xl lg:text-6xl">{l.h1}</h1>
             <PageByline path={path} className="mt-4" />
@@ -132,12 +135,12 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
         {/* Proof */}
         <section className="border-b border-line py-14">
           <div className="mx-auto max-w-5xl px-4 sm:px-6">
-            <h2 className="text-2xl font-bold text-fog sm:text-3xl">Published lead generation results for {l.name} businesses</h2>
+            <h2 className="text-2xl font-bold text-fog sm:text-3xl">{l.country ? `Published results behind our work in ${inName}` : `Published lead generation results for ${l.name} businesses`}</h2>
             <p className="mt-3 max-w-3xl text-mist">{l.proofIntro}</p>
             <div className="mt-8 grid gap-4 md:grid-cols-2">
               {l.proof.map((p) => (
                 <div key={p.headline} className="rounded-xl border border-line bg-panel p-5">
-                  <span className="font-mono text-[11px] uppercase tracking-wider text-dim">{p.local ? "Local or state result" : "National result"}</span>
+                  <span className="font-mono text-[11px] uppercase tracking-wider text-dim">{p.local ? "Local or state result" : l.country ? "Published US result" : "National result"}</span>
                   <h3 className="mt-2 text-lg font-semibold text-fog">{p.headline}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-mist">{p.detail}</p>
                   {p.href.startsWith("http") ? (
@@ -158,7 +161,7 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
         {/* Services */}
         <section className="border-b border-line py-14">
           <div className="mx-auto max-w-5xl px-4 sm:px-6">
-            <h2 className="text-2xl font-bold text-fog sm:text-3xl">Lead generation services in {l.name}</h2>
+            <h2 className="text-2xl font-bold text-fog sm:text-3xl">Lead generation services in {inName}</h2>
             <p className="mt-3 max-w-3xl leading-relaxed text-mist">{l.whoFor}</p>
             <p className="mt-3 max-w-3xl text-mist">{l.servicesIntro}</p>
             <div className="mt-8 grid gap-4 md:grid-cols-2">
@@ -175,10 +178,31 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
           </div>
         </section>
 
+        {/* Contact rules (pages outside the US) */}
+        {l.rules && (
+          <section className="border-b border-line py-14">
+            <div className="mx-auto max-w-5xl px-4 sm:px-6">
+              <h2 className="text-2xl font-bold text-fog sm:text-3xl">Rules for contacting leads in {inName}</h2>
+              {l.rulesNote && <p className="mt-3 max-w-3xl leading-relaxed text-mist">{l.rulesNote}</p>}
+              <div className="mt-8 grid gap-4 md:grid-cols-2">
+                {l.rules.map((r) => (
+                  <div key={r.title} className="rounded-xl border border-line bg-panel p-5">
+                    <h3 className="text-lg font-semibold text-fog">{r.title}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-mist">{r.text}</p>
+                    <a href={r.sourceUrl} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex items-center gap-1 text-xs text-dim hover:text-lime">
+                      Source: {r.source} <ExternalLink className="h-3 w-3" />
+                    </a>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* Pricing */}
         <section className="border-b border-line py-14">
           <div className="mx-auto max-w-5xl px-4 sm:px-6">
-            <h2 className="text-2xl font-bold text-fog sm:text-3xl">How much lead generation costs in {l.name}</h2>
+            <h2 className="text-2xl font-bold text-fog sm:text-3xl">How much lead generation costs in {inName}</h2>
             <p className="mt-3 max-w-3xl leading-relaxed text-mist">{l.pricing}</p>
             <ul className="mt-6 space-y-3">
               {[
@@ -197,7 +221,7 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
         {/* FAQ */}
         <section className="border-b border-line py-14">
           <div className="mx-auto max-w-4xl px-4 sm:px-6">
-            <h2 className="text-2xl font-bold text-fog sm:text-3xl">Lead generation in {l.name}: FAQ</h2>
+            <h2 className="text-2xl font-bold text-fog sm:text-3xl">Lead generation in {inName}: FAQ</h2>
             <div className="mt-8 space-y-4">
               {l.faqs.map((f) => (
                 <div key={f.q} className="rounded-xl border border-line bg-panel p-6">
@@ -212,11 +236,11 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
         {/* Areas + links */}
         <section className="py-14">
           <div className="mx-auto max-w-5xl px-4 sm:px-6">
-            <h2 className="text-2xl font-bold text-fog sm:text-3xl">Areas we cover {l.kind === "city" ? `around ${l.name}` : `in ${l.stateName}`}</h2>
+            <h2 className="text-2xl font-bold text-fog sm:text-3xl">Areas we cover {l.kind === "city" ? `around ${l.name}` : `in ${l.kind === "country" ? inName : l.stateName}`}</h2>
             <p className="mt-3 max-w-3xl text-mist">{l.nearby}</p>
             <div className="mt-8 grid gap-6 sm:grid-cols-3">
               <div>
-                <p className="font-mono text-xs uppercase tracking-wider text-dim">{l.children ? "Cities in this state" : "Up one level"}</p>
+                <p className="font-mono text-xs uppercase tracking-wider text-dim">{l.children ? (l.kind === "country" ? "Cities in this country" : "Cities in this state") : "Up one level"}</p>
                 <ul className="mt-3 space-y-2">
                   {(l.children ?? []).map((c) => (
                     <li key={c.href}><Link href={c.href} className={linkCls}>Lead generation agency in {c.name}</Link></li>

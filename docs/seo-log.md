@@ -849,3 +849,12 @@ Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS (0 broken,
 8. Organization schema: telephone added (+91 96256 95456, the published Business Profile number) on the node and both contact points.
 Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS; local tests: robots Content-Signal, server card 200 JSON, MCP initialize/tools/call, Markdown 200 text/markdown for / and /for/hvac, Link header present, HTML still default, /contact linked and 200, telephone in Organization, WebMCP tools registered with a mock navigator.modelContext.
 - 4 Dec: all 8 agent readiness items verified live (robots Content-Signal; server card 200 JSON; /mcp tools/list; Markdown 200 text/markdown with Vary: Accept for / and /for/hvac; HTML unchanged by default; Link header on /; /contact linked from homepage and 200; Organization telephone; booking form toolname).
+
+## 7 Dec 2026: SEO, AEO and GEO expert pages; first international country and city pages
+- New service pages: /seo-experts, /aeo-experts, /geo-experts (content in lib/search-pages.ts). No client results claimed; proof is limited to what can be checked on this site.
+- New country pages under /lead-generation-agency/: united-kingdom, australia, canada, germany, united-arab-emirates.
+- New city pages: london-uk, manchester-uk, sydney-australia, melbourne-australia, toronto-canada, vancouver-canada, berlin-germany, munich-germany, dubai-uae, abu-dhabi-uae (content in lib/locations-intl.ts).
+- Each page states that there is no local office and no local published case study; proof is labelled as US results.
+- Market figures cite official statistics bodies. They were collected from search results on the official domains, not read on the pages themselves (the session could not load those hosts). Spot-check before relying on them.
+- Template: new "Rules for contacting leads" section, Country areaServed, countries listed on the /lead-generation-agency hub. Hub title, meta and H1 untouched (HOLD).
+- brand-facts areaServed and llms.txt now include Germany and the United Arab Emirates.

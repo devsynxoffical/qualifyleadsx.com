@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/contact
 ---
 
 # Contact QualifiedLeadsX
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor)
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 4, 2026
 The fastest way to reach QualifiedLeadsX is to book a free 30-minute strategy call. You can also email hello@qualifiedleadsx.com, call or WhatsApp +91 96256 95456, Monday to Saturday from 10:00 to 19:30 India time.
 - Book a free strategy call
 [30 minutes, online](https://www.qualifiedleadsx.com/book-your-call)

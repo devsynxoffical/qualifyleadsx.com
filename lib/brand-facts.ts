@@ -21,7 +21,7 @@ export const brandFacts = {
     display: "1309 Coffeen Avenue STE 1200, Sheridan, Wyoming 82801, USA",
     note: "Registered address, not an office open to visitors.",
   },
-  areaServed: ["United States", "United Kingdom", "Canada", "Australia"],
+  areaServed: ["United States", "United Kingdom", "Canada", "Australia", "Germany", "United Arab Emirates"],
   founder: {
     name: "Gaurav Kapoor",
     givenName: "Gaurav",

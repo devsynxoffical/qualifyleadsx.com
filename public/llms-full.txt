@@ -11,7 +11,7 @@
 - Contact: hello@qualifiedleadsx.com, WhatsApp +91 96256 95456
 - Profiles: https://clutch.co/profile/qualifiedleadsx · https://www.crunchbase.com/organization/qualifiedleadsx · https://www.trustpilot.com/review/qualifiedleadsx.com
 - Short index: https://www.qualifiedleadsx.com/llms.txt
-- Generated: 2026-12-04 from the live site's server-rendered pages.
+- Generated: 2026-12-07 from the live site's server-rendered pages.
 
 
 ---
@@ -738,6 +738,21 @@ B2B Pipeline
 ### B2B Lead Generation
 Scalable commercial client acquisition for technology firms, professional service practices, and enterprise service providers looking for predictable deal flow.
 Multi-channel targeting · B2B buying committee engagement Explore Service
+Organic Search
+
+### SEO Experts
+Technical audit, pages matched to what buyers search, structured data and authority from real reviews and mentions.
+Judged on enquiries and booked calls Explore Service
+Answer Engines
+
+### AEO Experts
+Question research and answer-first pages so featured snippets, voice results and AI summaries can quote you.
+Monthly record of questions tested Explore Service
+AI Search
+
+### GEO Experts
+AI crawler access, consistent facts and third-party proof so assistants such as ChatGPT, Gemini and Perplexity can name and cite you.
+Monthly prompt testing against a baseline Explore Service
 PROVEN TRACK RECORD
 
 ## Over $150M+ in Scaled Client Revenue
@@ -936,6 +951,22 @@ Looking for a lead generation company near you? QualifiedLeadsX works remotely w
 States
 - Lead generation agency in Florida
 - Lead generation agency in Texas
+Countries
+- Lead generation agency in the UK
+- Lead generation agency in Australia
+- Lead generation agency in Canada
+- Lead generation agency in Germany
+- Lead generation agency in the UAE
+- London , UK
+- Manchester , UK
+- Sydney , Australia
+- Melbourne , Australia
+- Toronto , Canada
+- Vancouver , Canada
+- Berlin , Germany
+- Munich , Germany
+- Dubai , UAE
+- Abu Dhabi , UAE
 Cities
 - New York , NY
 - Miami , FL

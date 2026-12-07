@@ -151,6 +151,36 @@ const serviceOfferings = [
       "Scalable commercial client acquisition for technology firms, professional service practices, and enterprise service providers looking for predictable deal flow.",
     metrics: "Multi-channel targeting · B2B buying committee engagement",
   },
+  {
+    title: "SEO Experts",
+    keyword: "seo experts",
+    href: "/seo-experts",
+    icon: Sparkles,
+    badge: "Organic Search",
+    description:
+      "Technical audit, pages matched to what buyers search, structured data and authority from real reviews and mentions.",
+    metrics: "Judged on enquiries and booked calls",
+  },
+  {
+    title: "AEO Experts",
+    keyword: "answer engine optimization",
+    href: "/aeo-experts",
+    icon: Sparkles,
+    badge: "Answer Engines",
+    description:
+      "Question research and answer-first pages so featured snippets, voice results and AI summaries can quote you.",
+    metrics: "Monthly record of questions tested",
+  },
+  {
+    title: "GEO Experts",
+    keyword: "generative engine optimization",
+    href: "/geo-experts",
+    icon: Sparkles,
+    badge: "AI Search",
+    description:
+      "AI crawler access, consistent facts and third-party proof so assistants such as ChatGPT, Gemini and Perplexity can name and cite you.",
+    metrics: "Monthly prompt testing against a baseline",
+  },
 ];
 
 const faqs = [

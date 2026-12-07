@@ -6,14 +6,24 @@
  * and uses national results. No LocalBusiness schema and no address: QLX has no office in these cities.
  */
 
+import { intlPages } from "@/lib/locations-intl";
+
 export type LocationFact = { value: string; label: string; source: string; sourceUrl: string };
 export type LocationProof = { headline: string; detail: string; href: string; local: boolean };
 export type LocationService = { title: string; text: string; href: string; linkText: string };
 export type LocationFaq = { q: string; a: string };
+export type LocationRule = { title: string; text: string; source: string; sourceUrl: string };
 
 export type LocationPage = {
   slug: string;
-  kind: "city" | "state";
+  kind: "city" | "state" | "country";
+  /** Set on pages outside the US: the country name, e.g. "United Kingdom". */
+  country?: string;
+  /** Name as used after "in", e.g. "the UK". Defaults to `name`. */
+  inName?: string;
+  /** Contact and marketing rules for the country, each with its official source. */
+  rules?: LocationRule[];
+  rulesNote?: string;
   name: string; // "New York"
   region: string; // "NY" or "Florida"
   stateName: string;
@@ -69,7 +79,7 @@ const national = (p: Omit<LocationProof, "local">): LocationProof => ({ ...p, lo
 const PRICE_BASE =
   "You pay a monthly management fee plus your own ad spend, and the fee is quoted after a strategy call because it depends on the offer and the market. Published campaigns have booked appointments for between $4.81 and $45 each, and every engagement includes a 90-day written guarantee.";
 
-export const locationPages: LocationPage[] = [
+const usPages: LocationPage[] = [
   {
     slug: "new-york-ny",
     kind: "city",
@@ -512,6 +522,9 @@ export const locationPages: LocationPage[] = [
   },
 ];
 
+export const locationPages: LocationPage[] = [...usPages, ...intlPages];
 export const locationBySlug = (slug: string) => locationPages.find((l) => l.slug === slug);
-export const cityPages = locationPages.filter((l) => l.kind === "city");
+export const cityPages = locationPages.filter((l) => l.kind === "city" && !l.country);
+export const intlCityPages = locationPages.filter((l) => l.kind === "city" && l.country);
 export const statePages = locationPages.filter((l) => l.kind === "state");
+export const countryPages = locationPages.filter((l) => l.kind === "country");

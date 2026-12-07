@@ -76,6 +76,24 @@ B2B Pipeline
 
 Scalable commercial client acquisition for technology firms, professional service practices, and enterprise service providers looking for predictable deal flow.
 Multi-channel targeting · B2B buying committee engagement [Explore Service](https://www.qualifiedleadsx.com/b2b-lead-generation)
+Organic Search
+
+### SEO Experts
+
+Technical audit, pages matched to what buyers search, structured data and authority from real reviews and mentions.
+Judged on enquiries and booked calls [Explore Service](https://www.qualifiedleadsx.com/seo-experts)
+Answer Engines
+
+### AEO Experts
+
+Question research and answer-first pages so featured snippets, voice results and AI summaries can quote you.
+Monthly record of questions tested [Explore Service](https://www.qualifiedleadsx.com/aeo-experts)
+AI Search
+
+### GEO Experts
+
+AI crawler access, consistent facts and third-party proof so assistants such as ChatGPT, Gemini and Perplexity can name and cite you.
+Monthly prompt testing against a baseline [Explore Service](https://www.qualifiedleadsx.com/geo-experts)
 PROVEN TRACK RECORD
 
 ## Over $150M+ in Scaled Client Revenue

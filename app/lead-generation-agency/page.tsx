@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { AnswerSection } from "@/components/seo/AnswerSection";
 import { answerContent } from "@/lib/answer-content";
 import Link from "next/link";
-import { cityPages, statePages } from "@/lib/locations";
+import { cityPages, statePages, countryPages, intlCityPages } from "@/lib/locations";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
 import { Nav } from "@/components/layout/Nav";
 import { Footer } from "@/components/layout/Footer";
@@ -298,6 +298,19 @@ export default function LeadGenAgencyPage() {
                   <ul className="mt-3 space-y-2">
                     {statePages.map((l) => (
                       <li key={l.slug}><Link href={`/lead-generation-agency/${l.slug}`} className="text-lime underline-offset-2 hover:underline">Lead generation agency in {l.name}</Link></li>
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <p className="font-mono text-xs uppercase tracking-wider text-dim">Countries</p>
+                  <ul className="mt-3 space-y-2">
+                    {countryPages.map((l) => (
+                      <li key={l.slug}><Link href={`/lead-generation-agency/${l.slug}`} className="text-lime underline-offset-2 hover:underline">Lead generation agency in {l.inName ?? l.name}</Link></li>
+                    ))}
+                  </ul>
+                  <ul className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                    {intlCityPages.map((l) => (
+                      <li key={l.slug}><Link href={`/lead-generation-agency/${l.slug}`} className="text-lime underline-offset-2 hover:underline">{l.name}, {l.region}</Link></li>
                     ))}
                   </ul>
                 </div>

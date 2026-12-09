@@ -107,8 +107,13 @@ Fort Worth, Plano, Frisco, Irving, Arlington, Richardson and McKinney.
 Up one level
 - [Lead generation agency in Texas](https://www.qualifiedleadsx.com/lead-generation-agency/texas)
 Other locations
-- [Lead generation in Houston](https://www.qualifiedleadsx.com/lead-generation-agency/houston-tx)
+- [Lead generation in New York](https://www.qualifiedleadsx.com/lead-generation-agency/new-york-ny)
+- [Lead generation in Miami](https://www.qualifiedleadsx.com/lead-generation-agency/miami-fl)
+- [Lead generation in Chicago](https://www.qualifiedleadsx.com/lead-generation-agency/chicago-il)
 - [Lead generation in Atlanta](https://www.qualifiedleadsx.com/lead-generation-agency/atlanta-ga)
+- [Lead generation in Denver](https://www.qualifiedleadsx.com/lead-generation-agency/denver-co)
+- [Lead generation in Tampa](https://www.qualifiedleadsx.com/lead-generation-agency/tampa-fl)
+- [Lead generation in Houston](https://www.qualifiedleadsx.com/lead-generation-agency/houston-tx)
 Industries
 - [Mortgage leads](https://www.qualifiedleadsx.com/mortgage-leads)
 - [Financial advisors](https://www.qualifiedleadsx.com/for/financial-advisors)

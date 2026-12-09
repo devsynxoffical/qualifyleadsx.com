@@ -1,5 +1,5 @@
 ---
-title: "Show-Up Rate & No-Show Cost Calculator | QualifiedLeadsX"
+title: "Free Show-Up Rate & No-Show Calculator | QualifiedLeadsX"
 description: "Measure your sales call show-up rate and see how much revenue no-shows cost each month, with benchmarks for qualified high-ticket appointments."
 url: https://www.qualifiedleadsx.com/tools/show-rate-calculator
 ---

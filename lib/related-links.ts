@@ -63,20 +63,20 @@ export const benchmarks: Link[] = [
 const serviceNeighbours: Record<string, string[]> = {
   "/lead-generation-agency": ["/high-ticket-lead-generation", "/b2b-lead-generation", "/meta-ads-agency", "/appointment-setting", "/vsl-funnels", "/speed-to-lead"],
   "/high-ticket-lead-generation": ["/lead-generation-agency", "/vsl-funnels", "/meta-ads-agency", "/appointment-setting", "/outsourced-sales-closers", "/b2b-lead-generation"],
-  "/b2b-lead-generation": ["/b2b-appointment-setting", "/lead-generation-agency", "/appointment-setting", "/meta-ads-agency", "/crm-automation", "/speed-to-lead"],
-  "/meta-ads-agency": ["/paid-social-agency", "/vsl-funnels", "/lead-generation-agency", "/high-ticket-lead-generation", "/appointment-setting", "/speed-to-lead"],
+  "/b2b-lead-generation": ["/b2b-appointment-setting", "/lead-generation-agency", "/appointment-setting", "/meta-ads-agency", "/crm-automation", "/speed-to-lead", "/seo-experts"],
+  "/meta-ads-agency": ["/paid-social-agency", "/vsl-funnels", "/lead-generation-agency", "/high-ticket-lead-generation", "/appointment-setting", "/speed-to-lead", "/geo-experts"],
   "/appointment-setting": ["/b2b-appointment-setting", "/speed-to-lead", "/whatsapp-lead-nurture", "/outsourced-sales-closers", "/crm-automation", "/meta-ads-agency"],
-  "/speed-to-lead": ["/appointment-setting", "/whatsapp-lead-nurture", "/crm-automation", "/outsourced-sales-closers", "/meta-ads-agency", "/b2b-lead-generation"],
-  "/vsl-funnels": ["/meta-ads-agency", "/high-ticket-lead-generation", "/appointment-setting", "/lead-generation-agency", "/crm-automation", "/speed-to-lead"],
-  "/whatsapp-lead-nurture": ["/speed-to-lead", "/appointment-setting", "/crm-automation", "/outsourced-sales-closers", "/vsl-funnels", "/lead-generation-agency"],
-  "/crm-automation": ["/speed-to-lead", "/whatsapp-lead-nurture", "/appointment-setting", "/b2b-lead-generation", "/meta-ads-agency", "/lead-generation-agency"],
-  "/outsourced-sales-closers": ["/sales-outsourcing", "/appointment-setting", "/high-ticket-lead-generation", "/speed-to-lead", "/whatsapp-lead-nurture", "/lead-generation-agency"],
+  "/speed-to-lead": ["/appointment-setting", "/whatsapp-lead-nurture", "/crm-automation", "/outsourced-sales-closers", "/meta-ads-agency", "/b2b-lead-generation", "/geo-experts"],
+  "/vsl-funnels": ["/meta-ads-agency", "/high-ticket-lead-generation", "/appointment-setting", "/lead-generation-agency", "/crm-automation", "/speed-to-lead", "/aeo-experts"],
+  "/whatsapp-lead-nurture": ["/speed-to-lead", "/appointment-setting", "/crm-automation", "/outsourced-sales-closers", "/vsl-funnels", "/lead-generation-agency", "/aeo-experts"],
+  "/crm-automation": ["/speed-to-lead", "/whatsapp-lead-nurture", "/appointment-setting", "/b2b-lead-generation", "/meta-ads-agency", "/lead-generation-agency", "/aeo-experts"],
+  "/outsourced-sales-closers": ["/sales-outsourcing", "/appointment-setting", "/high-ticket-lead-generation", "/speed-to-lead", "/whatsapp-lead-nurture", "/lead-generation-agency", "/seo-experts"],
   "/seo-experts": ["/aeo-experts", "/geo-experts", "/lead-generation-agency", "/appointment-setting", "/meta-ads-agency", "/crm-automation"],
   "/aeo-experts": ["/seo-experts", "/geo-experts", "/lead-generation-agency", "/appointment-setting", "/speed-to-lead", "/vsl-funnels"],
   "/geo-experts": ["/seo-experts", "/aeo-experts", "/lead-generation-agency", "/b2b-lead-generation", "/appointment-setting", "/meta-ads-agency"],
-  "/sales-outsourcing": ["/outsourced-sales-closers", "/appointment-setting", "/b2b-appointment-setting", "/speed-to-lead", "/crm-automation", "/lead-generation-agency"],
+  "/sales-outsourcing": ["/outsourced-sales-closers", "/appointment-setting", "/b2b-appointment-setting", "/speed-to-lead", "/crm-automation", "/lead-generation-agency", "/geo-experts"],
   "/b2b-appointment-setting": ["/appointment-setting", "/b2b-lead-generation", "/sales-outsourcing", "/speed-to-lead", "/crm-automation", "/meta-ads-agency"],
-  "/paid-social-agency": ["/meta-ads-agency", "/vsl-funnels", "/lead-generation-agency", "/appointment-setting", "/speed-to-lead", "/b2b-lead-generation"],
+  "/paid-social-agency": ["/meta-ads-agency", "/vsl-funnels", "/lead-generation-agency", "/appointment-setting", "/speed-to-lead", "/b2b-lead-generation", "/seo-experts"],
 };
 
 /** Two guides that support each service, tool or benchmark. */
@@ -178,7 +178,11 @@ const services = (hrefs: string[]) => hrefs.map(service).filter((l): l is Link =
 
 function industryLinksFor(slug: string, count: number): Link[] {
   const sector = sectors.find((s) => s.includes(slug)) ?? [];
-  const order = [...sector.filter((s) => s !== slug), ...industryPages.map((p) => p.slug).filter((s) => s !== slug && !sector.includes(s))];
+  // Fill the remaining slots starting after this page's own position, so every industry page gets linked (9 Dec 2026).
+  const all = industryPages.map((p) => p.slug);
+  const at = Math.max(0, all.indexOf(slug));
+  const rotated = [...all.slice(at + 1), ...all.slice(0, at)];
+  const order = [...sector.filter((s) => s !== slug), ...rotated.filter((s) => s !== slug && !sector.includes(s))];
   return order.slice(0, count).map((s) => ({ href: `/for/${s}`, label: `Lead generation for ${industryLabel(s).toLowerCase()}` }));
 }
 
@@ -215,7 +219,7 @@ function industryGroups(path: string): Group[] | null {
     : path.startsWith("/appointment-setting-for-")
       ? rotate(appointmentSettingIndustrySlugs).map((s) => ({ href: `/appointment-setting-for-${s}`, label: `Appointment setting for ${industryLabel(s).toLowerCase()}` }))
       : [];
-  const siblings = [...sameService, ...industryLinksFor(slug, 6)].slice(0, 6);
+  const siblings = [...sameService, ...industryLinksFor(slug, 9)].slice(0, 9);
   // Case studies whose curated "related" pages include this industry.
   const results: Link[] = Object.entries(caseStudyMeta)
     .filter(([, m]) => m.related?.some((r) => r.href === `/for/${slug}` || r.href === path))
@@ -328,14 +332,14 @@ function nichePageGroups(path: string): Group[] | null {
   if (path === "/hvac-leads")
     return [
       { title: "Services", links: services(["/lead-generation-agency", "/meta-ads-agency", "/speed-to-lead", "/whatsapp-lead-nurture"]) },
-      { title: "Home services", links: [{ href: "/for/hvac", label: "HVAC marketing agency" }, { href: "/for/home-improvement", label: "Home improvement leads" }, { href: "/for/construction", label: "Construction marketing" }, { href: "/for/electricians", label: "Electrician marketing" }] },
+      { title: "Home services", links: [{ href: "/for/hvac", label: "HVAC marketing agency" }, { href: "/for/home-improvement", label: "Home improvement leads" }, { href: "/for/construction", label: "Construction marketing" }, { href: "/for/electricians", label: "Electrician marketing" }, { href: "/for/pest-control", label: "Pest control marketing" }] },
       { title: "Results", links: [{ href: "/case-studies/florida-hvac-65k-cash-collected", label: "Florida HVAC: $65,872 collected" }, { href: "/case-studies", label: "All case studies" }] },
       { title: "Guides", links: guides(["buy-qualified-leads-vs-generating-your-own", "cost-per-acquisition-vs-cost-per-lead", "speed-to-lead-statistics-response-time"]) },
     ];
   if (path === "/mortgage-leads")
     return [
       { title: "Services", links: services(["/lead-generation-agency", "/meta-ads-agency", "/speed-to-lead", "/crm-automation"]) },
-      { title: "Other lead types", links: [{ href: "/mca-leads", label: "MCA leads" }, { href: "/final-expense-leads", label: "Final expense leads" }, { href: "/life-insurance-leads", label: "Life insurance leads" }, { href: "/for/real-estate-investors", label: "Motivated seller leads" }] },
+      { title: "Other lead types", links: [{ href: "/mca-leads", label: "MCA leads" }, { href: "/final-expense-leads", label: "Final expense leads" }, { href: "/life-insurance-leads", label: "Life insurance leads" }, { href: "/motivated-seller-leads", label: "Motivated seller leads" }] },
       { title: "Guides", links: guides(["buy-qualified-leads-vs-generating-your-own", "cost-per-acquisition-vs-cost-per-lead", "speed-to-lead-statistics-response-time"]) },
     ];
   if (path === "/final-expense-leads")

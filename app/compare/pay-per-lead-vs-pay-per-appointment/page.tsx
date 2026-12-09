@@ -25,7 +25,7 @@ export default function Page() {
       h1="Pay Per Lead vs Pay Per Appointment"
       shortAnswer={<><strong>Pay per lead</strong> charges for each contact delivered, and your team does the follow-up. <strong>Pay per appointment</strong> charges for each booked, qualified appointment. Appointments cost more per unit but save sales time; compare both on cost per paying client. Published campaigns cost $7.79 to $23.09 per lead and $4.81 to $45 per booked appointment.</>}
       primaryCta="Book a free strategy call"
-      secondary={{ href: "/case-studies", label: "See published case studies" }}
+      secondary={{ href: "/pay-per-appointment", label: "See pay per appointment lead generation" }}
       breadcrumb={[{ name: "Comparisons", url: "/compare/qualifiedleadsx-alternatives" }, { name: "Pay per lead vs pay per appointment", url: "/compare/pay-per-lead-vs-pay-per-appointment" }]}
       service={{ name: "Pay per lead vs pay per appointment", description: "A comparison of pay per lead and pay per appointment lead generation on what you pay for, exclusivity, follow-up and cost per client, with published costs.", audience: "Business owners buying leads" }}
       content={payPerLeadVsAppointmentContent}

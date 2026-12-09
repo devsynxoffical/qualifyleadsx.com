@@ -251,7 +251,10 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
               <div>
                 <p className="font-mono text-xs uppercase tracking-wider text-dim">Other locations</p>
                 <ul className="mt-3 space-y-2">
-                  {l.siblings.map((c) => (
+                  {(l.kind === "city"
+                    ? locationPages.filter((c) => c.kind === "city" && c.slug !== l.slug && Boolean(c.country) === Boolean(l.country)).map((c) => ({ name: c.name, href: `/lead-generation-agency/${c.slug}` }))
+                    : l.siblings
+                  ).map((c) => (
                     <li key={c.href}><Link href={c.href} className={linkCls}>Lead generation in {c.name}</Link></li>
                   ))}
                 </ul>

@@ -19,9 +19,9 @@ import {
 import { ProofStack } from "@/components/sections/ProofStack";
 
 export const metadata: Metadata = {
-  title: "Appointment Show Rate Benchmarks 2026 - QualifiedLeadsX",
+  title: "Average Appointment Show Rate 2026: 58% vs 88% Benchmarks",
   description:
-    "Verified 2026 appointment show rate benchmarks by industry and channel. See how sub-5-minute speed to lead increases show rates to 88%+ consistently.",
+    "Average appointment show rate in 2026: 58.2% with email reminders alone, 88.4% with sub-5-minute follow-up and WhatsApp confirmations. By industry.",
   keywords: [
     "appointment show rate benchmarks",
     "sales call show rate",
@@ -35,9 +35,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     images: [defaultOgImage],
-    title: "Appointment Show Rate Benchmarks 2026 - QualifiedLeadsX",
+    title: "Average Appointment Show Rate 2026: 58% vs 88% Benchmarks",
     description:
-      "Verified 2026 appointment show rate benchmarks by industry and channel. See how sub-5-minute speed to lead increases show rates to 88%+ consistently.",
+      "Average appointment show rate in 2026: 58.2% with email reminders alone, 88.4% with sub-5-minute follow-up and WhatsApp confirmations. By industry.",
     url: `${site.url}/benchmarks/show-rate`,
     type: "website",
   },

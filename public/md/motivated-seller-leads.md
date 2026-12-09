@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/motivated-seller-leads
 ---
 
 # Motivated Seller Leads for Real Estate Investors
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor)
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 9, 2026
 Short answer Motivated seller leads are homeowners who want to sell quickly and will consider a cash or as-is offer. QualifiedLeadsX generates them for real estate investors and wholesalers from Meta ads in your own ad account, so every lead is exclusive to you. Sellers answer questions about the property, timeline and reason for selling, and are contacted within minutes. Published campaigns produced seller leads at $16.48 to $28 each.
 157
 Seller leads in 7 days

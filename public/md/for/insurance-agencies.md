@@ -140,7 +140,7 @@ See the [2,440 final expense leads case study](https://www.qualifiedleadsx.com/c
 
 ## How much do life insurance leads cost?
 
-In a published 14-day campaign for life insurance agents, $990 in ads produced 55 qualified life insurance leads, about $18 each.
+In a published 14-day campaign for life insurance agents, $990 in ads produced 55 qualified life insurance leads, about $18 each. See [life insurance leads](https://www.qualifiedleadsx.com/life-insurance-leads).
 
 ## How do I generate life insurance leads myself?
 

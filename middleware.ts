@@ -25,6 +25,18 @@ const MERGED: Record<string, string> = {
   "/mass-tort-leads": "/services",
   "/for/law-firms": "/services",
   "/roofing-leads": "/for/home-improvement",
+  // 9 Dec 2026 (SEO Fix Plan): common legacy and guessed URLs that returned 404
+  "/about-us": "/about",
+  "/contact-us": "/contact",
+  "/privacy-policy": "/privacy",
+  "/terms-and-conditions": "/terms",
+  "/book": "/book-your-call",
+  "/case-study": "/case-studies",
+  "/testimonials": "/case-studies",
+  "/solar-leads": "/for/solar-companies",
+  "/for/real-estate": "/for/real-estate-investors",
+  "/locations": "/lead-generation-agency",
+  "/home": "/",
 };
 
 export function middleware(request: NextRequest) {

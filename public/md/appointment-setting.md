@@ -1,6 +1,6 @@
 ---
 title: "Appointment Setting Services That Book Sales Calls | QLX"
-description: "Appointment setting services with under 3-minute speed to lead and automatic reminders. Published campaigns booked calls from $4.81 to $45 each."
+description: "Appointment setting services for B2B and service businesses. Leads contacted in under 3 minutes; calls booked from $4.81 to $45 each. Get a free quote."
 url: https://www.qualifiedleadsx.com/appointment-setting
 ---
 

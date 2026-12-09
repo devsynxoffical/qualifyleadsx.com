@@ -76,7 +76,7 @@ If you want a campaign run for you, our [pay per appointment](https://www.qualif
 
 ### Strategic Conclusion
 
-The best leads for insurance agents are exclusive, fresh and contacted within minutes. Judge every source on cost per policy, not cost per lead. Published campaigns produced exclusive final expense leads at $7.79 and life insurance leads at about $18; see how we build them on our [lead generation for insurance agents](https://www.qualifiedleadsx.com/for/insurance-agencies) page.
+The best leads for insurance agents are exclusive, fresh and contacted within minutes. See how we generate [life insurance leads](https://www.qualifiedleadsx.com/life-insurance-leads) and [final expense leads](https://www.qualifiedleadsx.com/final-expense-leads). Judge every source on cost per policy, not cost per lead. Published campaigns produced exclusive final expense leads at $7.79 and life insurance leads at about $18; see how we build them on our [lead generation for insurance agents](https://www.qualifiedleadsx.com/for/insurance-agencies) page.
 [Schedule Architecture Walkthrough](https://www.qualifiedleadsx.com/book-your-call#book)
 [View Verified Case Studies](https://www.qualifiedleadsx.com/case-studies)
 Was this guide useful? Add QualifiedLeadsX as a preferred source on Google to see more of our guides in your search results.

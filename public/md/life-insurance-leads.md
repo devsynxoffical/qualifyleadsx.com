@@ -1,6 +1,6 @@
 ---
-title: "Life Insurance Leads: Exclusive, From Your Own Campaign"
-description: "Exclusive life insurance leads from Meta ads in your own account. Published: 55 qualified leads in 14 days for $990, about $18 each."
+title: "Exclusive Life Insurance and Final Expense Leads | QLX"
+description: "Exclusive life insurance and final expense leads from Meta ads in your own account. Published: 2,440 final expense leads at $7.79 each. Get a quote."
 url: https://www.qualifiedleadsx.com/life-insurance-leads
 ---
 

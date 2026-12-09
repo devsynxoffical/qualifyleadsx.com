@@ -66,7 +66,7 @@ export const industriesMenu: MenuGroup = {
     { label: "Med spas", href: "/for/med-spas" },
     { label: "Course creators", href: "/for/course-creators" },
     { label: "Online fitness coaches", href: "/for/fitness-coaches" },
-    { label: "Motivated seller leads", href: "/for/real-estate-investors" },
+    { label: "Motivated seller leads", href: "/motivated-seller-leads" },
     { label: "Solar appointment setting", href: "/for/solar-companies" },
     { label: "Home improvement leads", href: "/for/home-improvement" },
     { label: "HVAC leads", href: "/hvac-leads" },

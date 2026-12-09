@@ -858,3 +858,10 @@ Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS; local tes
 - Market figures cite official statistics bodies. They were collected from search results on the official domains, not read on the pages themselves (the session could not load those hosts). Spot-check before relying on them.
 - Template: new "Rules for contacting leads" section, Country areaServed, countries listed on the /lead-generation-agency hub. Hub title, meta and H1 untouched (HOLD).
 - brand-facts areaServed and llms.txt now include Germany and the United Arab Emirates.
+
+## 9 Dec 2026: SEO Fix Plan (9 Dec 2026)
+- Fix 1 titles and descriptions: /b2b-appointment-setting ("B2B Appointment Setting: Request a Free Quote | QLX"), /life-insurance-leads ("Exclusive Life Insurance and Final Expense Leads | QLX"), /appointment-setting (description only; title already matched the plan). Do not change these again before 23 Dec; compare CTR then.
+- Search Console shows "b2b appointment setting quote" (133 impressions, position 7.6, 0 clicks) ranks on /appointment-setting, so its description now names B2B and a free quote. /b2b-appointment-setting got a quote FAQ.
+- New page /motivated-seller-leads (lib/motivated-seller.ts): about 1,680 words, Service, Offer and FAQPage schema, published investor figures only. Linked from the menu, /for/real-estate-investors, /real-estate-leads and two blog posts.
+- Technical: all 172 sitemap URLs return 200 with a matching canonical and no noindex. 11 legacy or guessed URLs that returned 404 now 301 to the closest live page (next.config.ts and middleware.ts). The exact 7 URLs in the Search Console "Not found" report could not be read through the API.
+- Internal links: /life-insurance-leads now linked in content from 4 pages.

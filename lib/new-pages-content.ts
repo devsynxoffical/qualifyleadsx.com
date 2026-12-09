@@ -69,7 +69,7 @@ export const realEstateLeadsContent: DeepDiveContent = {
           ["Speed to first call", "Within minutes, automated", "Depends on your team"],
         ],
       },
-      note: "Read more in [exclusive vs shared leads](/compare/exclusive-vs-shared-leads) and see how quotes work in [lead generation pricing](/pricing). Investors looking for motivated sellers should see [motivated seller leads](/for/real-estate-investors). Follow-up runs on our [appointment setting services](/appointment-setting).",
+      note: "Read more in [exclusive vs shared leads](/compare/exclusive-vs-shared-leads) and see how quotes work in [lead generation pricing](/pricing). Investors looking for motivated sellers should see [motivated seller leads](/motivated-seller-leads). Follow-up runs on our [appointment setting services](/appointment-setting).",
     },
   ],
   faqs: [

@@ -39,7 +39,7 @@ The result is a low cost per lead and a high [cost per acquisition](https://www.
 When you run your own campaigns you pay for ad spend (and management), and every lead is exclusive. These are real results from campaigns we ran; costs vary by market, offer and season.
 - Personal injury (MVA): 8,810 leads at $7.61 each from $67,013 in Meta ad spend in under three months, for a pay-per-lead agency that supplies leads to law firms ( [MVA case study](https://www.qualifiedleadsx.com/case-studies/mva-personal-injury-leads-8810) ).
 - Solar: 232 leads for about $26 each from roughly $6,000, and 300 phone-verified Texas leads at $14.71 each ( [solar appointment setting](https://www.qualifiedleadsx.com/for/solar-companies) ).
-- Real estate investors: 157 motivated seller leads in 7 days at $28 each, and 2,279 phone-verified leads in three months at $16.48 to $22.78 each ( [real estate investor leads](https://www.qualifiedleadsx.com/for/real-estate-investors) ).
+- Real estate investors: 157 motivated seller leads in 7 days at $28 each, and 2,279 phone-verified leads in three months at $16.48 to $22.78 each ( [motivated seller leads](https://www.qualifiedleadsx.com/motivated-seller-leads) ).
 
 ## Buying vs Generating: When Each Makes Sense
 
@@ -50,7 +50,7 @@ For high-ticket offers ($3,000 and up), most businesses end up generating their 
 
 Coaching leads: coaching leads are rarely sold well, because a coaching buyer needs to trust the coach first. Most coaches get better results from their own ads and a short application funnel; see [lead generation for coaches](https://www.qualifiedleadsx.com/for/coaches).
 Solar appointments: preset solar appointments are common, but quality varies widely between vendors. Check exclusivity, qualification rules and sit-rate definitions before buying.
-Investor and seller leads: lead brokers sell motivated seller lists and appointments to real estate investors. Ask how each lead was generated and whether it was sold to other investors.
+Investor and seller leads: lead brokers sell motivated seller lists and appointments to real estate investors. Ask how each lead was generated and whether it was sold to other investors, or run your own campaign for exclusive [motivated seller leads](https://www.qualifiedleadsx.com/motivated-seller-leads).
 B2B leads: qualified B2B leads are usually generated rather than bought, through paid social, outbound or both; compare the options in [cold outreach vs paid traffic](https://www.qualifiedleadsx.com/blog/cold-outreach-vs-paid-traffic-high-ticket-b2b).
 
 ## Seven Questions to Ask Any Lead Seller

@@ -24,6 +24,18 @@ const nextConfig: NextConfig = {
       { source: "/mass-tort-leads", destination: "/services", statusCode: 301 },
       { source: "/for/law-firms", destination: "/services", statusCode: 301 },
       { source: "/roofing-leads", destination: "/for/home-improvement", statusCode: 301 },
+      // 9 Dec 2026 (SEO Fix Plan): common legacy and guessed URLs that returned 404
+      { source: "/about-us", destination: "/about", statusCode: 301 },
+      { source: "/contact-us", destination: "/contact", statusCode: 301 },
+      { source: "/privacy-policy", destination: "/privacy", statusCode: 301 },
+      { source: "/terms-and-conditions", destination: "/terms", statusCode: 301 },
+      { source: "/book", destination: "/book-your-call", statusCode: 301 },
+      { source: "/case-study", destination: "/case-studies", statusCode: 301 },
+      { source: "/testimonials", destination: "/case-studies", statusCode: 301 },
+      { source: "/solar-leads", destination: "/for/solar-companies", statusCode: 301 },
+      { source: "/for/real-estate", destination: "/for/real-estate-investors", statusCode: 301 },
+      { source: "/locations", destination: "/lead-generation-agency", statusCode: 301 },
+      { source: "/home", destination: "/", statusCode: 301 },
       { source: "/for/business-coaches", destination: "/for/coaches", statusCode: 301 },
       { source: "/for/online-education", destination: "/for/course-creators", statusCode: 301 },
       {

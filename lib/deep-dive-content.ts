@@ -662,7 +662,7 @@ export const realEstateInvestorsDeepDive: DeepDiveContent = {
     eyebrow: "Motivated seller leads",
     title: "Buying from an investor lead broker vs generating your own seller leads",
     paragraphs: [
-      "Most real estate investors start by buying motivated seller leads from an investor lead broker or a pay-per-lead service. It's quick, but the same lead is often sold to several investors, and you can't see how the seller was qualified. Generating your own pre-qualified investor leads with paid ads and fast follow-up gives you exclusive sellers and a cost per deal you control.",
+      "Most real estate investors start by buying motivated seller leads from an investor lead broker or a pay-per-lead service. It's quick, but the same lead is often sold to several investors, and you can't see how the seller was qualified. Generating your own pre-qualified investor leads with paid ads and fast follow-up gives you exclusive sellers and a cost per deal you control. Pricing, lead types and published numbers are on our [motivated seller leads](/motivated-seller-leads) page.",
     ],
   },
   sections: [

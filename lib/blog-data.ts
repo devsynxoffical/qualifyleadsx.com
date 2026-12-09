@@ -295,7 +295,7 @@ export const blogPosts: BlogPost[] = [
           ],
         },
       ],
-      conclusion: "The best leads for insurance agents are exclusive, fresh and contacted within minutes. Judge every source on cost per policy, not cost per lead. Published campaigns produced exclusive final expense leads at $7.79 and life insurance leads at about $18; see how we build them on our [lead generation for insurance agents](/for/insurance-agencies) page.",
+      conclusion: "The best leads for insurance agents are exclusive, fresh and contacted within minutes. See how we generate [life insurance leads](/life-insurance-leads) and [final expense leads](/final-expense-leads). Judge every source on cost per policy, not cost per lead. Published campaigns produced exclusive final expense leads at $7.79 and life insurance leads at about $18; see how we build them on our [lead generation for insurance agents](/for/insurance-agencies) page.",
       faqs: [
         { q: "What are the best leads for insurance agents?", a: "Exclusive, recent and verified leads that are contacted within minutes. They usually cost more per lead than shared or aged leads but less per policy written." },
         { q: "Are exclusive insurance leads worth the extra cost?", a: "Usually, yes. A shared lead is sold to several agents, so you compete for the same person. An exclusive lead is yours only, which raises contact and close rates." },
@@ -554,7 +554,7 @@ export const blogPosts: BlogPost[] = [
           bulletList: [
             "Personal injury (MVA): 8,810 leads at $7.61 each from $67,013 in Meta ad spend in under three months, for a pay-per-lead agency that supplies leads to law firms ([MVA case study](/case-studies/mva-personal-injury-leads-8810)).",
             "Solar: 232 leads for about $26 each from roughly $6,000, and 300 phone-verified Texas leads at $14.71 each ([solar appointment setting](/for/solar-companies)).",
-            "Real estate investors: 157 motivated seller leads in 7 days at $28 each, and 2,279 phone-verified leads in three months at $16.48 to $22.78 each ([real estate investor leads](/for/real-estate-investors)).",
+            "Real estate investors: 157 motivated seller leads in 7 days at $28 each, and 2,279 phone-verified leads in three months at $16.48 to $22.78 each ([motivated seller leads](/motivated-seller-leads)).",
           ],
         },
         {
@@ -569,7 +569,7 @@ export const blogPosts: BlogPost[] = [
           body: [
             "Coaching leads: coaching leads are rarely sold well, because a coaching buyer needs to trust the coach first. Most coaches get better results from their own ads and a short application funnel; see [lead generation for coaches](/for/coaches).",
             "Solar appointments: preset solar appointments are common, but quality varies widely between vendors. Check exclusivity, qualification rules and sit-rate definitions before buying.",
-            "Investor and seller leads: lead brokers sell motivated seller lists and appointments to real estate investors. Ask how each lead was generated and whether it was sold to other investors.",
+            "Investor and seller leads: lead brokers sell motivated seller lists and appointments to real estate investors. Ask how each lead was generated and whether it was sold to other investors, or run your own campaign for exclusive [motivated seller leads](/motivated-seller-leads).",
             "B2B leads: qualified B2B leads are usually generated rather than bought, through paid social, outbound or both; compare the options in [cold outreach vs paid traffic](/blog/cold-outreach-vs-paid-traffic-high-ticket-b2b).",
           ],
         },

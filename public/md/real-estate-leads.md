@@ -90,7 +90,7 @@ Compared
 | Qualifying questions | Set by you | Set by the vendor
 | Data ownership | Your ad account and CRM | The vendor keeps the audience
 | Speed to first call | Within minutes, automated | Depends on your team
-Read more in [exclusive vs shared leads](https://www.qualifiedleadsx.com/compare/exclusive-vs-shared-leads) and see how quotes work in [lead generation pricing](https://www.qualifiedleadsx.com/pricing). Investors looking for motivated sellers should see [motivated seller leads](https://www.qualifiedleadsx.com/for/real-estate-investors). Follow-up runs on our [appointment setting services](https://www.qualifiedleadsx.com/appointment-setting).
+Read more in [exclusive vs shared leads](https://www.qualifiedleadsx.com/compare/exclusive-vs-shared-leads) and see how quotes work in [lead generation pricing](https://www.qualifiedleadsx.com/pricing). Investors looking for motivated sellers should see [motivated seller leads](https://www.qualifiedleadsx.com/motivated-seller-leads). Follow-up runs on our [appointment setting services](https://www.qualifiedleadsx.com/appointment-setting).
 
 ## Real estate leads: frequently asked questions
 

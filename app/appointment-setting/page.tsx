@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     absolute: "Appointment Setting Services That Book Sales Calls | QLX",
   },
   description:
-    "Appointment setting services with under 3-minute speed to lead and automatic reminders. Published campaigns booked calls from $4.81 to $45 each.",
+    "Appointment setting services for B2B and service businesses. Leads contacted in under 3 minutes; calls booked from $4.81 to $45 each. Get a free quote.",
   keywords: [
     "appointment setting services",
     "b2b appointment setting",
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Appointment Setting Services That Book Sales Calls | QLX",
     description:
-      "Appointment setting services with under 3-minute speed to lead and automatic reminders. Published campaigns booked calls from $4.81 to $45 each.",
+      "Appointment setting services for B2B and service businesses. Leads contacted in under 3 minutes; calls booked from $4.81 to $45 each. Get a free quote.",
     url: `${site.url}/appointment-setting`,
     siteName: site.name,
     images: [
@@ -83,7 +83,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Appointment Setting Services That Book Sales Calls | QLX",
     description:
-      "Appointment setting services with under 3-minute speed to lead and automatic reminders. Published campaigns booked calls from $4.81 to $45 each.",
+      "Appointment setting services for B2B and service businesses. Leads contacted in under 3 minutes; calls booked from $4.81 to $45 each. Get a free quote.",
   },
 };
 

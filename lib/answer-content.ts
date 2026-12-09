@@ -84,7 +84,7 @@ export const answerContent: Record<string, AnswerContent> = {
       },
       {
         q: "How much do life insurance leads cost?",
-        a: "In a published 14-day campaign for life insurance agents, $990 in ads produced 55 qualified life insurance leads, about $18 each.",
+        a: "In a published 14-day campaign for life insurance agents, $990 in ads produced 55 qualified life insurance leads, about $18 each. See [life insurance leads](/life-insurance-leads).",
       },
       {
         q: "How do I generate life insurance leads myself?",

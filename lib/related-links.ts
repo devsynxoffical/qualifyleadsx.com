@@ -199,6 +199,7 @@ function industryGroups(path: string): Group[] | null {
     "insurance-agencies": [{ href: "/life-insurance-leads", label: "Life insurance leads" }, { href: "/final-expense-leads", label: "Final expense leads" }],
     "financial-advisors": [{ href: "/mca-leads", label: "MCA leads" }, { href: "/life-insurance-leads", label: "Life insurance leads" }],
     "home-improvement": [{ href: "/for/hvac", label: "HVAC marketing agency" }],
+    "real-estate-investors": [{ href: "/motivated-seller-leads", label: "Motivated seller leads" }, { href: "/real-estate-leads", label: "Real estate leads for agents" }],
     agencies: [{ href: "/paid-social-agency", label: "Paid media agency" }, { href: "/sales-outsourcing", label: "Sales outsourcing" }],
     consultants: [{ href: "/sales-outsourcing", label: "Sales outsourcing" }, { href: "/b2b-appointment-setting", label: "B2B appointment setting" }],
     "b2b-services": [{ href: "/b2b-appointment-setting", label: "B2B appointment setting" }, { href: "/sales-outsourcing", label: "Sales outsourcing" }],
@@ -341,6 +342,12 @@ function nichePageGroups(path: string): Group[] | null {
     return [
       { title: "Services", links: services(["/lead-generation-agency", "/meta-ads-agency", "/speed-to-lead", "/crm-automation"]) },
       { title: "Other lead types", links: [{ href: "/life-insurance-leads", label: "Life insurance leads" }, { href: "/for/insurance-agencies", label: "Lead generation for insurance agents" }, { href: "/mortgage-leads", label: "Mortgage leads" }, { href: "/mca-leads", label: "MCA leads" }] },
+      { title: "Guides", links: guides(["buy-qualified-leads-vs-generating-your-own", "cost-per-acquisition-vs-cost-per-lead", "speed-to-lead-statistics-response-time"]) },
+    ];
+  if (path === "/motivated-seller-leads")
+    return [
+      { title: "Services", links: services(["/lead-generation-agency", "/meta-ads-agency", "/speed-to-lead", "/appointment-setting"]) },
+      { title: "Real estate", links: [{ href: "/for/real-estate-investors", label: "Lead generation for real estate investors" }, { href: "/real-estate-leads", label: "Real estate leads for agents" }, { href: "/mortgage-leads", label: "Mortgage leads" }, { href: "/for/home-improvement", label: "Home improvement leads" }] },
       { title: "Guides", links: guides(["buy-qualified-leads-vs-generating-your-own", "cost-per-acquisition-vs-cost-per-lead", "speed-to-lead-statistics-response-time"]) },
     ];
   if (path === "/life-insurance-leads" || path === "/mca-leads")

@@ -707,8 +707,8 @@ export const stage2Pages: Stage2Page[] = [
   // ---------------- B2B appointment setting ----------------
   {
     path: "/b2b-appointment-setting",
-    title: "B2B Appointment Setting: Qualified Sales Meetings",
-    description: "B2B appointment setting that books qualified meetings with decision makers. First contact in under 3 minutes; 88.3% call show-up rate.",
+    title: "B2B Appointment Setting: Request a Free Quote | QLX",
+    description: "Request a free B2B appointment setting quote. Inbound leads contacted in under 3 minutes, decision makers qualified and sales meetings booked for you.",
     keywords: ["b2b appointment setting", "b2b appointment setting services", "b2b appointment setter"],
     eyebrow: "B2B appointment setting",
     h1: "B2B Appointment Setting for Qualified Sales Meetings",
@@ -716,7 +716,7 @@ export const stage2Pages: Stage2Page[] = [
     stats: [{ value: "Under 3 min", label: "First contact" }, { value: "88.3%", label: "Call show-up rate" }, { value: "235", label: "Clients for one B2B agency in 2025" }, { value: "320", label: "SaaS customers in 24 days" }],
     breadcrumb: [SVC, { name: "B2B appointment setting", url: "/b2b-appointment-setting" }],
     service: { name: "B2B appointment setting", description: "Inbound B2B lead follow-up, qualification and booked sales meetings with decision makers, with reminders and CRM notes.", audience: "B2B service firms, agencies, consultants and SaaS companies" },
-    cta: "Book a B2B appointment setting call",
+    cta: "Request a B2B appointment setting quote",
     faqTitle: "B2B appointment setting: FAQ",
     content: {
       intro: {
@@ -758,6 +758,7 @@ export const stage2Pages: Stage2Page[] = [
         },
       ],
       faqs: [
+        { q: "How do I get a B2B appointment setting quote?", a: "Book a free 30-minute strategy call. We look at your monthly lead volume, deal size, qualifying rules and how much of the follow-up you want us to run, then send a custom quote. There is no public price list, because the fee depends on that scope." },
         { q: "What is B2B appointment setting?", a: "B2B appointment setting is booking qualified sales meetings between your team and business decision makers. A setter contacts each lead, confirms fit on company, role, budget and timeline, and books the meeting with reminders, so your salespeople spend their time selling instead of chasing." },
         { q: "Do you cold call for B2B appointments?", a: "No. We follow up with people who asked to be contacted after seeing an ad or filling in a form. Every call is a follow-up, which makes conversations shorter and more likely to end in a qualified meeting." },
         { q: "What show rate do B2B meetings have?", a: "Our appointment setting system averages an 88.3% call show-up rate, using instant confirmation and SMS, WhatsApp and email reminders. Show rate depends on how quickly leads are contacted and how well they are qualified before booking." },
@@ -769,8 +770,8 @@ export const stage2Pages: Stage2Page[] = [
   // ---------------- Life insurance leads ----------------
   {
     path: "/life-insurance-leads",
-    title: "Life Insurance Leads: Exclusive, From Your Own Campaign",
-    description: "Exclusive life insurance leads from Meta ads in your own account. Published: 55 qualified leads in 14 days for $990, about $18 each.",
+    title: "Exclusive Life Insurance and Final Expense Leads | QLX",
+    description: "Exclusive life insurance and final expense leads from Meta ads in your own account. Published: 2,440 final expense leads at $7.79 each. Get a quote.",
     keywords: ["life insurance leads", "exclusive life insurance leads", "life insurance leads for agents"],
     eyebrow: "For life insurance agents and agencies",
     h1: "Exclusive Life Insurance Leads for Agents",

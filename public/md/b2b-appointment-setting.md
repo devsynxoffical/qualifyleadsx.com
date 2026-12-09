@@ -1,6 +1,6 @@
 ---
-title: "B2B Appointment Setting: Qualified Sales Meetings"
-description: "B2B appointment setting that books qualified meetings with decision makers. First contact in under 3 minutes; 88.3% call show-up rate."
+title: "B2B Appointment Setting: Request a Free Quote | QLX"
+description: "Request a free B2B appointment setting quote. Inbound leads contacted in under 3 minutes, decision makers qualified and sales meetings booked for you."
 url: https://www.qualifiedleadsx.com/b2b-appointment-setting
 ---
 
@@ -16,7 +16,7 @@ Clients for one B2B agency in 2025
 320
 SaaS customers in 24 days
 Source: published QualifiedLeadsX campaigns, listed on this page with the ad spend shown. Results vary by offer, market and budget.
-[Book a B2B appointment setting call](https://www.qualifiedleadsx.com/book-your-call#book) [See published case studies →](https://www.qualifiedleadsx.com/case-studies)
+[Request a B2B appointment setting quote](https://www.qualifiedleadsx.com/book-your-call#book) [See published case studies →](https://www.qualifiedleadsx.com/case-studies)
 B2B appointment setting
 
 ## Inbound first, then qualified meetings
@@ -82,6 +82,10 @@ An AI SaaS campaign added 320 customers and $71,934 in 24 days at a 2.78 ROAS. [
 A consulting funnel collected $150,348 in five days, including 30 done-for-you programs. [Case study](https://www.qualifiedleadsx.com/case-studies/executive-consulting-150k).
 
 ## B2B appointment setting: FAQ
+
+### How do I get a B2B appointment setting quote?
+
+Book a free 30-minute strategy call. We look at your monthly lead volume, deal size, qualifying rules and how much of the follow-up you want us to run, then send a custom quote. There is no public price list, because the fee depends on that scope.
 
 ### What is B2B appointment setting?
 

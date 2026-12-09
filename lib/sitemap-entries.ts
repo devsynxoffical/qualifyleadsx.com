@@ -212,6 +212,12 @@ export function allSitemapEntries(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${site.url}/motivated-seller-leads`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
       url: `${site.url}/sales-outsourcing`,
       lastModified: now,
       changeFrequency: "monthly",

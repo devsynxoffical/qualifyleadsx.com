@@ -22,7 +22,7 @@ Final expense & burial insurance leads
 ## Exclusive final expense and burial insurance leads from your own campaign
 
 Final expense insurance, often sold as burial insurance, is a small whole life policy that covers funeral and end-of-life costs. Agents and agencies usually buy leads from vendors, where the same prospect is often sold to several agents. QualifiedLeadsX builds the Meta ads, the qualifying form and the follow-up in your own ad account, so every lead is exclusive to you.
-For a pay-per-lead client we generated 2,440 final expense leads at $7.79 each from $19,011.31 in Meta ad spend in one month. For life insurance agents, a smaller test produced 55 qualified leads for $990, about $18 each, in 14 days.
+For a pay-per-lead client we generated 2,440 final expense leads at $7.79 each from $19,011.31 in Meta ad spend in one month. For agents buying [life insurance leads](https://www.qualifiedleadsx.com/life-insurance-leads), a smaller test produced 55 qualified leads for $990, about $18 each, in 14 days.
 Published results
 
 ## Insurance lead campaign results

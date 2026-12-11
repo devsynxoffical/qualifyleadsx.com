@@ -108,6 +108,8 @@ All 16 federal states, including Berlin, Munich, Hamburg, Frankfurt, Cologne, Du
 Cities in this country
 - [Lead generation agency in Berlin](https://www.qualifiedleadsx.com/lead-generation-agency/berlin-germany)
 - [Lead generation agency in Munich](https://www.qualifiedleadsx.com/lead-generation-agency/munich-germany)
+- [Lead generation agency in Hamburg](https://www.qualifiedleadsx.com/lead-generation-agency/hamburg-germany)
+- [Lead generation agency in Frankfurt](https://www.qualifiedleadsx.com/lead-generation-agency/frankfurt-germany)
 - [Lead generation agency (US)](https://www.qualifiedleadsx.com/lead-generation-agency)
 Other locations
 - [Lead generation in the UK](https://www.qualifiedleadsx.com/lead-generation-agency/united-kingdom)

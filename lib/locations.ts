@@ -7,6 +7,7 @@
  */
 
 import { intlPages } from "@/lib/locations-intl";
+import { usPages2 } from "@/lib/locations-us2";
 
 export type LocationFact = { value: string; label: string; source: string; sourceUrl: string };
 export type LocationProof = { headline: string; detail: string; href: string; local: boolean };
@@ -120,7 +121,7 @@ const usPages: LocationPage[] = [
       { q: 'How many leads can a New York business expect per month?', a: 'It depends on budget and offer, so we do not promise a fixed number. The NYC med spa above booked 453 appointments from $10,387 in ads; your strategy call gives you a realistic range before any spend.' },
     ],
     nearby: "Manhattan, Brooklyn, Queens, the Bronx, Staten Island, Long Island, Westchester County and Jersey City across the Hudson.",
-    parent: HUB,
+    parent: { name: "Lead generation agency in New York State", href: "/lead-generation-agency/new-york" },
     siblings: [{ name: "Miami", href: "/lead-generation-agency/miami-fl" }, { name: "Chicago", href: "/lead-generation-agency/chicago-il" }],
     industries: [{ name: "Med spas", href: "/for/med-spas" }, { name: "Financial advisors", href: "/for/financial-advisors" }],
   },
@@ -208,7 +209,7 @@ const usPages: LocationPage[] = [
       { q: 'How long does B2B lead generation take to work in Chicago?', a: 'Most campaigns book their first qualified calls within the first weeks. For long B2B sales cycles, judge the campaign on cost per qualified call and pipeline value after 60 to 90 days, which is also the window of our written guarantee.' },
     ],
     nearby: "The Loop, Evanston, Oak Park, Schaumburg, Naperville, Oak Brook and Joliet.",
-    parent: HUB,
+    parent: { name: "Lead generation agency in Illinois", href: "/lead-generation-agency/illinois" },
     siblings: [{ name: "New York", href: "/lead-generation-agency/new-york-ny" }, { name: "Denver", href: "/lead-generation-agency/denver-co" }],
     industries: [{ name: "Consultants", href: "/for/consultants" }, { name: "B2B service firms", href: "/for/b2b-services" }],
   },
@@ -252,7 +253,7 @@ const usPages: LocationPage[] = [
       { q: 'Can you book calls for Atlanta coaches and course creators?', a: 'Yes. Coaches usually run either an application to a discovery call or a low-ticket offer first, and we build whichever fits. Our coaching guide shows the published coaching results we use as benchmarks.' },
     ],
     nearby: "Buckhead, Midtown, Decatur, Sandy Springs, Marietta, Alpharetta and Roswell.",
-    parent: HUB,
+    parent: { name: "Lead generation agency in Georgia", href: "/lead-generation-agency/georgia" },
     siblings: [{ name: "Tampa", href: "/lead-generation-agency/tampa-fl" }, { name: "Dallas", href: "/lead-generation-agency/dallas-tx" }],
     industries: [{ name: "Coaches", href: "/for/coaches" }, { name: "Insurance agents", href: "/for/insurance-agencies" }],
   },
@@ -296,7 +297,7 @@ const usPages: LocationPage[] = [
       { q: 'Do you work with Denver home service companies?', a: 'Yes, remodelers and HVAC companies in particular. Our closest published results are 337 remodeling appointments at $4.81 each and 140 HVAC appointments at $13.97, both national campaigns.' },
     ],
     nearby: "Aurora, Lakewood, Englewood, Littleton, Arvada, Westminster and Boulder.",
-    parent: HUB,
+    parent: { name: "Lead generation agency in Colorado", href: "/lead-generation-agency/colorado" },
     siblings: [{ name: "Chicago", href: "/lead-generation-agency/chicago-il" }, { name: "Dallas", href: "/lead-generation-agency/dallas-tx" }],
     industries: [{ name: "SaaS", href: "/for/saas" }, { name: "Home improvement", href: "/for/home-improvement" }],
   },
@@ -464,7 +465,7 @@ const usPages: LocationPage[] = [
     ],
     pricing: PRICE_BASE,
     faqs: [
-      { q: "Which Florida cities do you work in?", a: "All of them. We have dedicated pages for Miami and Tampa, and campaigns can target any Florida city, county or ZIP code you serve." },
+      { q: "Which Florida cities do you work in?", a: "All of them. We have dedicated pages for Miami, Tampa, Orlando and Jacksonville, and campaigns can target any Florida city, county or ZIP code you serve." },
       { q: "Do you have Florida results?", a: "Yes. A Florida HVAC company collected $65,872 net from $5,628 in ads, with 125 booked appointments at $45 each." },
       { q: "Can you generate insurance leads for Florida agents?", a: "Yes. Leads come from your own campaign, only in the states you are licensed in, and are exclusive to your agency." },
       { q: "What do Florida lead generation companies charge?", a: "Most charge a retainer, a price per lead or a price per appointment. We charge a custom management fee plus ad spend and report cost per appointment and per sale." },
@@ -473,7 +474,7 @@ const usPages: LocationPage[] = [
     nearby: "Miami, Tampa, Orlando, Jacksonville, Fort Lauderdale, St. Petersburg and the rest of the state.",
     parent: HUB,
     siblings: [{ name: "Texas", href: "/lead-generation-agency/texas" }],
-    children: [{ name: "Miami", href: "/lead-generation-agency/miami-fl" }, { name: "Tampa", href: "/lead-generation-agency/tampa-fl" }],
+    children: [{ name: "Miami", href: "/lead-generation-agency/miami-fl" }, { name: "Tampa", href: "/lead-generation-agency/tampa-fl" }, { name: "Orlando", href: "/lead-generation-agency/orlando-fl" }, { name: "Jacksonville", href: "/lead-generation-agency/jacksonville-fl" }],
     industries: [{ name: "Insurance agents", href: "/for/insurance-agencies" }, { name: "Real estate investors", href: "/for/real-estate-investors" }],
   },
   {
@@ -508,7 +509,7 @@ const usPages: LocationPage[] = [
     ],
     pricing: PRICE_BASE,
     faqs: [
-      { q: "Which Texas cities do you cover?", a: "All of them. We have dedicated pages for Houston and Dallas, and campaigns can target Austin, San Antonio, Fort Worth or any ZIP code you serve." },
+      { q: "Which Texas cities do you cover?", a: "All of them. We have dedicated pages for Houston, Dallas, Austin and San Antonio, and campaigns can target Fort Worth, El Paso or any ZIP code you serve." },
       { q: "Do you have Texas results?", a: "Yes, several: 823 verified mortgage leads, 542 remodeling leads in 30 days, 300 solar leads in 10 days, and a real estate business that scaled past $22,000 a month in ad spend." },
       { q: "Do you generate mortgage leads in Texas?", a: "Yes. Leads are verified by one-time code and qualified on loan type and timeline before they reach your loan officers." },
       { q: "What do Texas lead generation companies charge?", a: "Pricing models vary: retainers, per lead or per appointment. We charge a custom management fee plus ad spend and report cost per lead, appointment and sale." },
@@ -517,12 +518,12 @@ const usPages: LocationPage[] = [
     nearby: "Houston, Dallas, Fort Worth, Austin, San Antonio, El Paso and the rest of the state.",
     parent: HUB,
     siblings: [{ name: "Florida", href: "/lead-generation-agency/florida" }],
-    children: [{ name: "Houston", href: "/lead-generation-agency/houston-tx" }, { name: "Dallas", href: "/lead-generation-agency/dallas-tx" }],
+    children: [{ name: "Houston", href: "/lead-generation-agency/houston-tx" }, { name: "Dallas", href: "/lead-generation-agency/dallas-tx" }, { name: "Austin", href: "/lead-generation-agency/austin-tx" }, { name: "San Antonio", href: "/lead-generation-agency/san-antonio-tx" }],
     industries: [{ name: "Mortgage leads", href: "/mortgage-leads" }, { name: "Real estate investors", href: "/for/real-estate-investors" }],
   },
 ];
 
-export const locationPages: LocationPage[] = [...usPages, ...intlPages];
+export const locationPages: LocationPage[] = [...usPages, ...usPages2, ...intlPages];
 export const locationBySlug = (slug: string) => locationPages.find((l) => l.slug === slug);
 export const cityPages = locationPages.filter((l) => l.kind === "city" && !l.country);
 export const intlCityPages = locationPages.filter((l) => l.kind === "city" && l.country);

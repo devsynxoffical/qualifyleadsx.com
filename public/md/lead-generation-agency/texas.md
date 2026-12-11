@@ -85,7 +85,7 @@ You pay a monthly management fee plus your own ad spend, and the fee is quoted a
 
 ### Which Texas cities do you cover?
 
-All of them. We have dedicated pages for Houston and Dallas, and campaigns can target Austin, San Antonio, Fort Worth or any ZIP code you serve.
+All of them. We have dedicated pages for Houston, Dallas, Austin and San Antonio, and campaigns can target Fort Worth, El Paso or any ZIP code you serve.
 
 ### Do you have Texas results?
 
@@ -109,6 +109,8 @@ Houston, Dallas, Fort Worth, Austin, San Antonio, El Paso and the rest of the st
 Cities in this state
 - [Lead generation agency in Houston](https://www.qualifiedleadsx.com/lead-generation-agency/houston-tx)
 - [Lead generation agency in Dallas](https://www.qualifiedleadsx.com/lead-generation-agency/dallas-tx)
+- [Lead generation agency in Austin](https://www.qualifiedleadsx.com/lead-generation-agency/austin-tx)
+- [Lead generation agency in San Antonio](https://www.qualifiedleadsx.com/lead-generation-agency/san-antonio-tx)
 - [Lead generation agency (US)](https://www.qualifiedleadsx.com/lead-generation-agency)
 Other locations
 - [Lead generation in Florida](https://www.qualifiedleadsx.com/lead-generation-agency/florida)

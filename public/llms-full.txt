@@ -11,7 +11,7 @@
 - Contact: hello@qualifiedleadsx.com, WhatsApp +91 96256 95456
 - Profiles: https://clutch.co/profile/qualifiedleadsx · https://www.crunchbase.com/organization/qualifiedleadsx · https://www.trustpilot.com/review/qualifiedleadsx.com
 - Short index: https://www.qualifiedleadsx.com/llms.txt
-- Generated: 2026-12-09 from the live site's server-rendered pages.
+- Generated: 2026-12-11 from the live site's server-rendered pages.
 
 
 ---
@@ -951,6 +951,13 @@ Looking for a lead generation company near you? QualifiedLeadsX works remotely w
 States
 - Lead generation agency in Florida
 - Lead generation agency in Texas
+- Lead generation agency in California
+- Lead generation agency in New York State
+- Lead generation agency in Illinois
+- Lead generation agency in Georgia
+- Lead generation agency in Colorado
+- Lead generation agency in Arizona
+- Lead generation agency in North Carolina
 Countries
 - Lead generation agency in the UK
 - Lead generation agency in Australia
@@ -967,6 +974,14 @@ Countries
 - Munich , Germany
 - Dubai , UAE
 - Abu Dhabi , UAE
+- Birmingham , UK
+- Edinburgh , UK
+- Brisbane , Australia
+- Perth , Australia
+- Calgary , Canada
+- Montreal , Canada
+- Hamburg , Germany
+- Frankfurt , Germany
 Cities
 - New York , NY
 - Miami , FL
@@ -976,6 +991,21 @@ Cities
 - Tampa , FL
 - Houston , TX
 - Dallas , TX
+- Los Angeles , CA
+- San Diego , CA
+- San Francisco , CA
+- Austin , TX
+- San Antonio , TX
+- Orlando , FL
+- Jacksonville , FL
+- Phoenix , AZ
+- Charlotte , NC
+- Las Vegas , NV
+- Seattle , WA
+- Boston , MA
+- Philadelphia , PA
+- Nashville , TN
+- Washington , DC
 Lead generation agency: direct answers
 
 ## What does a lead generation agency do?
@@ -4830,7 +4860,7 @@ URL: https://www.qualifiedleadsx.com/benchmarks/show-rate
 Title: Average Appointment Show Rate 2026: 58% vs 88% Benchmarks
 
 # Appointment Show Rate Benchmarks 2026: Channel & Industry Data
-By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated November 26, 2026
+By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 9, 2026
 Review how follow-up speed, communication channels, and intake qualification impact sales call attendance rates across 125+ client acquisition campaigns.
 Quick answer
 
@@ -8174,7 +8204,7 @@ URL: https://www.qualifiedleadsx.com/compare/pay-per-lead-vs-pay-per-appointment
 Title: Pay Per Lead vs Pay Per Appointment: Which Wins?
 
 # Pay Per Lead vs Pay Per Appointment
-By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 9, 2026
 Short answer Pay per lead charges for each contact delivered, and your team does the follow-up. Pay per appointment charges for each booked, qualified appointment. Appointments cost more per unit but save sales time; compare both on cost per paying client. Published campaigns cost $7.79 to $23.09 per lead and $4.81 to $45 per booked appointment.
 Book a free strategy call See pay per appointment lead generation →
 Pay per lead vs pay per appointment

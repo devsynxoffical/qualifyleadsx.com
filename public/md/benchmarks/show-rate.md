@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/benchmarks/show-rate
 ---
 
 # Appointment Show Rate Benchmarks 2026: Channel & Industry Data
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 26, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 9, 2026
 Review how follow-up speed, communication channels, and intake qualification impact sales call attendance rates across 125+ client acquisition campaigns.
 Quick answer
 

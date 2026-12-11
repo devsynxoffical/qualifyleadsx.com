@@ -114,6 +114,8 @@ Ontario, Quebec, British Columbia, Alberta, Manitoba, Saskatchewan and the Atlan
 Cities in this country
 - [Lead generation agency in Toronto](https://www.qualifiedleadsx.com/lead-generation-agency/toronto-canada)
 - [Lead generation agency in Vancouver](https://www.qualifiedleadsx.com/lead-generation-agency/vancouver-canada)
+- [Lead generation agency in Calgary](https://www.qualifiedleadsx.com/lead-generation-agency/calgary-canada)
+- [Lead generation agency in Montreal](https://www.qualifiedleadsx.com/lead-generation-agency/montreal-canada)
 - [Lead generation agency (US)](https://www.qualifiedleadsx.com/lead-generation-agency)
 Other locations
 - [Lead generation in the UK](https://www.qualifiedleadsx.com/lead-generation-agency/united-kingdom)

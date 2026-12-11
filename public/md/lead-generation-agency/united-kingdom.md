@@ -121,6 +121,8 @@ England, Scotland, Wales and Northern Ireland, including London, Manchester, Bir
 Cities in this country
 - [Lead generation agency in London](https://www.qualifiedleadsx.com/lead-generation-agency/london-uk)
 - [Lead generation agency in Manchester](https://www.qualifiedleadsx.com/lead-generation-agency/manchester-uk)
+- [Lead generation agency in Birmingham](https://www.qualifiedleadsx.com/lead-generation-agency/birmingham-uk)
+- [Lead generation agency in Edinburgh](https://www.qualifiedleadsx.com/lead-generation-agency/edinburgh-uk)
 - [Lead generation agency (US)](https://www.qualifiedleadsx.com/lead-generation-agency)
 Other locations
 - [Lead generation in Australia](https://www.qualifiedleadsx.com/lead-generation-agency/australia)

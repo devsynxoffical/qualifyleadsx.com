@@ -117,6 +117,8 @@ New South Wales, Victoria, Queensland, Western Australia, South Australia, Tasma
 Cities in this country
 - [Lead generation agency in Sydney](https://www.qualifiedleadsx.com/lead-generation-agency/sydney-australia)
 - [Lead generation agency in Melbourne](https://www.qualifiedleadsx.com/lead-generation-agency/melbourne-australia)
+- [Lead generation agency in Brisbane](https://www.qualifiedleadsx.com/lead-generation-agency/brisbane-australia)
+- [Lead generation agency in Perth](https://www.qualifiedleadsx.com/lead-generation-agency/perth-australia)
 - [Lead generation agency (US)](https://www.qualifiedleadsx.com/lead-generation-agency)
 Other locations
 - [Lead generation in the UK](https://www.qualifiedleadsx.com/lead-generation-agency/united-kingdom)

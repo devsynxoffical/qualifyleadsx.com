@@ -880,3 +880,7 @@ Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS; local tes
 - Proof: local results shown only where a published campaign ran in that state (Texas, Florida, New York); every other page says no local case study is published and labels results as national or US.
 - llms.txt updated; sitemap-locations.xml picks the pages up automatically.
 - Checks: build, seo:validate PASS, seo:links PASS (0 broken, 0 orphans), titles <= 60, descriptions <= 155, one H1, no dashes, 700+ words per page, no overflow at 390 and 1366 px.
+
+## 11 Dec 2026: weekly client report (4 to 11 Dec)
+- reports/QualifiedLeadsX_SEO_Weekly_Report_04Dec-11Dec-2026.pdf: performance (Search Console, 4 to 10 Dec against 27 Nov to 3 Dec), page improvement, work by date, all 55 location pages, backlinks and authority.
+- Builder: /tmp/qa/wk.cjs (session scratch). All figures from Search Console; backlink counts from the 1 Dec Semrush export.

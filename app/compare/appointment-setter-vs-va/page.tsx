@@ -14,7 +14,7 @@ import { setterVsVaDeepDive } from "@/lib/deep-dive-content";
 export const metadata: Metadata = {
   title: "Appointment Setter vs Virtual Assistant (VA): Which to Hire",
   description:
-    "Appointment setter vs virtual assistant (VA): compare conversion rates, compensation, qualification skills, and sales impact for high-ticket offers.",
+    "Virtual assistant or appointment setter? Trained setters book 8% to 15% of opt-ins into qualified calls, VAs 2% to 4%. Pay, skills and when each fits.",
   alternates: {
     canonical: `${site.url}/compare/appointment-setter-vs-va`,
   },
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "Appointment Setter vs Virtual Assistant (VA): Which to Hire",
     description:
-      "Appointment setter vs virtual assistant (VA): compare conversion rates, compensation, qualification skills, and sales impact for high-ticket offers.",
+      "Virtual assistant or appointment setter? Trained setters book 8% to 15% of opt-ins into qualified calls, VAs 2% to 4%. Pay, skills and when each fits.",
     url: `${site.url}/compare/appointment-setter-vs-va`,
     siteName: site.name,
     type: "article",
@@ -73,6 +73,10 @@ const faqs = [
   {
     q: "Can QualifiedLeadsX place and manage appointment setters for us?",
     a: "Yes. QualifiedLeadsX provides fully trained, vetted, and supervised appointment setters embedded into your CRM, managing all speed-to-lead and DM triage without founder management headaches.",
+  },
+  {
+    q: "Can a virtual assistant qualify leads and book appointments?",
+    a: "A virtual assistant can book appointments when the offer is simple and booking is mostly scheduling. Qualifying leads is harder: it means asking about budget, authority and timeline and handling hesitation on price or timing. Without sales training, generalist VAs convert 2% to 4% of opt-ins into booked qualified calls, against 8% to 15% for trained appointment setters.",
   },
   ...setterVsVaDeepDive.faqs,
 ];

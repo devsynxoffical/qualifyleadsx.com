@@ -1,6 +1,6 @@
 ---
 title: "Appointment Setter vs Virtual Assistant (VA): Which to Hire"
-description: "Appointment setter vs virtual assistant (VA): compare conversion rates, compensation, qualification skills, and sales impact for high-ticket offers."
+description: "Virtual assistant or appointment setter? Trained setters book 8% to 15% of opt-ins into qualified calls, VAs 2% to 4%. Pay, skills and when each fits."
 url: https://www.qualifiedleadsx.com/compare/appointment-setter-vs-va
 ---
 
@@ -141,6 +141,10 @@ The most effective structure is a modest base hourly rate ($1,000 to $2,000/mont
 ### Can QualifiedLeadsX place and manage appointment setters for us?
 
 Yes. QualifiedLeadsX provides fully trained, vetted, and supervised appointment setters embedded into your CRM, managing all speed-to-lead and DM triage without founder management headaches.
+
+### Can a virtual assistant qualify leads and book appointments?
+
+A virtual assistant can book appointments when the offer is simple and booking is mostly scheduling. Qualifying leads is harder: it means asking about budget, authority and timeline and handling hesitation on price or timing. Without sales training, generalist VAs convert 2% to 4% of opt-ins into booked qualified calls, against 8% to 15% for trained appointment setters.
 
 ### What is a virtual appointment setter?
 

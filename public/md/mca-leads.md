@@ -1,6 +1,6 @@
 ---
 title: "MCA Leads: Exclusive Merchant Cash Advance Leads"
-description: "Exclusive merchant cash advance (MCA) leads from Meta ads in your own account, qualified on revenue and time in business. No MCA case study yet."
+description: "Run your own MCA lead generation campaign: exclusive merchant cash advance leads from Meta ads, phone verified, contacted in minutes and booked for a call."
 url: https://www.qualifiedleadsx.com/mca-leads
 ---
 
@@ -78,6 +78,14 @@ The form asks about monthly revenue, time in business, industry, amount needed a
 ### Are your MCA leads exclusive?
 
 Yes. Every lead comes from ads run in your own ad account for your brokerage only, so no other broker receives it. You keep the ad account, audiences and data.
+
+### Do you book MCA appointments or only send leads?
+
+Both are possible. After the phone number is verified and the merchant is contacted, qualified merchants are either passed to your team live or booked for a call on your calendar. You choose the handoff that fits how your brokerage works, so your team spends its time on merchant cash advance appointment leads who have already answered the qualifying questions.
+
+### What does an MCA lead generation campaign include?
+
+An MCA lead generation campaign has five parts: ads aimed at business owners who need working capital, a qualifying form (monthly revenue, time in business, industry, amount needed and how soon), one-time-code phone verification, contact within minutes by call, SMS and WhatsApp, and a live handoff or booked call. It runs in your own ad account, so the leads are yours alone.
 
 ### How much does MCA lead generation cost?
 

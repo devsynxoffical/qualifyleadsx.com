@@ -79,6 +79,10 @@ A good CAC is one your client value pays back with profit to spare. Compare CAC 
 
 Most savings come after the lead arrives. Contact every lead within minutes, book qualified prospects straight into the calendar, send reminders so booked calls show up, and move budget to the ads that produce clients rather than cheap leads. Our appointment setting system averages an 88.3% call show-up rate.
 
+### How do I work out blended CAC from ad spend and CRM data?
+
+Take two figures for the same period: total acquisition cost and clients won. Ad spend comes from your ad platform, team, tool and agency costs from your accounts, and clients won from the closed deals in your CRM. Enter them in this calculator and it returns blended CAC, media CAC, ROAS and profit per client. It does not connect to your ad account or CRM, so you type the totals in.
+
 ### How is CAC different from cost per lead?
 
 Cost per lead counts every form fill, including people who never answer or never buy. CAC counts only paying clients. A campaign can have a low cost per lead and a high CAC if few leads convert, so judge lead sources on CAC and cost per booked call, not cost per lead alone.

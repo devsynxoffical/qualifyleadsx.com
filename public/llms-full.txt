@@ -11,7 +11,7 @@
 - Contact: hello@qualifiedleadsx.com, WhatsApp +91 96256 95456
 - Profiles: https://clutch.co/profile/qualifiedleadsx · https://www.crunchbase.com/organization/qualifiedleadsx · https://www.trustpilot.com/review/qualifiedleadsx.com
 - Short index: https://www.qualifiedleadsx.com/llms.txt
-- Generated: 2026-12-11 from the live site's server-rendered pages.
+- Generated: 2026-12-15 from the live site's server-rendered pages.
 
 
 ---
@@ -5289,6 +5289,9 @@ A good CAC is one your client value pays back with profit to spare. Compare CAC 
 ### How can I lower customer acquisition cost?
 Most savings come after the lead arrives. Contact every lead within minutes, book qualified prospects straight into the calendar, send reminders so booked calls show up, and move budget to the ads that produce clients rather than cheap leads. Our appointment setting system averages an 88.3% call show-up rate.
 
+### How do I work out blended CAC from ad spend and CRM data?
+Take two figures for the same period: total acquisition cost and clients won. Ad spend comes from your ad platform, team, tool and agency costs from your accounts, and clients won from the closed deals in your CRM. Enter them in this calculator and it returns blended CAC, media CAC, ROAS and profit per client. It does not connect to your ad account or CRM, so you type the totals in.
+
 ### How is CAC different from cost per lead?
 Cost per lead counts every form fill, including people who never answer or never buy. CAC counts only paying clients. A campaign can have a low cost per lead and a high CAC if few leads convert, so judge lead sources on CAC and cost per booked call, not cost per lead alone.
 READY TO LOWER YOUR CAC?
@@ -5625,6 +5628,9 @@ The most effective structure is a modest base hourly rate ($1,000 to $2,000/mont
 
 ### Can QualifiedLeadsX place and manage appointment setters for us?
 Yes. QualifiedLeadsX provides fully trained, vetted, and supervised appointment setters embedded into your CRM, managing all speed-to-lead and DM triage without founder management headaches.
+
+### Can a virtual assistant qualify leads and book appointments?
+A virtual assistant can book appointments when the offer is simple and booking is mostly scheduling. Qualifying leads is harder: it means asking about budget, authority and timeline and handling hesitation on price or timing. Without sales training, generalist VAs convert 2% to 4% of opt-ins into booked qualified calls, against 8% to 15% for trained appointment setters.
 
 ### What is a virtual appointment setter?
 A virtual appointment setter is a remote team member who contacts new leads, qualifies them on budget, authority and timeline, and books qualified prospects into a closer's calendar. Unlike a general virtual assistant, they are measured on booking rate, show rate and qualified rate.

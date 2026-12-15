@@ -825,7 +825,7 @@ export const stage2Pages: Stage2Page[] = [
   {
     path: "/mca-leads",
     title: "MCA Leads: Exclusive Merchant Cash Advance Leads",
-    description: "Exclusive merchant cash advance (MCA) leads from Meta ads in your own account, qualified on revenue and time in business. No MCA case study yet.",
+    description: "Run your own MCA lead generation campaign: exclusive merchant cash advance leads from Meta ads, phone verified, contacted in minutes and booked for a call.",
     keywords: ["mca leads", "merchant cash advance leads", "mca live transfers"],
     eyebrow: "For MCA brokers and funders",
     h1: "MCA Leads From Your Own Campaign",
@@ -869,6 +869,8 @@ export const stage2Pages: Stage2Page[] = [
         { q: "Do you have MCA case studies?", a: "Not yet. We have not published an MCA campaign, so we do not quote MCA numbers. Our closest published results are financial campaigns, such as 823 verified mortgage leads at $23.97 and 154 verified refinance leads at $14.58." },
         { q: "How do you qualify merchant cash advance leads?", a: "The form asks about monthly revenue, time in business, industry, amount needed and how soon, and the phone number is verified with a one-time code. You set the minimums, so only merchants who fit your funding criteria reach your team." },
         { q: "Are your MCA leads exclusive?", a: "Yes. Every lead comes from ads run in your own ad account for your brokerage only, so no other broker receives it. You keep the ad account, audiences and data." },
+        { q: "Do you book MCA appointments or only send leads?", a: "Both are possible. After the phone number is verified and the merchant is contacted, qualified merchants are either passed to your team live or booked for a call on your calendar. You choose the handoff that fits how your brokerage works, so your team spends its time on merchant cash advance appointment leads who have already answered the qualifying questions." },
+        { q: "What does an MCA lead generation campaign include?", a: "An MCA lead generation campaign has five parts: ads aimed at business owners who need working capital, a qualifying form (monthly revenue, time in business, industry, amount needed and how soon), one-time-code phone verification, contact within minutes by call, SMS and WhatsApp, and a live handoff or booked call. It runs in your own ad account, so the leads are yours alone." },
         { q: "How much does MCA lead generation cost?", a: "Our work is custom quoted on your target industries, monthly ad budget and scope, with ad spend paid directly to Meta from your own account. There is no public price list. Book a free strategy call to get a quote." },
       ],
     },

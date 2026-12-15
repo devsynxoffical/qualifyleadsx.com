@@ -1,6 +1,6 @@
 ---
-title: "Lead Conversion Rate Calculator (Free) | QualifiedLeadsX"
-description: "Calculate your lead-to-call, show, close and lead-to-client conversion rates, revenue per lead and your weakest sales funnel stage. Free, no sign-up."
+title: "Lead Conversion Rate Calculator & Formula | QualifiedLeadsX"
+description: "Free lead conversion rate calculator. Formula: clients won ÷ leads × 100. See booking, show and close rates, revenue per lead and your weakest stage."
 url: https://www.qualifiedleadsx.com/tools/lead-conversion-rate-calculator
 ---
 

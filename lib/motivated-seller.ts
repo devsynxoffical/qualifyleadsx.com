@@ -107,6 +107,7 @@ export const motivatedSellerPage: Stage2Page = {
       },
     ],
     faqs: [
+      { q: "What are motivated house seller leads?", a: "Motivated house seller leads, also called motivated home seller leads or distressed seller leads, are homeowners with a reason to sell soon and to accept less than full retail price for speed or certainty. Common situations are a house that needs repairs, an inherited property, a relocation, missed payments or tired landlords. Ours come from ads in your own ad account, so each seller asked to be contacted." },
       { q: "How much do motivated seller leads cost?", a: "In our published investor campaigns, motivated seller leads cost between $16.48 and $28 each in ad spend. One campaign produced 157 seller leads in 7 days at $28 per lead from $4,397. On top of ad spend you pay a monthly management fee, quoted after a strategy call." },
       { q: "Are the leads exclusive?", a: "Yes. The ads run in your own Meta ad account and the lead form sends each seller straight to your CRM. We do not resell leads or keep a shared pool, so no other investor receives the same seller from your campaign." },
       { q: "Which markets do you cover?", a: "Anywhere in the United States that Meta ads reach. Campaigns are set by city, county or a radius, within Meta's housing ad rules, which do not allow ZIP code targeting. Our largest published seller campaign ran in Texas. Each market gets its own ad set so costs can be compared." },

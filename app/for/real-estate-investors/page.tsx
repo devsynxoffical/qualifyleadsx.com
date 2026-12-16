@@ -139,6 +139,14 @@ export default function RealEstateInvestorsPage() {
               </p>
             </div>
 
+            <p className="text-base text-mist leading-relaxed mb-8">
+              Only need seller leads? See{" "}
+              <Link href="/motivated-seller-leads" className="text-lime underline underline-offset-2 hover:no-underline">
+                motivated seller leads for real estate investors
+              </Link>
+              , with published costs per lead and how each seller is qualified.
+            </p>
+
             {/* Shared Lists vs Exclusive Acquisition Comparison */}
             <div className="my-10 rounded-2xl border border-line bg-paper/[0.02] p-6 sm:p-8">
               <h2 className="text-xl sm:text-2xl font-bold text-paper mb-4">

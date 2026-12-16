@@ -6,6 +6,7 @@ url: https://www.qualifiedleadsx.com/for/real-estate-investors
 
 # Buy Motivated Seller Leads & Off-Market Contracts
 Quick answer Rather than buying recycled shared lists from third-party lead brokers, we engineer a **done-for-you acquisition machine to buy and generate exclusive motivated seller leads** directly from Meta and paid social. Paired with sub-90-second phone triage, our system filters for high home equity, urgent timelines (probate, foreclosure, tax liens, landlord fatigue), and books sales-ready acquisition discovery calls at $180 to $350 per qualified call.
+Only need seller leads? See [motivated seller leads for real estate investors](https://www.qualifiedleadsx.com/motivated-seller-leads), with published costs per lead and how each seller is qualified.
 
 ## Why Buying Shared Lists Fails vs. Proprietary Direct-to-Seller Funnels
 

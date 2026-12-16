@@ -1,6 +1,6 @@
 ---
-title: "Home Improvement Leads | QualifiedLeadsX"
-description: "Exclusive homeowner lead generation for roofing, solar, HVAC, and kitchen remodeling contractors. Pre-set in-home estimates with verified property owners."
+title: "Exclusive Home Improvement Leads & Lead Generation"
+description: "Home improvement lead generation for remodeling, HVAC and solar contractors: exclusive homeowner leads and confirmed in-home estimates, never shared."
 url: https://www.qualifiedleadsx.com/for/home-improvement
 ---
 
@@ -110,6 +110,10 @@ No. Every lead comes from a campaign run in your own ad account, so it is never 
 Source: published campaigns on this site, each with the ad spend shown in the original post. Results vary by offer, market and budget.
 
 ## Frequently Asked Questions
+
+### Do you sell home improvement leads by the lead?
+
+No. We are a home improvement lead generation company, not a marketplace with leads for sale. We run Meta ad campaigns in your own ad account, qualify each homeowner and book confirmed in-home estimates, so every lead is exclusive to you and is never sold to another contractor.
 
 ### Are your home improvement leads shared with competing contractors?
 

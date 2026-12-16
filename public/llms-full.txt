@@ -11,7 +11,7 @@
 - Contact: hello@qualifiedleadsx.com, WhatsApp +91 96256 95456
 - Profiles: https://clutch.co/profile/qualifiedleadsx · https://www.crunchbase.com/organization/qualifiedleadsx · https://www.trustpilot.com/review/qualifiedleadsx.com
 - Short index: https://www.qualifiedleadsx.com/llms.txt
-- Generated: 2026-12-15 from the live site's server-rendered pages.
+- Generated: 2026-12-16 from the live site's server-rendered pages.
 
 
 ---
@@ -4414,6 +4414,7 @@ Title: Buy Motivated Seller Leads: Off-Market Real Estate Deals
 
 # Buy Motivated Seller Leads & Off-Market Contracts
 Quick answer Rather than buying recycled shared lists from third-party lead brokers, we engineer a done-for-you acquisition machine to buy and generate exclusive motivated seller leads directly from Meta and paid social. Paired with sub-90-second phone triage, our system filters for high home equity, urgent timelines (probate, foreclosure, tax liens, landlord fatigue), and books sales-ready acquisition discovery calls at $180 to $350 per qualified call.
+Only need seller leads? See motivated seller leads for real estate investors , with published costs per lead and how each seller is qualified.
 
 ## Why Buying Shared Lists Fails vs. Proprietary Direct-to-Seller Funnels
 Traditional "Buy Leads" Broker Model
@@ -4596,7 +4597,7 @@ No commitment required 90-day written guarantee
 ---
 
 URL: https://www.qualifiedleadsx.com/for/home-improvement
-Title: Home Improvement Leads | QualifiedLeadsX
+Title: Exclusive Home Improvement Leads & Lead Generation
 
 # Home Improvement Leads
 Quick answer Exclusive home improvement leads generate confirmed in-home sales estimates for contractors specializing in \$10K, \$50K+ projects (roofing, remodeling, HVAC). By replacing shared lead brokers with proprietary Meta ad funnels and phone confirmation triage, contractors secure 80%+ estimate sit rates.
@@ -4690,6 +4691,9 @@ No. Every lead comes from a campaign run in your own ad account, so it is never 
 Source: published campaigns on this site, each with the ad spend shown in the original post. Results vary by offer, market and budget.
 
 ## Frequently Asked Questions
+
+### Do you sell home improvement leads by the lead?
+No. We are a home improvement lead generation company, not a marketplace with leads for sale. We run Meta ad campaigns in your own ad account, qualify each homeowner and book confirmed in-home estimates, so every lead is exclusive to you and is never sold to another contractor.
 
 ### Are your home improvement leads shared with competing contractors?
 No. Unlike HomeAdvisor or Angi where leads are sold to 5-8 competing contractors simultaneously, our campaigns run exclusively in your company's ad account. Every appointment belongs 100% to your sales reps.
@@ -5227,7 +5231,7 @@ URL: https://www.qualifiedleadsx.com/tools/cac-calculator
 Title: CAC Calculator: Customer Acquisition Cost (Free)
 
 # CAC Calculator: Customer Acquisition Cost
-By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 15, 2026
 Calculate your true blended customer acquisition cost and evaluate front-end margins against verified industry benchmarks.
 Quick answer
 
@@ -5407,7 +5411,7 @@ No commitment required 90-day written guarantee
 ---
 
 URL: https://www.qualifiedleadsx.com/compare/done-for-you-vs-done-with-you-lead-generation
-Title: Done For You vs Done With You Lead Gen | QualifiedLeadsX
+Title: Done For You Lead Generation vs Done With You (DFY vs DWY)
 
 # Done For You vs Done With You Lead Generation
 By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated November 30, 2026
@@ -5513,7 +5517,7 @@ URL: https://www.qualifiedleadsx.com/compare/appointment-setter-vs-va
 Title: Appointment Setter vs Virtual Assistant (VA): Which to Hire
 
 # Appointment Setter vs Virtual Assistant
-By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 15, 2026
 Quick answer An appointment setter is a specialized sales professional trained in consultative qualification, objection handling, and speed-to-lead triage to book sales calls. A virtual assistant (VA) is an administrative support worker who executes repetitive tasks. For high-ticket offers, setters convert 3x more calls and protect calendar quality.
 Explore Appointment Setting Systems Speed-to-Lead Workflows →
 

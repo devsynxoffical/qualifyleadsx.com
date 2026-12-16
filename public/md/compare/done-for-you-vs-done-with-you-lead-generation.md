@@ -1,6 +1,6 @@
 ---
-title: "Done For You vs Done With You Lead Gen | QualifiedLeadsX"
-description: "Compare Done-For-You (DFY) vs Done-With-You (DWY) lead generation. Economics, time investment, execution risk, and which model scales faster."
+title: "Done For You Lead Generation vs Done With You (DFY vs DWY)"
+description: "Done for you lead generation vs done with you: who builds and runs the campaigns, cost, time needed, execution risk and which model scales faster."
 url: https://www.qualifiedleadsx.com/compare/done-for-you-vs-done-with-you-lead-generation
 ---
 

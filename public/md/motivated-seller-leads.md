@@ -128,6 +128,10 @@ You see cost per lead and cost per booked seller call every week, and your close
 
 ## Motivated seller leads: FAQ
 
+### What are motivated house seller leads?
+
+Motivated house seller leads, also called motivated home seller leads or distressed seller leads, are homeowners with a reason to sell soon and to accept less than full retail price for speed or certainty. Common situations are a house that needs repairs, an inherited property, a relocation, missed payments or tired landlords. Ours come from ads in your own ad account, so each seller asked to be contacted.
+
 ### How much do motivated seller leads cost?
 
 In our published investor campaigns, motivated seller leads cost between $16.48 and $28 each in ad spend. One campaign produced 157 seller leads in 7 days at $28 per lead from $4,397. On top of ad spend you pay a monthly management fee, quoted after a strategy call.

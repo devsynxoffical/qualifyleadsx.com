@@ -11,17 +11,17 @@ import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { ProofStack } from "@/components/sections/ProofStack";
 
 export const metadata: Metadata = {
-  title: "Home Improvement Leads | QualifiedLeadsX",
+  title: "Exclusive Home Improvement Leads & Lead Generation",
   description:
-    "Exclusive homeowner lead generation for roofing, solar, HVAC, and kitchen remodeling contractors. Pre-set in-home estimates with verified property owners.",
+    "Home improvement lead generation for remodeling, HVAC and solar contractors: exclusive homeowner leads and confirmed in-home estimates, never shared.",
   alternates: {
     canonical: `${site.url}/for/home-improvement`,
   },
   openGraph: {
     images: [defaultOgImage],
-    title: "Home Improvement Leads | QualifiedLeadsX",
+    title: "Exclusive Home Improvement Leads & Lead Generation",
     description:
-      "Exclusive homeowner lead generation for roofing, solar, HVAC, and kitchen remodeling contractors. Pre-set in-home estimates with verified property owners.",
+      "Home improvement lead generation for remodeling, HVAC and solar contractors: exclusive homeowner leads and confirmed in-home estimates, never shared.",
     url: `${site.url}/for/home-improvement`,
     siteName: site.name,
     type: "website",
@@ -29,6 +29,10 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
+  {
+    q: "Do you sell home improvement leads by the lead?",
+    a: "No. We are a home improvement lead generation company, not a marketplace with leads for sale. We run Meta ad campaigns in your own ad account, qualify each homeowner and book confirmed in-home estimates, so every lead is exclusive to you and is never sold to another contractor.",
+  },
   {
     q: "Are your home improvement leads shared with competing contractors?",
     a: "No. Unlike HomeAdvisor or Angi where leads are sold to 5-8 competing contractors simultaneously, our campaigns run exclusively in your company's ad account. Every appointment belongs 100% to your sales reps.",

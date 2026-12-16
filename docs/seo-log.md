@@ -908,3 +908,4 @@ Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS; local tes
 - Design check at 390 and 1366 px on 12 pages (the 4 above plus /tools/cost-per-lead-calculator, /meta-ads-agency, /lead-generation-agency, /case-studies, /for/coaches, /compare/exclusive-vs-shared-leads, /benchmarks/cost-per-lead-by-industry, /lead-generation-agency/melbourne-australia): no horizontal overflow, no broken images, one H1 each. Nothing to fix.
 - Checks: build, seo:validate PASS, seo:links PASS.
 
+- Live on www confirmed 16 Dec. IndexNow (OpenSEO route): 4 changed URLs submitted and accepted: /for/home-improvement, /compare/done-for-you-vs-done-with-you-lead-generation, /for/real-estate-investors, /motivated-seller-leads.

@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/compare/done-for-you-vs-done-with-you-lead-
 ---
 
 # Done For You vs Done With You Lead Generation
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Quick answer **Done-For-You (DFY) lead generation** is optimal for established businesses ($20K+/mo) because specialists handle media buying, copy, CRM tech, and setter qualification with under 2 hours of founder time weekly. **Done-With-You (DWY)** suits early-stage founders with more time than capital, but requires 15 to 25 hours per week of technical execution.
 [Explore Full DFY Service](https://www.qualifiedleadsx.com/lead-generation-agency) [Model In-House vs DFY Costs →](https://www.qualifiedleadsx.com/tools/cac-calculator)
 

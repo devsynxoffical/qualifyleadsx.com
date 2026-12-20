@@ -909,3 +909,16 @@ Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS; local tes
 - Checks: build, seo:validate PASS, seo:links PASS.
 
 - Live on www confirmed 16 Dec. IndexNow (OpenSEO route): 4 changed URLs submitted and accepted: /for/home-improvement, /compare/done-for-you-vs-done-with-you-lead-generation, /for/real-estate-investors, /motivated-seller-leads.
+
+## 20 Dec 2026: daily SEO and lead work (run 3)
+- Runs of 17, 18 and 19 Dec were not carried out (17 Dec stopped at the data stage; 18 and 19 Dec reached the session on 20 Dec). No site changes on those days.
+- Data: Search Console 11 to 17 Dec (6 clicks, 4,007 impressions) against 4 to 10 Dec (22 clicks, 3,618 impressions).
+- Finding: pages outside /lead-generation-agency/ lost ground from 10 Dec. Their daily impressions went from about 400 to 660 (1 to 9 Dec) to about 220 to 480 (11 to 18 Dec) and average position from about 25 to 33 to about 38 to 47. Examples, week of 29 Nov to 5 Dec against 11 to 17 Dec: /outsourced-sales-closers 18.4 (6 to 12 Dec) to 32.6, /benchmarks/cost-per-lead-by-industry 15.3 to 42.7, /tools/ad-frequency-calculator 16.2 to 34.1, /tools/lead-conversion-rate-calculator 22.1 to 35.8, /tools/cac-calculator 29.4 to 53.3, /benchmarks 18.9 to 49.7, /appointment-setting 23.6 to 61.5. The 15 Dec log note that the average position change came only from new location pages was incomplete.
+- Timeline of what shipped before the drop: 7 Dec 15 international location pages and 3 expert pages; 9 Dec fix plan plus sitewide cross links between city, industry and service pages; 11 Dec 30 more location pages. The drop starts 10 Dec. Cause not proven: either a reaction to 45 templated location pages added in 5 days, or a Google ranking change in the same days.
+- Technical checks on 9 affected pages with a Googlebot user agent: all 200, self canonical, index and follow, no X-Robots-Tag, robots.txt allows crawling, response 1.4 to 2.1 seconds. No technical fault found.
+- No title, description or content changes today: with rankings moving sitewide, more retitles would only make the cause harder to read.
+- Fix: sitemap-locations.xml gave every location page lastmod 2026-11-25, including pages created on 7 and 11 Dec. Now 2026-12-11, the date the location data last changed (lib/sitemap-entries.ts).
+- Design check at 390 and 1366 px on 12 pages (/outsourced-sales-closers, /appointment-setting, /vsl-funnels, /benchmarks/close-rate, /tools/cost-per-booked-call-calculator, /lead-generation-agency/united-kingdom, /lead-generation-agency/phoenix-az, /lead-generation-agency/london-uk, /mass-tort-leads, /speed-to-lead, /for/financial-advisors, /tools/lead-scoring-template): no horizontal overflow, no broken images, one H1 each. Nothing to fix.
+- Hold: do not add more location pages until the owner decides (see report of 20 Dec).
+- Checks: build, seo:validate PASS, seo:links PASS.
+

@@ -666,7 +666,8 @@ export function allSitemapEntries(): MetadataRoute.Sitemap {
 
   const locationRoutes: MetadataRoute.Sitemap = locationPages.map((l) => ({
     url: `${site.url}/lead-generation-agency/${l.slug}`,
-    lastModified: new Date("2026-11-25"),
+    // Date the location data files last changed (new pages and cross links, 11 Dec 2026).
+    lastModified: new Date("2026-12-11"),
     changeFrequency: "monthly",
     priority: 0.7,
   }));

@@ -956,3 +956,6 @@ Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS; local tes
 - WhatsApp click counter: every WhatsApp click sends the GA4 event click_whatsapp with the page and the button position. In addition, the first click per visitor per page sends one notification to the lead inbox through FormSubmit with the page, button and time (no visitor data). Switch off with NEXT_PUBLIC_WA_CLICK_EMAIL=off.
 - No title or meta description of an existing page was changed. /case-studies keeps its title and description.
 - Checks: tsc clean, build OK, seo:validate PASS, seo:links PASS (0 broken, 0 orphans). Browser test: play next works, 0 Instagram post links on 11 sample pages, counter posts once per page, no overflow at 390 and 1366 px.
+- Live on www confirmed on 21 Dec: new case study pages return 200, old ID URLs redirect, 0 Instagram post links, WhatsApp buttons present on industry, location, landing and case study pages. Sitemap holds 14 case study URLs (hub plus 13 named).
+- IndexNow: 14 URLs submitted (hub plus the 13 named case studies). With the 5 sent earlier that makes 19 of the 20 allowed for 21 Dec.
+- Needs owner: decide whether to open the 119 new case study pages to Google; confirm the email per WhatsApp click is wanted (GA4 counts every click either way).

@@ -59,7 +59,6 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     alternates: { canonical },
     // The 13 hand-built breakdowns are indexed and in the sitemap. The other pages are
     // live and linked from the hub, and stay out of the index until the owner opens them.
-    ...(page.named ? {} : { robots: { index: false, follow: true } }),
     openGraph: {
       images: [defaultOgImage],
       title: page.title,

@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/case-studies/nyc-med-spa-rf-microneedling-7
 ---
 
 # Multi-Location Med Spa Case Study: $74,100 From $10,387 in Meta Ads
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 21, 2026
 A med spa with three New York clinics turned $10,387 in ad spend into $74,100: 453 RF microneedling appointments at $22.93 each, a 67% show rate (303 showed up) and 247 paying clients at $42 in ads per client.
 $74,100 Revenue
 453 Appointments booked ($22.93 each)

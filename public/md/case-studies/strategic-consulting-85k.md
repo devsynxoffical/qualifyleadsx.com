@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/case-studies/strategic-consulting-85k
 ---
 
 # Agency Client Case Study: An $85K Month, Tracking Toward $95K
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 21, 2026
 From a recorded 1 hour 45 minute done-with-you session with an agency client who did $85K the previous month, was at $70K in the current month and was tracking toward $95K+. The session covered retargeting for high-ticket acquisition, live in Ads Manager.
 $85K Previous month
 $70K Month to date

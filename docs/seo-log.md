@@ -959,3 +959,11 @@ Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS; local tes
 - Live on www confirmed on 21 Dec: new case study pages return 200, old ID URLs redirect, 0 Instagram post links, WhatsApp buttons present on industry, location, landing and case study pages. Sitemap holds 14 case study URLs (hub plus 13 named).
 - IndexNow: 14 URLs submitted (hub plus the 13 named case studies). With the 5 sent earlier that makes 19 of the 20 allowed for 21 Dec.
 - Needs owner: decide whether to open the 119 new case study pages to Google; confirm the email per WhatsApp click is wanted (GA4 counts every click either way).
+
+## 21 Dec 2026: case studies opened to Google, pages open at the top (owner request)
+
+- Owner decision: index all case study pages. The noindex tag was removed from the 119 new case study pages and all 132 are now in sitemap-core.xml (the 13 original at priority 0.9, the new ones at 0.6).
+- Three short meta descriptions on new case study pages were lengthened from the campaign's own text (all descriptions now 70 to 155 characters).
+- Bug fix: after clicking a link, some pages opened part way down instead of at the top (confirmed on the live site going from one case study to the next). The smooth scroll library kept the old position. Every page change now starts at the top; the browser Back button still returns to where the visitor was. Tested at 390 and 1366 px.
+- IndexNow: daily limit almost used on 21 Dec (19 of 20), so the 119 new URLs go to Bing in batches of 20 a day from 22 Dec. Google finds them through the sitemap.
+- Checks: tsc clean, build OK, seo:validate PASS, seo:links PASS (0 broken, 0 orphans, 0 on-page issues, 323 indexable pages).

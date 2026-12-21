@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/case-studies/digital-media-agency-157k
 ---
 
 # Low-Ticket Offer Funnel Case Study: $157,184 in Stacked Revenue
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 21, 2026
 A low-ticket offer funnel stacked $157,184: 1,202 low-ticket sales ($67,317), 193 order bumps ($21,575) and 28 mastermind enrollments ($68,292).
 $157,184 Total revenue
 1,202 Low-ticket offers sold

@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/case-studies/florida-hvac-65k-cash-collecte
 ---
 
 # Florida HVAC Case Study: $65,872 Net Cash Collected at 12.70 ROAS
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 21, 2026
 A Florida HVAC company spent $5,628 on ads for 125 booked appointments ($45 each), 60 connected calls (48% show), 45 offers and 13 new installations at $5,500 each: $71,500 collected, $65,872 net of ad spend, a 12.70 ROAS.
 $65,872 Net cash collected
 12.70 ROAS

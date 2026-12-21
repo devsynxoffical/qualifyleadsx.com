@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, type ReactNode } from "react";
+import { usePathname } from "next/navigation";
 import Lenis from "lenis";
 import { gsap, ScrollTrigger, prefersReducedMotion } from "@/lib/motion";
 
@@ -8,6 +9,44 @@ export type SmoothScrollHandle = Lenis;
 
 export function SmoothScroll({ children }: { children: ReactNode }) {
   const lenisRef = useRef<Lenis | null>(null);
+  const pathname = usePathname();
+  const firstPath = useRef(true);
+  const viaHistory = useRef(false);
+
+  // Back and forward keep the position the visitor left; every other page change starts at the top.
+  useEffect(() => {
+    const onPop = () => {
+      viaHistory.current = true;
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
+
+  // Lenis keeps its own scroll target, so after a client-side page change it pulled the
+  // new page back to the old position (pages opened part way down). Reset it on each new page.
+  useEffect(() => {
+    if (firstPath.current) {
+      firstPath.current = false;
+      return;
+    }
+    if (viaHistory.current) {
+      viaHistory.current = false;
+      lenisRef.current?.resize();
+      return;
+    }
+    if (window.location.hash) return;
+    const toTop = () => {
+      const lenis = lenisRef.current;
+      if (lenis) {
+        lenis.resize();
+        lenis.scrollTo(0, { immediate: true, force: true });
+      }
+      window.scrollTo(0, 0);
+    };
+    toTop();
+    const raf = requestAnimationFrame(toTop);
+    return () => cancelAnimationFrame(raf);
+  }, [pathname]);
 
   useEffect(() => {
     if (prefersReducedMotion()) return;

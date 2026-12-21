@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/case-studies/mva-personal-injury-leads-8810
 ---
 
 # Personal Injury (MVA) Case Study: 8,810 Leads at $7.61 Each
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 21, 2026
 For a pay-per-lead agency in the MVA space, $67,013.43 in Meta ad spend produced 8,810 leads at $7.61 each between July 1 and September 19, 2026, targeting accidents from the last 30 days.
 8,810 MVA leads
 $7.61 Cost per lead

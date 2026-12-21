@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/case-studies/executive-consulting-150k
 ---
 
 # $150,348 in 5 Days: Low-Ticket to High-Ticket Funnel Case Study
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 21, 2026
 $150,348 in five days from three offers sold in sequence: 2,063 low-ticket memberships ($64,379), 183 plug-and-play bundles ($20,369) and 30 high-ticket done-for-you programs ($65,600).
 $150,348 Revenue in 5 days
 2,063 Low-ticket memberships

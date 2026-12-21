@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { locationPages } from "@/lib/locations";
 import { caseStudyIds } from "@/lib/case-study-meta";
+import { caseStudyPages } from "@/lib/case-study-pages";
 import routeLastmod from "@/lib/route-lastmod.json";
 import { blogPosts, blogCategories, getPostsByCategory } from "@/lib/blog-data";
 
@@ -647,13 +648,13 @@ export function allSitemapEntries(): MetadataRoute.Sitemap {
     };
   });
 
-  const caseStudySlugs = Object.keys(caseStudyIds);
+  const caseStudySlugs = caseStudyPages.map((p) => p.slug);
 
   const caseStudyRoutes: MetadataRoute.Sitemap = caseStudySlugs.map((slug) => ({
     url: `${site.url}/case-studies/${slug}`,
     lastModified: now,
     changeFrequency: "weekly",
-    priority: 0.9,
+    priority: slug in caseStudyIds ? 0.9 : 0.6,
   }));
 
   // Pages that carry a noindex robots tag must not be listed in the sitemap.

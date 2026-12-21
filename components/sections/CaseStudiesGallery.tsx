@@ -2,64 +2,64 @@
 
 import { useState, useMemo } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import {
   Search,
   Video,
   Image as ImageIcon,
   BadgeCheck,
   Play,
-  ZoomIn,
   Sparkles,
   ArrowUpRight,
-  Layers,
   X,
   TrendingUp,
   DollarSign,
   Users,
 } from "lucide-react";
-import { caseStudiesData } from "@/lib/case-studies-data";
-import { CaseStudyModal } from "@/components/ui/CaseStudyModal";
 
-const CATEGORIES = [
-  "All",
-  "Videos & Reels",
-  "Screenshots & Data",
-  "Agency & B2B",
-  "Home Services & Roofing",
-  "Coaching & Summits",
-  "Legal & MVA",
-  "Auto & Detailing",
-  "Insurance & Finance",
-  "MedSpa & Aesthetics",
-  "Solar & Energy",
-] as const;
+/** Light card data built on the server from lib/case-study-pages.ts. */
+export type CaseStudyCard = {
+  slug: string;
+  title: string;
+  summary: string;
+  industry: string;
+  kind: string;
+  type: "video" | "image";
+  thumb: string;
+  stats: { value: string; label: string }[];
+  impact: number;
+};
 
 type SortOption = "impact" | "spend" | "volume" | "cpl";
 
-export function CaseStudiesGallery() {
+export function CaseStudiesGallery({ items }: { items: CaseStudyCard[] }) {
+  const CATEGORIES = useMemo(() => {
+    const counts = new Map<string, number>();
+    items.forEach((i) => counts.set(i.industry, (counts.get(i.industry) ?? 0) + 1));
+    const byCount = [...counts.entries()].sort((a, b) => b[1] - a[1]).map(([label]) => label);
+    return ["All", "Videos", "Screenshots", ...byCount];
+  }, [items]);
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
   const [searchQuery, setSearchQuery] = useState<string>("");
   const [mediaTypeFilter, setMediaTypeFilter] = useState<"all" | "video" | "image">("all");
   const [sortBy, setSortBy] = useState<SortOption>("impact");
   const [visibleCount, setVisibleCount] = useState<number>(18);
-  const [modalOpen, setModalOpen] = useState<boolean>(false);
-  const [modalIndex, setModalIndex] = useState<number>(0);
 
   // Filtered and Sorted case studies (Big Numbers First by default)
   const filteredItems = useMemo(() => {
-    const list = caseStudiesData.filter((item) => {
+    const list = items.filter((item) => {
       // Media type filter
       if (mediaTypeFilter === "video" && item.type !== "video") return false;
       if (mediaTypeFilter === "image" && item.type !== "image") return false;
 
       // Category tab filter
-      if (selectedCategory === "Videos & Reels" && item.type !== "video") return false;
-      if (selectedCategory === "Screenshots & Data" && item.type !== "image") return false;
+      if (selectedCategory === "Videos" && item.type !== "video") return false;
+      if (selectedCategory === "Screenshots" && item.type !== "image") return false;
       if (
         selectedCategory !== "All" &&
-        selectedCategory !== "Videos & Reels" &&
-        selectedCategory !== "Screenshots & Data" &&
-        item.category !== selectedCategory
+        selectedCategory !== "Videos" &&
+        selectedCategory !== "Screenshots" &&
+        item.industry !== selectedCategory
       ) {
         return false;
       }
@@ -67,13 +67,8 @@ export function CaseStudiesGallery() {
       // Search query filter
       if (searchQuery.trim()) {
         const q = searchQuery.toLowerCase();
-        const matchTitle = item.title.toLowerCase().includes(q);
-        const matchSubtitle = item.subtitle.toLowerCase().includes(q);
-        const matchDesc = item.description.toLowerCase().includes(q);
-        const matchCategory = item.category.toLowerCase().includes(q);
-        const matchBigNum = item.bigNumber.toLowerCase().includes(q);
-        const matchTags = item.tags.some((t) => t.toLowerCase().includes(q));
-        if (!matchTitle && !matchSubtitle && !matchDesc && !matchCategory && !matchBigNum && !matchTags) {
+        const hay = [item.title, item.summary, item.industry, ...item.stats.map((st) => `${st.value} ${st.label}`)].join(" ").toLowerCase();
+        if (!hay.includes(q)) {
           return false;
         }
       }
@@ -83,36 +78,31 @@ export function CaseStudiesGallery() {
 
     // Apply sorting
     if (sortBy === "impact") {
-      return [...list].sort((a, b) => (b.impactScore || 0) - (a.impactScore || 0));
+      return [...list].sort((a, b) => b.impact - a.impact);
     } else if (sortBy === "spend") {
       return [...list].sort((a, b) => {
-        const aHasDollar = a.bigNumber.includes("$");
-        const bHasDollar = b.bigNumber.includes("$");
+        const aHasDollar = (a.stats[0]?.value ?? "").includes("$");
+        const bHasDollar = (b.stats[0]?.value ?? "").includes("$");
         if (aHasDollar && !bHasDollar) return -1;
         if (!aHasDollar && bHasDollar) return 1;
-        return (b.impactScore || 0) - (a.impactScore || 0);
+        return b.impact - a.impact;
       });
     } else if (sortBy === "volume") {
       return [...list].sort((a, b) => {
-        const aHasNum = /^\d/.test(a.bigNumber);
-        const bHasNum = /^\d/.test(b.bigNumber);
+        const aHasNum = /^\d/.test(a.stats[0]?.value ?? "");
+        const bHasNum = /^\d/.test(b.stats[0]?.value ?? "");
         if (aHasNum && !bHasNum) return -1;
         if (!aHasNum && bHasNum) return 1;
-        return (b.impactScore || 0) - (a.impactScore || 0);
+        return b.impact - a.impact;
       });
     }
 
     return list;
-  }, [selectedCategory, searchQuery, mediaTypeFilter, sortBy]);
+  }, [items, selectedCategory, searchQuery, mediaTypeFilter, sortBy]);
 
   const displayedItems = useMemo(() => {
     return filteredItems.slice(0, visibleCount);
   }, [filteredItems, visibleCount]);
-
-  const openModal = (indexInFiltered: number) => {
-    setModalIndex(indexInFiltered);
-    setModalOpen(true);
-  };
 
   return (
     <div className="w-full">
@@ -129,7 +119,8 @@ export function CaseStudiesGallery() {
                 setSearchQuery(e.target.value);
                 setVisibleCount(18);
               }}
-              placeholder="Search big numbers (e.g. $125k, $639k, 15,958, CPL, roofing, MVA)..."
+              placeholder="Search results (e.g. $639,000, 15,958, HVAC, solar, webinar)..."
+              aria-label="Search case studies"
               className="w-full rounded-2xl border border-line bg-panel/80 pl-11 pr-10 py-3 text-sm text-fog placeholder:text-mist/50 backdrop-blur-md focus:border-lime focus:outline-none focus:ring-1 focus:ring-lime transition-all"
             />
             {searchQuery && (
@@ -201,7 +192,7 @@ export function CaseStudiesGallery() {
                 }`}
               >
                 <Sparkles className="h-3.5 w-3.5 text-lime" />
-                All ({caseStudiesData.length})
+                All ({items.length})
               </button>
               <button
                 type="button"
@@ -216,7 +207,7 @@ export function CaseStudiesGallery() {
                 }`}
               >
                 <Video className="h-3.5 w-3.5 text-lime" />
-                Reels ({caseStudiesData.filter((i) => i.type === "video").length})
+                Videos ({items.filter((i) => i.type === "video").length})
               </button>
               <button
                 type="button"
@@ -231,7 +222,7 @@ export function CaseStudiesGallery() {
                 }`}
               >
                 <ImageIcon className="h-3.5 w-3.5 text-lime" />
-                Data ({caseStudiesData.filter((i) => i.type === "image").length})
+                Screenshots ({items.filter((i) => i.type === "image").length})
               </button>
             </div>
           </div>
@@ -268,9 +259,6 @@ export function CaseStudiesGallery() {
               Showing <strong className="text-lime">{displayedItems.length}</strong> of{" "}
               <strong>{filteredItems.length}</strong> case studies
             </span>
-            <span className="inline-flex items-center gap-1 rounded-full bg-lime/10 border border-lime/20 px-2 py-0.5 text-[10px] text-lime">
-              ⚡ Sorted by Biggest Numbers First
-            </span>
           </span>
           {searchQuery && (
             <button
@@ -304,141 +292,87 @@ export function CaseStudiesGallery() {
         </div>
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
-          {displayedItems.map((item, index) => {
+          {displayedItems.map((item) => {
             const isVideo = item.type === "video";
 
             return (
-              <article
-                key={item.id}
-                onClick={() => openModal(index)}
-                className="group relative flex flex-col overflow-hidden rounded-3xl border border-line bg-panel transition-all duration-500 hover:border-lime/60 hover:shadow-[0_20px_50px_rgba(201,242,107,0.18)] hover:-translate-y-2 cursor-pointer"
+              <Link
+                key={item.slug}
+                href={`/case-studies/${item.slug}`}
+                className="group relative flex flex-col overflow-hidden rounded-3xl border border-line bg-panel transition-all duration-500 hover:border-lime/60 hover:shadow-[0_20px_50px_rgba(201,242,107,0.18)] hover:-translate-y-2"
               >
-                {/* 🌟 BIG NUMBERS FIRST HEADER STRIP 🌟 */}
-                <div className="relative z-10 border-b border-lime/20 bg-gradient-to-r from-[#07190e] via-[#0b2616] to-[#07190e] p-4 sm:p-5 flex items-center justify-between gap-3">
-                  <div className="flex flex-col">
-                    <span className="text-[10px] font-mono uppercase tracking-widest text-mist/70 font-semibold flex items-center gap-1">
-                      <Sparkles className="h-3 w-3 text-lime" />
-                      {item.bigNumberLabel || "Verified Output"}
+                {/* Headline figure */}
+                <div className="relative z-10 border-b border-lime/20 bg-gradient-to-r from-[#07190e] via-[#0b2616] to-[#07190e] p-4 sm:p-5 flex items-center justify-between gap-3 min-h-[92px]">
+                  <div className="flex min-w-0 flex-col">
+                    <span className="text-[10px] font-mono uppercase tracking-widest text-slate-300 font-semibold flex items-center gap-1">
+                      <Sparkles className="h-3 w-3 shrink-0 text-lime" />
+                      <span className="truncate">{item.stats[0]?.label ?? item.kind}</span>
                     </span>
-                    <span className="font-mono text-2xl sm:text-3xl lg:text-4xl font-black text-lime tracking-tight drop-shadow-[0_0_20px_rgba(201,242,107,0.4)]">
-                      {item.bigNumber}
+                    <span className="font-mono text-2xl sm:text-3xl font-black text-lime tracking-tight drop-shadow-[0_0_20px_rgba(201,242,107,0.4)]">
+                      {item.stats[0]?.value ?? item.kind}
                     </span>
                   </div>
-                  
-                  {/* Secondary metric tag if present */}
-                  {item.metrics && item.metrics.length > 1 && (
-                    <div className="text-right flex flex-col items-end">
-                      <span className="text-[9px] font-mono uppercase tracking-wider text-dim">
-                        {item.metrics[1].label}
+
+                  {item.stats[1] && (
+                    <div className="text-right flex shrink-0 flex-col items-end max-w-[45%]">
+                      <span className="text-[9px] font-mono uppercase tracking-wider text-slate-400">
+                        {item.stats[1].label}
                       </span>
-                      <span className="font-mono text-sm sm:text-base font-bold text-fog">
-                        {item.metrics[1].value}
+                      <span className="font-mono text-sm sm:text-base font-bold text-white">
+                        {item.stats[1].value}
                       </span>
                     </div>
                   )}
                 </div>
 
-                {/* Media Preview Container */}
+                {/* Media preview */}
                 <div className="relative aspect-[16/11] w-full overflow-hidden bg-ink border-b border-line">
-                  {isVideo ? (
-                    <div className="relative h-full w-full">
-                      {item.thumbnailSrc ? (
-                        <Image
-                          src={item.thumbnailSrc}
-                          alt={item.title}
-                          fill
-                          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                          className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
-                        />
-                      ) : (
-                        <div className="h-full w-full bg-gradient-to-br from-panel to-ink flex items-center justify-center">
-                          <Video className="h-12 w-12 text-lime/40" />
-                        </div>
-                      )}
-                      {/* Video Play Overlay Badge */}
-                      <div className="absolute inset-0 flex items-center justify-center bg-ink/30 backdrop-blur-[1px] transition-all group-hover:bg-ink/10">
-                        <div className="flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-full bg-lime text-ink shadow-[0_0_25px_rgba(201,242,107,0.6)] transition-transform duration-300 group-hover:scale-110">
-                          <Play className="ml-1 h-6 w-6 fill-current" />
-                        </div>
-                      </div>
-                      {/* Video Tag */}
-                      <div className="absolute top-3 left-3 flex items-center gap-1.5 rounded-full border border-lime/30 bg-ink/85 px-2.5 py-1 font-mono text-[9px] font-bold uppercase tracking-wider text-lime backdrop-blur-md">
-                        <Video className="h-3 w-3" />
-                        Reel Breakdown
-                      </div>
-                    </div>
-                  ) : (
-                    <div className="relative h-full w-full">
-                      <Image
-                        src={item.mediaSrc}
-                        alt={item.title}
-                        fill
-                        sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                        className="object-contain object-center transition-transform duration-700 group-hover:scale-105 bg-[#050e08]"
-                      />
-                      {/* Zoom Indicator */}
-                      <div className="absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-300 group-hover:opacity-100 bg-ink/30 backdrop-blur-[2px]">
-                        <div className="flex h-12 w-12 items-center justify-center rounded-full bg-lime text-ink shadow-[0_0_25px_rgba(201,242,107,0.5)] transition-transform duration-300 group-hover:scale-110">
-                          <ZoomIn className="h-5 w-5" />
-                        </div>
-                      </div>
-                      {/* Multi-image indicator if carousel */}
-                      {item.mediaFiles && item.mediaFiles.length > 1 && (
-                        <div className="absolute top-3 right-3 flex items-center gap-1 rounded-full border border-white/20 bg-ink/85 px-2 py-0.5 font-mono text-[9px] font-bold text-fog backdrop-blur-md">
-                          <Layers className="h-3 w-3 text-lime" />
-                          {item.mediaFiles.length} slides
-                        </div>
-                      )}
-                      {/* Data Proof Tag */}
-                      <div className="absolute top-3 left-3 flex items-center gap-1.5 rounded-full border border-white/20 bg-ink/85 px-2.5 py-1 font-mono text-[9px] font-bold uppercase tracking-wider text-fog backdrop-blur-md">
-                        <ImageIcon className="h-3 w-3 text-lime" />
-                        Live Data Proof
+                  <Image
+                    src={item.thumb}
+                    alt={item.title}
+                    fill
+                    sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                    className={`transition-transform duration-700 group-hover:scale-105 ${isVideo ? "object-cover object-center" : "object-contain object-center bg-[#050e08]"}`}
+                  />
+                  {isVideo && (
+                    <div className="absolute inset-0 flex items-center justify-center bg-ink/30 transition-all group-hover:bg-ink/10">
+                      <div className="flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-full bg-lime text-ink shadow-[0_0_25px_rgba(201,242,107,0.6)] transition-transform duration-300 group-hover:scale-110">
+                        <Play className="ml-1 h-6 w-6 fill-current" />
                       </div>
                     </div>
                   )}
-
-                  {/* Category Pill at Bottom of Media */}
+                  <div className="absolute top-3 left-3 flex items-center gap-1.5 rounded-full border border-lime/30 bg-ink/85 px-2.5 py-1 font-mono text-[9px] font-bold uppercase tracking-wider text-lime backdrop-blur-md">
+                    {isVideo ? <Video className="h-3 w-3" /> : <ImageIcon className="h-3 w-3" />}
+                    {isVideo ? "Video breakdown" : "Dashboard screenshot"}
+                  </div>
                   <div className="absolute bottom-3 left-3">
                     <span className="rounded-lg bg-ink/90 border border-lime/30 px-2.5 py-1 font-mono text-[10px] font-bold text-lime backdrop-blur-md">
-                      {item.category}
+                      {item.industry}
                     </span>
                   </div>
                 </div>
 
-                {/* Content & Metrics Section */}
+                {/* Title and summary */}
                 <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
                   <div>
-                    {/* Header line with Live status */}
-                    <div className="flex items-center justify-between gap-2 mb-2">
-                      <span className="inline-flex items-center gap-1 font-mono text-[10px] text-lime font-bold">
-                        <BadgeCheck className="h-3.5 w-3.5" />
-                        Verified Case Study
-                      </span>
-                      <span className="font-mono text-[10px] text-dim uppercase">
-                        {isVideo ? "Video" : "Screenshot"}
-                      </span>
-                    </div>
-
-                    {/* Headline */}
-                    <h3 className="text-base sm:text-lg font-bold text-fog tracking-tight line-clamp-2 group-hover:text-lime transition-colors">
+                    <span className="inline-flex items-center gap-1 font-mono text-[10px] text-lime font-bold">
+                      <BadgeCheck className="h-3.5 w-3.5" />
+                      {item.kind}
+                    </span>
+                    <h3 className="mt-2 text-base sm:text-lg font-bold text-white tracking-tight line-clamp-2 group-hover:text-lime transition-colors">
                       {item.title}
                     </h3>
-
-                    {/* Description Snippet */}
-                    <p className="mt-3 text-xs leading-relaxed text-mist line-clamp-3">
-                      {item.description}
+                    <p className="mt-3 text-xs leading-relaxed text-slate-300 line-clamp-3">
+                      {item.summary}
                     </p>
                   </div>
 
-                  {/* Read / Watch CTA footer */}
-                  <div className="mt-4 pt-3 border-t border-line flex items-center justify-between text-xs font-semibold text-fog group-hover:text-lime transition-colors">
-                    <span className="inline-flex items-center gap-1">
-                      {isVideo ? "Watch Reel & Full Breakdown" : "View Full Results & Breakdown"}
-                    </span>
+                  <div className="mt-4 pt-3 border-t border-line flex items-center justify-between text-xs font-semibold text-white group-hover:text-lime transition-colors">
+                    <span>{isVideo ? "Watch and read the case study" : "Read the full case study"}</span>
                     <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 text-lime" />
                   </div>
                 </div>
-              </article>
+              </Link>
             );
           })}
         </div>
@@ -462,15 +396,6 @@ export function CaseStudiesGallery() {
           </p>
         </div>
       )}
-
-      {/* Case Study Modal Viewer */}
-      <CaseStudyModal
-        isOpen={modalOpen}
-        onClose={() => setModalOpen(false)}
-        items={filteredItems}
-        currentIndex={modalIndex}
-        onNavigate={setModalIndex}
-      />
     </div>
   );
 }

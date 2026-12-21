@@ -7,7 +7,7 @@ url: https://www.qualifiedleadsx.com/for/chiropractors
 # Chiropractic Marketing for New Patient Appointments
 By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 1, 2026
 Short answer Our chiropractic marketing runs Meta ads in your own account for the conditions you treat, asks new patients a few questions about their pain and location, contacts each one within minutes and books a first visit into your schedule. We have not published a chiropractic case study yet; our closest published result is a multi-clinic med spa campaign.
-[Book a chiropractic marketing call](https://www.qualifiedleadsx.com/book-your-call#book) [See published case studies →](https://www.qualifiedleadsx.com/case-studies)
+[Book a chiropractic marketing call](https://www.qualifiedleadsx.com/book-your-call#book) [See published case studies →](https://www.qualifiedleadsx.com/case-studies) [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20run%20a%20chiropractors%20business%20and%20want%20more%20qualified%20clients.%20Can%20you%20tell%20me%20how%20your%20system%20works%20for%20my%20industry%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Ffor%2Fchiropractors))
 Chiropractic marketing
 
 ## What makes chiropractic marketing work
@@ -97,7 +97,7 @@ Limited spots each month
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20run%20a%20chiropractors%20business%20and%20want%20more%20qualified%20clients.%20Can%20you%20tell%20me%20how%20your%20system%20works%20for%20my%20industry%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Ffor%2Fchiropractors)) No commitment required 90-day written guarantee
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

@@ -944,3 +944,15 @@ Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS; local tes
 
 - Live on www confirmed 21 Dec. IndexNow (OpenSEO route): 5 URLs submitted: the new page, /mastermind, /final-expense-leads, /life-insurance-leads, /for/insurance-agencies.
 
+
+## 21 Dec 2026: case study pages and WhatsApp click counter (owner request)
+
+- Case studies: every one of the 132 case studies now has its own page at /case-studies/{slug} (the pop-up is gone). Each page has a hero (industry, key figures, buttons), the video or dashboard screenshot, the campaign write-up in plain text, a 4 step "how results like this are built" section, key figures and related services, a "Next case study" card and button (videos also offer "Play next case study" when they end), client testimonials, 3 more case studies, FAQ and a lead form.
+- All titles, summaries and figures were written from the campaign's own published numbers and machine checked against the source text (119 new rows, 0 figures missing from the source).
+- Instagram: the "View on Instagram" button and every link out to an Instagram post were removed from the case studies. Proof cards on /hvac-leads, /mortgage-leads, /pay-per-appointment, /for/insurance-agencies, /for/course-creators, /for/fitness-coaches and all location pages now link to the matching case study page on this site instead.
+- Old case study URLs that used the post ID redirect (308) to the new slug.
+- Indexing: the 13 named case studies stay indexable and in the sitemap. The 119 new pages are live and linked from the hub but set to noindex, follow and kept out of the sitemap for now (many are short, several cover legal and roofing topics that belong to the sister sites, and core pages lost rankings after the last batch of templated pages). Opening them to Google is a one line change in lib/case-study-pages.ts once the owner decides.
+- WhatsApp buttons added: hero of all 25 industry pages (NicheLeadsPage), hero of every country, state and city page, hero of the 4 rich landing pages, the closing banner used on about 67 pages, and three places on each case study page. The floating button stays on every page.
+- WhatsApp click counter: every WhatsApp click sends the GA4 event click_whatsapp with the page and the button position. In addition, the first click per visitor per page sends one notification to the lead inbox through FormSubmit with the page, button and time (no visitor data). Switch off with NEXT_PUBLIC_WA_CLICK_EMAIL=off.
+- No title or meta description of an existing page was changed. /case-studies keeps its title and description.
+- Checks: tsc clean, build OK, seo:validate PASS, seo:links PASS (0 broken, 0 orphans). Browser test: play next works, 0 Instagram post links on 11 sample pages, counter posts once per page, no overflow at 390 and 1366 px.

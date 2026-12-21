@@ -7,7 +7,7 @@ url: https://www.qualifiedleadsx.com/for/pest-control
 # Pest Control Marketing That Books Service Calls
 By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 1, 2026
 Short answer Our pest control marketing runs Meta ads in your own account for the pests and seasons your market cares about, qualifies homeowners on pest type and location, calls each lead within minutes and books inspections into your calendar. We have not published a pest control case study yet; our closest results are home services campaigns, shown below.
-[Book a pest control marketing call](https://www.qualifiedleadsx.com/book-your-call#book) [See published case studies →](https://www.qualifiedleadsx.com/case-studies)
+[Book a pest control marketing call](https://www.qualifiedleadsx.com/book-your-call#book) [See published case studies →](https://www.qualifiedleadsx.com/case-studies) [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20run%20a%20pest%20control%20business%20and%20want%20more%20qualified%20clients.%20Can%20you%20tell%20me%20how%20your%20system%20works%20for%20my%20industry%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Ffor%2Fpest-control))
 Pest control marketing
 
 ## Why pest control leads go cold fast
@@ -100,7 +100,7 @@ Limited spots each month
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20run%20a%20pest%20control%20business%20and%20want%20more%20qualified%20clients.%20Can%20you%20tell%20me%20how%20your%20system%20works%20for%20my%20industry%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Ffor%2Fpest-control)) No commitment required 90-day written guarantee
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

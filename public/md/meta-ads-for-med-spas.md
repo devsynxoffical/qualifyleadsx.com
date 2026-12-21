@@ -161,7 +161,7 @@ Limited spots each month
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20interested%20in%20Meta%20ads%20for%20my%20med%20spa%20business.%20Can%20you%20tell%20me%20more%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fmeta-ads-for-med-spas)) No commitment required 90-day written guarantee
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

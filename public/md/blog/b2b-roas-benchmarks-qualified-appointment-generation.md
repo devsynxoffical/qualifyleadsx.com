@@ -199,7 +199,7 @@ Direct Implementation
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20just%20read%20your%20guide%20%22b2b%20roas%20benchmarks%20qualified%20appointment%20generation%22%20and%20have%20a%20question%20about%20applying%20it%20to%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fblog%2Fb2b-roas-benchmarks-qualified-appointment-generation)) No commitment required 90-day written guarantee
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

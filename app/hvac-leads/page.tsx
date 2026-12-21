@@ -1,3 +1,4 @@
+import { caseStudyHref } from "@/lib/case-study-pages";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BarChart3, CalendarCheck, Filter, MapPin, PhoneCall, ShieldCheck, Snowflake, Users, Wrench } from "lucide-react";
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
 
-const ig = (id: string) => `https://www.instagram.com/p/${id}/`;
+const ig = (id: string) => caseStudyHref(id);
 
 export default function Page() {
   return (
@@ -62,7 +63,7 @@ export default function Page() {
       formTitle="Get a free HVAC lead plan for your service area"
       proof={{
         title: "HVAC campaigns we have run and published",
-        intro: <>Screenshots from the clients&apos; Ads Manager, published at the time. Tap a card to see the full screenshot, or open the original post to check the numbers.</>,
+        intro: <>Screenshots from the clients&apos; Ads Manager, published at the time. Tap a card to see the full screenshot, or open the case study for the full numbers.</>,
         cards: [
           { img: "/case-studies/videos/C7v8CbIPJaJ.jpg", w: 1080, h: 1916, headline: "140 booked appointments, 12 installs", where: "HVAC company, New Jersey", metrics: [{ label: "Spend", value: "$1,956" }, { label: "Revenue", value: "$38,400" }, { label: "ROAS", value: "19.63" }], source: ig("C7v8CbIPJaJ") },
           { img: "/case-studies/videos/C7v8ZyxNAOa.jpg", w: 1080, h: 1916, headline: "$65,872 net cash collected", where: "HVAC company, Florida", metrics: [{ label: "Spend", value: "$5,628" }, { label: "Booked", value: "125" }, { label: "ROAS", value: "12.70" }], source: ig("C7v8ZyxNAOa") },

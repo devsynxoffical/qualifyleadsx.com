@@ -10,6 +10,7 @@ import { BookingForm } from "@/components/layout/BookingForm";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { CTABanner } from "@/components/ui/CTABanner";
 import { WhatsAppLink } from "@/components/ui/WhatsAppLink";
+import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { ProofGallery, type ProofCard } from "@/components/landing/ProofGallery";
 import { LeadEstimator } from "@/components/landing/LeadEstimator";
 import { AnswerSection } from "@/components/seo/AnswerSection";
@@ -129,6 +130,7 @@ export function RichLeadPage(p: RichLeadPageProps) {
                 ))}
               </div>
               <p className="mt-3 text-xs text-dim">{p.statsSource}</p>
+              <WhatsAppButton placement="landing_hero" variant="outline" className="mt-6" />
             </div>
 
             <div id="get-leads" className="scroll-mt-28 lg:sticky lg:top-24">

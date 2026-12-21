@@ -215,7 +215,7 @@ Seats are limited
 
 Apply for the AI Client Acquisition Mastermind and build your acquisition system with live support.
 [Apply for the Mastermind](https://www.qualifiedleadsx.com/book-your-call#book)
-6 weeks, 12 live classes 14 implementation resources
+[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20watched%20your%20mastermind%20breakdown%20%22hidden%20facebook%20interest%22%20and%20would%20like%20to%20know%20more.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fmastermind%2Fhidden-facebook-interest)) 6 weeks, 12 live classes 14 implementation resources
 - 01
 
 ### Hands-on implementation
@@ -340,7 +340,7 @@ Build your client acquisition advantage
 
 Build a predictable system to attract, qualify, convert and acquire ideal clients using modern advertising strategies, AI automation, conversion intelligence and advanced scaling methodologies.
 [Apply for the Mastermind](https://www.qualifiedleadsx.com/book-your-call#book)
-6 weeks, 12 live classes Live campaign reviews
+[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20watched%20your%20mastermind%20breakdown%20%22hidden%20facebook%20interest%22%20and%20would%20like%20to%20know%20more.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fmastermind%2Fhidden-facebook-interest)) 6 weeks, 12 live classes Live campaign reviews
 Funnel Build
 Client Offer Architecture LIVE RECORDING
 Strategy Session

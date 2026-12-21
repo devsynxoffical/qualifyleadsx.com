@@ -7,7 +7,7 @@ url: https://www.qualifiedleadsx.com/lead-generation-agency/phoenix-az
 # Lead Generation Agency in Phoenix
 By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor)
 In short QualifiedLeadsX runs lead generation for Phoenix businesses that close on a call or an in-home visit: HVAC and solar companies, real estate investors, insurance agencies and med spas across Maricopa County. We build the Meta ads, qualify every lead, follow up within minutes and book qualified prospects into your calendar. Published campaigns have booked appointments from $4.81 to $45 each.
-[Book a free strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See published results](https://www.qualifiedleadsx.com/case-studies)
+[Book a free strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See published results](https://www.qualifiedleadsx.com/case-studies) [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Flead-generation-agency%2Fphoenix-az))
 
 ## The Phoenix market in numbers
 
@@ -42,13 +42,13 @@ National result
 ### 300 OTP-verified solar leads in 10 days for a Texas client
 
 $14.71 per lead at a $50 CPM.
-[See the original post](https://www.instagram.com/p/DXYzVttjusP/)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/texas-solar-300-verified-leads-10-days)
 National result
 
 ### Texas real estate business scaled from $4K to $22K+ a month in ad spend
 
 August: $23,363 spent for 1,046 leads at $22.34 per lead, after a July test of 247 leads at $16.48.
-[See the original post](https://www.instagram.com/p/DPHVugSEhxg/)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/texas-real-estate-2279-leads-in-3-months)
 
 ## Lead generation services in Phoenix
 

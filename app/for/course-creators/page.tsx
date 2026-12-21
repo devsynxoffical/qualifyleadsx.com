@@ -1,3 +1,4 @@
+import { caseStudyHref } from "@/lib/case-study-pages";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { site, defaultOgImage } from "@/lib/site";
@@ -162,17 +163,17 @@ export default function CourseCreatorsPage() {
               <div className="border border-line rounded-xl p-6 bg-paper/[0.02]">
                 <h3 className="text-lg font-semibold text-paper mb-2">$69,652 in 8 days from a digital course</h3>
                 <p className="text-fog text-sm sm:text-base leading-relaxed">A course on landing high-ticket clients, with community access, sold $69,652 from $19,104 in ads: a 3.65x ROAS.</p>
-                <a href="https://www.instagram.com/p/DK2tpecTDVQ/" className="mt-3 inline-block text-sm text-lime underline-offset-2 hover:underline" target="_blank" rel="noopener noreferrer">See the original post</a>
+                <Link href={caseStudyHref("DK2tpecTDVQ")} className="mt-3 inline-block text-sm text-lime underline-offset-2 hover:underline">See the case study</Link>
               </div>
               <div className="border border-line rounded-xl p-6 bg-paper/[0.02]">
                 <h3 className="text-lg font-semibold text-paper mb-2">537 paying members in 19 days</h3>
                 <p className="text-fog text-sm sm:text-base leading-relaxed">A $97/month coaching community collected $57,577 from $22,774 in ads (2.53x ROAS), with a $107.25 average order value.</p>
-                <a href="https://www.instagram.com/p/DMTbiLhy45r/" className="mt-3 inline-block text-sm text-lime underline-offset-2 hover:underline" target="_blank" rel="noopener noreferrer">See the original post</a>
+                <Link href={caseStudyHref("DMTbiLhy45r")} className="mt-3 inline-block text-sm text-lime underline-offset-2 hover:underline">See the case study</Link>
               </div>
               <div className="border border-line rounded-xl p-6 bg-paper/[0.02]">
                 <h3 className="text-lg font-semibold text-paper mb-2">696 courses in 30 days</h3>
                 <p className="text-fog text-sm sm:text-base leading-relaxed">$21,789 in ads produced $70,673 in revenue (3.24 ROAS) for a fitness course seller.</p>
-                <a href="https://www.instagram.com/p/DMOUbBhywzQ/" className="mt-3 inline-block text-sm text-lime underline-offset-2 hover:underline" target="_blank" rel="noopener noreferrer">See the original post</a>
+                <Link href={caseStudyHref("DMOUbBhywzQ")} className="mt-3 inline-block text-sm text-lime underline-offset-2 hover:underline">See the case study</Link>
               </div>
             </div>
             <h3 className="text-xl font-semibold text-paper mt-12 mb-4">How a course funnel works</h3>

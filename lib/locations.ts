@@ -6,6 +6,7 @@
  * and uses national results. No LocalBusiness schema and no address: QLX has no office in these cities.
  */
 
+import { caseStudyHref } from "@/lib/case-study-pages";
 import { intlPages } from "@/lib/locations-intl";
 import { usPages2 } from "@/lib/locations-us2";
 
@@ -58,7 +59,7 @@ const CBPST_URL = "https://www2.census.gov/programs-surveys/cbp/datasets/2022/cb
 const POPST_SRC = "U.S. Census Bureau, Vintage 2024 population estimates";
 
 const HUB = { name: "Lead generation agency (US)", href: "/lead-generation-agency" };
-const ig = (id: string) => `https://www.instagram.com/p/${id}/`;
+const ig = (id: string) => caseStudyHref(id);
 
 /* Published proof, reused across pages (all from lib/case-studies-data.ts). */
 const P = {

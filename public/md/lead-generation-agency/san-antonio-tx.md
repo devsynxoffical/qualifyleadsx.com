@@ -7,7 +7,7 @@ url: https://www.qualifiedleadsx.com/lead-generation-agency/san-antonio-tx
 # Lead Generation Agency in San Antonio
 By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor)
 In short QualifiedLeadsX is a lead generation agency for San Antonio businesses that sell on a call or an in-home visit: HVAC and remodeling companies, insurance agencies, mortgage brokers and medical practices in Bexar County. We run the ads, qualify every lead, follow up within minutes in English or Spanish copy you approve, and book qualified prospects into your calendar. Several of our published campaigns ran in Texas.
-[Book a free strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See published results](https://www.qualifiedleadsx.com/case-studies)
+[Book a free strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See published results](https://www.qualifiedleadsx.com/case-studies) [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Flead-generation-agency%2Fsan-antonio-tx))
 
 ## The San Antonio market in numbers
 
@@ -36,19 +36,19 @@ Local or state result
 ### 542 remodeling leads in 30 days for a Texas client
 
 $12,911 in ads at $23.82 per lead.
-[See the original post](https://www.instagram.com/p/DPbXMSAEkxX/)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/texas-remodeling-542-leads-in-30-days)
 Local or state result
 
 ### 823 OTP-verified mortgage leads for a Texas client
 
 $19,725 in ad spend at $23.97 per verified lead.
-[See the original post](https://www.instagram.com/p/DPgb2jLiczr/)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/texas-mortgage-823-verified-leads)
 National result
 
 ### $65,872 net cash collected for a Florida HVAC company
 
 $5,628 in ads, 125 booked appointments at $45 each, ROAS 12.70.
-[See the details](https://www.qualifiedleadsx.com/case-studies/florida-hvac-65k-cash-collected)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/florida-hvac-65k-cash-collected)
 
 ## Lead generation services in San Antonio
 

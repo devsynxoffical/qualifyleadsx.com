@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { Expand, ExternalLink } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Expand } from "lucide-react";
 import { LightboxModal } from "@/components/ui/LightboxModal";
 
 export type ProofCard = {
@@ -13,13 +14,13 @@ export type ProofCard = {
   headline: string; // "850 roofing leads in 8 days"
   where: string; // "Roofing client, Texas"
   metrics: { label: string; value: string }[];
-  /** The original published post, so the numbers can be checked. */
+  /** The case study page for this result. */
   source: string;
 };
 
 /**
  * Result cards built from published campaign screenshots. Clicking the image
- * opens it full size; the source link goes to the original post.
+ * opens it full size; the link goes to the case study page.
  */
 export function ProofGallery({ cards }: { cards: ProofCard[] }) {
   const [open, setOpen] = useState(false);
@@ -67,15 +68,13 @@ export function ProofGallery({ cards }: { cards: ProofCard[] }) {
                   </div>
                 ))}
               </dl>
-              <a
+              <Link
                 href={c.source}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 inline-flex items-center gap-1.5 text-xs text-mist transition-colors hover:text-lime"
+                className="mt-4 inline-flex items-center gap-1.5 text-xs text-slate-300 transition-colors hover:text-lime"
               >
-                <ExternalLink className="h-3.5 w-3.5" />
-                See the original post
-              </a>
+                See the full case study
+                <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
             </div>
           </article>
         ))}

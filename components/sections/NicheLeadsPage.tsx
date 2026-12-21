@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { PageByline } from "@/components/seo/PageByline";
 import routeLastmod from "@/lib/route-lastmod.json";
 import { FOUNDER_ID } from "@/lib/schema";
@@ -117,6 +118,7 @@ export function NicheLeadsPage(p: NicheLeadsPageProps) {
                   {p.secondary.label} →
                 </Link>
               )}
+              <WhatsAppButton placement="industry_hero" className="rounded-lg" />
             </div>
           </div>
         </section>

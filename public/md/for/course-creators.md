@@ -94,17 +94,17 @@ Three campaigns published with the spend shown. Results depend on the offer, aud
 ### $69,652 in 8 days from a digital course
 
 A course on landing high-ticket clients, with community access, sold $69,652 from $19,104 in ads: a 3.65x ROAS.
-[See the original post](https://www.instagram.com/p/DK2tpecTDVQ/)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/digital-course-69652-in-8-days)
 
 ### 537 paying members in 19 days
 
 A $97/month coaching community collected $57,577 from $22,774 in ads (2.53x ROAS), with a $107.25 average order value.
-[See the original post](https://www.instagram.com/p/DMTbiLhy45r/)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/ecommerce-coaching-537-memberships-19-days)
 
 ### 696 courses in 30 days
 
 $21,789 in ads produced $70,673 in revenue (3.24 ROAS) for a fitness course seller.
-[See the original post](https://www.instagram.com/p/DMOUbBhywzQ/)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/fitness-coach-97-course-70673-revenue)
 
 ### How a course funnel works
 
@@ -137,7 +137,7 @@ Limited spots each month
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20run%20a%20online%20course%20business%20and%20want%20more%20qualified%20clients.%20Can%20you%20tell%20me%20how%20your%20system%20works%20for%20my%20industry%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Ffor%2Fcourse-creators)) No commitment required 90-day written guarantee
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

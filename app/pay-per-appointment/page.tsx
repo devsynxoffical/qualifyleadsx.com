@@ -1,3 +1,4 @@
+import { caseStudyHref } from "@/lib/case-study-pages";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BarChart3, Briefcase, CalendarCheck, Filter, HandCoins, PhoneCall, ShieldCheck, Target, Users } from "lucide-react";
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
 
-const ig = (id: string) => `https://www.instagram.com/p/${id}/`;
+const ig = (id: string) => caseStudyHref(id);
 
 export default function Page() {
   return (
@@ -49,7 +50,7 @@ export default function Page() {
         { value: "140", label: "Appointments from $1,956, NJ HVAC" },
         { value: "337", label: "Appointments in 19 days, remodeling" },
       ]}
-      statsSource={<>Source: the campaign screenshots below, each linked to its original post. Pricing is custom quoted. Results vary by offer, market and budget.</>}
+      statsSource={<>Source: the campaign screenshots below, each linked to its case study. Pricing is custom quoted. Results vary by offer, market and budget.</>}
       breadcrumb={[{ name: "Appointment setting", url: "/appointment-setting" }, { name: "Pay per appointment", url: PATH }]}
       service={{
         name: "Pay-per-appointment lead generation",
@@ -60,7 +61,7 @@ export default function Page() {
       formTitle="Get a cost-per-appointment estimate for your offer"
       proof={{
         title: "Appointment campaigns we have run and published",
-        intro: <>Every number here comes from a live campaign with the spend shown: 337 remodeling appointments in 19 days at $4.81 each, 140 HVAC appointments from $1,956, and 453 med spa appointments from $10,387. Tap a card to see the full screenshot, or open the original post to check the numbers.</>,
+        intro: <>Every number here comes from a live campaign with the spend shown: 337 remodeling appointments in 19 days at $4.81 each, 140 HVAC appointments from $1,956, and 453 med spa appointments from $10,387. Tap a card to see the full screenshot, or open the case study for the full numbers.</>,
         cards: [
           { img: "/case-studies/videos/DRRS7f-Eh_0.jpg", w: 1440, h: 1440, headline: "337 appointments in 19 days", where: "Kitchen remodeling, New York", metrics: [{ label: "Per appt", value: "$4.81" }, { label: "Appts", value: "337" }, { label: "Days", value: "19" }], source: ig("DRRS7f-Eh_0") },
           { img: "/case-studies/videos/C7v8CbIPJaJ.jpg", w: 1080, h: 1916, headline: "140 booked appointments, 12 installs", where: "HVAC company, New Jersey", metrics: [{ label: "Spend", value: "$1,956" }, { label: "Per appt", value: "$13.97" }, { label: "Revenue", value: "$38,400" }], source: ig("C7v8CbIPJaJ") },

@@ -1,3 +1,4 @@
+import { caseStudyHref } from "@/lib/case-study-pages";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { site, defaultOgImage } from "@/lib/site";
@@ -167,7 +168,7 @@ export default function FitnessCoachesPage() {
               <div className="border border-line rounded-xl p-6 bg-paper/[0.02]">
                 <h3 className="text-lg font-semibold text-paper mb-2">696 courses sold in 30 days</h3>
                 <p className="text-fog text-sm sm:text-base leading-relaxed">$21,789 in Meta ads produced $70,673 in revenue, a 3.24 ROAS, after testing more than 15 ad angles.</p>
-                <a href="https://www.instagram.com/p/DMOUbBhywzQ/" className="mt-3 inline-block text-sm text-lime underline-offset-2 hover:underline" target="_blank" rel="noopener noreferrer">See the original post</a>
+                <Link href={caseStudyHref("DMOUbBhywzQ")} className="mt-3 inline-block text-sm text-lime underline-offset-2 hover:underline">See the case study</Link>
               </div>
             </div>
             <h3 className="text-xl font-semibold text-paper mt-12 mb-4">How a fitness coaching funnel works</h3>

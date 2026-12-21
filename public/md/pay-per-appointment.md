@@ -18,33 +18,34 @@ Appointments booked, NYC med spa
 Appointments from $1,956, NJ HVAC
 337
 Appointments in 19 days, remodeling
-Source: the campaign screenshots below, each linked to its original post. Pricing is custom quoted. Results vary by offer, market and budget.
+Source: the campaign screenshots below, each linked to its case study. Pricing is custom quoted. Results vary by offer, market and budget.
+[Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fpay-per-appointment))
 Get a cost-per-appointment estimate for your offer
 Published results
 
 ## Appointment campaigns we have run and published
 
-Every number here comes from a live campaign with the spend shown: 337 remodeling appointments in 19 days at $4.81 each, 140 HVAC appointments from $1,956, and 453 med spa appointments from $10,387. Tap a card to see the full screenshot, or open the original post to check the numbers.
+Every number here comes from a live campaign with the spend shown: 337 remodeling appointments in 19 days at $4.81 each, 140 HVAC appointments from $1,956, and 453 med spa appointments from $10,387. Tap a card to see the full screenshot, or open the case study for the full numbers.
 Per appt $4.81
 Appts 337
 Days 19
-[See the original post](https://www.instagram.com/p/DRRS7f-Eh_0/)
+[See the full case study](https://www.qualifiedleadsx.com/case-studies/kitchen-remodeling-337-appointments-19-days)
 Spend $1,956
 Per appt $13.97
 Revenue $38,400
-[See the original post](https://www.instagram.com/p/C7v8CbIPJaJ/)
+[See the full case study](https://www.qualifiedleadsx.com/case-studies/new-jersey-hvac-12-installs-19-63-roas)
 Spend $10,387
 Per appt $22.93
 Show rate 67%
-[See the original post](https://www.instagram.com/p/DM_Poo5z5hT/)
+[See the full case study](https://www.qualifiedleadsx.com/case-studies/nyc-med-spa-rf-microneedling-74k)
 Spend $172.90
 Per appt $17.29
 Appts 10
-[See the original post](https://www.instagram.com/p/DGBOc58yWiq/)
+[See the full case study](https://www.qualifiedleadsx.com/case-studies/luxury-real-estate-10-appointments-24-hours)
 Spend $5,628
 Per appt $45
 ROAS 12.70
-[See the original post](https://www.instagram.com/p/C7v8ZyxNAOa/)
+[See the full case study](https://www.qualifiedleadsx.com/case-studies/florida-hvac-65k-cash-collected)
 From lead to job
 
 ## From booked appointment to paying client
@@ -206,7 +207,7 @@ Exclusive leads, your ad account
 
 Tell us your service area and budget. On a free 30-minute call we map the offer, the qualifying questions and a realistic cost-per-lead range based on campaigns like the ones above.
 Get my free lead plan
-No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fpay-per-appointment)) No commitment required 90-day written guarantee
 Prefer to chat? [Message us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fpay-per-appointment))
 
 ---

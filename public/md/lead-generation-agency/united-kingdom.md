@@ -7,7 +7,7 @@ url: https://www.qualifiedleadsx.com/lead-generation-agency/united-kingdom
 # Lead Generation Agency in the UK
 By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor)
 In short QualifiedLeadsX is a done-for-you lead generation agency that works remotely with UK service businesses that sell on a call or a consultation: B2B firms, agencies, coaches, consultants and clinics. We run Meta ads in your own ad account, ask your qualifying questions in the form, contact every lead within minutes and book qualified prospects into your calendar in UK time. We have no UK office and no published UK case study yet; the results on this page are from US campaigns.
-[Book a free strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See published results](https://www.qualifiedleadsx.com/case-studies)
+[Book a free strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See published results](https://www.qualifiedleadsx.com/case-studies) [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Flead-generation-agency%2Funited-kingdom))
 
 ## The United Kingdom market in numbers
 
@@ -30,13 +30,13 @@ Published US result
 ### 453 appointments for a med spa with 3 New York clinics
 
 $10,387 in Meta ads, $22.93 per booked appointment, 303 visits, 247 paying clients and $74,100 in revenue.
-[See the details](https://www.qualifiedleadsx.com/case-studies/nyc-med-spa-rf-microneedling-74k)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/nyc-med-spa-rf-microneedling-74k)
 Published US result
 
 ### 337 kitchen remodeling appointments in 19 days
 
 Cold traffic in New York, several ad angles tested quickly, $4.81 per booked appointment.
-[See the original post](https://www.instagram.com/p/DRRS7f-Eh_0/)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/kitchen-remodeling-337-appointments-19-days)
 Published US result
 
 ### 10 luxury real estate buyer appointments in 24 hours

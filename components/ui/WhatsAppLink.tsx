@@ -4,6 +4,7 @@ import type { AnchorHTMLAttributes, MouseEvent, ReactNode } from "react";
 import { usePathname } from "next/navigation";
 import { whatsappMessageFor, whatsappUrl } from "@/lib/whatsapp";
 import { fbqTrack } from "@/lib/pixel";
+import { countWhatsAppClick } from "@/lib/whatsapp-clicks";
 
 type Props = Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "href"> & {
   children: ReactNode;
@@ -28,11 +29,12 @@ export function WhatsAppLink({ children, name, placement = "unknown", onClick, .
       whatsappMessageFor(window.location.pathname, document.title, name, heading)
     );
     fbqTrack("Contact", { method: "whatsapp", placement, page: window.location.pathname });
+    countWhatsAppClick(placement);
     onClick?.(e);
   }
 
   return (
-    <a href={href} target="_blank" rel="noopener noreferrer" onClick={handleClick} {...rest}>
+    <a href={href} target="_blank" rel="noopener noreferrer" data-wa-placement={placement} onClick={handleClick} {...rest}>
       {children}
     </a>
   );

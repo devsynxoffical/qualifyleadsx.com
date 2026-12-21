@@ -80,7 +80,7 @@ export const answerContent: Record<string, AnswerContent> = {
       {
         q: "How much do final expense leads cost?",
         a: "In one published campaign, $19,011.31 in Meta ads produced 2,440 exclusive final expense leads for a pay-per-lead client in a month, $7.79 per lead. Prices vary by state, age band and season.",
-        more: ["See the [2,440 final expense leads case study](/case-studies/Dd9D3rnSCMT) or our [final expense leads](/final-expense-leads) page."],
+        more: ["See the [2,440 final expense leads case study](/case-studies/final-expense-leads-2440-at-7-79) or our [final expense leads](/final-expense-leads) page."],
       },
       {
         q: "How much do life insurance leads cost?",

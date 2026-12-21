@@ -1,3 +1,4 @@
+import { caseStudyHref } from "@/lib/case-study-pages";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BarChart3, Building2, CalendarCheck, Filter, HeartHandshake, PhoneCall, ShieldCheck, Target, UserCheck } from "lucide-react";
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
 
-const ig = (id: string) => `https://www.instagram.com/p/${id}/`;
+const ig = (id: string) => caseStudyHref(id);
 
 export default function Page() {
   return (
@@ -48,7 +49,7 @@ export default function Page() {
         { value: "55", label: "Life insurance leads in 14 days" },
         { value: "≈$18", label: "Cost per life insurance lead" },
       ]}
-      statsSource={<>Source: the campaign screenshots below, each linked to its original post. Cost depends on state, age band, product and budget.</>}
+      statsSource={<>Source: the campaign screenshots below, each linked to its case study. Cost depends on state, age band, product and budget.</>}
       breadcrumb={[{ name: "Industries", url: "/for" }, { name: "Insurance agents", url: PATH }]}
       service={{
         name: "Lead generation for insurance agents",

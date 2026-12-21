@@ -16,7 +16,7 @@ Call show-up rate
 37
 Mortgage closings from 208 leads
 Source: published QualifiedLeadsX campaigns, listed below with the ad spend shown. Results vary by offer, market and budget.
-[Get these results for your offer](https://www.qualifiedleadsx.com/book-your-call#book) [See published case studies →](https://www.qualifiedleadsx.com/case-studies)
+[Get these results for your offer](https://www.qualifiedleadsx.com/book-your-call#book) [See published case studies →](https://www.qualifiedleadsx.com/case-studies) [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20was%20looking%20at%20your%20lead%20generation%20statistics%20benchmarks%20and%20want%20to%20see%20how%20my%20numbers%20compare.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fbenchmarks%2Flead-generation-statistics))
 Lead generation statistics from published campaigns
 
 ## Lead generation statistics you can quote, with sources
@@ -31,7 +31,7 @@ Cost per lead
 
 ### Final expense insurance
 
-A final expense campaign produced 2,440 leads at $7.79 each from $19,011.31 in Meta ads in one month (QualifiedLeadsX published campaign, November 2026 listing). [Case study](https://www.qualifiedleadsx.com/case-studies/Dd9D3rnSCMT).
+A final expense campaign produced 2,440 leads at $7.79 each from $19,011.31 in Meta ads in one month (QualifiedLeadsX published campaign, November 2026 listing). [Case study](https://www.qualifiedleadsx.com/case-studies/final-expense-leads-2440-at-7-79).
 -
 
 ### Solar
@@ -139,7 +139,7 @@ Limited spots each month
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20was%20looking%20at%20your%20lead%20generation%20statistics%20benchmarks%20and%20want%20to%20see%20how%20my%20numbers%20compare.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fbenchmarks%2Flead-generation-statistics)) No commitment required 90-day written guarantee
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

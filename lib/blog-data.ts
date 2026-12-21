@@ -248,7 +248,7 @@ export const blogPosts: BlogPost[] = [
             ],
           },
           bulletList: [
-            "See the [2,440 final expense leads case study](/case-studies/Dd9D3rnSCMT).",
+            "See the [2,440 final expense leads case study](/case-studies/final-expense-leads-2440-at-7-79).",
             "See both campaigns with screenshots on our [lead generation for insurance agents](/for/insurance-agencies) page.",
           ],
         },

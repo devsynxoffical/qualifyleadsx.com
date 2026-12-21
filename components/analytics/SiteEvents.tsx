@@ -24,7 +24,7 @@ export function SiteEvents() {
       const href = a?.getAttribute("href") || "";
       if (!href) return;
       const page = window.location.pathname;
-      if (/wa\.me|whatsapp\.com/i.test(href)) gaEvent("click_whatsapp", { page });
+      if (/wa\.me|whatsapp\.com/i.test(href)) gaEvent("click_whatsapp", { page, placement: a?.getAttribute("data-wa-placement") || "link" });
       else if (href.startsWith("mailto:")) gaEvent("click_email", { page });
       else if (href.startsWith("tel:")) gaEvent("click_phone", { page });
     };

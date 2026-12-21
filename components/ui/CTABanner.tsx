@@ -4,6 +4,7 @@ import { CalendarDays, ShieldCheck } from "lucide-react";
 import { Reveal } from "./Reveal";
 import { SplitReveal } from "./SplitReveal";
 import { Button } from "./Button";
+import { WhatsAppButton } from "./WhatsAppButton";
 import { MeshGradient } from "./MeshGradient";
 import { site } from "@/lib/site";
 import { cn } from "@/lib/utils";
@@ -90,6 +91,7 @@ export function CTABanner({
               >
                 {ctaLabel}
               </Button>
+              <WhatsAppButton placement="cta_banner" label="Or chat with us on WhatsApp" className="w-full sm:w-auto" />
               <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-fog/60">
                 <span className="inline-flex items-center gap-1.5">
                   <CalendarDays className="h-3.5 w-3.5 text-lime" />

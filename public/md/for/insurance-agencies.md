@@ -18,7 +18,8 @@ Cost per final expense lead
 Life insurance leads in 14 days
 ≈$18
 Cost per life insurance lead
-Source: the campaign screenshots below, each linked to its original post. Cost depends on state, age band, product and budget.
+Source: the campaign screenshots below, each linked to its case study. Cost depends on state, age band, product and budget.
+[Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20run%20a%20insurance%20agency%20business%20and%20want%20more%20qualified%20clients.%20Can%20you%20tell%20me%20how%20your%20system%20works%20for%20my%20industry%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Ffor%2Finsurance-agencies))
 Get a free insurance lead plan for your states
 Published results
 
@@ -28,11 +29,11 @@ For a pay-per-lead client we generated 2,440 final expense leads in one month at
 Spend $19,011
 CPL $7.79
 Leads 2,440
-[See the original post](https://www.instagram.com/p/Dd9D3rnSCMT/)
+[See the full case study](https://www.qualifiedleadsx.com/case-studies/final-expense-leads-2440-at-7-79)
 Spend $990
 CPL ≈$18
 Leads 55
-[See the original post](https://www.instagram.com/p/DJFKW2si8E7/)
+[See the full case study](https://www.qualifiedleadsx.com/case-studies/life-insurance-55-leads-in-14-days)
 Cost per lead by campaign
 
 ## What insurance leads have cost in our campaigns
@@ -136,7 +137,7 @@ Exclusive, recent and verified leads contacted within minutes. They cost more pe
 ## How much do final expense leads cost?
 
 In one published campaign, $19,011.31 in Meta ads produced 2,440 exclusive final expense leads for a pay-per-lead client in a month, $7.79 per lead. Prices vary by state, age band and season.
-See the [2,440 final expense leads case study](https://www.qualifiedleadsx.com/case-studies/Dd9D3rnSCMT) or our [final expense leads](https://www.qualifiedleadsx.com/final-expense-leads) page.
+See the [2,440 final expense leads case study](https://www.qualifiedleadsx.com/case-studies/final-expense-leads-2440-at-7-79) or our [final expense leads](https://www.qualifiedleadsx.com/final-expense-leads) page.
 
 ## How much do life insurance leads cost?
 
@@ -194,7 +195,7 @@ Exclusive leads, your ad account
 
 Tell us your service area and budget. On a free 30-minute call we map the offer, the qualifying questions and a realistic cost-per-lead range based on campaigns like the ones above.
 Get my free lead plan
-No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20run%20a%20insurance%20agency%20business%20and%20want%20more%20qualified%20clients.%20Can%20you%20tell%20me%20how%20your%20system%20works%20for%20my%20industry%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Ffor%2Finsurance-agencies)) No commitment required 90-day written guarantee
 Prefer to chat? [Message us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20run%20a%20insurance%20agency%20business%20and%20want%20more%20qualified%20clients.%20Can%20you%20tell%20me%20how%20your%20system%20works%20for%20my%20industry%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Ffor%2Finsurance-agencies))
 
 ---

@@ -1,3 +1,4 @@
+import { caseStudyHref } from "@/lib/case-study-pages";
 import type { LocationFact, LocationFaq, LocationPage, LocationProof, LocationService } from "@/lib/locations";
 
 /**
@@ -22,7 +23,7 @@ const CBPST_URL = "https://www2.census.gov/programs-surveys/cbp/datasets/2022/cb
 
 const HUB = { name: "Lead generation agency (US)", href: "/lead-generation-agency" };
 const L = (slug: string) => `/lead-generation-agency/${slug}`;
-const ig = (id: string) => `https://www.instagram.com/p/${id}/`;
+const ig = (id: string) => caseStudyHref(id);
 const n = (x: number) => x.toLocaleString("en-US");
 
 type SectorKey = "construction" | "finance" | "realestate" | "professional" | "health";

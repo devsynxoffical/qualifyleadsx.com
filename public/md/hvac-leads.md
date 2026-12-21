@@ -19,32 +19,33 @@ OTP-verified HVAC leads, one campaign
 $4.68
 Lowest published HVAC cost per lead
 Source: the campaign screenshots below and the [Florida HVAC case study](https://www.qualifiedleadsx.com/case-studies/florida-hvac-65k-cash-collected). Results vary by market, season and budget.
+[Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fhvac-leads))
 Get a free HVAC lead plan for your service area
 Published results
 
 ## HVAC campaigns we have run and published
 
-Screenshots from the clients' Ads Manager, published at the time. Tap a card to see the full screenshot, or open the original post to check the numbers.
+Screenshots from the clients' Ads Manager, published at the time. Tap a card to see the full screenshot, or open the case study for the full numbers.
 Spend $1,956
 Revenue $38,400
 ROAS 19.63
-[See the original post](https://www.instagram.com/p/C7v8CbIPJaJ/)
+[See the full case study](https://www.qualifiedleadsx.com/case-studies/new-jersey-hvac-12-installs-19-63-roas)
 Spend $5,628
 Booked 125
 ROAS 12.70
-[See the original post](https://www.instagram.com/p/C7v8ZyxNAOa/)
+[See the full case study](https://www.qualifiedleadsx.com/case-studies/florida-hvac-65k-cash-collected)
 Spend $14,548
 CPL $23.09
 Leads 630
-[See the original post](https://www.instagram.com/p/DQE0mllEvK1/)
+[See the full case study](https://www.qualifiedleadsx.com/case-studies/hvac-630-verified-leads-23-09)
 CPL $4.68
 CTR 1.86%
 Days 26
-[See the original post](https://www.instagram.com/p/DQSRjEBknzz/)
+[See the full case study](https://www.qualifiedleadsx.com/case-studies/hvac-326-leads-in-26-days)
 Spend $606
 CPL $11.02
 Days 5
-[See the original post](https://www.instagram.com/p/DJRudsTSUX8/)
+[See the full case study](https://www.qualifiedleadsx.com/case-studies/hvac-lead-verification-process-55-leads)
 From lead to job
 
 ## One HVAC campaign from ad spend to installs
@@ -210,7 +211,7 @@ Exclusive leads, your ad account
 
 Tell us your service area and budget. On a free 30-minute call we map the offer, the qualifying questions and a realistic cost-per-lead range based on campaigns like the ones above.
 Get my free lead plan
-No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fhvac-leads)) No commitment required 90-day written guarantee
 Prefer to chat? [Message us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fhvac-leads))
 
 ---

@@ -16,6 +16,19 @@ import { Testimonials } from "@/components/sections/Testimonials";
 import { ArrowUpRight, CheckCircle2, ShieldCheck, TrendingUp, Users, Video } from "lucide-react";
 import { site, defaultOgImage } from "@/lib/site";
 import { caseStudiesData } from "@/lib/case-studies-data";
+import { caseStudyPages, caseStudyIndustries, caseStudyKindLabel, findCaseStudyPage } from "@/lib/case-study-pages";
+
+const galleryItems = caseStudyPages.map((p) => ({
+  slug: p.slug,
+  title: p.title,
+  summary: p.summary,
+  industry: caseStudyIndustries[p.industry].label,
+  kind: caseStudyKindLabel[p.kind],
+  type: p.item.type,
+  thumb: p.item.thumbnailSrc ?? p.item.mediaSrc,
+  stats: p.stats.slice(0, 2),
+  impact: p.item.impactScore || 0,
+}));
 import { hostedVideo, publisherOrg, WEBSITE_ID } from "@/lib/schema";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 
@@ -208,7 +221,7 @@ export default function CaseStudiesPage() {
             description: c.description.replace(/\s+/g, " ").trim().slice(0, 300),
             contentUrl: c.mediaSrc,
             thumbnailUrl: c.thumbnailSrc as string,
-            pageUrl: `${site.url}/case-studies#${c.id}`,
+            pageUrl: `${site.url}/case-studies/${findCaseStudyPage(c.id)?.slug ?? ""}`,
           }),
         })),
     },
@@ -402,7 +415,7 @@ export default function CaseStudiesPage() {
 
       {/* Main Gallery Section */}
       <Section className="bg-ink pt-4">
-        <CaseStudiesGallery />
+        <CaseStudiesGallery items={galleryItems} />
       </Section>
 
       {/* Bottom CTA Banner */}

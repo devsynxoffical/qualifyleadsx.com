@@ -10,6 +10,7 @@ import { Footer } from "@/components/layout/Footer";
 import { CTABanner } from "@/components/ui/CTABanner";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { PageByline } from "@/components/seo/PageByline";
+import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { locationPages, locationBySlug } from "@/lib/locations";
 
 /*
@@ -109,6 +110,7 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
               <Link href="/case-studies" className="rounded-lg border border-line px-6 py-3 font-semibold text-fog transition hover:border-lime/40">
                 See published results
               </Link>
+              <WhatsAppButton placement="location_hero" className="rounded-lg" />
             </div>
           </div>
         </section>
@@ -149,7 +151,7 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
                     </a>
                   ) : (
                     <Link href={p.href} className={`mt-3 inline-block text-sm ${linkCls}`}>
-                      See the details
+                      {p.href.startsWith("/case-studies/") ? "See the case study" : "See the details"}
                     </Link>
                   )}
                 </div>

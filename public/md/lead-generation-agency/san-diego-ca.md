@@ -7,7 +7,7 @@ url: https://www.qualifiedleadsx.com/lead-generation-agency/san-diego-ca
 # Lead Generation Agency in San Diego
 By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor)
 In short QualifiedLeadsX runs lead generation for San Diego businesses that close on a call or an in-home visit: solar and home improvement companies, HVAC contractors, medical and aesthetics practices, and professional service firms across the county. We build the Meta ads, qualify every lead with your questions, follow up within minutes and book qualified prospects into your calendar. Published campaigns have booked appointments from $4.81 to $45 each.
-[Book a free strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See published results](https://www.qualifiedleadsx.com/case-studies)
+[Book a free strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See published results](https://www.qualifiedleadsx.com/case-studies) [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Flead-generation-agency%2Fsan-diego-ca))
 
 ## The San Diego market in numbers
 
@@ -36,19 +36,19 @@ National result
 ### 300 OTP-verified solar leads in 10 days for a Texas client
 
 $14.71 per lead at a $50 CPM.
-[See the original post](https://www.instagram.com/p/DXYzVttjusP/)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/texas-solar-300-verified-leads-10-days)
 National result
 
 ### 337 kitchen remodeling appointments in 19 days in New York
 
 Cold traffic, several ad angles tested quickly, $4.81 per booked appointment.
-[See the original post](https://www.instagram.com/p/DRRS7f-Eh_0/)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/kitchen-remodeling-337-appointments-19-days)
 National result
 
 ### $65,872 net cash collected for a Florida HVAC company
 
 $5,628 in ads, 125 booked appointments at $45 each, ROAS 12.70.
-[See the details](https://www.qualifiedleadsx.com/case-studies/florida-hvac-65k-cash-collected)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/florida-hvac-65k-cash-collected)
 
 ## Lead generation services in San Diego
 

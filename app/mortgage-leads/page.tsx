@@ -1,3 +1,4 @@
+import { caseStudyHref } from "@/lib/case-study-pages";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BarChart3, Filter, Home, Landmark, MessageSquare, PhoneCall, RefreshCw, ShieldCheck, Target } from "lucide-react";
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
 
-const ig = (id: string) => `https://www.instagram.com/p/${id}/`;
+const ig = (id: string) => caseStudyHref(id);
 
 export default function Page() {
   return (
@@ -47,7 +48,7 @@ export default function Page() {
         { value: "823", label: "OTP-verified leads, Texas lender" },
         { value: "1,819", label: "Leads in 5 published campaigns" },
       ]}
-      statsSource={<>Source: the campaign screenshots below, each linked to its original post. Results vary by state, product, rates and budget.</>}
+      statsSource={<>Source: the campaign screenshots below, each linked to its case study. Results vary by state, product, rates and budget.</>}
       breadcrumb={[{ name: "Financial services", url: "/for/financial-advisors" }, { name: "Mortgage leads", url: PATH }]}
       service={{
         name: "Mortgage lead generation",
@@ -58,7 +59,7 @@ export default function Page() {
       formTitle="Get a free mortgage lead plan for your states"
       proof={{
         title: "Mortgage and refinance campaigns we have published",
-        intro: <>Screenshots from the clients&apos; Ads Manager, published at the time. Tap a card to see the full screenshot, or open the original post to check the numbers.</>,
+        intro: <>Screenshots from the clients&apos; Ads Manager, published at the time. Tap a card to see the full screenshot, or open the case study for the full numbers.</>,
         cards: [
           { img: "/case-studies/images/DLK01-8yVvj.jpg", w: 1440, h: 1818, headline: "208 leads, 37 closings in 21 days", where: "Mortgage client", metrics: [{ label: "Spend", value: "$5,300" }, { label: "CPL", value: "$25.48" }, { label: "Funded", value: "$9.2M" }], source: ig("DLK01-8yVvj") },
           { img: "/case-studies/videos/DPgb2jLiczr.jpg", w: 1440, h: 1440, headline: "823 OTP-verified mortgage leads", where: "Mortgage lender, Texas", metrics: [{ label: "Spend", value: "$19,725" }, { label: "CPL", value: "$23.97" }, { label: "Leads", value: "823" }], source: ig("DPgb2jLiczr") },

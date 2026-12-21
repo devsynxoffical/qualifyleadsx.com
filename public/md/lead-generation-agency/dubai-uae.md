@@ -7,7 +7,7 @@ url: https://www.qualifiedleadsx.com/lead-generation-agency/dubai-uae
 # Lead Generation Agency in Dubai
 By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor)
 In short QualifiedLeadsX works remotely with Dubai businesses that sell on a call, a viewing or a consultation: real estate brokerages and developers, aesthetics and dental clinics, business setup firms and consultancies. We run Meta ads, qualify every lead with your questions, reply quickly and book appointments in Dubai time. We have no Dubai office and no published Dubai case study; the results below are from US campaigns.
-[Book a free strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See published results](https://www.qualifiedleadsx.com/case-studies)
+[Book a free strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See published results](https://www.qualifiedleadsx.com/case-studies) [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Flead-generation-agency%2Fdubai-uae))
 
 ## The Dubai market in numbers
 
@@ -33,7 +33,7 @@ Published US result
 ### 453 appointments for a med spa with 3 New York clinics
 
 $10,387 in Meta ads, $22.93 per booked appointment, 303 visits, 247 paying clients and $74,100 in revenue.
-[See the details](https://www.qualifiedleadsx.com/case-studies/nyc-med-spa-rf-microneedling-74k)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/nyc-med-spa-rf-microneedling-74k)
 
 ## Lead generation services in Dubai
 

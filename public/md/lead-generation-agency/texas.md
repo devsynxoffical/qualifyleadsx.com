@@ -7,7 +7,7 @@ url: https://www.qualifiedleadsx.com/lead-generation-agency/texas
 # Lead Generation Agency in Texas
 By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor)
 In short QualifiedLeadsX runs lead generation for Texas businesses: mortgage teams, real estate investors, remodelers, solar companies and B2B service firms from Houston to Dallas-Fort Worth. We build the ads, verify and qualify every lead, follow up within minutes and book qualified prospects into your calendar. The fee is custom quoted plus ad spend, and Texas is where we have published the most campaigns.
-[Book a free strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See published results](https://www.qualifiedleadsx.com/case-studies)
+[Book a free strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See published results](https://www.qualifiedleadsx.com/case-studies) [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Flead-generation-agency%2Ftexas))
 
 ## The Texas market in numbers
 
@@ -30,25 +30,25 @@ Local or state result
 ### 823 OTP-verified mortgage leads for a Texas client
 
 $19,725 in ad spend at $23.97 per verified lead.
-[See the original post](https://www.instagram.com/p/DPgb2jLiczr/)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/texas-mortgage-823-verified-leads)
 Local or state result
 
 ### Texas real estate business scaled from $4K to $22K+ a month in ad spend
 
 August: $23,363 spent for 1,046 leads at $22.34 per lead, after a July test of 247 leads at $16.48.
-[See the original post](https://www.instagram.com/p/DPHVugSEhxg/)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/texas-real-estate-2279-leads-in-3-months)
 Local or state result
 
 ### 542 remodeling leads in 30 days for a Texas client
 
 $12,911 in ads at $23.82 per lead.
-[See the original post](https://www.instagram.com/p/DPbXMSAEkxX/)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/texas-remodeling-542-leads-in-30-days)
 Local or state result
 
 ### 300 OTP-verified solar leads in 10 days for a Texas client
 
 $14.71 per lead at a $50 CPM.
-[See the original post](https://www.instagram.com/p/DXYzVttjusP/)
+[See the case study](https://www.qualifiedleadsx.com/case-studies/texas-solar-300-verified-leads-10-days)
 
 ## Lead generation services in Texas
 

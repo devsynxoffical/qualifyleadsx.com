@@ -1,3 +1,4 @@
+import { caseStudyHref } from "@/lib/case-study-pages";
 import type { LocationPage, LocationProof, LocationRule, LocationService } from "@/lib/locations";
 
 /**
@@ -18,7 +19,7 @@ const P = {
   medSpa: us({ headline: "453 appointments for a med spa with 3 New York clinics", detail: "$10,387 in Meta ads, $22.93 per booked appointment, 303 visits, 247 paying clients and $74,100 in revenue.", href: "/case-studies/nyc-med-spa-rf-microneedling-74k" }),
   hvac: us({ headline: "$65,872 net cash collected for a Florida HVAC company", detail: "$5,628 in ads, 125 booked appointments at $45 each.", href: "/case-studies/florida-hvac-65k-cash-collected" }),
   luxuryRE: us({ headline: "10 luxury real estate buyer appointments in 24 hours", detail: "$172.90 in ads, $17.29 per appointment.", href: "/pay-per-appointment" }),
-  remodel: us({ headline: "337 kitchen remodeling appointments in 19 days", detail: "Cold traffic in New York, several ad angles tested quickly, $4.81 per booked appointment.", href: "https://www.instagram.com/p/DRRS7f-Eh_0/" }),
+  remodel: us({ headline: "337 kitchen remodeling appointments in 19 days", detail: "Cold traffic in New York, several ad angles tested quickly, $4.81 per booked appointment.", href: caseStudyHref("DRRS7f-Eh_0") }),
 };
 
 const proofIntro = (place: string) =>

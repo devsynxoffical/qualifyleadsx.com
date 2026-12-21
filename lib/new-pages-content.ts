@@ -167,7 +167,7 @@ export const leadGenStatsContent: DeepDiveContent = {
       eyebrow: "Cost per lead",
       title: "What do leads cost by industry?",
       items: [
-        { title: "Final expense insurance", text: "A final expense campaign produced 2,440 leads at $7.79 each from $19,011.31 in Meta ads in one month (QualifiedLeadsX published campaign, November 2026 listing). [Case study](/case-studies/Dd9D3rnSCMT)." },
+        { title: "Final expense insurance", text: "A final expense campaign produced 2,440 leads at $7.79 each from $19,011.31 in Meta ads in one month (QualifiedLeadsX published campaign, November 2026 listing). [Case study](/case-studies/final-expense-leads-2440-at-7-79)." },
         { title: "Solar", text: "A solar campaign in California and Texas produced 353 OTP-verified leads in 5 days at $10.32 each from $3,642.68 (QualifiedLeadsX published campaign, November 2026 listing)." },
         { title: "Luxury real estate", text: "A luxury condo campaign produced 69 qualified leads in 5 days at $11.57 each from $798, and 48% picked up on the first call (QualifiedLeadsX published campaign, November 2026 listing). See [real estate leads](/real-estate-leads)." },
         { title: "HVAC", text: "An HVAC campaign produced 630 OTP-verified leads at $23.09 each from $14,548 (QualifiedLeadsX published campaign, November 2026 listing)." },

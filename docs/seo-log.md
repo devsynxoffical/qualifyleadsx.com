@@ -942,3 +942,5 @@ Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS; local tes
 - Do not change this page's title or description before 4 Jan 2027.
 - Checks: build, seo:validate PASS, seo:links PASS, 390 and 1366 px (no overflow, one H1, player and chapter jumps work).
 
+- Live on www confirmed 21 Dec. IndexNow (OpenSEO route): 5 URLs submitted: the new page, /mastermind, /final-expense-leads, /life-insurance-leads, /for/insurance-agencies.
+

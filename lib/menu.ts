@@ -136,6 +136,7 @@ export const mastermindMenu: MenuGroup = {
     { label: "7 Days Paid Trial", href: "/mastermind/7-days-paid-trial", desc: "Self-liquidating Meta ads playbook" },
     { label: "LTO Funnel to $847K", href: "/mastermind/lto-funnel-scale", desc: "How a low-ticket funnel was scaled" },
     { label: "Personal Injury Sniper Method", href: "/mastermind/personal-injury-facebook-ads", desc: "Hidden Facebook audiences for PI cases" },
+    { label: "Insurance Lead Generation Training", href: "/mastermind/insurance-lead-generation-meta-ads", desc: "Meta ads for final expense, life, Medicare, annuities" },
   ],
   all: [
     { label: "Mastermind overview", href: "/mastermind" },
@@ -143,6 +144,7 @@ export const mastermindMenu: MenuGroup = {
     { label: "7 Days Paid Trial", href: "/mastermind/7-days-paid-trial" },
     { label: "LTO funnel to $847K", href: "/mastermind/lto-funnel-scale" },
     { label: "Personal Injury Sniper Method", href: "/mastermind/personal-injury-facebook-ads" },
+    { label: "Insurance lead generation training", href: "/mastermind/insurance-lead-generation-meta-ads" },
   ],
 };
 

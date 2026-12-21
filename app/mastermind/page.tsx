@@ -93,6 +93,13 @@ const privateMasterminds = [
     url: "/mastermind/personal-injury-facebook-ads",
     badge: "Private Mastermind #04",
   },
+  {
+    tag: "Insurance Lead Generation",
+    title: "The Insurance Lead System We Run With Meta Ads",
+    description: "A free 1-hour 23-minute training for insurance agents and agencies: audiences, 12 ad angles with scripts, lead form questions and AI follow-up for final expense, life insurance, Medicare and annuities.",
+    url: "/mastermind/insurance-lead-generation-meta-ads",
+    badge: "Free Training #05",
+  },
 ];
 
 const pillars = [
@@ -171,6 +178,7 @@ const breakdownPages = [
   { path: "/mastermind/hidden-facebook-interest", name: "AI Client Acquisition Mastermind: Hidden Facebook Interest Preview", videoId: "jjq9-FSD4iA" },
   { path: "/mastermind/7-days-paid-trial", name: "7 Days Paid Trial Funnel Breakdown", videoId: "Hy1M7WbookU" },
   { path: "/mastermind/personal-injury-facebook-ads", name: "Sniper Method Mastermind: Facebook Ads for Personal Injury" },
+  { path: "/mastermind/insurance-lead-generation-meta-ads", name: "The Insurance Lead Generation System We Run With Meta Ads (Full Training)", videoId: "nUZb06mQW9U" },
 ];
 
 export default function MastermindPage() {

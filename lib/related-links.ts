@@ -200,7 +200,7 @@ function industryGroups(path: string): Group[] | null {
   const coreFill = services(path.startsWith("/meta-ads-for-") ? ["/meta-ads-agency", "/vsl-funnels", "/lead-generation-agency"] : path.startsWith("/appointment-setting-for-") ? ["/appointment-setting", "/speed-to-lead", "/lead-generation-agency"] : ["/lead-generation-agency", "/meta-ads-agency", "/appointment-setting"]);
   // Lead pages that belong to an industry (1 Dec 2026).
   const leadPages: Record<string, Link[]> = {
-    "insurance-agencies": [{ href: "/life-insurance-leads", label: "Life insurance leads" }, { href: "/final-expense-leads", label: "Final expense leads" }],
+    "insurance-agencies": [{ href: "/life-insurance-leads", label: "Life insurance leads" }, { href: "/final-expense-leads", label: "Final expense leads" }, { href: "/mastermind/insurance-lead-generation-meta-ads", label: "Insurance lead generation with Meta ads (free training)" }],
     "financial-advisors": [{ href: "/mca-leads", label: "MCA leads" }, { href: "/life-insurance-leads", label: "Life insurance leads" }],
     "home-improvement": [{ href: "/for/hvac", label: "HVAC marketing agency" }],
     "real-estate-investors": [{ href: "/motivated-seller-leads", label: "Motivated seller leads" }, { href: "/real-estate-leads", label: "Real estate leads for agents" }],
@@ -345,7 +345,7 @@ function nichePageGroups(path: string): Group[] | null {
   if (path === "/final-expense-leads")
     return [
       { title: "Services", links: services(["/lead-generation-agency", "/meta-ads-agency", "/speed-to-lead", "/crm-automation"]) },
-      { title: "Other lead types", links: [{ href: "/life-insurance-leads", label: "Life insurance leads" }, { href: "/for/insurance-agencies", label: "Lead generation for insurance agents" }, { href: "/mortgage-leads", label: "Mortgage leads" }, { href: "/mca-leads", label: "MCA leads" }] },
+      { title: "Other lead types", links: [{ href: "/life-insurance-leads", label: "Life insurance leads" }, { href: "/for/insurance-agencies", label: "Lead generation for insurance agents" }, { href: "/mortgage-leads", label: "Mortgage leads" }, { href: "/mca-leads", label: "MCA leads" }, { href: "/mastermind/insurance-lead-generation-meta-ads", label: "Insurance lead generation with Meta ads (free training)" }] },
       { title: "Guides", links: guides(["buy-qualified-leads-vs-generating-your-own", "cost-per-acquisition-vs-cost-per-lead", "speed-to-lead-statistics-response-time"]) },
     ];
   if (path === "/motivated-seller-leads")
@@ -357,7 +357,7 @@ function nichePageGroups(path: string): Group[] | null {
   if (path === "/life-insurance-leads" || path === "/mca-leads")
     return [
       { title: "Services", links: services(["/lead-generation-agency", "/meta-ads-agency", "/speed-to-lead", "/appointment-setting"]) },
-      { title: "Other lead types", links: [{ href: "/life-insurance-leads", label: "Life insurance leads" }, { href: "/final-expense-leads", label: "Final expense leads" }, { href: "/for/insurance-agencies", label: "Lead generation for insurance agents" }, { href: "/mortgage-leads", label: "Mortgage leads" }, { href: "/mca-leads", label: "MCA leads" }] },
+      { title: "Other lead types", links: [{ href: "/life-insurance-leads", label: "Life insurance leads" }, { href: "/final-expense-leads", label: "Final expense leads" }, { href: "/for/insurance-agencies", label: "Lead generation for insurance agents" }, { href: "/mortgage-leads", label: "Mortgage leads" }, { href: "/mca-leads", label: "MCA leads" }, { href: "/mastermind/insurance-lead-generation-meta-ads", label: "Insurance lead generation with Meta ads (free training)" }] },
       { title: "Guides", links: guides(["best-leads-for-insurance-agents", "buy-qualified-leads-vs-generating-your-own", "speed-to-lead-statistics-response-time"]) },
     ];
   return null;

@@ -47,6 +47,12 @@ Personal Injury Sniper Method Private Mastermind #04
 
 A 1-hour 33-minute mastermind for personal injury law firms and agencies: the Sniper Method for finding untapped Facebook audiences for car, motorcycle, 18-wheeler and rideshare accident cases.
 [Access Private Mastermind](https://www.qualifiedleadsx.com/mastermind/personal-injury-facebook-ads)
+Insurance Lead Generation Free Training #05
+
+### The Insurance Lead System We Run With Meta Ads
+
+A free 1-hour 23-minute training for insurance agents and agencies: audiences, 12 ad angles with scripts, lead form questions and AI follow-up for final expense, life insurance, Medicare and annuities.
+[Access Private Mastermind](https://www.qualifiedleadsx.com/mastermind/insurance-lead-generation-meta-ads)
 01
 
 ### Bi-Weekly Live Ad Account Audits

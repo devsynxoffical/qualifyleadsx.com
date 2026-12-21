@@ -933,3 +933,12 @@ Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS; local tes
 - Design check at 390 and 1366 px on 10 pages (/mca-leads, /b2b-appointment-setting, /life-insurance-leads, /tools/cost-per-lead-calculator, /compare/exclusive-vs-shared-leads, /compare/pay-per-lead-vs-pay-per-appointment, /b2b-lead-generation, /high-ticket-lead-generation, /lead-generation-agency/australia, /lead-generation-agency/sydney-australia): no horizontal overflow, no broken images, one H1 each, titles 60 or fewer, descriptions 155 or fewer. Nothing to fix.
 - No IndexNow submission (no page changed). Location page hold stays until the owner decides.
 
+## 21 Dec 2026: new training page (owner request)
+- New page /mastermind/insurance-lead-generation-meta-ads, built from the owner's YouTube live "The Insurance Lead Generation System We Run With Meta Ads (Full Training)" (video nUZb06mQW9U, about 1 hour 23 minutes). Content is written from the video transcript (pulled through vidIQ, 5 credits, approved by the owner): audiences for final expense, life insurance, Medicare and annuities; the four sample ad scripts; 12 angles with hooks and scripts; one written ad per niche; lead form questions; the follow-up flow; KPIs. No results or metrics added.
+- Title "Insurance Lead Generation With Meta Ads: Full Training" (54), description 154 characters, one H1. Schema: WebPage, Article with VideoObject (16 Clip chapters), FAQPage (8), Breadcrumb.
+- New component components/ui/YouTubeChapters.tsx: click-to-play YouTube player with a chapter list, jump buttons in each section, and ?t= deep links.
+- Linked from: Mastermind menu, /mastermind hub (card and ItemList), related links on /final-expense-leads, /life-insurance-leads and /for/insurance-agencies. Added to the sitemap. No footer link.
+- Open: the video's live date is not confirmed. uploadDate and datePublished use the page date (21 Dec 2026) until the owner gives the real date.
+- Do not change this page's title or description before 4 Jan 2027.
+- Checks: build, seo:validate PASS, seo:links PASS, 390 and 1366 px (no overflow, one H1, player and chapter jumps work).
+

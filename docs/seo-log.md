@@ -976,3 +976,7 @@ Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS; local tes
 - Design check at 390 and 1366 px on 10 pages (/case-studies, 3 case study pages, /mortgage-leads, /pay-per-appointment, /for/fitness-coaches, /lead-generation-agency/united-kingdom, /benchmarks/close-rate, /motivated-seller-leads): no overflow, no broken images, one H1 each, titles 39 to 59, descriptions 73 to 154. Nothing to fix.
 - IndexNow: 20 new case study URLs submitted (batch 1; legal and roofing case studies are left out of submissions). 73 remain, 20 a day.
 - Needs owner: connect GA4 in OpenSEO; request indexing in Search Console for /case-studies and the top case study pages; real publish date of the insurance training video; decision on the 55 location pages.
+
+## 22 Dec 2026: weekly client report (11 to 18 Dec, dated 18 Dec)
+- reports/QualifiedLeadsX_SEO_Weekly_Report_11Dec-18Dec-2026.pdf (owner request): performance (Search Console, 11 to 17 Dec against 4 to 10 Dec), old and current positions, new location pages in Google, top 10 rankings, work by date (15, 16 and 17 Dec), totals, quality checks, outlook. Client-facing: gains only, no suggestions, case study pages not included (built 21 Dec).
+- Builder: /tmp/qa/wk2.cjs (session scratch). All figures from Search Console.

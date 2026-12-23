@@ -10,6 +10,8 @@ Working folder for the daily SEO recovery programme, set up 23 Dec 2026.
 - `data/`: Search Console exports (Queries, Pages, Countries, QueryPages). Refreshed every Monday.
 - `daily/YYYY-MM-DD.md`: the daily report.
 - `tools/inventory.py`: rebuilds pages.csv, keywords.csv and similarity.csv after `npm run build`.
+- `tools/live-check.cjs`: opens changed pages on the live site and checks status, title, canonical, schema, links, console errors and layout.
+- `daily/YYYY-MM-DD-prompt.md`: the detailed prompt the daily run writes for itself before working.
 - `tools/export_gsc.py`: turns a saved Search Console response into a CSV in `data/`.
 
 Older history is in `docs/seo-log.md`.

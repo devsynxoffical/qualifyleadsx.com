@@ -95,7 +95,7 @@ Client acquisition for coaches
 
 ## How high-ticket coaches get clients without cold DMs
 
-Most coaches grow through content, referrals and DMs until their calendar is full of discovery calls with people who can't afford the program. QualifiedLeadsX builds the client acquisition system that fixes both problems: Meta ads that reach buyers who already want the result, a VSL funnel that pre-sells the program, an application that screens out tire-kickers, and follow-up that gets booked calls to actually show up.
+Most coaches grow through content, referrals and DMs until their calendar is full of discovery calls with people who can't afford the program. QualifiedLeadsX builds the client acquisition system that fixes both problems: Meta ads that reach buyers who already want the result, a [VSL funnel](https://www.qualifiedleadsx.com/vsl-funnels) that pre-sells the program, an application that screens out tire-kickers, and follow-up that gets booked calls to actually show up.
 It works for business, executive, fitness and health coaches selling programs from about $3,000 to $25,000. If you are searching for coaching leads to buy, this is the alternative: instead of shared lead lists, you get your own pipeline of applicants who saw your offer, watched your video and chose to book.
 Why coaches need a system
 

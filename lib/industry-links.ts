@@ -5,8 +5,8 @@
  * under app/.
  */
 
-/** /for/[slug] industry pages */
-export const industryPages: { slug: string; label: string }[] = [
+/** /for/[slug] industry pages, including the ones that are noindex */
+const allIndustryPages: { slug: string; label: string }[] = [
   { slug: "agencies", label: "Marketing & Growth Agencies" },
   { slug: "coaches", label: "High-Ticket Coaches" },
   { slug: "fitness-coaches", label: "Fitness Coaches" },
@@ -34,11 +34,17 @@ export const industryPages: { slug: string; label: string }[] = [
   { slug: "auto-dealers", label: "Auto Dealers" },
 ];
 
+/** Pages kept out of Google until rebuilt with published data. They are not linked from other pages (23 Dec 2026). */
+const noindexIndustrySlugs = new Set(["recruitment-agencies"]);
+
+/** /for/[slug] industry pages that are indexable: the list used for internal links */
+export const industryPages = allIndustryPages.filter((p) => !noindexIndustrySlugs.has(p.slug));
+
 /** /meta-ads-for-[slug] pages */
 export const metaAdsIndustrySlugs = [
   "coaches",
   "consultants",
-  "financial-advisors",
+  // "financial-advisors" is noindex until rebuilt with published data, so it is not linked (23 Dec 2026).
   "med-spas",
   "saas",
 ] as const;
@@ -46,7 +52,7 @@ export const metaAdsIndustrySlugs = [
 /** /appointment-setting-for-[slug] pages */
 export const appointmentSettingIndustrySlugs = ["agencies", "consultants"] as const;
 
-const LABEL: Record<string, string> = Object.fromEntries(industryPages.map((p) => [p.slug, p.label]));
+const LABEL: Record<string, string> = Object.fromEntries(allIndustryPages.map((p) => [p.slug, p.label]));
 export const industryLabel = (slug: string) => LABEL[slug] ?? slug.replace(/-/g, " ");
 
 export const metaAdsIndustryLinks = metaAdsIndustrySlugs.map((s) => ({

@@ -109,7 +109,7 @@ We turn "we help with operations" into a named, outcome-led method that a CFO or
 
 ### 02 Authority VSL or briefing
 
-A short video or written briefing that walks through the problem, your method and a client example, so the first call starts with trust.
+A short video or written briefing that walks through the problem, your method and a client example, so the first call starts with trust. See how we build a [video sales letter funnel](https://www.qualifiedleadsx.com/vsl-funnels).
 -
 
 ### 03 Decision-maker gate

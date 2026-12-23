@@ -1,6 +1,6 @@
 ---
 title: "VSL Funnel Agency: High-Ticket Video Sales Letter Funnels"
-description: "Premier VSL funnel agency engineering 12-minute video sales letters that pre-sell $3K to $25K offers before the sales call."
+description: "VSL funnel agency: we script and build 12-minute video sales letter funnels that pre-sell $3K to $25K offers before the call. Book a free strategy call."
 url: https://www.qualifiedleadsx.com/vsl-funnels
 ---
 
@@ -46,6 +46,33 @@ We frame your deliverables, timelines, and written performance commitments so pr
 ### The Conditional Call to Action
 
 We direct qualified viewers into a strict 4-tier intake survey, filtering out tire-kickers and ensuring only serious decision-makers book appointments.
+
+## What Is a VSL Funnel?
+
+A VSL funnel is a short sequence of pages built around one video sales letter. An ad sends the prospect to the video, an application under it filters who can book, and qualified prospects book a sales call. The video does the pre-selling, so your closer speaks to buyers who already understand the offer.
+
+### The 5 pages in a VSL funnel
+
+- 1. The ad
+A Meta ad that calls out one problem and sends the click to the video page, not to a calendar.
+- 2. The VSL page
+A single page with a headline and the 12-minute video. No menu and no other links, so the only choices are to watch or to leave.
+- 3. The application
+A short form under the video. Prospects answer questions on business revenue, available capital and timeline before any calendar is shown.
+- 4. The booking page
+Applicants who qualify pick a time for a sales call. Those who do not are not offered a slot.
+- 5. The confirmation page
+Call details and proof to review before the call: case studies and answers to the common objections.
+
+### VSL funnel vs webinar funnel
+
+| |   | VSL funnel | Webinar funnel
+| Length | About 12 minutes | About 60 minutes
+| When it is watched | On demand, straight after the ad click | At a set time, or as a replay
+| Audience attention | 65%+ watch-through | About 20% attendance
+| What comes next | Application, then a booked sales call | Pitch at the end of the session
+| Best fit | $3K to $25K offers sold on a call | Audiences that will set aside an hour
+After the booking, reminders and proof keep the call on the calendar: see [WhatsApp lead nurture](https://www.qualifiedleadsx.com/whatsapp-lead-nurture) and the [show rate benchmarks](https://www.qualifiedleadsx.com/benchmarks/show-rate). For the script itself, read [how to write a 12-minute VSL script](https://www.qualifiedleadsx.com/blog/how-to-write-a-vsl-script-12-minute-structure).
 $150M+ IN COLLECTIVE PIPELINE
 
 ## Pair Your VSL With Algorithmic Meta Ads
@@ -126,6 +153,10 @@ Guarantee
 VSL FAQ
 
 ## Frequently Asked Questions About VSL Funnels
+
+### What is a VSL funnel?
+
+A VSL funnel is a short sequence of pages built around a video sales letter: an ad sends a prospect to a page with one sales video, an application under the video filters who can book, and qualified prospects book a sales call. The video does the pre-selling, so the call starts with an informed buyer.
 
 ### What does a VSL funnel agency do?
 

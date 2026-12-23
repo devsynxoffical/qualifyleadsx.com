@@ -1,6 +1,6 @@
 ---
-title: "Cost Per Lead by Industry 2026 Benchmarks | QualifiedLeadsX"
-description: "Cost per lead by industry in 2026. Real CPL benchmarks across B2B SaaS, med spas, real estate, financial advising, and coaching based on $50M+ ad spend."
+title: "Cost Per Lead by Industry (2026): $24 to $280 Benchmarks"
+description: "Average cost per lead by industry in 2026, from $24 for med spas to $280 for legal. Sort the table by CPL, booked call cost or CAC and compare yours."
 url: https://www.qualifiedleadsx.com/benchmarks/cost-per-lead-by-industry
 ---
 
@@ -10,9 +10,10 @@ Quick answer In 2026, the **average cost per lead (CPL) across high-ticket indus
 Cost per lead follows the price of reach: see the [2026 Meta ads CPM benchmarks](https://www.qualifiedleadsx.com/benchmarks/meta-ads-cpm). Advisors can see how we qualify on investable assets on our [lead generation for financial advisors](https://www.qualifiedleadsx.com/for/financial-advisors) page.
 [Benchmark Your CAC Now](https://www.qualifiedleadsx.com/tools/cac-calculator) [Cost Per Booked Call Benchmarks →](https://www.qualifiedleadsx.com/benchmarks/cost-per-booked-call)
 
-## 2026 High-Ticket CPL & Booked Call Benchmarks
+## Average Cost Per Lead by Industry: 2026 Table
 
-| | Industry Vertical | Avg Cost Per Lead (CPL) | Avg Cost Per Booked Call | Healthy Target CAC
+Select a column heading to sort the table, for example from the lowest to the highest cost per lead.
+Cost per lead, cost per booked call and target CAC by industry, 2026 | | | | |
 | B2B SaaS (Demo Requests) | $85 to $190 | $240 to $480 | $1,800 to $4,200
 | High-Ticket Coaching | $32 to $68 | $140 to $260 | $800 to $2,100
 | Executive Consulting | $45 to $95 | $180 to $340 | $1,200 to $3,500
@@ -22,6 +23,7 @@ Cost per lead follows the price of reach: see the [2026 Meta ads CPM benchmarks]
 | Commercial B2B Services | $60 to $140 | $210 to $390 | $1,500 to $4,000
 | Legal & High-Stakes Litigation | $110 to $280 | $320 to $680 | $3,000 to $8,500
 | Solar & High-Ticket Renewable | $45 to $95 | $130 to $240 | $900 to $2,200
+Cost per lead is ad spend divided by leads. Work out yours in the [cost per lead calculator](https://www.qualifiedleadsx.com/tools/cost-per-lead-calculator), then check what each lead is worth with the [lead conversion rate calculator](https://www.qualifiedleadsx.com/tools/lead-conversion-rate-calculator).
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Edgar 2:04
 0 1 / 0 3
@@ -32,6 +34,18 @@ Edgar 2:04
 Agency Founder · High-Ticket Client
 
 ## Frequently Asked Questions
+
+### What is the average cost per lead by industry?
+
+In our 2026 benchmarks the average cost per lead runs from $24 to $52 for med spas, $32 to $68 for high-ticket coaching, $45 to $95 for consulting and solar, $60 to $140 for commercial B2B services, $75 to $180 for real estate investing, $85 to $190 for B2B SaaS, $90 to $210 for financial advisors and $110 to $280 for legal.
+
+### What is the average cost per lead for B2B SaaS?
+
+B2B SaaS demo requests cost $85 to $190 per lead in our 2026 benchmarks, with a cost per booked demo of $240 to $480 and a healthy target customer acquisition cost of $1,800 to $4,200. SaaS sits near the top of the table because the buyer is a narrow business audience.
+
+### How do you calculate cost per lead?
+
+Cost per lead is ad spend divided by the number of leads in the same period. Example from a published campaign: $4,397 in ad spend produced 157 motivated home seller leads, which is $28 per lead. Count only real, contactable leads so the figure can be compared month to month.
 
 ### What is considered a good cost per lead (CPL) for high-ticket services?
 

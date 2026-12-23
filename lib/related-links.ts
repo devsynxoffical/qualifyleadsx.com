@@ -136,7 +136,7 @@ const servicesForTool: Record<string, string[]> = {
 /** Industry sectors, so siblings from the same sector come first. */
 const sectors: string[][] = [
   ["coaches", "fitness-coaches", "course-creators"],
-  ["agencies", "consultants", "b2b-services", "saas", "recruitment-agencies", "manufacturers"],
+  ["agencies", "consultants", "b2b-services", "saas", "manufacturers"],
   ["home-improvement", "hvac", "construction", "electricians", "pest-control", "solar-companies"],
   ["med-spas", "medical-practices", "chiropractors", "orthodontists", "home-care"],
   ["financial-advisors", "insurance-agencies", "real-estate-investors", "auto-dealers"],

@@ -92,7 +92,7 @@ We pick the client niche your case studies can actually prove. "Patient acquisit
 
 ### 03 Case-study funnel with a short VSL
 
-A 3 to 5 page funnel: a short video, two or three detailed case studies and an application. Built to answer "why you and not the last agency" before the call.
+A 3 to 5 page [VSL funnel](https://www.qualifiedleadsx.com/vsl-funnels): a short video, two or three detailed case studies and an application. Built to answer "why you and not the last agency" before the call.
 -
 
 ### 04 Application filter

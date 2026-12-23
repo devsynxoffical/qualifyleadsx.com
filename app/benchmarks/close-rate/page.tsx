@@ -10,17 +10,17 @@ import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { ProofStack } from "@/components/sections/ProofStack";
 
 export const metadata: Metadata = {
-  title: "Average High-Ticket Close Rate (2026): 24 to 31% Benchmarks",
+  title: "Close Rate Benchmarks 2026: 24 to 31% on Qualified Calls",
   description:
-    "Setter-qualified calls close at 24 to 31% on $5K to $10K offers vs 9 to 14% for unvetted bookings. 2026 close rate benchmarks for $3K to $25K+ offers.",
+    "Sales close rate benchmarks for 2026: qualified calls close at 24 to 31%, unvetted bookings at 9 to 14%. See the table by offer price and compare yours.",
   alternates: {
     canonical: `${site.url}/benchmarks/close-rate`,
   },
   openGraph: {
     images: [defaultOgImage],
-    title: "Average High-Ticket Close Rate (2026): 24 to 31% Benchmarks",
+    title: "Close Rate Benchmarks 2026: 24 to 31% on Qualified Calls",
     description:
-      "Setter-qualified calls close at 24 to 31% on $5K to $10K offers vs 9 to 14% for unvetted bookings. 2026 close rate benchmarks for $3K to $25K+ offers.",
+      "Sales close rate benchmarks for 2026: qualified calls close at 24 to 31%, unvetted bookings at 9 to 14%. See the table by offer price and compare yours.",
     url: `${site.url}/benchmarks/close-rate`,
     siteName: site.name,
     type: "article",
@@ -35,6 +35,14 @@ const closeRateData = [
 ];
 
 const faqs = [
+  {
+    q: "How do you calculate close rate?",
+    a: "Close rate is deals closed divided by sales calls attended, multiplied by 100. Count only calls that took place, so no-shows are measured separately as show rate. Example from a published campaign: 247 paying clients from 303 attended appointments is a close rate of about 82%.",
+  },
+  {
+    q: "What is the average close rate for sales calls?",
+    a: "In our 2026 benchmarks the average close rate depends on price and on how the call was booked. Setter-qualified calls close at 28% to 36% on $3,000 to $5,000 offers and 15% to 22% on offers above $25,000. Unvetted bookings close at 12% to 16% and 4% to 7% on the same tiers.",
+  },
   {
     q: "What is a good close rate for high-ticket sales calls?",
     a: "On pre-qualified sales calls (where budget, decision-maker status, and timeline are verified by a setter), a healthy closing rate is 22% to 28%. When taking unvetted calendar bookings, close rates drop below 10-12% due to unqualified prospects and no-shows.",
@@ -112,7 +120,7 @@ export default function HighTicketCloseRatePage() {
               Sales Performance Analytics
             </span>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-paper mt-3 mb-6">
-              High Ticket Close Rate Benchmarks
+              Close Rate Benchmarks for High-Ticket Sales (2026)
             </h1>
             <PageByline path={"/benchmarks/close-rate"} className="mb-6" />
 
@@ -173,6 +181,39 @@ export default function HighTicketCloseRatePage() {
                   ))}
                 </tbody>
               </table>
+            </div>
+          </div>
+        </section>
+
+        {/* How to calculate */}
+        <section className="py-16 border-b border-line">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6">
+            <h2 className="text-2xl sm:text-3xl font-bold text-paper mb-4">How to Calculate Your Close Rate</h2>
+            <p className="text-slate-300 leading-relaxed max-w-3xl">
+              Close rate is the share of attended sales calls that end in a paid deal. Divide deals closed by calls attended and multiply by 100. Leave no-shows out of the count: they belong to <Link href="/benchmarks/show-rate" className="text-lime underline-offset-2 hover:underline">show rate</Link>, which is measured on its own.
+            </p>
+            <div className="mt-6 rounded-xl border border-line bg-paper/[0.03] p-5 font-mono text-sm sm:text-base text-paper">
+              Close rate = (deals closed / sales calls attended) x 100
+            </div>
+            <div className="mt-8 grid gap-4 md:grid-cols-3">
+              <div className="rounded-xl border border-line bg-paper/[0.02] p-5">
+                <h3 className="font-semibold text-paper">Worked example</h3>
+                <p className="mt-2 text-sm text-slate-300 leading-relaxed">
+                  A published New York med spa campaign turned 303 attended appointments into 247 paying clients. 247 divided by 303 is a close rate of about 82%.
+                </p>
+              </div>
+              <div className="rounded-xl border border-line bg-paper/[0.02] p-5">
+                <h3 className="font-semibold text-paper">Compare like with like</h3>
+                <p className="mt-2 text-sm text-slate-300 leading-relaxed">
+                  Find your offer price in the table above, then read across. A 12% close rate is normal for unvetted bookings on a $5,000 offer and low for setter-qualified calls.
+                </p>
+              </div>
+              <div className="rounded-xl border border-line bg-paper/[0.02] p-5">
+                <h3 className="font-semibold text-paper">Track it with show rate</h3>
+                <p className="mt-2 text-sm text-slate-300 leading-relaxed">
+                  Booked calls x show rate x close rate gives deals. Model the full chain in the <Link href="/tools/show-rate-calculator" className="text-lime underline-offset-2 hover:underline">show rate calculator</Link> and the <Link href="/tools/lead-conversion-rate-calculator" className="text-lime underline-offset-2 hover:underline">lead conversion rate calculator</Link>.
+                </p>
+              </div>
             </div>
           </div>
         </section>

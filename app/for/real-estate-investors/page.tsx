@@ -15,7 +15,7 @@ import { realEstateInvestorsDeepDive } from "@/lib/deep-dive-content";
 export const metadata: Metadata = {
   title: "Buy Motivated Seller Leads: Off-Market Real Estate Deals",
   description:
-    "Stop buying recycled shared lists. Generate exclusive motivated seller leads for real estate investors, contacted in under 90 seconds.",
+    "Buy motivated seller leads that are exclusive to you: Meta ads in your own account, sellers qualified and called in 90 seconds. See costs and get a quote.",
   keywords: [
     "buy motivated seller leads",
     "real estate investor leads",
@@ -31,12 +31,27 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "Buy Motivated Seller Leads: Off-Market Real Estate Deals",
     description:
-      "Stop buying recycled shared lists. Generate exclusive motivated seller leads for real estate investors, contacted in under 90 seconds.",
+      "Buy motivated seller leads that are exclusive to you: Meta ads in your own account, sellers qualified and called in 90 seconds. See costs and get a quote.",
     url: `${site.url}/for/real-estate-investors`,
     siteName: site.name,
     type: "website",
   },
 };
+
+const howItWorks = [
+  { title: "Agree the buy box", text: "Property types, condition, price range, timeline and the reasons for selling you want. These become the form questions that filter every lead." },
+  { title: "Launch the ads", text: "Housing-compliant Facebook and Instagram ads built around a fast cash offer and selling as-is, run in your own ad account." },
+  { title: "Qualify each seller", text: "Sellers answer questions on mortgage status, asking price, repairs and timeline before the lead reaches your acquisitions team." },
+  { title: "Contact in 90 seconds", text: "Each inquiry is called and texted while the seller still has the phone in hand, then routed to your CRM." },
+];
+
+// Published campaigns only (lib/case-studies-data.ts, also shown on /motivated-seller-leads).
+const publishedCosts = [
+  ["Motivated home sellers, 7 days", "$4,397", "157", "$28.00"],
+  ["Texas real estate, test month", "$4,069", "247", "$16.48"],
+  ["Texas real estate, September", "$22,456", "986", "$22.78"],
+  ["Texas real estate, 3 months in total", "$49,888", "2,279", "$16.48 to $22.78"],
+];
 
 const faqs = [
   {
@@ -231,6 +246,55 @@ export default function RealEstateInvestorsPage() {
                 Inspect Real Estate CPL Data →
               </Link>
             </div>
+          </div>
+        </section>
+
+        {/* How it works and what it costs (published figures only) */}
+        <section className="py-16 border-b border-line">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6">
+            <h2 className="text-2xl sm:text-3xl font-bold text-paper">How Buying Motivated Seller Leads From Us Works</h2>
+            <p className="mt-4 text-slate-300 leading-relaxed max-w-3xl">
+              You do not buy a list. We run Facebook and Instagram ads in an ad account you own, so each motivated seller lead is generated for you and sent to nobody else.
+            </p>
+            <ol className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {howItWorks.map((s, i) => (
+                <li key={s.title} className="rounded-xl border border-line bg-paper/[0.02] p-5">
+                  <div className="font-mono text-xs text-lime">Step {i + 1}</div>
+                  <h3 className="mt-1 font-semibold text-paper">{s.title}</h3>
+                  <p className="mt-2 text-sm text-slate-300 leading-relaxed">{s.text}</p>
+                </li>
+              ))}
+            </ol>
+
+            <h2 className="mt-14 text-2xl sm:text-3xl font-bold text-paper">What Motivated Seller Leads Cost</h2>
+            <p className="mt-4 text-slate-300 leading-relaxed max-w-3xl">
+              There is no price per lead. You pay your own ad spend plus a monthly management fee that is quoted after a strategy call. These are the ad costs per lead in campaigns we have published:
+            </p>
+            <div className="mt-6 overflow-x-auto border border-line rounded-xl">
+              <table className="w-full text-left text-sm">
+                <thead className="bg-paper/5 text-paper border-b border-line">
+                  <tr>
+                    <th scope="col" className="p-4 font-semibold">Published campaign</th>
+                    <th scope="col" className="p-4 font-semibold">Ad spend</th>
+                    <th scope="col" className="p-4 font-semibold">Leads</th>
+                    <th scope="col" className="p-4 font-semibold text-lime">Cost per lead</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {publishedCosts.map((r) => (
+                    <tr key={r[0]}>
+                      <th scope="row" className="p-4 font-medium text-paper">{r[0]}</th>
+                      <td className="p-4 font-mono text-slate-300">{r[1]}</td>
+                      <td className="p-4 font-mono text-slate-300">{r[2]}</td>
+                      <td className="p-4 font-mono text-lime">{r[3]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-4 text-sm text-slate-300 leading-relaxed max-w-3xl">
+              Results vary by market, offer and budget. See how quotes are built on the <Link href="/pricing" className="text-lime underline-offset-2 hover:underline">lead generation pricing</Link> page, or read the full breakdown of <Link href="/motivated-seller-leads" className="text-lime underline-offset-2 hover:underline">motivated seller lead costs and qualification</Link>.
+            </p>
           </div>
         </section>
 

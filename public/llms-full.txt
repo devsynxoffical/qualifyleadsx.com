@@ -1735,7 +1735,6 @@ By industry
 ### Meta ads by industry
 - Meta Ads for High-Ticket Coaches
 - Meta Ads for B2B Consultants
-- Meta Ads for Financial Advisors
 - Meta Ads for Med Spas & Aesthetics
 - Meta Ads for B2B SaaS
 
@@ -2729,7 +2728,7 @@ We pick the client niche your case studies can actually prove. "Patient acquisit
 -
 
 ### 03 Case-study funnel with a short VSL
-A 3 to 5 page funnel: a short video, two or three detailed case studies and an application. Built to answer "why you and not the last agency" before the call.
+A 3 to 5 page VSL funnel : a short video, two or three detailed case studies and an application. Built to answer "why you and not the last agency" before the call.
 -
 
 ### 04 Application filter
@@ -3242,7 +3241,7 @@ We turn "we help with operations" into a named, outcome-led method that a CFO or
 -
 
 ### 02 Authority VSL or briefing
-A short video or written briefing that walks through the problem, your method and a client example, so the first call starts with trust.
+A short video or written briefing that walks through the problem, your method and a client example, so the first call starts with trust. See how we build a video sales letter funnel .
 -
 
 ### 03 Decision-maker gate
@@ -4907,6 +4906,34 @@ HEC Policy Compliant Ads
 Acquisition ROI Multiple
 Every seller lead is routed, tagged and followed up automatically through our CRM automation , so no inquiry waits for a callback.
 Scale Off-Market Acquisitions Inspect Real Estate CPL Data →
+
+## How Buying Motivated Seller Leads From Us Works
+You do not buy a list. We run Facebook and Instagram ads in an ad account you own, so each motivated seller lead is generated for you and sent to nobody else.
+- Step 1
+
+### Agree the buy box
+Property types, condition, price range, timeline and the reasons for selling you want. These become the form questions that filter every lead.
+- Step 2
+
+### Launch the ads
+Housing-compliant Facebook and Instagram ads built around a fast cash offer and selling as-is, run in your own ad account.
+- Step 3
+
+### Qualify each seller
+Sellers answer questions on mortgage status, asking price, repairs and timeline before the lead reaches your acquisitions team.
+- Step 4
+
+### Contact in 90 seconds
+Each inquiry is called and texted while the seller still has the phone in hand, then routed to your CRM.
+
+## What Motivated Seller Leads Cost
+There is no price per lead. You pay your own ad spend plus a monthly management fee that is quoted after a strategy call. These are the ad costs per lead in campaigns we have published:
+| | Published campaign | Ad spend | Leads | Cost per lead
+| Motivated home sellers, 7 days | $4,397 | 157 | $28.00
+| Texas real estate, test month | $4,069 | 247 | $16.48
+| Texas real estate, September | $22,456 | 986 | $22.78
+| Texas real estate, 3 months in total | $49,888 | 2,279 | $16.48 to $22.78
+Results vary by market, offer and budget. See how quotes are built on the lead generation pricing page, or read the full breakdown of motivated seller lead costs and qualification .
 Motivated seller leads
 
 ## Buying from an investor lead broker vs generating your own seller leads
@@ -5489,7 +5516,7 @@ Closing Optimization LIVE RECORDING
 ---
 
 URL: https://www.qualifiedleadsx.com/benchmarks/cost-per-lead-by-industry
-Title: Cost Per Lead by Industry 2026 Benchmarks | QualifiedLeadsX
+Title: Cost Per Lead by Industry (2026): $24 to $280 Benchmarks
 
 # Cost Per Lead by Industry 2026
 By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated November 30, 2026
@@ -5497,8 +5524,9 @@ Quick answer In 2026, the average cost per lead (CPL) across high-ticket industr
 Cost per lead follows the price of reach: see the 2026 Meta ads CPM benchmarks . Advisors can see how we qualify on investable assets on our lead generation for financial advisors page.
 Benchmark Your CAC Now Cost Per Booked Call Benchmarks →
 
-## 2026 High-Ticket CPL & Booked Call Benchmarks
-| | Industry Vertical | Avg Cost Per Lead (CPL) | Avg Cost Per Booked Call | Healthy Target CAC
+## Average Cost Per Lead by Industry: 2026 Table
+Select a column heading to sort the table, for example from the lowest to the highest cost per lead.
+Cost per lead, cost per booked call and target CAC by industry, 2026 | | | | |
 | B2B SaaS (Demo Requests) | $85 to $190 | $240 to $480 | $1,800 to $4,200
 | High-Ticket Coaching | $32 to $68 | $140 to $260 | $800 to $2,100
 | Executive Consulting | $45 to $95 | $180 to $340 | $1,200 to $3,500
@@ -5508,6 +5536,7 @@ Benchmark Your CAC Now Cost Per Booked Call Benchmarks →
 | Commercial B2B Services | $60 to $140 | $210 to $390 | $1,500 to $4,000
 | Legal & High-Stakes Litigation | $110 to $280 | $320 to $680 | $3,000 to $8,500
 | Solar & High-Ticket Renewable | $45 to $95 | $130 to $240 | $900 to $2,200
+Cost per lead is ad spend divided by leads. Work out yours in the cost per lead calculator , then check what each lead is worth with the lead conversion rate calculator .
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Edgar 2:04
 0 1 / 0 3
@@ -5517,6 +5546,15 @@ Edgar 2:04
 Agency Founder · High-Ticket Client
 
 ## Frequently Asked Questions
+
+### What is the average cost per lead by industry?
+In our 2026 benchmarks the average cost per lead runs from $24 to $52 for med spas, $32 to $68 for high-ticket coaching, $45 to $95 for consulting and solar, $60 to $140 for commercial B2B services, $75 to $180 for real estate investing, $85 to $190 for B2B SaaS, $90 to $210 for financial advisors and $110 to $280 for legal.
+
+### What is the average cost per lead for B2B SaaS?
+B2B SaaS demo requests cost $85 to $190 per lead in our 2026 benchmarks, with a cost per booked demo of $240 to $480 and a healthy target customer acquisition cost of $1,800 to $4,200. SaaS sits near the top of the table because the buyer is a narrow business audience.
+
+### How do you calculate cost per lead?
+Cost per lead is ad spend divided by the number of leads in the same period. Example from a published campaign: $4,397 in ad spend produced 157 motivated home seller leads, which is $28 per lead. Count only real, contactable leads so the figure can be compared month to month.
 
 ### What is considered a good cost per lead (CPL) for high-ticket services?
 For high-ticket offers ($3,000 to $25,000), a healthy CPL ranges between $35 and $95 on Meta Ads. However, CPL alone is a vanity metric; the critical indicator is Cost Per Qualified Booked Call ($140 to $280).
@@ -5600,9 +5638,9 @@ Or chat with us on WhatsApp No commitment required 90-day written guarantee
 ---
 
 URL: https://www.qualifiedleadsx.com/benchmarks/close-rate
-Title: Average High-Ticket Close Rate (2026): 24 to 31% Benchmarks
+Title: Close Rate Benchmarks 2026: 24 to 31% on Qualified Calls
 
-# High Ticket Close Rate Benchmarks
+# Close Rate Benchmarks for High-Ticket Sales (2026)
 By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated November 30, 2026
 Quick answer The average high-ticket close rate for setter-qualified calls is 24% to 31% on offers between $3,000 and $10,000. In contrast, unvetted calendar bookings close at only 9% to 14%. Pre-call qualification and VSL homework double closing efficiency and save over 15 hours of closer time weekly.
 To see what a close rate is worth, compare lifetime value with acquisition cost in the LTV to CAC ratio calculator .
@@ -5614,6 +5652,19 @@ Hire Vetted Sales Closers Model Close Rate Economics →
 | $5,000 to $10,000 | 9% to 14% | 24% to 31% | 38%
 | $10,000 to $25,000 | 6% to 10% | 19% to 26% | 32%
 | $25,000+ Enterprise | 4% to 7% | 15% to 22% | 28%
+
+## How to Calculate Your Close Rate
+Close rate is the share of attended sales calls that end in a paid deal. Divide deals closed by calls attended and multiply by 100. Leave no-shows out of the count: they belong to show rate , which is measured on its own.
+Close rate = (deals closed / sales calls attended) x 100
+
+### Worked example
+A published New York med spa campaign turned 303 attended appointments into 247 paying clients. 247 divided by 303 is a close rate of about 82%.
+
+### Compare like with like
+Find your offer price in the table above, then read across. A 12% close rate is normal for unvetted bookings on a $5,000 offer and low for setter-qualified calls.
+
+### Track it with show rate
+Booked calls x show rate x close rate gives deals. Model the full chain in the show rate calculator and the lead conversion rate calculator .
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Edgar 2:04
 0 1 / 0 3
@@ -5623,6 +5674,12 @@ Edgar 2:04
 Agency Founder · High-Ticket Client
 
 ## Frequently Asked Questions
+
+### How do you calculate close rate?
+Close rate is deals closed divided by sales calls attended, multiplied by 100. Count only calls that took place, so no-shows are measured separately as show rate. Example from a published campaign: 247 paying clients from 303 attended appointments is a close rate of about 82%.
+
+### What is the average close rate for sales calls?
+In our 2026 benchmarks the average close rate depends on price and on how the call was booked. Setter-qualified calls close at 28% to 36% on $3,000 to $5,000 offers and 15% to 22% on offers above $25,000. Unvetted bookings close at 12% to 16% and 4% to 7% on the same tiers.
 
 ### What is a good close rate for high-ticket sales calls?
 On pre-qualified sales calls (where budget, decision-maker status, and timeline are verified by a setter), a healthy closing rate is 22% to 28%. When taking unvetted calendar bookings, close rates drop below 10-12% due to unqualified prospects and no-shows.

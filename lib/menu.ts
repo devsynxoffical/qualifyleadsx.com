@@ -35,7 +35,6 @@ export const servicesMenu: MenuGroup = {
     { label: "Appointment setting for consultants", href: "/appointment-setting-for-consultants" },
     { label: "Facebook ads for coaches", href: "/meta-ads-for-coaches" },
     { label: "Facebook ads for consultants", href: "/meta-ads-for-consultants" },
-    { label: "Facebook ads for financial advisors", href: "/meta-ads-for-financial-advisors" },
     { label: "Facebook ads for med spas", href: "/meta-ads-for-med-spas" },
     { label: "Facebook ads for SaaS", href: "/meta-ads-for-saas" },
   ],

@@ -146,7 +146,6 @@ By industry
 
 - [Meta Ads for High-Ticket Coaches](https://www.qualifiedleadsx.com/meta-ads-for-coaches)
 - [Meta Ads for B2B Consultants](https://www.qualifiedleadsx.com/meta-ads-for-consultants)
-- [Meta Ads for Financial Advisors](https://www.qualifiedleadsx.com/meta-ads-for-financial-advisors)
 - [Meta Ads for Med Spas & Aesthetics](https://www.qualifiedleadsx.com/meta-ads-for-med-spas)
 - [Meta Ads for B2B SaaS](https://www.qualifiedleadsx.com/meta-ads-for-saas)
 

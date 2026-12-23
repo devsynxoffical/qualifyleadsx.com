@@ -207,3 +207,12 @@ One main keyword per page. These pairs compete for the same query today.
 4. Any Australian, UK or Canadian client results that can be published.
 5. Off-page, owner side: roofingsystems.co (a Vaishali site) links to qualifiedleadsx.com. Reported as instructed; nothing added. This site does not link out to any Vaishali site.
 6. The 7-day rule in this programme replaces the 14-day rule the earlier daily run used. The scheduled daily run still carries the old instructions; say if it should be switched to this programme.
+
+## Status update, 23 Dec 2026 (first daily run)
+
+- Section 2, done: the menu link to /meta-ads-for-financial-advisors and the 19 links to /for/recruitment-agencies are removed. No built page links to a noindex page now, apart from the booking calendar and the legal pages, which stay.
+- Homepage canonical checked on the live site: it points to https://www.qualifiedleadsx.com, with and without the Google Business Profile UTM parameters.
+- The 7 URLs reported as 404: not identifiable from the data available here. The build has 0 broken internal links, the sitemaps hold only built pages, and every old URL that appears in Search Console performance data already returns a 301 (/mva-leads, /mass-tort-leads, /personal-injury-leads, /roofing-leads, /for/online-education, /appointment-setting-for-saas).
+- Suggested 301s: none yet. They will be listed here as soon as the "Not found (404)" export is in seo-ops/data/. No redirect is added without approval.
+- Sections 3 and 4 (noindex and merge lists): still waiting for approval. Nothing in them has been applied.
+- Open point for section 4: /for/real-estate-investors and /motivated-seller-leads both target "buy motivated seller leads". Today's work on the investors page followed the owner's instruction; the one keyword per page rule still needs a decision on which page keeps the term.

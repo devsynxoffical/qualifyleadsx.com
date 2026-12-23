@@ -50,7 +50,7 @@ export const agenciesDeepDive: DeepDiveContent = {
       items: [
         { title: "Niche and offer audit", text: "We pick the client niche your case studies can actually prove. \"Patient acquisition for med spas\" converts; \"full-service digital marketing\" doesn't." },
         { title: "Proof-led creative", text: "40 to 100+ ads: founder-to-camera videos, client results, screen recordings of real dashboards and objection-handling ads. Most agency ads fail on creative, not targeting." },
-        { title: "Case-study funnel with a short VSL", text: "A 3 to 5 page funnel: a short video, two or three detailed case studies and an application. Built to answer \"why you and not the last agency\" before the call." },
+        { title: "Case-study funnel with a short VSL", text: "A 3 to 5 page [VSL funnel](/vsl-funnels): a short video, two or three detailed case studies and an application. Built to answer \"why you and not the last agency\" before the call." },
         { title: "Application filter", text: "Questions on monthly revenue, current marketing spend, decision-maker status and timeline, so micro-businesses that can't afford a retainer never reach your calendar." },
         { title: "Speed to lead and booking", text: "Every applicant gets a reply in under 5 minutes by SMS, email and WhatsApp, and qualified applicants are booked straight into your calendar. See [appointment setting for agencies](/appointment-setting-for-agencies)." },
         { title: "Weekly optimization on cost per client", text: "We track cost per booked call, show rate and close rate, then change angles, audiences and follow-up, not just budgets." },
@@ -101,7 +101,7 @@ export const coachesDeepDive: DeepDiveContent = {
     eyebrow: "Client acquisition for coaches",
     title: "How high-ticket coaches get clients without cold DMs",
     paragraphs: [
-      "Most coaches grow through content, referrals and DMs until their calendar is full of discovery calls with people who can't afford the program. QualifiedLeadsX builds the client acquisition system that fixes both problems: Meta ads that reach buyers who already want the result, a VSL funnel that pre-sells the program, an application that screens out tire-kickers, and follow-up that gets booked calls to actually show up.",
+      "Most coaches grow through content, referrals and DMs until their calendar is full of discovery calls with people who can't afford the program. QualifiedLeadsX builds the client acquisition system that fixes both problems: Meta ads that reach buyers who already want the result, a [VSL funnel](/vsl-funnels) that pre-sells the program, an application that screens out tire-kickers, and follow-up that gets booked calls to actually show up.",
       "It works for business, executive, fitness and health coaches selling programs from about $3,000 to $25,000. If you are searching for coaching leads to buy, this is the alternative: instead of shared lead lists, you get your own pipeline of applicants who saw your offer, watched your video and chose to book.",
     ],
   },
@@ -186,7 +186,7 @@ export const consultantsDeepDive: DeepDiveContent = {
       numbered: true,
       items: [
         { title: "Position a named method", text: "We turn \"we help with operations\" into a named, outcome-led method that a CFO or founder can repeat internally." },
-        { title: "Authority VSL or briefing", text: "A short video or written briefing that walks through the problem, your method and a client example, so the first call starts with trust." },
+        { title: "Authority VSL or briefing", text: "A short video or written briefing that walks through the problem, your method and a client example, so the first call starts with trust. See how we build a [video sales letter funnel](/vsl-funnels)." },
         { title: "Decision-maker gate", text: "The application asks for company size, role, budget range and timeline, so junior researchers and students are filtered out before booking." },
         { title: "Pre-call proof pack", text: "Booked prospects receive case studies and a short agenda, which raises show rates and shortens the first call." },
         { title: "Measure cost per engagement", text: "We report on cost per booked call, show rate, proposal rate and signed engagements, so spend is judged on revenue." },

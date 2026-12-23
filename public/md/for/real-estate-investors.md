@@ -1,6 +1,6 @@
 ---
 title: "Buy Motivated Seller Leads: Off-Market Real Estate Deals"
-description: "Stop buying recycled shared lists. Generate exclusive motivated seller leads for real estate investors, contacted in under 90 seconds."
+description: "Buy motivated seller leads that are exclusive to you: Meta ads in your own account, sellers qualified and called in 90 seconds. See costs and get a quote."
 url: https://www.qualifiedleadsx.com/for/real-estate-investors
 ---
 
@@ -28,6 +28,40 @@ HEC Policy Compliant Ads
 Acquisition ROI Multiple
 Every seller lead is routed, tagged and followed up automatically through our [CRM automation](https://www.qualifiedleadsx.com/crm-automation), so no inquiry waits for a callback.
 [Scale Off-Market Acquisitions](https://www.qualifiedleadsx.com/book-your-call#book) [Inspect Real Estate CPL Data →](https://www.qualifiedleadsx.com/benchmarks/cost-per-lead-by-industry)
+
+## How Buying Motivated Seller Leads From Us Works
+
+You do not buy a list. We run Facebook and Instagram ads in an ad account you own, so each motivated seller lead is generated for you and sent to nobody else.
+- Step 1
+
+### Agree the buy box
+
+Property types, condition, price range, timeline and the reasons for selling you want. These become the form questions that filter every lead.
+- Step 2
+
+### Launch the ads
+
+Housing-compliant Facebook and Instagram ads built around a fast cash offer and selling as-is, run in your own ad account.
+- Step 3
+
+### Qualify each seller
+
+Sellers answer questions on mortgage status, asking price, repairs and timeline before the lead reaches your acquisitions team.
+- Step 4
+
+### Contact in 90 seconds
+
+Each inquiry is called and texted while the seller still has the phone in hand, then routed to your CRM.
+
+## What Motivated Seller Leads Cost
+
+There is no price per lead. You pay your own ad spend plus a monthly management fee that is quoted after a strategy call. These are the ad costs per lead in campaigns we have published:
+| | Published campaign | Ad spend | Leads | Cost per lead
+| Motivated home sellers, 7 days | $4,397 | 157 | $28.00
+| Texas real estate, test month | $4,069 | 247 | $16.48
+| Texas real estate, September | $22,456 | 986 | $22.78
+| Texas real estate, 3 months in total | $49,888 | 2,279 | $16.48 to $22.78
+Results vary by market, offer and budget. See how quotes are built on the [lead generation pricing](https://www.qualifiedleadsx.com/pricing) page, or read the full breakdown of [motivated seller lead costs and qualification](https://www.qualifiedleadsx.com/motivated-seller-leads).
 Motivated seller leads
 
 ## Buying from an investor lead broker vs generating your own seller leads

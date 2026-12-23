@@ -8,19 +8,20 @@ import { Footer } from "@/components/layout/Footer";
 import { CTABanner } from "@/components/ui/CTABanner";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { ProofStack } from "@/components/sections/ProofStack";
+import { SortableTable } from "@/components/ui/SortableTable";
 
 export const metadata: Metadata = {
-  title: "Cost Per Lead by Industry 2026 Benchmarks | QualifiedLeadsX",
+  title: "Cost Per Lead by Industry (2026): $24 to $280 Benchmarks",
   description:
-    "Cost per lead by industry in 2026. Real CPL benchmarks across B2B SaaS, med spas, real estate, financial advising, and coaching based on $50M+ ad spend.",
+    "Average cost per lead by industry in 2026, from $24 for med spas to $280 for legal. Sort the table by CPL, booked call cost or CAC and compare yours.",
   alternates: {
     canonical: `${site.url}/benchmarks/cost-per-lead-by-industry`,
   },
   openGraph: {
     images: [defaultOgImage],
-    title: "Cost Per Lead by Industry 2026 Benchmarks | QualifiedLeadsX",
+    title: "Cost Per Lead by Industry (2026): $24 to $280 Benchmarks",
     description:
-      "Cost per lead by industry in 2026. Real CPL benchmarks across B2B SaaS, med spas, real estate, financial advising, and coaching based on $50M+ ad spend.",
+      "Average cost per lead by industry in 2026, from $24 for med spas to $280 for legal. Sort the table by CPL, booked call cost or CAC and compare yours.",
     url: `${site.url}/benchmarks/cost-per-lead-by-industry`,
     siteName: site.name,
     type: "article",
@@ -39,7 +40,26 @@ const cplData = [
   { industry: "Solar & High-Ticket Renewable", cpl: "$45 to $95", bookedCall: "$130 to $240", targetCac: "$900 to $2,200" },
 ];
 
+const cplColumns = [
+  { key: "industry", label: "Industry", text: true },
+  { key: "cpl", label: "Cost per lead (CPL)", accent: true },
+  { key: "bookedCall", label: "Cost per booked call" },
+  { key: "targetCac", label: "Healthy target CAC" },
+];
+
 const faqs = [
+  {
+    q: "What is the average cost per lead by industry?",
+    a: "In our 2026 benchmarks the average cost per lead runs from $24 to $52 for med spas, $32 to $68 for high-ticket coaching, $45 to $95 for consulting and solar, $60 to $140 for commercial B2B services, $75 to $180 for real estate investing, $85 to $190 for B2B SaaS, $90 to $210 for financial advisors and $110 to $280 for legal.",
+  },
+  {
+    q: "What is the average cost per lead for B2B SaaS?",
+    a: "B2B SaaS demo requests cost $85 to $190 per lead in our 2026 benchmarks, with a cost per booked demo of $240 to $480 and a healthy target customer acquisition cost of $1,800 to $4,200. SaaS sits near the top of the table because the buyer is a narrow business audience.",
+  },
+  {
+    q: "How do you calculate cost per lead?",
+    a: "Cost per lead is ad spend divided by the number of leads in the same period. Example from a published campaign: $4,397 in ad spend produced 157 motivated home seller leads, which is $28 per lead. Count only real, contactable leads so the figure can be compared month to month.",
+  },
   {
     q: "What is considered a good cost per lead (CPL) for high-ticket services?",
     a: "For high-ticket offers ($3,000 to $25,000), a healthy CPL ranges between $35 and $95 on Meta Ads. However, CPL alone is a vanity metric; the critical indicator is Cost Per Qualified Booked Call ($140 to $280).",
@@ -159,30 +179,13 @@ export default function CplByIndustryPage() {
         <section className="py-16 border-b border-line">
           <div className="max-w-5xl mx-auto px-4 sm:px-6">
             <h2 className="text-2xl sm:text-3xl font-bold text-paper mb-6">
-              2026 High-Ticket CPL & Booked Call Benchmarks
+              Average Cost Per Lead by Industry: 2026 Table
             </h2>
-            <div className="overflow-x-auto border border-line rounded-xl">
-              <table className="w-full text-left text-sm">
-                <thead className="bg-paper/5 text-paper border-b border-line">
-                  <tr>
-                    <th className="p-4 font-semibold">Industry Vertical</th>
-                    <th className="p-4 font-semibold text-lime">Avg Cost Per Lead (CPL)</th>
-                    <th className="p-4 font-semibold">Avg Cost Per Booked Call</th>
-                    <th className="p-4 font-semibold">Healthy Target CAC</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-line">
-                  {cplData.map((row, idx) => (
-                    <tr key={idx} className="hover:bg-paper/[0.02] transition">
-                      <td className="p-4 font-medium text-paper">{row.industry}</td>
-                      <td className="p-4 text-lime font-mono">{row.cpl}</td>
-                      <td className="p-4 text-paper font-mono">{row.bookedCall}</td>
-                      <td className="p-4 text-fog font-mono">{row.targetCac}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+            <p className="text-sm text-slate-300 mb-4">Select a column heading to sort the table, for example from the lowest to the highest cost per lead.</p>
+            <SortableTable columns={cplColumns} rows={cplData} caption="Cost per lead, cost per booked call and target CAC by industry, 2026" />
+            <p className="mt-6 text-sm text-slate-300 leading-relaxed max-w-3xl">
+              Cost per lead is ad spend divided by leads. Work out yours in the <Link href="/tools/cost-per-lead-calculator" className="text-lime underline-offset-2 hover:underline">cost per lead calculator</Link>, then check what each lead is worth with the <Link href="/tools/lead-conversion-rate-calculator" className="text-lime underline-offset-2 hover:underline">lead conversion rate calculator</Link>.
+            </p>
           </div>
         </section>
 

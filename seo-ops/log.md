@@ -22,3 +22,9 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-23 | /mastermind/insurance-lead-generation-meta-ads | Layout rework, case studies and reviews added (title and description unchanged) | insurance lead generation with meta ads | none yet |
 | 2026-12-23 | sitewide | Call recordings ribbon moved into the footer component (images only, no links) | n/a | n/a |
 | 2026-12-23 | seo-ops | Day 0 setup: inventory, similarity, keyword tracker, plan | n/a | n/a |
+| 2026-12-23 | /benchmarks/close-rate | Title, description, H1, "how to calculate" section, 2 FAQs (7 with schema) | close rate benchmarks | 6.3 |
+| 2026-12-23 | /benchmarks/cost-per-lead-by-industry | Title, description, sortable table, table heading, 3 FAQs (9 with schema), 2 tool links | cost per lead by industry | 20.1 |
+| 2026-12-23 | /vsl-funnels | Description, "what is a VSL funnel", 5 funnel pages, VSL vs webinar table, 1 FAQ (6 with schema) | vsl funnel agency | 17.9 |
+| 2026-12-23 | /for/coaches, /for/consultants, /for/agencies | In-content link to /vsl-funnels on each | n/a (link only) | 23.8, 54.2, 51.9 |
+| 2026-12-23 | /for/real-estate-investors | Description, how it works steps, cost section with published campaign table | buy motivated seller leads | 35.0 |
+| 2026-12-23 | sitewide | Menu link to /meta-ads-for-financial-advisors (noindex) removed; 19 links to /for/recruitment-agencies (noindex) removed | n/a | n/a |

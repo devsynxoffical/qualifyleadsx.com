@@ -1,10 +1,10 @@
 ---
-title: "Average High-Ticket Close Rate (2026): 24 to 31% Benchmarks"
-description: "Setter-qualified calls close at 24 to 31% on $5K to $10K offers vs 9 to 14% for unvetted bookings. 2026 close rate benchmarks for $3K to $25K+ offers."
+title: "Close Rate Benchmarks 2026: 24 to 31% on Qualified Calls"
+description: "Sales close rate benchmarks for 2026: qualified calls close at 24 to 31%, unvetted bookings at 9 to 14%. See the table by offer price and compare yours."
 url: https://www.qualifiedleadsx.com/benchmarks/close-rate
 ---
 
-# High Ticket Close Rate Benchmarks
+# Close Rate Benchmarks for High-Ticket Sales (2026)
 By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
 Quick answer The **average high-ticket close rate for setter-qualified calls is 24% to 31%** on offers between $3,000 and $10,000. In contrast, unvetted calendar bookings close at only 9% to 14%. Pre-call qualification and VSL homework double closing efficiency and save over 15 hours of closer time weekly.
 To see what a close rate is worth, compare lifetime value with acquisition cost in the [LTV to CAC ratio calculator](https://www.qualifiedleadsx.com/tools/ltv-cac-calculator).
@@ -17,6 +17,23 @@ To see what a close rate is worth, compare lifetime value with acquisition cost 
 | $5,000 to $10,000 | 9% to 14% | 24% to 31% | 38%
 | $10,000 to $25,000 | 6% to 10% | 19% to 26% | 32%
 | $25,000+ Enterprise | 4% to 7% | 15% to 22% | 28%
+
+## How to Calculate Your Close Rate
+
+Close rate is the share of attended sales calls that end in a paid deal. Divide deals closed by calls attended and multiply by 100. Leave no-shows out of the count: they belong to [show rate](https://www.qualifiedleadsx.com/benchmarks/show-rate), which is measured on its own.
+Close rate = (deals closed / sales calls attended) x 100
+
+### Worked example
+
+A published New York med spa campaign turned 303 attended appointments into 247 paying clients. 247 divided by 303 is a close rate of about 82%.
+
+### Compare like with like
+
+Find your offer price in the table above, then read across. A 12% close rate is normal for unvetted bookings on a $5,000 offer and low for setter-qualified calls.
+
+### Track it with show rate
+
+Booked calls x show rate x close rate gives deals. Model the full chain in the [show rate calculator](https://www.qualifiedleadsx.com/tools/show-rate-calculator) and the [lead conversion rate calculator](https://www.qualifiedleadsx.com/tools/lead-conversion-rate-calculator).
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Edgar 2:04
 0 1 / 0 3
@@ -27,6 +44,14 @@ Edgar 2:04
 Agency Founder · High-Ticket Client
 
 ## Frequently Asked Questions
+
+### How do you calculate close rate?
+
+Close rate is deals closed divided by sales calls attended, multiplied by 100. Count only calls that took place, so no-shows are measured separately as show rate. Example from a published campaign: 247 paying clients from 303 attended appointments is a close rate of about 82%.
+
+### What is the average close rate for sales calls?
+
+In our 2026 benchmarks the average close rate depends on price and on how the call was booked. Setter-qualified calls close at 28% to 36% on $3,000 to $5,000 offers and 15% to 22% on offers above $25,000. Unvetted bookings close at 12% to 16% and 4% to 7% on the same tiers.
 
 ### What is a good close rate for high-ticket sales calls?
 

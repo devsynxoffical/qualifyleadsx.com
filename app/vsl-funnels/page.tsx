@@ -24,7 +24,7 @@ import { ProofStack } from "@/components/sections/ProofStack";
 export const metadata: Metadata = {
   title: "VSL Funnel Agency: High-Ticket Video Sales Letter Funnels",
   description:
-    "Premier VSL funnel agency engineering 12-minute video sales letters that pre-sell $3K to $25K offers before the sales call.",
+    "VSL funnel agency: we script and build 12-minute video sales letter funnels that pre-sell $3K to $25K offers before the call. Book a free strategy call.",
   keywords: [
     "vsl funnel agency",
     "video sales letter funnel",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "VSL Funnel Agency: High-Ticket Video Sales Letter Funnels",
     description:
-      "Premier VSL funnel agency engineering 12-minute video sales letters that pre-sell $3K to $25K offers before the sales call.",
+      "VSL funnel agency: we script and build 12-minute video sales letter funnels that pre-sell $3K to $25K offers before the call. Book a free strategy call.",
     url: `${site.url}/vsl-funnels`,
     type: "website",
   },
@@ -86,7 +86,27 @@ const vslStages = [
   },
 ];
 
+const funnelPages = [
+  { title: "1. The ad", text: "A Meta ad that calls out one problem and sends the click to the video page, not to a calendar." },
+  { title: "2. The VSL page", text: "A single page with a headline and the 12-minute video. No menu and no other links, so the only choices are to watch or to leave." },
+  { title: "3. The application", text: "A short form under the video. Prospects answer questions on business revenue, available capital and timeline before any calendar is shown." },
+  { title: "4. The booking page", text: "Applicants who qualify pick a time for a sales call. Those who do not are not offered a slot." },
+  { title: "5. The confirmation page", text: "Call details and proof to review before the call: case studies and answers to the common objections." },
+];
+
+const vslVsWebinar = [
+  ["Length", "About 12 minutes", "About 60 minutes"],
+  ["When it is watched", "On demand, straight after the ad click", "At a set time, or as a replay"],
+  ["Audience attention", "65%+ watch-through", "About 20% attendance"],
+  ["What comes next", "Application, then a booked sales call", "Pitch at the end of the session"],
+  ["Best fit", "$3K to $25K offers sold on a call", "Audiences that will set aside an hour"],
+];
+
 const faqs = [
+  {
+    q: "What is a VSL funnel?",
+    a: "A VSL funnel is a short sequence of pages built around a video sales letter: an ad sends a prospect to a page with one sales video, an application under the video filters who can book, and qualified prospects book a sales call. The video does the pre-selling, so the call starts with an informed buyer.",
+  },
   {
     q: "What does a VSL funnel agency do?",
     a: "A VSL (Video Sales Letter) funnel agency scripts, designs, and builds high-converting video-driven sales funnels specifically engineered to pre-sell high-ticket coaching, consulting, and agency services priced from $3,000 to $25,000+. At QualifiedLeadsX, our 12-minute VSL frameworks dismantle buyer objections, prove mechanism validity, and eliminate sales resistance before prospects ever speak with your sales team.",
@@ -120,7 +140,7 @@ export default function VslFunnelsPage() {
         name: "VSL Funnel Engineering Agency",
         serviceType: "Video Sales Letter Funnel Architecture",
         description:
-          "Premier VSL funnel agency engineering 12-minute video sales letters that pre-sell $3K to $25K offers before the sales call.",
+          "VSL funnel agency: we script and build 12-minute video sales letter funnels that pre-sell $3K to $25K offers before the call. Book a free strategy call.",
         url: pageUrl,
         provider: orgRef,
         areaServed: TIER1_MARKETS.map((name) => ({ "@type": "Country", name })),
@@ -230,6 +250,50 @@ export default function VslFunnelsPage() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* What a VSL funnel is and the pages in it */}
+      <section className="py-16 sm:py-20 border-t border-line bg-ink">
+        <div className="container-x max-w-5xl">
+          <h2 className="text-3xl sm:text-4xl font-bold text-fog">What Is a VSL Funnel?</h2>
+          <p className="mt-4 text-slate-300 leading-relaxed max-w-3xl">
+            A VSL funnel is a short sequence of pages built around one video sales letter. An ad sends the prospect to the video, an application under it filters who can book, and qualified prospects book a sales call. The video does the pre-selling, so your closer speaks to buyers who already understand the offer.
+          </p>
+          <h3 className="mt-10 text-xl font-bold text-fog">The 5 pages in a VSL funnel</h3>
+          <ol className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {funnelPages.map((p) => (
+              <li key={p.title} className="rounded-2xl border border-line bg-panel/60 p-5">
+                <div className="font-bold text-fog">{p.title}</div>
+                <p className="mt-2 text-sm text-slate-300 leading-relaxed">{p.text}</p>
+              </li>
+            ))}
+          </ol>
+
+          <h3 className="mt-12 text-xl font-bold text-fog">VSL funnel vs webinar funnel</h3>
+          <div className="mt-5 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full text-left text-sm">
+              <thead className="bg-panel text-fog border-b border-line">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">&nbsp;</th>
+                  <th scope="col" className="p-4 font-semibold text-lime">VSL funnel</th>
+                  <th scope="col" className="p-4 font-semibold">Webinar funnel</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {vslVsWebinar.map((row) => (
+                  <tr key={row[0]}>
+                    <th scope="row" className="p-4 font-medium text-fog">{row[0]}</th>
+                    <td className="p-4 text-slate-300">{row[1]}</td>
+                    <td className="p-4 text-slate-300">{row[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 text-sm text-slate-300 leading-relaxed max-w-3xl">
+            After the booking, reminders and proof keep the call on the calendar: see <Link href="/whatsapp-lead-nurture" className="text-lime underline-offset-2 hover:underline">WhatsApp lead nurture</Link> and the <Link href="/benchmarks/show-rate" className="text-lime underline-offset-2 hover:underline">show rate benchmarks</Link>. For the script itself, read <Link href="/blog/how-to-write-a-vsl-script-12-minute-structure" className="text-lime underline-offset-2 hover:underline">how to write a 12-minute VSL script</Link>.
+          </p>
         </div>
       </section>
 

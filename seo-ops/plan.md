@@ -47,24 +47,24 @@ Pages at average position 4 to 30 with 20 or more impressions. Three a day, high
 | /tools/cost-per-booked-call-calculator | 106 | 22.7 | 1 | cost per qualified meeting | 2026-11-30 |
 | /outsourced-sales-closers | 103 | 28.3 | 4 | commission only closers | 2026-11-30 |
 | /tools/meta-ads-bid-strategy-calculator | 102 | 21 | 0 | bid strategy calculator | 2026-11-30 |
-| /blog/facebook-ads-agency-vs-in-house-media-buyer | 95 | 19.5 | 0 | facebook ads agency vs hiring an in-house media buyer | before 23 Nov |
-| /blog/the-2026-vsl-funnel-blueprint-high-ticket-client-acquisition | 94 | 8.3 | 3 | clickit blueprint 2026 | before 23 Nov |
+| /blog/facebook-ads-agency-vs-in-house-media-buyer | 95 | 19.5 | 0 | facebook ads agency vs hiring an in-house media buyer | not recorded |
+| /blog/the-2026-vsl-funnel-blueprint-high-ticket-client-acquisition | 94 | 8.3 | 3 | clickit blueprint 2026 | not recorded |
 | /high-ticket-lead-generation | 81 | 28.8 | 2 | high ticket lead generation | 2026-11-30 |
-| /case-studies/b2b-agency-scaling-846k | 77 | 10.7 | 0 | agency case study: $846k and 235 clients | before 23 Nov |
+| /case-studies/b2b-agency-scaling-846k | 77 | 10.7 | 0 | agency case study: $846k and 235 clients | not recorded |
 | /about | 62 | 5.1 | 1 | about qualifiedleadsx: $50m+ meta ads managed | 2026-11-30 |
 | /compare/exclusive-vs-shared-leads | 61 | 23.3 | 0 | exclusive vs shared leads | 2026-11-30 |
-| /lead-generation-agency/phoenix-az | 57 | 25.7 | 0 | generator dealer marketing companies | before 23 Nov |
+| /lead-generation-agency/phoenix-az | 57 | 25.7 | 0 | generator dealer marketing companies | not recorded |
 | /mastermind | 52 | 18.2 | 1 | high ticket agency mastermind | 2026-12-23 |
 | /benchmarks/cost-per-booked-call | 48 | 11.5 | 1 | cost per ticket benchmark | 2026-11-30 |
 | /mastermind/lto-funnel-scale | 38 | 13.3 | 1 | how we scaled an lto funnel to $847k | 2026-11-30 |
-| /lead-generation-agency/nashville-tn | 34 | 23.4 | 0 | lead generation agency nashville tn | before 23 Nov |
+| /lead-generation-agency/nashville-tn | 34 | 23.4 | 0 | lead generation agency nashville tn | not recorded |
 | /about/gaurav-kapoor | 29 | 6.2 | 2 | gaurav kapoor: founder of qualifiedleadsx | 2026-11-30 |
-| /blog/how-much-does-meta-ads-cost | 28 | 7.8 | 0 | how much does meta ads cost in 2026? budget & cpm guide | before 23 Nov |
-| /blog/how-much-does-a-lead-generation-agency-cost | 25 | 22.1 | 0 | lead generation cost | before 23 Nov |
-| /lead-generation-agency/illinois | 25 | 25.1 | 0 | lead agents | before 23 Nov |
+| /blog/how-much-does-meta-ads-cost | 28 | 7.8 | 0 | how much does meta ads cost in 2026? budget & cpm guide | not recorded |
+| /blog/how-much-does-a-lead-generation-agency-cost | 25 | 22.1 | 0 | lead generation cost | not recorded |
+| /lead-generation-agency/illinois | 25 | 25.1 | 0 | lead agents | not recorded |
 | /mastermind/7-days-paid-trial | 24 | 24 | 1 | 7 days paid trial funnel breakdown | 2026-11-30 |
 | /mastermind/hidden-facebook-interest | 24 | 19.6 | 1 | ai client acquisition mastermind: 6-week meta ads program | 2026-12-23 |
-| /lead-generation-agency/chicago-il | 21 | 26 | 0 | lead generation chicago | before 23 Nov |
+| /lead-generation-agency/chicago-il | 21 | 26 | 0 | lead generation chicago | not recorded |
 | /glossary | 20 | 12.1 | 0 | "outsourced" "paid acquisition" "appointment setting" -"full-time" | 2026-11-30 |
 
 Protect first (already on or near page 1): /benchmarks/close-rate, /about/gaurav-kapoor, /blog/the-2026-vsl-funnel-blueprint-high-ticket-client-acquisition, /benchmarks/show-rate, /tools/show-rate-calculator, /blog/how-much-does-meta-ads-cost, /case-studies/b2b-agency-scaling-846k, /benchmarks/cost-per-booked-call.

@@ -17,7 +17,6 @@ import { ClientSuccess } from "@/components/sections/ClientSuccess";
 import { Training } from "@/components/sections/Training";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { FaqAccordion } from "@/components/sections/FAQ";
-import { UFSquareMarquee } from "@/components/sections/UFSquareMarquee";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 
 const PATH = "/mastermind/personal-injury-facebook-ads";
@@ -327,7 +326,6 @@ export default function PersonalInjuryMastermindPage() {
       </div>
 
       {/* Live client call recordings: same strip as the homepage */}
-      <UFSquareMarquee />
 
       <Footer />
     </main>

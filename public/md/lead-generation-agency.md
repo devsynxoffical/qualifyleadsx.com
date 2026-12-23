@@ -314,6 +314,42 @@ FILL YOUR PIPELINE
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
 [Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20looking%20for%20a%20lead%20generation%20agency%20and%20would%20like%20to%20know%20how%20you%20work.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Flead-generation-agency)) No commitment required 90-day written guarantee
+Funnel Build
+Client Offer Architecture LIVE RECORDING
+Strategy Session
+Live Growth Breakdown LIVE RECORDING
+ROAS Verified
+Real-Time Tracking Core LIVE RECORDING
+Scaling Audit
+Backend Conversion Review LIVE RECORDING
+Deep-Dive
+Offer & Angle Mapping LIVE RECORDING
+Client Onboarding
+High-Ticket Pipeline Setup LIVE RECORDING
+Traffic Scale
+Paid Acquisition Proof LIVE RECORDING
+Growth Workshop
+Unit Economics Audit LIVE RECORDING
+Pipeline Review
+Closing Optimization LIVE RECORDING
+Funnel Build
+Client Offer Architecture LIVE RECORDING
+Strategy Session
+Live Growth Breakdown LIVE RECORDING
+ROAS Verified
+Real-Time Tracking Core LIVE RECORDING
+Scaling Audit
+Backend Conversion Review LIVE RECORDING
+Deep-Dive
+Offer & Angle Mapping LIVE RECORDING
+Client Onboarding
+High-Ticket Pipeline Setup LIVE RECORDING
+Traffic Scale
+Paid Acquisition Proof LIVE RECORDING
+Growth Workshop
+Unit Economics Audit LIVE RECORDING
+Pipeline Review
+Closing Optimization LIVE RECORDING
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

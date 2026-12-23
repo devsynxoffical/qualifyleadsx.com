@@ -399,42 +399,6 @@ Deep dives into customer acquisition economics, automated qualification architec
 [Commercial Pillar Scaling & Economics 11 min read ### How Much Does a Lead Generation Agency Cost in 2026? Pricing models, monthly retainers, pay-per-appointment economics and real cost benchmarks for high-ticket service offers. Oct 27, 2026 Read Blueprint](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost)
 [Comparison Guide Paid Advertising 10 min read ### Facebook Ads Agency vs In-House Media Buyer Compare real costs, speed to results, creative capacity and risk: which acquisition model makes sense for high-ticket growth? Oct 27, 2026 Read Blueprint](https://www.qualifiedleadsx.com/blog/facebook-ads-agency-vs-in-house-media-buyer)
 [Architecture Blueprint Funnel Strategy 12 min read ### The 2026 VSL Funnel Blueprint: Book 50+ Calls a Month Why 90-minute webinars are dead and how concise 12-minute VSL funnels with qualification filters convert at 14 to 18% into booked sales calls. Oct 21, 2026 Read Blueprint](https://www.qualifiedleadsx.com/blog/the-2026-vsl-funnel-blueprint-high-ticket-client-acquisition)
-Funnel Build
-Client Offer Architecture LIVE RECORDING
-Strategy Session
-Live Growth Breakdown LIVE RECORDING
-ROAS Verified
-Real-Time Tracking Core LIVE RECORDING
-Scaling Audit
-Backend Conversion Review LIVE RECORDING
-Deep-Dive
-Offer & Angle Mapping LIVE RECORDING
-Client Onboarding
-High-Ticket Pipeline Setup LIVE RECORDING
-Traffic Scale
-Paid Acquisition Proof LIVE RECORDING
-Growth Workshop
-Unit Economics Audit LIVE RECORDING
-Pipeline Review
-Closing Optimization LIVE RECORDING
-Funnel Build
-Client Offer Architecture LIVE RECORDING
-Strategy Session
-Live Growth Breakdown LIVE RECORDING
-ROAS Verified
-Real-Time Tracking Core LIVE RECORDING
-Scaling Audit
-Backend Conversion Review LIVE RECORDING
-Deep-Dive
-Offer & Angle Mapping LIVE RECORDING
-Client Onboarding
-High-Ticket Pipeline Setup LIVE RECORDING
-Traffic Scale
-Paid Acquisition Proof LIVE RECORDING
-Growth Workshop
-Unit Economics Audit LIVE RECORDING
-Pipeline Review
-Closing Optimization LIVE RECORDING
 “ I had zero audience and zero outreach. The system built my entire pipeline from scratch. $38K a month and climbing. ”
 Daniel · Business Coach
 “ My lead cost dropped to $3 in an over-saturated industry. Closed a $1.5K deal in the first month. ”
@@ -450,6 +414,42 @@ Stop guessing. Stop relying on referrals. Stop switching agencies. Install a com
 Free · No pressure · 90-day written guarantee
 90-day written guarantee You own everything Qualified calls in weeks
 No cold outreach You own everything 90-day guarantee No lock-in contracts Done-for-you Qualified calls only $100K+ client months No exit fees
+Funnel Build
+Client Offer Architecture LIVE RECORDING
+Strategy Session
+Live Growth Breakdown LIVE RECORDING
+ROAS Verified
+Real-Time Tracking Core LIVE RECORDING
+Scaling Audit
+Backend Conversion Review LIVE RECORDING
+Deep-Dive
+Offer & Angle Mapping LIVE RECORDING
+Client Onboarding
+High-Ticket Pipeline Setup LIVE RECORDING
+Traffic Scale
+Paid Acquisition Proof LIVE RECORDING
+Growth Workshop
+Unit Economics Audit LIVE RECORDING
+Pipeline Review
+Closing Optimization LIVE RECORDING
+Funnel Build
+Client Offer Architecture LIVE RECORDING
+Strategy Session
+Live Growth Breakdown LIVE RECORDING
+ROAS Verified
+Real-Time Tracking Core LIVE RECORDING
+Scaling Audit
+Backend Conversion Review LIVE RECORDING
+Deep-Dive
+Offer & Angle Mapping LIVE RECORDING
+Client Onboarding
+High-Ticket Pipeline Setup LIVE RECORDING
+Traffic Scale
+Paid Acquisition Proof LIVE RECORDING
+Growth Workshop
+Unit Economics Audit LIVE RECORDING
+Pipeline Review
+Closing Optimization LIVE RECORDING
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

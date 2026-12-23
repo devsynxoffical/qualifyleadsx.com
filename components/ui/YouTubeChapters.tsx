@@ -61,7 +61,7 @@ export function YouTubeChapters({
     <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_340px] lg:items-stretch">
       {/* Player */}
       <div className="min-w-0">
-        <div className="group relative overflow-hidden rounded-3xl border border-lime/25 bg-black shadow-[0_20px_60px_rgba(0,0,0,0.7)]">
+        <div className="group relative overflow-hidden rounded-2xl border border-white/10 bg-black shadow-[0_20px_60px_rgba(0,0,0,0.7)]">
           <div className="relative aspect-video w-full">
             {start === null ? (
               <button
@@ -77,15 +77,20 @@ export function YouTubeChapters({
                   width={1280}
                   height={720}
                   loading="eager"
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                  className="h-full w-full object-cover"
                 />
-                <span className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
-                <span className="absolute left-1/2 top-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-lime/50 bg-lime text-ink shadow-[0_0_45px_rgba(201,242,107,0.5)] transition-transform duration-300 group-hover:scale-110 sm:h-20 sm:w-20">
-                  <Play className="ml-1 h-7 w-7 fill-current sm:h-8 sm:w-8" />
-                </span>
-                <span className="absolute bottom-4 right-4 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-black/75 px-3 py-1 font-mono text-[11px] font-bold text-white">
-                  <Clock className="h-3.5 w-3.5 text-lime" />
-                  {duration}
+                {/* Play pill sits in the empty lower left of the cover, clear of its title and the presenter. */}
+                <span className="absolute bottom-4 left-4 inline-flex items-center gap-3 rounded-full bg-lime py-2 pl-2 pr-5 text-ink shadow-[0_10px_40px_rgba(0,0,0,0.6)] transition-transform duration-300 group-hover:scale-105 sm:bottom-6 sm:left-6 sm:py-2.5 sm:pl-2.5 sm:pr-6">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-ink text-lime sm:h-11 sm:w-11">
+                    <Play className="ml-0.5 h-4 w-4 fill-current sm:h-5 sm:w-5" />
+                  </span>
+                  <span className="text-left leading-tight">
+                    <span className="block text-sm font-extrabold sm:text-base">Play the training</span>
+                    <span className="flex items-center gap-1 font-mono text-[10px] font-bold sm:text-[11px]">
+                      <Clock className="h-3 w-3" />
+                      {duration}
+                    </span>
+                  </span>
                 </span>
               </button>
             ) : (
@@ -94,6 +99,7 @@ export function YouTubeChapters({
                 src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1&start=${start}`}
                 title={title}
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
                 allowFullScreen
                 className="absolute inset-0 h-full w-full border-0"
               />

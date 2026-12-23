@@ -61,6 +61,42 @@ Done-For-You Acquisition Architecture
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
 [Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I've%20been%20reading%20your%20scaling%20economics%20guides%20and%20have%20a%20question%20about%20my%20client%20acquisition.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fblog%2Fcategory%2Fscaling-economics)) No commitment required 90-day written guarantee
+Funnel Build
+Client Offer Architecture LIVE RECORDING
+Strategy Session
+Live Growth Breakdown LIVE RECORDING
+ROAS Verified
+Real-Time Tracking Core LIVE RECORDING
+Scaling Audit
+Backend Conversion Review LIVE RECORDING
+Deep-Dive
+Offer & Angle Mapping LIVE RECORDING
+Client Onboarding
+High-Ticket Pipeline Setup LIVE RECORDING
+Traffic Scale
+Paid Acquisition Proof LIVE RECORDING
+Growth Workshop
+Unit Economics Audit LIVE RECORDING
+Pipeline Review
+Closing Optimization LIVE RECORDING
+Funnel Build
+Client Offer Architecture LIVE RECORDING
+Strategy Session
+Live Growth Breakdown LIVE RECORDING
+ROAS Verified
+Real-Time Tracking Core LIVE RECORDING
+Scaling Audit
+Backend Conversion Review LIVE RECORDING
+Deep-Dive
+Offer & Angle Mapping LIVE RECORDING
+Client Onboarding
+High-Ticket Pipeline Setup LIVE RECORDING
+Traffic Scale
+Paid Acquisition Proof LIVE RECORDING
+Growth Workshop
+Unit Economics Audit LIVE RECORDING
+Pipeline Review
+Closing Optimization LIVE RECORDING
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

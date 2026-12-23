@@ -2,11 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import {
   ArrowRight,
-  Users,
-  Clapperboard,
-  PenLine,
-  ListChecks,
-  Bot,
   BarChart3,
   HeartHandshake,
   Wallet,
@@ -15,7 +10,6 @@ import {
   CheckCircle2,
   ShieldAlert,
   PlayCircle,
-  Quote,
   ChevronDown,
 } from "lucide-react";
 import { site, defaultOgImage } from "@/lib/site";
@@ -30,6 +24,10 @@ import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { FaqAccordion } from "@/components/sections/FAQ";
 import { WhatsAppLink } from "@/components/ui/WhatsAppLink";
 import { YouTubeChapters, SeekButton, type VideoChapter } from "@/components/ui/YouTubeChapters";
+import Image from "next/image";
+import { NichePlaybook, type PlaybookNiche } from "@/components/mastermind/NichePlaybook";
+import { Testimonials } from "@/components/sections/Testimonials";
+import { findCaseStudyPage } from "@/lib/case-study-pages";
 
 /*
  * Written from the transcript of the live training (YouTube nUZb06mQW9U).
@@ -98,51 +96,6 @@ const stats = [
   { value: "12", label: "Ad angles", sub: "Each with a hook and a script" },
   { value: "3 to 4", label: "Form questions", sub: "Then name, email and phone" },
   { value: "1h 23m", label: "Full training", sub: "Free to watch" },
-];
-
-const takeaways = [
-  {
-    icon: Users,
-    title: "Audiences by niche",
-    body: "The interests Gaurav tests for each of the four niches, why he builds them as separate ad sets, and when broad targeting is worth testing.",
-    seconds: 354,
-    at: "5:54",
-  },
-  {
-    icon: Clapperboard,
-    title: "Four sample video ads",
-    body: "Four 20-second spokesperson ads are played on screen and taken apart line by line: the opening, the emotion, the music and the call to action.",
-    seconds: 802,
-    at: "13:22",
-  },
-  {
-    icon: HeartHandshake,
-    title: "Twelve creative angles",
-    body: "Three angles per niche, each built on a different trigger such as emotion, curiosity, education, an objection or timing, with a script for every one.",
-    seconds: 1359,
-    at: "22:39",
-  },
-  {
-    icon: PenLine,
-    title: "Ad copy that earns the click",
-    body: "One written ad per niche and the rule behind them: the first line has one job, which is to get the second line read.",
-    seconds: 3295,
-    at: "54:55",
-  },
-  {
-    icon: ListChecks,
-    title: "Lead qualification",
-    body: "The three to four questions asked on each lead form before the contact fields, and why ten to fifteen questions hurts conversion.",
-    seconds: 3814,
-    at: "1:03:34",
-  },
-  {
-    icon: Bot,
-    title: "Follow-up that books calls",
-    body: "What happens after the form: the lead lands in the CRM, an AI call, SMS and email go out, a human takes over when needed, and no-shows are recovered.",
-    seconds: 4151,
-    at: "1:09:11",
-  },
 ];
 
 const audiences = [
@@ -502,6 +455,30 @@ const faqs = [
   },
 ];
 
+const playbook: PlaybookNiche[] = niches.map((n, i) => ({
+  id: n.id,
+  niche: n.niche,
+  lever: n.lever,
+  intro: n.intro,
+  at: n.at,
+  seconds: n.seconds,
+  age: audiences[i].age,
+  interests: audiences[i].interests,
+  angles: n.angles,
+  sample: n.sample,
+  copy: { angle: adCopies[i].angle, first: adCopies[i].first, rest: adCopies[i].rest },
+  questions: qualification[i].questions,
+}));
+
+// Published insurance case studies (figures come from the case study pages).
+const proof = [
+  { slug: "final-expense-leads-2440-at-7-79", tag: "Final expense", img: "/case-studies/images/Dd9D3rnSCMT.jpg" },
+  { slug: "life-insurance-55-leads-in-14-days", tag: "Life insurance", img: "/case-studies/videos/DJFKW2si8E7.jpg" },
+].map((p) => {
+  const cs = findCaseStudyPage(p.slug)!;
+  return { ...p, title: cs.title, stats: cs.stats.slice(-3) };
+});
+
 export default function InsuranceLeadGenerationTrainingPage() {
   const pageUrl = `${site.url}${PATH}`;
   const webPage = webPageNode({ path: PATH, name: TITLE, description: DESCRIPTION, speakable: true, dateModified: PUBLISHED });
@@ -599,295 +576,103 @@ export default function InsuranceLeadGenerationTrainingPage() {
         <div className="container-x">
           <div className="mx-auto max-w-6xl">
             <YouTubeChapters videoId={VIDEO_ID} title={VIDEO_NAME} duration="1 hr 23 min" chapters={chapters} />
-            <p className="mx-auto mt-5 max-w-3xl text-center text-sm leading-relaxed text-slate-300">
-              Pick a chapter to jump straight to that part. Everything below is a written version of the training, so
-              you can read it, copy the scripts and come back to the video where you want more detail.
+<p className="mx-auto mt-4 max-w-3xl text-center text-sm text-slate-400">
+              Pick a chapter to jump straight to that part.
             </p>
           </div>
         </div>
       </section>
 
-      {/* What you learn */}
-      <Section className="border-t border-line bg-[#050e08]">
+      {/* Results */}
+      <Section id="results" className="border-t border-line bg-[#050e08]">
         <SectionHeading
-          eyebrow="What the training covers"
+          eyebrow="Proof"
           title={
             <>
-              Six parts, from the first ad to the{" "}
-              <em className="font-semibold not-italic text-lime">booked appointment.</em>
+              Insurance results from{" "}
+              <em className="font-semibold not-italic text-lime">our own campaigns.</em>
             </>
           }
-          subtitle="Generating the lead is step one. The training spends as much time on what happens after the form is filled in as on the ads."
-        />
-        <div className="mx-auto grid max-w-6xl gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {takeaways.map((t, i) => {
-            const Icon = t.icon;
-            return (
-              <Reveal key={t.title} delay={i * 0.05}>
-                <div className="flex h-full flex-col rounded-3xl border border-lime/15 bg-black/50 p-7 transition-colors duration-300 hover:border-lime/40">
-                  <div className="flex items-center justify-between">
-                    <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-lime/30 bg-lime/10 text-lime">
-                      <Icon className="h-5 w-5" />
-                    </span>
-                    <span className="font-mono text-xs font-bold tracking-widest text-lime/70">0{i + 1}</span>
-                  </div>
-                  <h3 className="mt-5 text-lg font-bold text-white">{t.title}</h3>
-                  <p className="mt-2.5 flex-1 text-sm leading-relaxed text-slate-300">{t.body}</p>
-                  <div className="mt-5">
-                    <SeekButton seconds={t.seconds} label={`Watch from ${t.at}`} />
-                  </div>
-                </div>
-              </Reveal>
-            );
-          })}
-        </div>
-      </Section>
-
-      {/* Audiences */}
-      <Section id="audiences" className="border-t border-line bg-[#040c07]">
-        <SectionHeading
-          eyebrow="Step 1 · Audiences"
-          title={
-            <>
-              The interests to test in{" "}
-              <em className="font-semibold not-italic text-lime">each niche.</em>
-            </>
-          }
-          subtitle="Gaurav does not start with broad targeting. He researches interests one by one, checks what Meta returns for each, and builds separate audiences."
+          subtitle="Two published insurance case studies, each with the numbers from the ad account."
         />
         <div className="mx-auto grid max-w-6xl gap-5 md:grid-cols-2">
-          {audiences.map((a, i) => {
-            const Icon = a.icon;
-            return (
-              <Reveal key={a.niche} delay={i * 0.05}>
-                <div className="flex h-full flex-col rounded-3xl border border-white/10 bg-[#07120a] p-7">
-                  <div className="flex items-center gap-3">
-                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-lime/30 bg-lime/10 text-lime">
-                      <Icon className="h-5 w-5" />
-                    </span>
-                    <div className="min-w-0">
-                      <h3 className="text-xl font-bold text-white">{a.niche}</h3>
-                      <p className="text-xs text-slate-400">{a.age}</p>
-                    </div>
-                  </div>
-                  <ul className="mt-5 flex flex-wrap gap-2">
-                    {a.interests.map((it) => (
-                      <li key={it} className="rounded-full border border-lime/20 bg-lime/[0.05] px-3 py-1 text-xs font-medium text-white">
-                        {it}
-                      </li>
+          {proof.map((p) => (
+            <Reveal key={p.slug}>
+              <Link
+                href={`/case-studies/${p.slug}`}
+                className="group flex h-full flex-col overflow-hidden rounded-3xl border border-white/10 bg-[#07120a] transition-colors duration-300 hover:border-lime/40"
+              >
+                <span className="relative block aspect-[16/10] overflow-hidden bg-black">
+                  <Image
+                    src={p.img}
+                    alt={`${p.title}: campaign result`}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 560px"
+                    className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                  />
+                  <span className="absolute left-4 top-4 rounded-full border border-lime/40 bg-black/75 px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-widest text-lime">
+                    {p.tag}
+                  </span>
+                </span>
+                <span className="flex flex-1 flex-col p-6">
+                  <span className="text-xl font-bold leading-snug text-white group-hover:text-lime">{p.title}</span>
+                  <span className="mt-4 grid grid-cols-3 gap-2">
+                    {p.stats.map((st) => (
+                      <span key={st.label} className="rounded-xl border border-line bg-black/50 px-3 py-2.5">
+                        <span className="block font-mono text-base font-bold text-lime sm:text-lg">{st.value}</span>
+                        <span className="mt-0.5 block text-[10px] uppercase tracking-wider text-slate-400">{st.label}</span>
+                      </span>
                     ))}
-                  </ul>
-                  <p className="mt-5 border-t border-line pt-4 text-sm leading-relaxed text-slate-300">{a.note}</p>
-                </div>
-              </Reveal>
-            );
-          })}
-        </div>
-        <div className="mx-auto mt-6 grid max-w-6xl gap-5 md:grid-cols-3">
-          {[
-            {
-              h: "One interest runs through all four",
-              p: "Retirement planning appears in every niche. It comes back later as a creative angle too, because planning for the next 20 to 30 years is the thought all four audiences share.",
-            },
-            {
-              h: "Broad comes later",
-              p: "Test broad ad sets only once the pixel has recorded about 150 to 200 conversions. Before that it has not learned who converts.",
-            },
-            {
-              h: "Interests come and go",
-              p: "Meta adds and removes interests constantly. An interest in your sheet today may be gone tomorrow, and running ad sets can show an error asking you to update a removed audience. That is normal.",
-            },
-          ].map((n) => (
-            <Reveal key={n.h}>
-              <div className="h-full rounded-2xl border border-lime/20 bg-lime/[0.03] p-6">
-                <h3 className="text-base font-bold text-white">{n.h}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-slate-300">{n.p}</p>
-              </div>
+                  </span>
+                  <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-lime">
+                    See the full case study
+                    <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+                  </span>
+                </span>
+              </Link>
             </Reveal>
           ))}
         </div>
+      </Section>
+
+      {/* Playbook by niche */}
+      <Section id="playbook" className="border-t border-line bg-[#040c07]">
+        <SectionHeading
+          eyebrow="The playbook"
+          title={
+            <>
+              Pick your niche,{" "}
+              <em className="font-semibold not-italic text-lime">get the whole setup.</em>
+            </>
+          }
+          subtitle="Audiences, form questions, three ad angles with scripts and the ad copy, exactly as given in the training."
+        />
+        <NichePlaybook niches={playbook} />
       </Section>
 
       {/* Creative rules */}
       <Section id="creatives" className="border-t border-line bg-[#050e08]">
         <SectionHeading
-          eyebrow="Step 2 · Creatives"
+          eyebrow="Rules for every niche"
           title={
             <>
-              What the four sample ads{" "}
+              What all four sample ads{" "}
               <em className="font-semibold not-italic text-lime">have in common.</em>
             </>
           }
-          subtitle="One sample ad per niche is played in the training. All four follow the same rules."
         />
         <div className="mx-auto max-w-5xl">
           <ul className="grid gap-3 sm:grid-cols-2">
             {creativeRules.map((r) => (
-              <Reveal key={r} as="li">
-                <div className="flex h-full items-start gap-3 rounded-2xl border border-white/10 bg-black/40 p-5">
-                  <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-lime" />
-                  <span className="text-sm leading-relaxed text-white">{r}</span>
-                </div>
-              </Reveal>
+              <li key={r} className="flex items-start gap-3 rounded-2xl border border-white/10 bg-black/40 p-4">
+                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-lime" />
+                <span className="text-sm leading-relaxed text-white">{r}</span>
+              </li>
             ))}
           </ul>
           <div className="mt-6 flex justify-center">
             <SeekButton seconds={802} label="Watch the four sample ads from 13:22" />
           </div>
-        </div>
-      </Section>
-
-      {/* Angles per niche */}
-      <Section id="angles" className="border-t border-line bg-[#040c07]">
-        <SectionHeading
-          eyebrow="Step 3 · Angles and scripts"
-          title={
-            <>
-              Twelve angles,{" "}
-              <em className="font-semibold not-italic text-lime">three per niche.</em>
-            </>
-          }
-          subtitle="Each niche gets three different psychological tests, not three versions of the same ad. Open any angle to read its script. They are the ones given in the training, tidied for reading."
-        />
-        <div className="mx-auto max-w-6xl space-y-8">
-          {niches.map((n) => (
-            <article key={n.id} id={n.id} className="scroll-mt-24 overflow-hidden rounded-[28px] border border-white/10 bg-[#07120a]">
-              <div className="grid lg:grid-cols-[340px_minmax(0,1fr)]">
-                {/* Niche summary */}
-                <div className="border-b border-line bg-lime/[0.03] p-7 lg:border-b-0 lg:border-r">
-                  <div className="lg:sticky lg:top-28">
-                  <p className="font-mono text-[11px] font-bold uppercase tracking-widest text-lime">Main lever: {n.lever}</p>
-                  <h3 className="mt-2 text-2xl font-bold text-white sm:text-3xl">{n.niche}</h3>
-                  <p className="mt-3 text-sm leading-relaxed text-slate-300">{n.intro}</p>
-                  <div className="mt-4">
-                    <SeekButton seconds={n.seconds} label={`Angles from ${n.at}`} />
-                  </div>
-                  <div className="mt-6 rounded-2xl border border-lime/25 bg-black/50 p-5">
-                    <div className="flex items-center justify-between gap-3">
-                      <p className="flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-widest text-lime">
-                        <Quote className="h-3.5 w-3.5" />
-                        Sample ad script
-                      </p>
-                      <SeekButton seconds={n.sample.seconds} label={n.sample.at} />
-                    </div>
-                    <p className="mt-3 text-sm italic leading-relaxed text-white">{n.sample.script}</p>
-                  </div>
-                  </div>
-                </div>
-                {/* Angles */}
-                <ol className="divide-y divide-line">
-                  {n.angles.map((a, i) => (
-                    <li key={a.name} className="p-7">
-                      <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-                        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-lime font-mono text-xs font-bold text-ink">
-                          {i + 1}
-                        </span>
-                        <h4 className="text-lg font-bold text-white">{a.name}</h4>
-                        <span className="rounded-full border border-white/15 px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-widest text-slate-300">
-                          {a.trigger}
-                        </span>
-                      </div>
-                      <p className="mt-4 text-sm text-slate-400">Hook</p>
-                      <p className="mt-1 text-base font-semibold leading-snug text-lime">{a.hook}</p>
-                      <details className="group/script mt-4 rounded-2xl border border-line bg-black/40 open:border-lime/25">
-                        <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-sm font-semibold text-white [&::-webkit-details-marker]:hidden">
-                          <span>Read the full script</span>
-                          <ChevronDown className="h-4 w-4 shrink-0 text-lime transition-transform duration-300 group-open/script:rotate-180" />
-                        </summary>
-                        <p className="border-t border-line px-4 py-4 text-sm leading-relaxed text-slate-200">{a.script}</p>
-                      </details>
-                    </li>
-                  ))}
-                </ol>
-              </div>
-            </article>
-          ))}
-        </div>
-      </Section>
-
-      {/* Ad copy */}
-      <Section id="ad-copy" className="border-t border-line bg-[#050e08]">
-        <SectionHeading
-          eyebrow="Step 4 · Ad copy"
-          title={
-            <>
-              The first line has{" "}
-              <em className="font-semibold not-italic text-lime">one job.</em>
-            </>
-          }
-          subtitle="It has to make the prospect read the second line, and the second has to make them read the third. Only the first line shows before “See more”, so that is where the trigger goes."
-        />
-        <div className="mx-auto grid max-w-6xl gap-5 md:grid-cols-2">
-          {adCopies.map((c, i) => (
-            <Reveal key={c.niche} delay={i * 0.05}>
-              <div className="flex h-full flex-col rounded-3xl border border-white/10 bg-[#07120a] p-7">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <h3 className="text-lg font-bold text-white">{c.niche}</h3>
-                  <span className="rounded-full border border-lime/25 bg-lime/[0.06] px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-widest text-lime">
-                    {c.angle}
-                  </span>
-                </div>
-                <div className="mt-5 rounded-2xl border border-line bg-black/50 p-5">
-                  <p className="text-base font-semibold leading-snug text-white">
-                    {c.first} <span className="font-normal text-slate-400">… See more</span>
-                  </p>
-                  <p className="mt-3 border-t border-line pt-3 text-sm leading-relaxed text-slate-300">{c.rest}</p>
-                </div>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-        <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-slate-300">
-          None of the four starts with the product. Final expense opens on family responsibility, life insurance on
-          income replacement, Medicare on confusion and annuities on retirement income. Gaurav&apos;s question when
-          writing is not “how do I sell this policy?” but “what problem does my prospect already care about?”
-        </p>
-        <div className="mt-6 flex justify-center">
-          <SeekButton seconds={3295} label="Watch the ad copy section from 54:55" />
-        </div>
-      </Section>
-
-      {/* Qualification */}
-      <Section id="qualification" className="border-t border-line bg-[#040c07]">
-        <SectionHeading
-          eyebrow="Step 5 · Qualification"
-          title={
-            <>
-              Three to four questions,{" "}
-              <em className="font-semibold not-italic text-lime">then the contact details.</em>
-            </>
-          }
-          subtitle="Enough to know who the person is, what they want and how serious they are. Ten to fifteen questions does not produce better leads. It produces fewer."
-        />
-        <div className="mx-auto grid max-w-6xl gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {qualification.map((q, i) => (
-            <Reveal key={q.niche} delay={i * 0.05}>
-              <div className="flex h-full flex-col rounded-3xl border border-white/10 bg-[#07120a] p-6">
-                <h3 className="text-lg font-bold text-white">{q.niche}</h3>
-                <ol className="mt-4 flex-1 space-y-3">
-                  {q.questions.map((text, k) => (
-                    <li key={text} className="flex items-start gap-3">
-                      <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-lime/40 font-mono text-[11px] font-bold text-lime">
-                        {k + 1}
-                      </span>
-                      <span className="text-sm leading-relaxed text-white">{text}</span>
-                    </li>
-                  ))}
-                </ol>
-                <p className="mt-5 border-t border-line pt-4 font-mono text-[11px] uppercase tracking-widest text-slate-400">
-                  Then: full name · email · phone
-                </p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-        <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-slate-300">
-          Age range is asked in all four because it tells the agent the most. Every other question has to earn its
-          place: if the answer does not help qualify the prospect or help the sales team have a better conversation,
-          it comes out.
-        </p>
-        <div className="mt-6 flex justify-center">
-          <SeekButton seconds={3814} label="Watch the qualification section from 1:03:34" />
         </div>
       </Section>
 
@@ -901,23 +686,27 @@ export default function InsuranceLeadGenerationTrainingPage() {
               <em className="font-semibold not-italic text-lime">booked appointment.</em>
             </>
           }
-          subtitle="This is the part of the system Gaurav calls the real game. What happens in the first few minutes decides whether a lead turns into revenue."
+          subtitle="Eight steps. Tap any step for the detail."
         />
-        <ol className="mx-auto grid max-w-6xl gap-5 md:grid-cols-2">
+        <ol className="mx-auto grid max-w-6xl gap-3 md:grid-cols-2">
           {flow.map((f, i) => (
-            <Reveal key={f.title} as="li" delay={(i % 2) * 0.05}>
-              <div className="flex h-full gap-5 rounded-3xl border border-white/10 bg-black/40 p-6 sm:p-7">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-lime/30 bg-lime/10 font-mono text-sm font-bold text-lime">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <div className="min-w-0">
-                  <h3 className="text-lg font-bold leading-snug text-white">{f.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-300">{f.body}</p>
-                </div>
-              </div>
-            </Reveal>
+            <li key={f.title}>
+              <details className="group/step h-full rounded-2xl border border-white/10 bg-black/40 open:border-lime/30">
+                <summary className="flex cursor-pointer list-none items-center gap-4 px-5 py-4 [&::-webkit-details-marker]:hidden">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-lime/30 bg-lime/10 font-mono text-xs font-bold text-lime">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <h3 className="min-w-0 flex-1 text-base font-bold leading-snug text-white">{f.title}</h3>
+                  <ChevronDown className="h-4 w-4 shrink-0 text-lime transition-transform duration-300 group-open/step:rotate-180" />
+                </summary>
+                <p className="border-t border-line px-5 py-4 text-sm leading-relaxed text-slate-300">{f.body}</p>
+              </details>
+            </li>
           ))}
         </ol>
+        <div className="mt-6 flex justify-center">
+          <SeekButton seconds={4151} label="Watch the follow-up system from 1:09:11" />
+        </div>
 
         {/* KPIs */}
         <div className="mx-auto mt-8 max-w-6xl rounded-3xl border border-lime/20 bg-lime/[0.03] p-7 sm:p-9">
@@ -980,6 +769,8 @@ export default function InsuranceLeadGenerationTrainingPage() {
           </div>
         </div>
       </Section>
+
+      <Testimonials />
 
       {/* Related */}
       <Section className="border-t border-line bg-[#040c07]">

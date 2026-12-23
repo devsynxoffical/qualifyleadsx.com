@@ -6,6 +6,7 @@ import { WhatsAppLink } from "@/components/ui/WhatsAppLink";
 import { FooterMenus } from "@/components/layout/FooterMenus";
 import { PreferredSourceButton } from "@/components/ui/PreferredSourceButton";
 import { legalLinks } from "@/lib/menu";
+import { UFSquareMarquee } from "@/components/sections/UFSquareMarquee";
 
 /**
  * Footer (20 Nov 2026, owner request: very neat, everything in dropdowns).
@@ -23,6 +24,9 @@ const socialLinks: { label: string; href: string; hover: string; path?: string }
 
 export function Footer() {
   return (
+    <>
+    {/* Client call recordings ribbon, shown above the footer on every page (23 Dec 2026, owner request). */}
+    <UFSquareMarquee />
     <footer className="relative border-t border-line bg-ink" id="footer">
       <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-lime/30 to-transparent" />
       <div className="container-x">
@@ -111,5 +115,6 @@ export function Footer() {
         <p className="pb-8 text-center font-mono text-[10px] uppercase tracking-widest text-dim/70 sm:text-left">Results vary. Not a guarantee of income.</p>
       </div>
     </footer>
+    </>
   );
 }

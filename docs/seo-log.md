@@ -980,3 +980,10 @@ Verification: tsc, eslint 0, build, seo:validate PASS, seo:links PASS; local tes
 ## 22 Dec 2026: weekly client report (11 to 18 Dec, dated 18 Dec)
 - reports/QualifiedLeadsX_SEO_Weekly_Report_11Dec-18Dec-2026.pdf (owner request): performance (Search Console, 11 to 17 Dec against 4 to 10 Dec), old and current positions, new location pages in Google, top 10 rankings, work by date (15, 16 and 17 Dec), totals, quality checks, outlook. Client-facing: gains only, no suggestions, case study pages not included (built 21 Dec).
 - Builder: /tmp/qa/wk2.cjs (session scratch). All figures from Search Console.
+
+## 23 Dec 2026: insurance training page reworked, recordings ribbon on every page (owner request)
+- /mastermind/insurance-lead-generation-meta-ads: video cover no longer zooms or darkens and the play button moved to the lower left, clear of the cover title and presenter. Embed sends a referrer (referrerPolicy) so YouTube accepts the player.
+- Same page, less text on screen: audiences, form questions, angles, sample ad and ad copy merged into one tabbed block per niche (components/mastermind/NichePlaybook.tsx, all four panels stay in the HTML); the six "what the training covers" cards and three note cards removed; the eight follow-up steps are now tap-to-open. Page height at 1366 px went from 14,841 to about 10,400 px. Title, description and H1 unchanged (frozen until 4 Jan 2027).
+- Same page, proof added: two published insurance case studies with their screenshots and figures (2,440 final expense leads at $7.79; 55 life insurance leads in 14 days at $18) and the client video reviews section.
+- Client call recordings ribbon (UFSquareMarquee) now renders inside the Footer component, so it shows above the footer on every page. Removed from the three pages that placed it by hand, to avoid showing it twice. It holds images only, no links.
+- Checks: tsc, build, seo:validate PASS, seo:links PASS (0 broken, 0 orphans). Design check on 8 pages at 390 and 1366 px: no overflow, one H1. Video playback itself could not be tested from the build machine (YouTube player host not reachable there).

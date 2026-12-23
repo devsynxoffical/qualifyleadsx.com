@@ -314,6 +314,42 @@ Done-For-You Appointment Setting Installation
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
 [Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20interested%20in%20your%20appointment%20setting%20system%20and%20want%20more%20qualified%20calls%20on%20my%20calendar.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fappointment-setting)) No commitment required 90-day written guarantee
+Funnel Build
+Client Offer Architecture LIVE RECORDING
+Strategy Session
+Live Growth Breakdown LIVE RECORDING
+ROAS Verified
+Real-Time Tracking Core LIVE RECORDING
+Scaling Audit
+Backend Conversion Review LIVE RECORDING
+Deep-Dive
+Offer & Angle Mapping LIVE RECORDING
+Client Onboarding
+High-Ticket Pipeline Setup LIVE RECORDING
+Traffic Scale
+Paid Acquisition Proof LIVE RECORDING
+Growth Workshop
+Unit Economics Audit LIVE RECORDING
+Pipeline Review
+Closing Optimization LIVE RECORDING
+Funnel Build
+Client Offer Architecture LIVE RECORDING
+Strategy Session
+Live Growth Breakdown LIVE RECORDING
+ROAS Verified
+Real-Time Tracking Core LIVE RECORDING
+Scaling Audit
+Backend Conversion Review LIVE RECORDING
+Deep-Dive
+Offer & Angle Mapping LIVE RECORDING
+Client Onboarding
+High-Ticket Pipeline Setup LIVE RECORDING
+Traffic Scale
+Paid Acquisition Proof LIVE RECORDING
+Growth Workshop
+Unit Economics Audit LIVE RECORDING
+Pipeline Review
+Closing Optimization LIVE RECORDING
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

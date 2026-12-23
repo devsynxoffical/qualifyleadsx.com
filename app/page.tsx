@@ -23,7 +23,6 @@ import { FAQ } from "@/components/sections/FAQ";
 import { Pricing } from "@/components/sections/Pricing";
 import { Community } from "@/components/sections/Community";
 import { FeaturedInsights } from "@/components/sections/FeaturedInsights";
-import { UFSquareMarquee } from "@/components/sections/UFSquareMarquee";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 import { site } from "@/lib/site";
 import { faqs } from "@/lib/data";
@@ -247,7 +246,6 @@ export default function Home() {
         <Pricing />
         <Community />
         <FeaturedInsights />
-        <UFSquareMarquee />
         <FinalCTA />
       <Footer />
     </main>

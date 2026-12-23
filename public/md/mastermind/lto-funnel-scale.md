@@ -113,6 +113,42 @@ Agency Founder · High-Ticket Client
 
 We engineer high-converting sales funnels, ad creatives, automations, and scaling systems for high-growth founders.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
+Funnel Build
+Client Offer Architecture LIVE RECORDING
+Strategy Session
+Live Growth Breakdown LIVE RECORDING
+ROAS Verified
+Real-Time Tracking Core LIVE RECORDING
+Scaling Audit
+Backend Conversion Review LIVE RECORDING
+Deep-Dive
+Offer & Angle Mapping LIVE RECORDING
+Client Onboarding
+High-Ticket Pipeline Setup LIVE RECORDING
+Traffic Scale
+Paid Acquisition Proof LIVE RECORDING
+Growth Workshop
+Unit Economics Audit LIVE RECORDING
+Pipeline Review
+Closing Optimization LIVE RECORDING
+Funnel Build
+Client Offer Architecture LIVE RECORDING
+Strategy Session
+Live Growth Breakdown LIVE RECORDING
+ROAS Verified
+Real-Time Tracking Core LIVE RECORDING
+Scaling Audit
+Backend Conversion Review LIVE RECORDING
+Deep-Dive
+Offer & Angle Mapping LIVE RECORDING
+Client Onboarding
+High-Ticket Pipeline Setup LIVE RECORDING
+Traffic Scale
+Paid Acquisition Proof LIVE RECORDING
+Growth Workshop
+Unit Economics Audit LIVE RECORDING
+Pipeline Review
+Closing Optimization LIVE RECORDING
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

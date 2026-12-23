@@ -133,6 +133,42 @@ Further Reading
 Benchmarks, blueprints and comparisons from the QualifiedLeadsX research team.
 [All guides](https://www.qualifiedleadsx.com/blog)
 [Paid Advertising ### Facebook Ads Targeting for High-Ticket Products How to target Facebook and Instagram ads for high-ticket B2B offers: why broad targeting beats lookalikes and how ad creative selects the right buyers. 10 min read](https://www.qualifiedleadsx.com/blog/meta-ads-for-high-ticket-b2b-broad-targeting) [Scaling & Economics ### B2B ROAS Benchmarks by Industry (2026) B2B ROAS benchmarks by industry from published campaigns: 2.72 to 12.70 ROAS across SaaS, med spa, home services and coaching, plus how to judge yours. 14 min read](https://www.qualifiedleadsx.com/blog/b2b-roas-benchmarks-qualified-appointment-generation) [Funnel Strategy ### VSL Funnel Blueprint 2026: Book 50+ Calls Replace 90-minute webinars with concise 12-minute VSL funnels and qualification filters converting at 14 to 18% into booked sales appointments. 12 min read](https://www.qualifiedleadsx.com/blog/the-2026-vsl-funnel-blueprint-high-ticket-client-acquisition) [Funnel Strategy ### How to Write a VSL Script: The 12-Minute Structure A six-act VSL script structure for high-ticket offers: hook, problem, alternatives, unique mechanism, proof and filtered CTA, with timing and examples. 13 min read](https://www.qualifiedleadsx.com/blog/how-to-write-a-vsl-script-12-minute-structure)
+Funnel Build
+Client Offer Architecture LIVE RECORDING
+Strategy Session
+Live Growth Breakdown LIVE RECORDING
+ROAS Verified
+Real-Time Tracking Core LIVE RECORDING
+Scaling Audit
+Backend Conversion Review LIVE RECORDING
+Deep-Dive
+Offer & Angle Mapping LIVE RECORDING
+Client Onboarding
+High-Ticket Pipeline Setup LIVE RECORDING
+Traffic Scale
+Paid Acquisition Proof LIVE RECORDING
+Growth Workshop
+Unit Economics Audit LIVE RECORDING
+Pipeline Review
+Closing Optimization LIVE RECORDING
+Funnel Build
+Client Offer Architecture LIVE RECORDING
+Strategy Session
+Live Growth Breakdown LIVE RECORDING
+ROAS Verified
+Real-Time Tracking Core LIVE RECORDING
+Scaling Audit
+Backend Conversion Review LIVE RECORDING
+Deep-Dive
+Offer & Angle Mapping LIVE RECORDING
+Client Onboarding
+High-Ticket Pipeline Setup LIVE RECORDING
+Traffic Scale
+Paid Acquisition Proof LIVE RECORDING
+Growth Workshop
+Unit Economics Audit LIVE RECORDING
+Pipeline Review
+Closing Optimization LIVE RECORDING
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

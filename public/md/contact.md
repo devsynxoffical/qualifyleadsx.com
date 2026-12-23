@@ -1,6 +1,6 @@
 ---
 title: "Contact QualifiedLeadsX: Email, Phone and Office"
-description: "Contact QualifiedLeadsX by email, phone or WhatsApp, book a free strategy call, or visit the New Delhi office. Hours: Monday to Saturday, 10:00 to 19:30."
+description: "Contact QualifiedLeadsX by email, phone or WhatsApp, or book a free strategy call. We work remotely with clients in the US, UK, Canada and Australia."
 url: https://www.qualifiedleadsx.com/contact
 ---
 

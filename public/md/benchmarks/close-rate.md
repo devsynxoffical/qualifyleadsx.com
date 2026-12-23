@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/benchmarks/close-rate
 ---
 
 # Close Rate Benchmarks for High-Ticket Sales (2026)
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 23, 2026
 Quick answer The **average high-ticket close rate for setter-qualified calls is 24% to 31%** on offers between $3,000 and $10,000. In contrast, unvetted calendar bookings close at only 9% to 14%. Pre-call qualification and VSL homework double closing efficiency and save over 15 hours of closer time weekly.
 To see what a close rate is worth, compare lifetime value with acquisition cost in the [LTV to CAC ratio calculator](https://www.qualifiedleadsx.com/tools/ltv-cac-calculator).
 [Hire Vetted Sales Closers](https://www.qualifiedleadsx.com/outsourced-sales-closers) [Model Close Rate Economics →](https://www.qualifiedleadsx.com/tools/cost-per-booked-call-calculator)

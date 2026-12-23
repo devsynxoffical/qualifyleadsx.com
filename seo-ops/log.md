@@ -28,3 +28,5 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-23 | /for/coaches, /for/consultants, /for/agencies | In-content link to /vsl-funnels on each | n/a (link only) | 23.8, 54.2, 51.9 |
 | 2026-12-23 | /for/real-estate-investors | Description, how it works steps, cost section with published campaign table | buy motivated seller leads | 35.0 |
 | 2026-12-23 | sitewide | Menu link to /meta-ads-for-financial-advisors (noindex) removed; 19 links to /for/recruitment-agencies (noindex) removed | n/a | n/a |
+| 2026-12-23 (evening) | /tools/ad-frequency-calculator | Title, description, formula table (4 forms), 1 FAQ (6 with schema), 2 links | ad frequency calculator | 23.3 |
+| 2026-12-23 (evening) | /contact | Description: "visit the New Delhi office" replaced by remote service to US, UK, Canada and Australia (intent fix) | n/a (brand page) | n/a |

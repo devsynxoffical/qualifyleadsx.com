@@ -47,6 +47,10 @@ export default function AdFrequencyCalculatorPage() {
       a: "In Meta Ads Manager, frequency = impressions ÷ reach for the selected date range. For example, 90,000 impressions reaching 30,000 accounts gives a frequency of 3.0. Compare it over the same date range each week to see whether it is rising.",
     },
     {
+      q: "How do you calculate reach from frequency?",
+      a: "Reach = impressions ÷ frequency. 60,000 impressions at a frequency of 2.4 reached 25,000 people. The same formula also gives impressions: reach × frequency, so reaching 25,000 people 3 times needs 75,000 impressions.",
+    },
+    {
       q: "Why is my Facebook ad frequency so high?",
       a: "Usually because the audience is small for the budget, so Meta shows the same people your ads again and again. Broadening targeting, adding new creative and lowering spend on small retargeting audiences all bring frequency down. Our guide to broad targeting explains why wider audiences often work better for high-ticket offers.",
     },
@@ -182,6 +186,43 @@ export default function AdFrequencyCalculatorPage() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="py-16 border-t border-line">
+        <div className="container-x max-w-4xl">
+          <h2 className="text-3xl font-bold text-fog">The ad frequency formula, four ways</h2>
+          <p className="mt-4 text-slate-300 leading-relaxed">
+            One formula answers every frequency question. Rearrange it for the number you are missing. The examples use 60,000 impressions, a reach of 25,000 people and a $20 CPM.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full text-left text-sm">
+              <thead className="bg-panel text-fog border-b border-line">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">You want</th>
+                  <th scope="col" className="p-4 font-semibold text-lime">Formula</th>
+                  <th scope="col" className="p-4 font-semibold">Example</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {[
+                  ["Frequency", "Impressions ÷ reach", "60,000 ÷ 25,000 = 2.4"],
+                  ["Reach", "Impressions ÷ frequency", "60,000 ÷ 2.4 = 25,000 people"],
+                  ["Impressions needed", "Reach × target frequency", "25,000 × 3 = 75,000 impressions"],
+                  ["Budget needed", "Impressions ÷ 1,000 × CPM", "75,000 ÷ 1,000 × $20 = $1,500"],
+                ].map((r) => (
+                  <tr key={r[0]}>
+                    <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                    <td className="p-4 font-mono text-lime">{r[1]}</td>
+                    <td className="p-4 font-mono text-slate-300">{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 text-sm text-slate-300 leading-relaxed">
+            Always use impressions and reach from the same campaign and the same date range. For current CPM figures, see the <Link href="/benchmarks/meta-ads-cpm" className="text-lime underline">Meta ads CPM benchmarks</Link>, and plan the full spend with the <Link href="/tools/meta-ads-budget-calculator" className="text-lime underline">Meta ads budget calculator</Link>.
+          </p>
         </div>
       </section>
 

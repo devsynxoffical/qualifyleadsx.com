@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 
 // Client-component page; metadata lives here (see /tools/roas-calculator/layout.tsx).
 // Demand: GSC 17 Nov, "ad frequency calculator" pos 10.5 on /tools.
-const TITLE = "Ad Frequency Calculator for Facebook & Meta Ads";
+const TITLE = "Ad Frequency Calculator and Formula for Meta Ads";
 const DESCRIPTION =
-  "Free ad frequency calculator: frequency = impressions ÷ reach. Also works out the impressions and budget you need to hit a target frequency at your CPM.";
+  "Free ad frequency calculator with the formula: frequency = impressions ÷ reach. Work out reach, impressions and budget for a target frequency. Try it now.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

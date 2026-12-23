@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/benchmarks/cost-per-lead-by-industry
 ---
 
 # Cost Per Lead by Industry 2026
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 23, 2026
 Quick answer In 2026, the **average cost per lead (CPL) across high-ticket industries ranges from $24 to $280**. Med spas experience the lowest CPL ($24 to $52), high-ticket coaching averages $32 to $68, B2B SaaS averages $85 to $190, and financial advisory averages $90 to $210 based on analysis of over $50M in Meta ad spend.
 Cost per lead follows the price of reach: see the [2026 Meta ads CPM benchmarks](https://www.qualifiedleadsx.com/benchmarks/meta-ads-cpm). Advisors can see how we qualify on investable assets on our [lead generation for financial advisors](https://www.qualifiedleadsx.com/for/financial-advisors) page.
 [Benchmark Your CAC Now](https://www.qualifiedleadsx.com/tools/cac-calculator) [Cost Per Booked Call Benchmarks →](https://www.qualifiedleadsx.com/benchmarks/cost-per-booked-call)

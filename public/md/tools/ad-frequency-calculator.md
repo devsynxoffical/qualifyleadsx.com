@@ -1,6 +1,6 @@
 ---
-title: "Ad Frequency Calculator for Facebook & Meta Ads"
-description: "Free ad frequency calculator: frequency = impressions ÷ reach. Also works out the impressions and budget you need to hit a target frequency at your CPM."
+title: "Ad Frequency Calculator and Formula for Meta Ads"
+description: "Free ad frequency calculator with the formula: frequency = impressions ÷ reach. Work out reach, impressions and budget for a target frequency. Try it now."
 url: https://www.qualifiedleadsx.com/tools/ad-frequency-calculator
 ---
 
@@ -29,6 +29,16 @@ Impressions for target: 120,000
 Budget for target: $ 2,940
 [Get your Meta ads audited](https://www.qualifiedleadsx.com/book-your-call#book) [Plan budget from target clients instead →](https://www.qualifiedleadsx.com/tools/meta-ads-budget-calculator)
 
+## The ad frequency formula, four ways
+
+One formula answers every frequency question. Rearrange it for the number you are missing. The examples use 60,000 impressions, a reach of 25,000 people and a $20 CPM.
+| | You want | Formula | Example
+| Frequency | Impressions ÷ reach | 60,000 ÷ 25,000 = 2.4
+| Reach | Impressions ÷ frequency | 60,000 ÷ 2.4 = 25,000 people
+| Impressions needed | Reach × target frequency | 25,000 × 3 = 75,000 impressions
+| Budget needed | Impressions ÷ 1,000 × CPM | 75,000 ÷ 1,000 × $20 = $1,500
+Always use impressions and reach from the same campaign and the same date range. For current CPM figures, see the [Meta ads CPM benchmarks](https://www.qualifiedleadsx.com/benchmarks/meta-ads-cpm), and plan the full spend with the [Meta ads budget calculator](https://www.qualifiedleadsx.com/tools/meta-ads-budget-calculator).
+
 ## What to do when frequency climbs
 
 - **Check the trend, not one number.** Rising frequency with falling click-through rate and rising cost per lead means creative fatigue.
@@ -53,6 +63,10 @@ There is no single right number. Meta does not publish a target, and the right f
 ### What is the frequency formula in Meta ads?
 
 In Meta Ads Manager, frequency = impressions ÷ reach for the selected date range. For example, 90,000 impressions reaching 30,000 accounts gives a frequency of 3.0. Compare it over the same date range each week to see whether it is rising.
+
+### How do you calculate reach from frequency?
+
+Reach = impressions ÷ frequency. 60,000 impressions at a frequency of 2.4 reached 25,000 people. The same formula also gives impressions: reach × frequency, so reaching 25,000 people 3 times needs 75,000 impressions.
 
 ### Why is my Facebook ad frequency so high?
 

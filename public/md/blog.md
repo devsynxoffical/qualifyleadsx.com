@@ -84,7 +84,7 @@ In-house SDR costs ($85K to $120K) vs outsourced B2B appointment setting: ramp t
 
 ### [How Much Does a Lead Generation Agency Cost in 2026? Pricing Models, Benchmarks & What You Actually Get](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost)
 
-Lead generation agency pricing explained: retainers, pay-per-call, and performance models with real 2026 benchmarks for high-ticket businesses.
+Lead generation cost in 2026: agencies charge $2,000 to $7,500 a month plus ad spend, or $150 to $400 per booked call. Compare models before you sign.
 [Read More »](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost) 2026-10-27 Q QualifiedLeadsX™
 [10 min read](https://www.qualifiedleadsx.com/blog/facebook-ads-agency-vs-in-house-media-buyer)
 

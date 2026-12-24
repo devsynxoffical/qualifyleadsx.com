@@ -1,6 +1,6 @@
 ---
-title: "Customer Acquisition Agency for High-Ticket B2B: Done-for-You"
-description: "Done-for-you customer acquisition agency: Meta ads, VSL funnels and AI appointment setting that book 30–50 qualified sales calls a month. 90-day guarantee."
+title: "Customer Acquisition Agency: Done-for-You, High-Ticket B2B"
+description: "Done-for-you customer acquisition agency: Meta ads, VSL funnels and AI appointment setting that book 30 to 50 qualified calls a month. 90-day guarantee."
 url: https://www.qualifiedleadsx.com/lead-generation-agency
 ---
 

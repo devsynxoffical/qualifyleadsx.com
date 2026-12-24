@@ -1,6 +1,6 @@
 ---
-title: "High Ticket Lead Generation: 30–50 Booked Calls Monthly"
-description: "Done-for-you high ticket lead generation for consultants, coaches and agencies: 30–50 pre-sold, qualified sales calls a month."
+title: "High Ticket Lead Generation: 30 to 50 Booked Calls a Month"
+description: "Done-for-you high ticket lead generation for $3,000 to $25,000+ offers: 30 to 50 pre-sold, qualified sales calls a month. Book a free strategy call."
 url: https://www.qualifiedleadsx.com/high-ticket-lead-generation
 ---
 
@@ -11,6 +11,17 @@ Quick answer
 ## What is high ticket lead generation?
 
 High ticket lead generation is client acquisition engineered specifically for offers priced between $3,000 and $25,000+. Unlike mass-volume lead gen, it prioritizes prospect qualification, positioning authority, and pre-call conviction so sales teams only speak with ready-to-invest decision-makers. QualifiedLeadsX combines 12-minute VSL funnels, broad Meta Ads, and sub-5-minute appointment setting to scale high-ticket providers past $100K+/month.
+
+## High Ticket vs Low Ticket Lead Generation
+
+Tactics that fill a pipeline for a cheap offer fail for an expensive one. A buyer who commits $3,000 or more needs proof and a reason to trust you before the call, and your closers need a calendar that only holds people who can afford the offer.
+| |   | High ticket lead generation | Low ticket lead generation
+| Offer price | $3,000 to $25,000+ | Impulse-priced offers
+| How a lead enters | A 12-minute VSL that builds trust before any booking | An instant lead form
+| Qualification | Multi-tier survey on budget, bottleneck and timeline before the calendar opens | None: a name and an email
+| Follow-up | Contact in under 5 minutes; unqualified applicants go to video nurture | Whenever the sales team gets to it
+| What you measure | Cost per qualified booked call ($100 to $180 is typical for a $5,000 offer) | Cost per lead
+See how the [VSL funnel](https://www.qualifiedleadsx.com/vsl-funnels) does the pre-selling, work out what you can pay with the [cost per booked call calculator](https://www.qualifiedleadsx.com/tools/cost-per-booked-call-calculator), and check the [show rate benchmarks](https://www.qualifiedleadsx.com/benchmarks/show-rate) for booked calls.
 THE 4 CONVERSION PILLARS
 
 ## How We Engineer High-Ticket Pipeline

@@ -15,9 +15,9 @@ B2B ROAS benchmarks by industry from published campaigns: 2.72 to 12.70 ROAS acr
 [Read guide](https://www.qualifiedleadsx.com/blog/b2b-roas-benchmarks-qualified-appointment-generation)
 2026-10-27 11 min read
 
-## [How Much Does a Lead Gen Agency Cost in 2026?](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost)
+## [Lead Generation Cost: What Agencies Charge in 2026](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost)
 
-Lead generation agency pricing explained: retainers, pay-per-call, and performance models with real 2026 benchmarks for high-ticket businesses.
+Lead generation cost in 2026: agencies charge $2,000 to $7,500 a month plus ad spend, or $150 to $400 per booked call. Compare models before you sign.
 [Read guide](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost)
 2026-10-26 15 min read
 

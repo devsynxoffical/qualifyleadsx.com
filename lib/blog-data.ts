@@ -1504,11 +1504,11 @@ export const blogPosts: BlogPost[] = [
   // 27 OCT 2026, commercial-intent pillar: "lead generation agency cost"
   {
     slug: "how-much-does-a-lead-generation-agency-cost",
-    seoTitle: "How Much Does a Lead Gen Agency Cost in 2026?",
+    seoTitle: "Lead Generation Cost: What Agencies Charge in 2026",
     title: "How Much Does a Lead Generation Agency Cost in 2026? Pricing Models, Benchmarks & What You Actually Get",
-    description: "Lead generation agency pricing explained: retainers, pay-per-call, and performance models with real 2026 benchmarks for high-ticket businesses.",
+    description: "Lead generation cost in 2026: agencies charge $2,000 to $7,500 a month plus ad spend, or $150 to $400 per booked call. Compare models before you sign.",
     publishedAt: "2026-10-27",
-    updatedAt: "2026-11-11",
+    updatedAt: "2026-12-24",
     readTime: "11 min read",
     coverImage: "/images2/showreel/shot_07_calculator.webp",
     author: {
@@ -1590,6 +1590,16 @@ export const blogPosts: BlogPost[] = [
             title: "💡 The Minimum Viable Budget Rule",
             content:
               "A high-ticket funnel needs roughly 30 to 50 booked calls to produce statistically reliable close-rate data. At $120 to $180 per qualified call, that is $4,000 to $9,000 in ad spend before you can judge the system. Any agency promising proof on a $1,000 test budget is selling hope, not data.",
+          },
+          table: {
+            caption: "Lead generation cost by service, 2026 (tier-1 markets, offers of $3,000 and above)",
+            headers: ["Service", "Typical cost", "Notes"],
+            rows: [
+              ["Meta ads management only", "$2,000 to $5,000 a month", "Plus a recommended ad budget of at least $3,000 to $5,000 a month"],
+              ["Full client acquisition system", "$3,500 to $7,500 a month plus ad spend", "Setup fee of $2,000 to $10,000 is common in month one"],
+              ["Appointment setting", "$1,500 to $4,000 a month", "Or $150 to $400 per qualified booked call"],
+              ["Enterprise B2B demand generation", "$10,000 to $25,000+ a month", "Usually more than a single-offer business needs"],
+            ],
           },
           keyMetricOrQuote: {
             metric: "$90 to $180",

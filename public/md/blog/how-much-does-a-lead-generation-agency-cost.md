@@ -1,15 +1,15 @@
 ---
-title: "How Much Does a Lead Gen Agency Cost in 2026?"
-description: "Lead generation agency pricing explained: retainers, pay-per-call, and performance models with real 2026 benchmarks for high-ticket businesses."
+title: "Lead Generation Cost: What Agencies Charge in 2026"
+description: "Lead generation cost in 2026: agencies charge $2,000 to $7,500 a month plus ad spend, or $150 to $400 per booked call. Compare models before you sign."
 url: https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost
 ---
 
 # How Much Does a Lead Generation Agency Cost in 2026? Pricing Models, Benchmarks & What You Actually Get
-Lead generation agency pricing explained: retainers, pay-per-call, and performance models with real 2026 benchmarks for high-ticket businesses.
+Lead generation cost in 2026: agencies charge $2,000 to $7,500 a month plus ad spend, or $150 to $400 per booked call. Compare models before you sign.
 QLX
 QualifiedLeadsX™ Research Team
 Acquisition Economics & Agency Pricing Analysis
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 11, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 24, 2026
 [Back to all guides](https://www.qualifiedleadsx.com/blog)
 Scaling & Economics Blueprint
 Quick answer
@@ -57,6 +57,11 @@ Appointment setting with AI follow-up and [speed-to-lead](https://www.qualifiedl
 Enterprise B2B demand generation (ABM, outbound [SDR](https://www.qualifiedleadsx.com/blog/b2b-appointment-setting-vs-in-house-sdr-teams) teams, multi-channel): $10,000 to $25,000+ per month. Usually overkill for sub-$5M businesses selling a single high-ticket offer.
 💡 The Minimum Viable Budget Rule
 A high-ticket funnel needs roughly 30 to 50 booked calls to produce statistically reliable close-rate data. At $120 to $180 per qualified call, that is $4,000 to $9,000 in ad spend before you can judge the system. Any agency promising proof on a $1,000 test budget is selling hope, not data.
+Lead generation cost by service, 2026 (tier-1 markets, offers of $3,000 and above) | | Service | Typical cost | Notes
+| Meta ads management only | $2,000 to $5,000 a month | Plus a recommended ad budget of at least $3,000 to $5,000 a month
+| Full client acquisition system | $3,500 to $7,500 a month plus ad spend | Setup fee of $2,000 to $10,000 is common in month one
+| Appointment setting | $1,500 to $4,000 a month | Or $150 to $400 per qualified booked call
+| Enterprise B2B demand generation | $10,000 to $25,000+ a month | Usually more than a single-offer business needs
 $90 to $180
 Benchmark cost per qualified booked call for high-ticket offers on Meta ads (tier-1 markets, 2026)
 

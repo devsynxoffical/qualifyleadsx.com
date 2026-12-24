@@ -28,7 +28,7 @@ import { b2bLeadGenDeepDive } from "@/lib/deep-dive-content";
 export const metadata: Metadata = {
   title: "Qualified B2B Leads: Enterprise Lead Generation Services",
   description:
-    "Qualified B2B leads for high-ticket service firms ($10K–$100K+ contracts): Meta ads, 12-minute VSL pre-selling and appointment setting in under 5 minutes.",
+    "Qualified B2B leads for high-ticket firms ($10K to $100K+ contracts): Meta ads, 12-minute VSL pre-selling and appointment setting in under 5 minutes.",
   keywords: [
     "qualified b2b leads",
     "b2b lead generation services",

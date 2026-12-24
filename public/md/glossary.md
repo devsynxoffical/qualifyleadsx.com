@@ -31,7 +31,7 @@ Related terms: Speed to Lead Lead Qualification SDR (Sales Development Represent
 
 Blended customer acquisition cost is total acquisition spend (ad budget plus agency or team fees plus tools) divided by the number of new clients closed in the same period.
 For high-ticket offers in tier-1 markets, blended CAC typically lands between $800 and $2,200 per client on Meta ads when the funnel qualifies leads before the call.
-Read the guide: [B2B CAC Benchmarks 2026: Cost to Acquire a Client](https://www.qualifiedleadsx.com/blog/b2b-client-acquisition-cost-cac-benchmarks-2026) · [How Much Does a Lead Gen Agency Cost in 2026?](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost)
+Read the guide: [B2B CAC Benchmarks 2026: Cost to Acquire a Client](https://www.qualifiedleadsx.com/blog/b2b-client-acquisition-cost-cac-benchmarks-2026) · [Lead Generation Cost: What Agencies Charge in 2026](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost)
 In the system: [Meta ads agency](https://www.qualifiedleadsx.com/meta-ads-agency)
 Related terms: Cost Per Qualified Call LTV:CAC Ratio ROAS (Return on Ad Spend)
 
@@ -71,7 +71,7 @@ Related terms: Meta Ads ROAS (Return on Ad Spend)
 
 Cost per lead is ad spend divided by the number of contacts captured (form fills, opt-ins, quiz completions), regardless of quality.
 High-ticket B2B and coaching offers typically see $20 to $80 CPL on Meta. Judge campaigns on cost per qualified call and blended CAC instead.
-Read the guide: [How Much Does a Lead Gen Agency Cost in 2026?](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost) · [B2B CAC Benchmarks 2026: Cost to Acquire a Client](https://www.qualifiedleadsx.com/blog/b2b-client-acquisition-cost-cac-benchmarks-2026)
+Read the guide: [Lead Generation Cost: What Agencies Charge in 2026](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost) · [B2B CAC Benchmarks 2026: Cost to Acquire a Client](https://www.qualifiedleadsx.com/blog/b2b-client-acquisition-cost-cac-benchmarks-2026)
 In the system: [Meta ads agency](https://www.qualifiedleadsx.com/meta-ads-agency)
 Related terms: Cost Per Qualified Call Pay-Per-Lead
 
@@ -96,7 +96,7 @@ Related terms: Broad Targeting Ad Fatigue Meta Ads
 ### Done-For-You (DFY) Client Acquisition
 
 Done-for-you client acquisition is a model where one provider builds and runs the entire pipeline: ad creative, media buying, funnel, qualification, follow-up and calendar booking, measured on qualified booked calls rather than cost per lead.
-Read the guide: [How Much Does a Lead Gen Agency Cost in 2026?](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost) · [High Ticket Sales: How to Get High-Ticket Clients (2026)](https://www.qualifiedleadsx.com/blog/high-ticket-sales-how-to-get-high-ticket-clients)
+Read the guide: [Lead Generation Cost: What Agencies Charge in 2026](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost) · [High Ticket Sales: How to Get High-Ticket Clients (2026)](https://www.qualifiedleadsx.com/blog/high-ticket-sales-how-to-get-high-ticket-clients)
 In the system: [See the full system](https://www.qualifiedleadsx.com/for/agencies)
 Related terms: Appointment Setting Lead Generation Agency
 
@@ -115,7 +115,7 @@ Related terms: Close Rate VSL Funnel Strategy Call
 
 A lead generation agency runs paid or outbound campaigns to produce leads or booked appointments for a client, charged as a monthly retainer, pay-per-lead, pay-per-appointment or performance fee.
 2026 benchmarks: $2,000 to $10,000+ per month in fees plus ad spend; pay-per-appointment runs $150 to $600 per booked call.
-Read the guide: [How Much Does a Lead Gen Agency Cost in 2026?](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost) · [Facebook Ads Agency vs Hiring an In-House Media Buyer](https://www.qualifiedleadsx.com/blog/facebook-ads-agency-vs-in-house-media-buyer)
+Read the guide: [Lead Generation Cost: What Agencies Charge in 2026](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost) · [Facebook Ads Agency vs Hiring an In-House Media Buyer](https://www.qualifiedleadsx.com/blog/facebook-ads-agency-vs-in-house-media-buyer)
 In the system: [Lead generation agency for high-ticket offers](https://www.qualifiedleadsx.com/)
 Related terms: Pay-Per-Lead Pay-Per-Appointment Done-For-You (DFY) Client Acquisition
 
@@ -156,14 +156,14 @@ Related terms: Broad Targeting Creative Testing ROAS (Return on Ad Spend)
 ### Pay-Per-Appointment
 
 Pay-per-appointment is an agency pricing model where the client pays only for booked (and often showed) sales calls that meet agreed qualification criteria, typically $150 to $600 per appointment for high-ticket offers.
-Read the guide: [How Much Does a Lead Gen Agency Cost in 2026?](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost) · [B2B Appointment Setting vs In-House SDR: Cost & ROI (2026)](https://www.qualifiedleadsx.com/blog/b2b-appointment-setting-vs-in-house-sdr-teams)
+Read the guide: [Lead Generation Cost: What Agencies Charge in 2026](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost) · [B2B Appointment Setting vs In-House SDR: Cost & ROI (2026)](https://www.qualifiedleadsx.com/blog/b2b-appointment-setting-vs-in-house-sdr-teams)
 In the system: [Appointment setting system](https://www.qualifiedleadsx.com/appointment-setting)
 Related terms: Pay-Per-Lead Lead Generation Agency
 
 ### Pay-Per-Lead
 
 Pay-per-lead is an agency pricing model where the client pays a fixed price for every contact captured, regardless of quality. It looks cheap but shifts the qualification burden onto the sales team.
-Read the guide: [How Much Does a Lead Gen Agency Cost in 2026?](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost)
+Read the guide: [Lead Generation Cost: What Agencies Charge in 2026](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost)
 In the system: [Appointment setting system](https://www.qualifiedleadsx.com/appointment-setting)
 Related terms: Pay-Per-Appointment Cost Per Lead (CPL)
 

@@ -33,3 +33,7 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-24 (morning) | /meta-ads-agency | Description, new section "Meta Ads for B2B: How It Compares With LinkedIn" with table, 1 FAQ, 3 links | b2b meta ads agency | 26.3 |
 | 2026-12-24 (morning) | /outsourced-sales-closers | Title, description, H1 "for Hire", new section "Three Ways to Hire Sales Closers" with table, 1 FAQ, 2 links | sales closers for hire | 52.9 (7 days) |
 | 2026-12-24 (morning) | /blog/facebook-ads-agency-vs-in-house-media-buyer | At-a-glance comparison table, updated date | facebook ads agency vs in-house media buyer | 6.5 |
+| 2026-12-24 (evening) | /high-ticket-lead-generation | Title and description (dash removed, price range, CTA), new section "High Ticket vs Low Ticket Lead Generation" with table, 3 links | high ticket lead generation | 24.1 |
+| 2026-12-24 (evening) | /blog/how-much-does-a-lead-generation-agency-cost | Title "Lead Generation Cost: What Agencies Charge in 2026", description with price ranges, cost table, updated date | lead generation cost | 12.9 (7 days) |
+| 2026-12-24 (evening) | /b2b-lead-generation | Cleanup: en dash removed from description (149 characters) | qualified b2b leads | 35.1 (7 days) |
+| 2026-12-24 (evening) | /lead-generation-agency | Cleanup: en dash removed from description (152); title trimmed from 61 to 58 characters | customer acquisition agency | 51.9 (7 days) |

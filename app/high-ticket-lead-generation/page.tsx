@@ -26,9 +26,9 @@ import { DeepDive } from "@/components/sections/DeepDive";
 import { highTicketDeepDive } from "@/lib/deep-dive-content";
 
 export const metadata: Metadata = {
-  title: "High Ticket Lead Generation: 30–50 Booked Calls Monthly",
+  title: "High Ticket Lead Generation: 30 to 50 Booked Calls a Month",
   description:
-    "Done-for-you high ticket lead generation for consultants, coaches and agencies: 30–50 pre-sold, qualified sales calls a month.",
+    "Done-for-you high ticket lead generation for $3,000 to $25,000+ offers: 30 to 50 pre-sold, qualified sales calls a month. Book a free strategy call.",
   keywords: [
     "high ticket lead generation",
     "customer acquisition systems",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     images: [defaultOgImage],
-    title: "High Ticket Lead Generation: 30–50 Booked Calls Monthly",
+    title: "High Ticket Lead Generation: 30 to 50 Booked Calls a Month",
     description:
       "Done-for-you high ticket lead generation for consultants, coaches, and agencies. 30 to 50 qualified calls monthly with verified proof.",
     url: `${site.url}/high-ticket-lead-generation`,
@@ -76,6 +76,14 @@ const pillars = [
     description:
       "The second an inquiry qualifies, automated SMS, WhatsApp, and phone appointment setters contact them within 180 seconds, lifting baseline calendar attendance rates to 85%+.",
   },
+];
+
+const highVsLow = [
+  ["Offer price", "$3,000 to $25,000+", "Impulse-priced offers"],
+  ["How a lead enters", "A 12-minute VSL that builds trust before any booking", "An instant lead form"],
+  ["Qualification", "Multi-tier survey on budget, bottleneck and timeline before the calendar opens", "None: a name and an email"],
+  ["Follow-up", "Contact in under 5 minutes; unqualified applicants go to video nurture", "Whenever the sales team gets to it"],
+  ["What you measure", "Cost per qualified booked call ($100 to $180 is typical for a $5,000 offer)", "Cost per lead"],
 ];
 
 const faqs = [
@@ -191,6 +199,39 @@ export default function HighTicketLeadGenPage() {
               High ticket lead generation is client acquisition engineered specifically for offers priced between $3,000 and $25,000+. Unlike mass-volume lead gen, it prioritizes prospect qualification, positioning authority, and pre-call conviction so sales teams only speak with ready-to-invest decision-makers. QualifiedLeadsX combines 12-minute VSL funnels, broad Meta Ads, and sub-5-minute appointment setting to scale high-ticket providers past $100K+/month.
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* High ticket vs low ticket comparison (facts from the FAQ on this page) */}
+      <section className="py-16 sm:py-20 border-t border-line bg-ink">
+        <div className="container-x max-w-5xl">
+          <h2 className="text-3xl sm:text-4xl font-bold font-heading text-fog">High Ticket vs Low Ticket Lead Generation</h2>
+          <p className="mt-4 text-slate-300 leading-relaxed max-w-3xl">
+            Tactics that fill a pipeline for a cheap offer fail for an expensive one. A buyer who commits $3,000 or more needs proof and a reason to trust you before the call, and your closers need a calendar that only holds people who can afford the offer.
+          </p>
+          <div className="mt-8 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full min-w-[620px] text-left text-sm">
+              <thead className="bg-panel text-fog border-b border-line">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">&nbsp;</th>
+                  <th scope="col" className="p-4 font-semibold text-lime">High ticket lead generation</th>
+                  <th scope="col" className="p-4 font-semibold">Low ticket lead generation</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {highVsLow.map((r) => (
+                  <tr key={r[0]}>
+                    <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                    <td className="p-4 text-slate-300">{r[1]}</td>
+                    <td className="p-4 text-slate-300">{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 text-sm text-slate-300 leading-relaxed max-w-3xl">
+            See how the <Link href="/vsl-funnels" className="text-lime underline-offset-2 hover:underline">VSL funnel</Link> does the pre-selling, work out what you can pay with the <Link href="/tools/cost-per-booked-call-calculator" className="text-lime underline-offset-2 hover:underline">cost per booked call calculator</Link>, and check the <Link href="/benchmarks/show-rate" className="text-lime underline-offset-2 hover:underline">show rate benchmarks</Link> for booked calls.
+          </p>
         </div>
       </section>
 

@@ -27,9 +27,9 @@ import { DeepDive } from "@/components/sections/DeepDive";
 import { leadGenAgencyDeepDive } from "@/lib/deep-dive-content";
 
 export const metadata: Metadata = {
-  title: "Customer Acquisition Agency for High-Ticket B2B: Done-for-You",
+  title: "Customer Acquisition Agency: Done-for-You, High-Ticket B2B",
   description:
-    "Done-for-you customer acquisition agency: Meta ads, VSL funnels and AI appointment setting that book 30–50 qualified sales calls a month. 90-day guarantee.",
+    "Done-for-you customer acquisition agency: Meta ads, VSL funnels and AI appointment setting that book 30 to 50 qualified calls a month. 90-day guarantee.",
   keywords: [
     "customer acquisition agency",
     "customer acquisition agencies",

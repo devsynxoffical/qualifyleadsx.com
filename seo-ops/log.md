@@ -30,3 +30,6 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-23 | sitewide | Menu link to /meta-ads-for-financial-advisors (noindex) removed; 19 links to /for/recruitment-agencies (noindex) removed | n/a | n/a |
 | 2026-12-23 (evening) | /tools/ad-frequency-calculator | Title, description, formula table (4 forms), 1 FAQ (6 with schema), 2 links | ad frequency calculator | 23.3 |
 | 2026-12-23 (evening) | /contact | Description: "visit the New Delhi office" replaced by remote service to US, UK, Canada and Australia (intent fix) | n/a (brand page) | n/a |
+| 2026-12-24 (morning) | /meta-ads-agency | Description, new section "Meta Ads for B2B: How It Compares With LinkedIn" with table, 1 FAQ, 3 links | b2b meta ads agency | 26.3 |
+| 2026-12-24 (morning) | /outsourced-sales-closers | Title, description, H1 "for Hire", new section "Three Ways to Hire Sales Closers" with table, 1 FAQ, 2 links | sales closers for hire | 52.9 (7 days) |
+| 2026-12-24 (morning) | /blog/facebook-ads-agency-vs-in-house-media-buyer | At-a-glance comparison table, updated date | facebook ads agency vs in-house media buyer | 6.5 |

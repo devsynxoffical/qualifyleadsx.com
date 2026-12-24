@@ -1,6 +1,6 @@
 ---
 title: "Meta Ads Agency for B2B & High-Ticket ($50M+ Managed Spend)"
-description: "Meta ads agency for high-ticket coaches, consultants and B2B agencies: custom VSL funnels, broad targeting and booked, qualified sales calls."
+description: "B2B Meta ads agency for high-ticket offers: creative, Facebook and Instagram campaigns and tracking built to book qualified sales calls. Book a free call."
 url: https://www.qualifiedleadsx.com/meta-ads-agency
 ---
 
@@ -70,6 +70,16 @@ MEDIA BUYING & PRICING INTELLIGENCE
 
 [Explore All Guides](https://www.qualifiedleadsx.com/blog)
 [Commercial Pricing ### How Much Does a Lead Generation Agency Cost in 2026? Monthly retainers, pay-per-appointment economics and real cost benchmarks for high-ticket service offers. Read Benchmark](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost) [Team Architecture ### Facebook Ads Agency vs In-House Media Buyer Compare true costs, ramp-up speed, creative testing bandwidth and performance risks for $50K+/mo businesses. Read Comparison](https://www.qualifiedleadsx.com/blog/facebook-ads-agency-vs-in-house-media-buyer) [Algorithm Strategy ### Why Broad Creative Targeting Outperforms Lookalikes How modern AI machine-learning algorithms on Meta have transformed B2B ad buying and enterprise lead generation. Read Strategy](https://www.qualifiedleadsx.com/blog/meta-ads-for-high-ticket-b2b-broad-targeting)
+
+## Meta Ads for B2B: How It Compares With LinkedIn
+
+B2B buyers are on Facebook and Instagram every day, and reach there costs far less than on LinkedIn. As a B2B Meta ads agency we use video creative to call out the right decision-makers and send them to a funnel that qualifies them before a call is booked.
+| |   | Meta ads (Facebook and Instagram) | LinkedIn ads
+| Cost per 1,000 impressions (CPM) | $18 to $35 | $80 to $130+
+| Ad format | Short video and image creative | Mostly text and static formats, with strict text limits
+| How buyers are found | Broad targeting; the creative does the filtering | Job title and company filters
+| Cost per booked call | Published per campaign in our case studies | $350+ is typical
+Check current reach costs in the [Meta ads CPM benchmarks](https://www.qualifiedleadsx.com/benchmarks/meta-ads-cpm), see how we run [B2B lead generation](https://www.qualifiedleadsx.com/b2b-lead-generation) end to end, or compare an [agency with an in-house media buyer](https://www.qualifiedleadsx.com/blog/facebook-ads-agency-vs-in-house-media-buyer).
 Meta ads agency: direct answers
 
 ## What does a Meta ads agency do?
@@ -98,6 +108,10 @@ Questions & Answers
 ## Frequently Asked Questions About Our Meta Ads Service
 
 Clear answers regarding pricing, ad spend requirements, and performance guarantees.
+
+### What does a B2B Meta ads agency do?
+
+A B2B Meta ads agency plans, produces and manages Facebook and Instagram campaigns that reach business buyers and turn them into booked sales calls. At QualifiedLeadsX that covers the ad creative, the funnel the click lands on, Conversions API tracking and lead qualification, so campaigns are judged on qualified calls and not on cheap leads.
 
 ### How does Meta ads compare to LinkedIn ads for B2B client acquisition?
 

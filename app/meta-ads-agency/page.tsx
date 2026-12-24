@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     absolute: "Meta Ads Agency for B2B & High-Ticket ($50M+ Managed Spend)",
   },
   description:
-    "Meta ads agency for high-ticket coaches, consultants and B2B agencies: custom VSL funnels, broad targeting and booked, qualified sales calls.",
+    "B2B Meta ads agency for high-ticket offers: creative, Facebook and Instagram campaigns and tracking built to book qualified sales calls. Book a free call.",
   keywords: [
     "meta ads agency",
     "meta ads agency for b2b",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Meta Ads Agency for B2B & High-Ticket ($50M+ Managed Spend)",
     description:
-      "Meta ads agency for high-ticket coaches, consultants and B2B agencies: custom VSL funnels, broad targeting and booked, qualified sales calls.",
+      "B2B Meta ads agency for high-ticket offers: creative, Facebook and Instagram campaigns and tracking built to book qualified sales calls. Book a free call.",
     url: `${site.url}/meta-ads-agency`,
     siteName: site.name,
     images: [
@@ -75,11 +75,22 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Meta Ads Agency for B2B & High-Ticket ($50M+ Managed Spend)",
     description:
-      "Meta ads agency for high-ticket coaches, consultants and B2B agencies: custom VSL funnels, broad targeting and booked, qualified sales calls.",
+      "B2B Meta ads agency for high-ticket offers: creative, Facebook and Instagram campaigns and tracking built to book qualified sales calls. Book a free call.",
   },
 };
 
+const b2bVsLinkedIn = [
+  ["Cost per 1,000 impressions (CPM)", "$18 to $35", "$80 to $130+"],
+  ["Ad format", "Short video and image creative", "Mostly text and static formats, with strict text limits"],
+  ["How buyers are found", "Broad targeting; the creative does the filtering", "Job title and company filters"],
+  ["Cost per booked call", "Published per campaign in our case studies", "$350+ is typical"],
+];
+
 const metaAgencyFaqs = [
+  {
+    q: "What does a B2B Meta ads agency do?",
+    a: "A B2B Meta ads agency plans, produces and manages Facebook and Instagram campaigns that reach business buyers and turn them into booked sales calls. At QualifiedLeadsX that covers the ad creative, the funnel the click lands on, Conversions API tracking and lead qualification, so campaigns are judged on qualified calls and not on cheap leads.",
+  },
   {
     q: "How does Meta ads compare to LinkedIn ads for B2B client acquisition?",
     a: "LinkedIn ads typically carry exorbitant CPMs ($80 to $130+) and strict text limitations, resulting in $350+ costs per booked call. On Meta (Facebook & Instagram), CPMs hover between $18 and $35. Because B2B founders, CEOs, and VP-level executives spend 45+ minutes daily on Instagram and Facebook, our direct-response video creative targets those exact decision-makers using Meta's algorithmic interest-free broad targeting, slashing B2B customer acquisition costs by 60% compared to LinkedIn.",
@@ -534,6 +545,39 @@ export default function MetaAdsAgencyPage() {
               </div>
             </Link>
           </div>
+        </div>
+      </section>
+
+      {/* Meta ads for B2B: comparison with LinkedIn (figures from the FAQ on this page) */}
+      <section className="py-16 sm:py-20 bg-ink border-t border-line">
+        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl sm:text-4xl font-bold font-heading text-white tracking-tight">Meta Ads for B2B: How It Compares With LinkedIn</h2>
+          <p className="mt-4 text-slate-300 leading-relaxed max-w-3xl">
+            B2B buyers are on Facebook and Instagram every day, and reach there costs far less than on LinkedIn. As a B2B Meta ads agency we use video creative to call out the right decision-makers and send them to a funnel that qualifies them before a call is booked.
+          </p>
+          <div className="mt-8 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full text-left text-sm">
+              <thead className="bg-panel text-white border-b border-line">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">&nbsp;</th>
+                  <th scope="col" className="p-4 font-semibold text-lime">Meta ads (Facebook and Instagram)</th>
+                  <th scope="col" className="p-4 font-semibold">LinkedIn ads</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {b2bVsLinkedIn.map((r) => (
+                  <tr key={r[0]}>
+                    <th scope="row" className="p-4 font-medium text-white">{r[0]}</th>
+                    <td className="p-4 text-slate-300">{r[1]}</td>
+                    <td className="p-4 text-slate-300">{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 text-sm text-slate-300 leading-relaxed max-w-3xl">
+            Check current reach costs in the <Link href="/benchmarks/meta-ads-cpm" className="text-lime underline-offset-2 hover:underline">Meta ads CPM benchmarks</Link>, see how we run <Link href="/b2b-lead-generation" className="text-lime underline-offset-2 hover:underline">B2B lead generation</Link> end to end, or compare an <Link href="/blog/facebook-ads-agency-vs-in-house-media-buyer" className="text-lime underline-offset-2 hover:underline">agency with an in-house media buyer</Link>.
+          </p>
         </div>
       </section>
 

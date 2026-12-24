@@ -13,24 +13,36 @@ import { DeepDive } from "@/components/sections/DeepDive";
 import { outsourcedClosersDeepDive } from "@/lib/deep-dive-content";
 
 export const metadata: Metadata = {
-  title: { absolute: "Outsourced Sales Closers: Commission-Based Closers" },
+  title: { absolute: "Outsourced Sales Closers for Hire: Commission-Based Team" },
   description:
-    "Hire vetted outsourced sales closers for $3K to $25K high-ticket offers. Commission-aligned sales talent, call audits, and consistent 25%+ close rates.",
+    "Outsourced sales closers for hire on $3K to $25K offers: vetted, paid 10% to 15% commission on cash collected, every call audited. Request your closers.",
   alternates: {
     canonical: `${site.url}/outsourced-sales-closers`,
   },
   openGraph: {
     images: [defaultOgImage],
-    title: "Outsourced Sales Closers: Commission-Based Closers",
+    title: "Outsourced Sales Closers for Hire: Commission-Based Team",
     description:
-      "Hire vetted outsourced sales closers for $3K to $25K high-ticket offers. Commission-aligned sales talent, call audits, and consistent 25%+ close rates.",
+      "Outsourced sales closers for hire on $3K to $25K offers: vetted, paid 10% to 15% commission on cash collected, every call audited. Request your closers.",
     url: `${site.url}/outsourced-sales-closers`,
     siteName: site.name,
     type: "website",
   },
 };
 
+const hireOptions = [
+  ["Who finds and vets the closer", "You", "You, through a marketplace or job board", "We do, in 3 stages"],
+  ["Pay", "Salary plus commission", "Commission only", "10% to 15% of cash collected; optional ramp retainer in the first 30 days"],
+  ["Call quality control", "Your own sales manager", "Usually none", "Every recording audited weekly against a 12-point framework"],
+  ["Works with your setters and CRM", "Yes, once you build it", "Varies by closer", "Yes, closers work inside your CRM with the setting team"],
+  ["Time to first calls", "Depends on hiring and training", "Depends on the closer", "About 14 days of onboarding"],
+];
+
 const faqs = [
+  {
+    q: "How do I hire sales closers?",
+    a: "There are three routes: hire an in-house closer on salary, find a commission-only freelancer through a marketplace, or use an outsourced closing team. With QualifiedLeadsX you book a strategy call, we match vetted closers to your offer, and they start taking booked calls after about 14 days of onboarding, paid 10% to 15% of cash collected.",
+  },
   {
     q: "How do your outsourced closers compare to marketplace networks like Closer Nation?",
     a: "Unlike open sales placement networks (such as Closer Nation or freelance talent boards) that simply match unvetted closers with minimal oversight, QualifiedLeadsX integrates vetted sales closers directly into your end-to-end client acquisition system. Closers are embedded into your CRM, synchronized with sub-5-minute appointment setters, and audited weekly against our 12-point high-ticket closing rubric to maintain consistent 25%+ close rates.",
@@ -110,7 +122,7 @@ export default function OutsourcedSalesClosersPage() {
               Commission-Aligned High-Ticket Sales Talent
             </span>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-paper mt-3 mb-6">
-              Outsourced Sales Closers
+              Outsourced Sales Closers for Hire
             </h1>
 
             {/* AEO Direct Answer */}
@@ -183,6 +195,41 @@ export default function OutsourcedSalesClosersPage() {
                 </ul>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* Ways to hire a closer */}
+        <section className="py-16 border-b border-line">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6">
+            <h2 className="text-2xl sm:text-3xl font-bold text-paper mb-4">Three Ways to Hire Sales Closers</h2>
+            <p className="text-slate-300 leading-relaxed max-w-3xl">
+              Sales closers for hire come in three forms. The right one depends on how much sales management you want to do yourself.
+            </p>
+            <div className="mt-6 overflow-x-auto border border-line rounded-xl">
+              <table className="w-full min-w-[640px] text-left text-sm">
+                <thead className="bg-paper/5 text-paper border-b border-line">
+                  <tr>
+                    <th scope="col" className="p-4 font-semibold">&nbsp;</th>
+                    <th scope="col" className="p-4 font-semibold">In-house closer</th>
+                    <th scope="col" className="p-4 font-semibold">Commission-only freelancer</th>
+                    <th scope="col" className="p-4 font-semibold text-lime">QualifiedLeadsX closing team</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {hireOptions.map((r) => (
+                    <tr key={r[0]}>
+                      <th scope="row" className="p-4 font-medium text-paper">{r[0]}</th>
+                      <td className="p-4 text-slate-300">{r[1]}</td>
+                      <td className="p-4 text-slate-300">{r[2]}</td>
+                      <td className="p-4 text-paper">{r[3]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-6 text-sm text-slate-300 leading-relaxed max-w-3xl">
+              See what close rates to expect by offer price in the <Link href="/benchmarks/close-rate" className="text-lime underline-offset-2 hover:underline">close rate benchmarks</Link>, and how closers are paid in our guide to the <Link href="/blog/b2b-sales-closer-job-description" className="text-lime underline-offset-2 hover:underline">sales closer role</Link>.
+            </p>
           </div>
         </section>
 

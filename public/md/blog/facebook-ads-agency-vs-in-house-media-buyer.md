@@ -9,7 +9,7 @@ Agency: $2,000 to $7,500 a month. In-house media buyer: $90,000 to $150,000 a ye
 QLX
 QualifiedLeadsX™ Research Team
 Paid Media Strategy & Team Architecture
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 16, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 24, 2026
 [Back to all guides](https://www.qualifiedleadsx.com/blog)
 Paid Advertising Blueprint
 Quick answer
@@ -30,6 +30,13 @@ A competent Meta media buyer with high-ticket [funnel](https://www.qualifiedlead
 That hire also needs management. Someone has to set strategy, review creative, approve budgets and judge whether performance is good or bad, which means either you or a senior marketer spends several hours per week on oversight.
 A specialized Facebook ads agency charges $2,000 to $7,500 per month for management, typically bundling creative production, funnel optimization and reporting. Ad spend is paid directly to Meta from your own account in either model, so it is not a differentiator.
 On raw fees, the agency is cheaper until monthly ad spend passes roughly $50,000, where percentage-of-spend agency pricing starts to approach the cost of a full-time hire.
+Facebook ads agency vs in-house media buyer at a glance | | | Facebook ads agency | In-house media buyer
+| Cost | $2,000 to $7,500 a month | $90,000 to $150,000 a year, fully loaded
+| Time to launch | 3 to 4 weeks | 4 to 5 months to a fully working function
+| New creatives per month | 40 to 100+ from a production system | Usually 5 to 15
+| Learning | Patterns from many accounts | One account only
+| Main risk | Lock-in if the agency owns your assets | One person: knowledge leaves when they do
+| Best fit | Under about $50,000 a month in ad spend | $50,000 to $150,000+ a month, or several offers
 $90K to $150K
 Fully loaded annual cost of a senior in-house Meta media buyer in the US, before creative production
 

@@ -1711,7 +1711,7 @@ export const blogPosts: BlogPost[] = [
     title: "Facebook Ads Agency vs Hiring an In-House Media Buyer: Which Costs Less?",
     description: "Agency: $2,000 to $7,500 a month. In-house media buyer: $90,000 to $150,000 a year fully loaded. Compare cost, creative output and speed at your ad spend.",
     publishedAt: "2026-10-27",
-    updatedAt: "2026-11-16",
+    updatedAt: "2026-12-24",
     readTime: "10 min read",
     coverImage: "/images2/showreel/shot_04_stat_cards.webp",
     author: {
@@ -1760,6 +1760,18 @@ export const blogPosts: BlogPost[] = [
           keyMetricOrQuote: {
             metric: "$90K to $150K",
             label: "Fully loaded annual cost of a senior in-house Meta media buyer in the US, before creative production",
+          },
+          table: {
+            caption: "Facebook ads agency vs in-house media buyer at a glance",
+            headers: ["", "Facebook ads agency", "In-house media buyer"],
+            rows: [
+              ["Cost", "$2,000 to $7,500 a month", "$90,000 to $150,000 a year, fully loaded"],
+              ["Time to launch", "3 to 4 weeks", "4 to 5 months to a fully working function"],
+              ["New creatives per month", "40 to 100+ from a production system", "Usually 5 to 15"],
+              ["Learning", "Patterns from many accounts", "One account only"],
+              ["Main risk", "Lock-in if the agency owns your assets", "One person: knowledge leaves when they do"],
+              ["Best fit", "Under about $50,000 a month in ad spend", "$50,000 to $150,000+ a month, or several offers"],
+            ],
           },
         },
         {

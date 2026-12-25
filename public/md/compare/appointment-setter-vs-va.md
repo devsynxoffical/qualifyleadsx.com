@@ -16,7 +16,25 @@ Quick answer An **appointment setter is a specialized sales professional** train
 | Skillset Focus | Objection handling, consultative triage, emotional tone | Data entry, inbox sorting, calendar scheduling
 | Compensation Model | Base hourly + performance commission per qualified call | Fixed flat hourly rate ($5 to $12/hr)
 | Show-Up Rate Impact | High (pre-frames calls, audits applications, sends voice notes) | Low to neutral (sends generic calendar link only)
+| Opt-ins Booked Into Qualified Calls | 8% to 15% | 2% to 4%
 | Conversation Handling | 2-way dynamic messaging (phone, WhatsApp, IG DMs) | Static script copy-paste with minimal objection triage
+
+## When a Virtual Assistant Appointment Setter Works
+
+A virtual assistant appointment setter is a remote assistant who books calls as one of several tasks. Whether that is enough depends on how much selling happens before the booking.
+
+### A VA is enough when
+
+- The offer is simple and booking is mostly scheduling.
+- Leads arrive already qualified by a form or survey.
+- Nobody needs to handle price or timing objections in chat.
+
+### Hire a trained setter when
+
+- Leads must be qualified on budget, authority and timeline.
+- Prospects hesitate on price or timing before they book.
+- Show rate matters: setters pre-frame the call and follow up by voice note.
+See how setters are paid in our guide to [appointment setter compensation models](https://www.qualifiedleadsx.com/blog/appointment-setter-compensation-models), check the [show rate benchmarks](https://www.qualifiedleadsx.com/benchmarks/show-rate), or hand the closing side to [outsourced sales closers](https://www.qualifiedleadsx.com/outsourced-sales-closers).
 Virtual appointment setters
 
 ## What is a virtual appointment setter?
@@ -125,6 +143,10 @@ Signed & sealed
 Guarantee
 
 ## Frequently Asked Questions
+
+### What is a virtual assistant appointment setter?
+
+A virtual assistant appointment setter is a remote assistant who books sales calls alongside admin work such as inbox and calendar management. It suits simple offers where booking is mostly scheduling. When leads need qualifying on budget, authority and timeline, a trained appointment setter books 8% to 15% of opt-ins against 2% to 4% for a generalist VA.
 
 ### Why does hiring a cheap VA to set appointments usually fail?
 

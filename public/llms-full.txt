@@ -11,7 +11,7 @@
 - Contact: hello@qualifiedleadsx.com, WhatsApp +91 96256 95456
 - Profiles: https://clutch.co/profile/qualifiedleadsx · https://www.crunchbase.com/organization/qualifiedleadsx · https://www.trustpilot.com/review/qualifiedleadsx.com
 - Short index: https://www.qualifiedleadsx.com/llms.txt
-- Generated: 2026-12-24 from the live site's server-rendered pages.
+- Generated: 2026-12-25 from the live site's server-rendered pages.
 
 
 ---
@@ -2033,6 +2033,16 @@ Where we work
 
 ## Appointment setting for US, UK, Canadian and Australian businesses
 We work fully remotely for clients in the United States, United Kingdom, Canada and Australia. Calls are booked into your calendar in your own time zone, and automated follow-up runs around the clock.
+
+## B2B Appointment Setting Quote: What Sets the Price
+There is no public price list, because every engagement is quoted on four things. Bring these to a free strategy call and you get a quote for your offer.
+| | What we ask | Why it changes the quote
+| Your niche | Who the buyers are and how hard they are to reach decides the cost of each conversation.
+| Monthly ad budget | The budget sets how many leads come in, and so how many need contacting and booking.
+| Funnel scope | Setting on an existing funnel is a smaller job than building the funnel as well.
+| Number of offers | Each offer needs its own scripts, qualification questions and calendar.
+For scale: published campaigns have booked appointments from $4.81 to $45 each. Work out what a booked call is worth to you with the cost per booked call calculator , or compare pay per lead with pay per appointment first.
+Get Your Quote on a Free Call
 Appointment setting: direct answers
 
 ## What does an appointment setting service do?
@@ -6307,7 +6317,22 @@ Explore Appointment Setting Systems Speed-to-Lead Workflows →
 | Skillset Focus | Objection handling, consultative triage, emotional tone | Data entry, inbox sorting, calendar scheduling
 | Compensation Model | Base hourly + performance commission per qualified call | Fixed flat hourly rate ($5 to $12/hr)
 | Show-Up Rate Impact | High (pre-frames calls, audits applications, sends voice notes) | Low to neutral (sends generic calendar link only)
+| Opt-ins Booked Into Qualified Calls | 8% to 15% | 2% to 4%
 | Conversation Handling | 2-way dynamic messaging (phone, WhatsApp, IG DMs) | Static script copy-paste with minimal objection triage
+
+## When a Virtual Assistant Appointment Setter Works
+A virtual assistant appointment setter is a remote assistant who books calls as one of several tasks. Whether that is enough depends on how much selling happens before the booking.
+
+### A VA is enough when
+- The offer is simple and booking is mostly scheduling.
+- Leads arrive already qualified by a form or survey.
+- Nobody needs to handle price or timing objections in chat.
+
+### Hire a trained setter when
+- Leads must be qualified on budget, authority and timeline.
+- Prospects hesitate on price or timing before they book.
+- Show rate matters: setters pre-frame the call and follow up by voice note.
+See how setters are paid in our guide to appointment setter compensation models , check the show rate benchmarks , or hand the closing side to outsourced sales closers .
 Virtual appointment setters
 
 ## What is a virtual appointment setter?
@@ -6400,6 +6425,9 @@ Signed & sealed
 Guarantee
 
 ## Frequently Asked Questions
+
+### What is a virtual assistant appointment setter?
+A virtual assistant appointment setter is a remote assistant who books sales calls alongside admin work such as inbox and calendar management. It suits simple offers where booking is mostly scheduling. When leads need qualifying on budget, authority and timeline, a trained appointment setter books 8% to 15% of opt-ins against 2% to 4% for a generalist VA.
 
 ### Why does hiring a cheap VA to set appointments usually fail?
 Virtual assistants are administrative generalists, not sales professionals. When an inbound prospect raises hesitation around pricing or timing, a VA copies and pastes standard responses, causing warm buyers to ghost. Dedicated setters understand psychological pacing and consultative triage.

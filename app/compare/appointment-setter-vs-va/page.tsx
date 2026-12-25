@@ -51,6 +51,11 @@ const comparisonTable = [
     va: "Low to neutral (sends generic calendar link only)",
   },
   {
+    feature: "Opt-ins Booked Into Qualified Calls",
+    setter: "8% to 15%",
+    va: "2% to 4%",
+  },
+  {
     feature: "Conversation Handling",
     setter: "2-way dynamic messaging (phone, WhatsApp, IG DMs)",
     va: "Static script copy-paste with minimal objection triage",
@@ -58,6 +63,10 @@ const comparisonTable = [
 ];
 
 const faqs = [
+  {
+    q: "What is a virtual assistant appointment setter?",
+    a: "A virtual assistant appointment setter is a remote assistant who books sales calls alongside admin work such as inbox and calendar management. It suits simple offers where booking is mostly scheduling. When leads need qualifying on budget, authority and timeline, a trained appointment setter books 8% to 15% of opt-ins against 2% to 4% for a generalist VA.",
+  },
   {
     q: "Why does hiring a cheap VA to set appointments usually fail?",
     a: "Virtual assistants are administrative generalists, not sales professionals. When an inbound prospect raises hesitation around pricing or timing, a VA copies and pastes standard responses, causing warm buyers to ghost. Dedicated setters understand psychological pacing and consultative triage.",
@@ -198,6 +207,37 @@ export default function AppointmentSetterVsVaPage() {
                 </tbody>
               </table>
             </div>
+          </div>
+        </section>
+
+        {/* Virtual assistant appointment setter: when it works */}
+        <section className="py-16 border-b border-line">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6">
+            <h2 className="text-2xl sm:text-3xl font-bold text-paper mb-4">When a Virtual Assistant Appointment Setter Works</h2>
+            <p className="text-slate-300 leading-relaxed max-w-3xl">
+              A virtual assistant appointment setter is a remote assistant who books calls as one of several tasks. Whether that is enough depends on how much selling happens before the booking.
+            </p>
+            <div className="mt-6 grid md:grid-cols-2 gap-6">
+              <div className="border border-line rounded-xl p-6 bg-paper/[0.02]">
+                <h3 className="text-paper font-semibold mb-3">A VA is enough when</h3>
+                <ul className="space-y-2 text-sm text-slate-300 list-disc pl-5">
+                  <li>The offer is simple and booking is mostly scheduling.</li>
+                  <li>Leads arrive already qualified by a form or survey.</li>
+                  <li>Nobody needs to handle price or timing objections in chat.</li>
+                </ul>
+              </div>
+              <div className="border border-lime/30 rounded-xl p-6 bg-lime/[0.04]">
+                <h3 className="text-paper font-semibold mb-3">Hire a trained setter when</h3>
+                <ul className="space-y-2 text-sm text-slate-300 list-disc pl-5">
+                  <li>Leads must be qualified on budget, authority and timeline.</li>
+                  <li>Prospects hesitate on price or timing before they book.</li>
+                  <li>Show rate matters: setters pre-frame the call and follow up by voice note.</li>
+                </ul>
+              </div>
+            </div>
+            <p className="mt-6 text-sm text-slate-300 leading-relaxed max-w-3xl">
+              See how setters are paid in our guide to <Link href="/blog/appointment-setter-compensation-models" className="text-lime underline-offset-2 hover:underline">appointment setter compensation models</Link>, check the <Link href="/benchmarks/show-rate" className="text-lime underline-offset-2 hover:underline">show rate benchmarks</Link>, or hand the closing side to <Link href="/outsourced-sales-closers" className="text-lime underline-offset-2 hover:underline">outsourced sales closers</Link>.
+            </p>
           </div>
         </section>
 

@@ -211,6 +211,17 @@ Where we work
 ## Appointment setting for US, UK, Canadian and Australian businesses
 
 We work fully remotely for clients in the United States, United Kingdom, Canada and Australia. Calls are booked into your calendar in your own time zone, and automated follow-up runs around the clock.
+
+## B2B Appointment Setting Quote: What Sets the Price
+
+There is no public price list, because every engagement is quoted on four things. Bring these to a free strategy call and you get a quote for your offer.
+| | What we ask | Why it changes the quote
+| Your niche | Who the buyers are and how hard they are to reach decides the cost of each conversation.
+| Monthly ad budget | The budget sets how many leads come in, and so how many need contacting and booking.
+| Funnel scope | Setting on an existing funnel is a smaller job than building the funnel as well.
+| Number of offers | Each offer needs its own scripts, qualification questions and calendar.
+For scale: published campaigns have booked appointments from $4.81 to $45 each. Work out what a booked call is worth to you with the [cost per booked call calculator](https://www.qualifiedleadsx.com/tools/cost-per-booked-call-calculator), or compare [pay per lead with pay per appointment](https://www.qualifiedleadsx.com/compare/pay-per-lead-vs-pay-per-appointment) first.
+[Get Your Quote on a Free Call](https://www.qualifiedleadsx.com/book-your-call#book)
 Appointment setting: direct answers
 
 ## What does an appointment setting service do?

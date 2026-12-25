@@ -126,6 +126,13 @@ const appointmentFaqs = [
   },
 ];
 
+const quoteInputs = [
+  ["Your niche", "Who the buyers are and how hard they are to reach decides the cost of each conversation."],
+  ["Monthly ad budget", "The budget sets how many leads come in, and so how many need contacting and booking."],
+  ["Funnel scope", "Setting on an existing funnel is a smaller job than building the funnel as well."],
+  ["Number of offers", "Each offer needs its own scripts, qualification questions and calendar."],
+];
+
 export default function AppointmentSettingPage() {
   const serviceSchema = {
     "@context": "https://schema.org",
@@ -766,6 +773,40 @@ export default function AppointmentSettingPage() {
       </section>
 
       <DeepDive content={appointmentSettingDeepDive} />
+
+      {/* Quote section (facts from the FAQ on this page) */}
+      <section id="quote" className="py-16 sm:py-20 bg-ink border-t border-line scroll-mt-24">
+        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl sm:text-4xl font-bold font-heading text-white tracking-tight">B2B Appointment Setting Quote: What Sets the Price</h2>
+          <p className="mt-4 text-slate-300 leading-relaxed max-w-3xl">
+            There is no public price list, because every engagement is quoted on four things. Bring these to a free strategy call and you get a quote for your offer.
+          </p>
+          <div className="mt-8 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full text-left text-sm">
+              <thead className="bg-panel text-white border-b border-line">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">What we ask</th>
+                  <th scope="col" className="p-4 font-semibold text-lime">Why it changes the quote</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {quoteInputs.map((r) => (
+                  <tr key={r[0]}>
+                    <th scope="row" className="p-4 font-medium text-white">{r[0]}</th>
+                    <td className="p-4 text-slate-300">{r[1]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 text-slate-300 leading-relaxed max-w-3xl">
+            For scale: published campaigns have booked appointments from $4.81 to $45 each. Work out what a booked call is worth to you with the <Link href="/tools/cost-per-booked-call-calculator" className="text-lime hover:underline">cost per booked call calculator</Link>, or compare <Link href="/compare/pay-per-lead-vs-pay-per-appointment" className="text-lime hover:underline">pay per lead with pay per appointment</Link> first.
+          </p>
+          <div className="mt-8">
+            <Button href={site.bookCallUrl} variant="primary" size="lg">Get Your Quote on a Free Call</Button>
+          </div>
+        </div>
+      </section>
 
       <AnswerSection content={answerContent["/appointment-setting"]} />
       {/* FAQ Section */}

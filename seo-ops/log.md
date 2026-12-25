@@ -37,3 +37,5 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-24 (evening) | /blog/how-much-does-a-lead-generation-agency-cost | Title "Lead Generation Cost: What Agencies Charge in 2026", description with price ranges, cost table, updated date | lead generation cost | 12.9 (7 days) |
 | 2026-12-24 (evening) | /b2b-lead-generation | Cleanup: en dash removed from description (149 characters) | qualified b2b leads | 35.1 (7 days) |
 | 2026-12-24 (evening) | /lead-generation-agency | Cleanup: en dash removed from description (152); title trimmed from 61 to 58 characters | customer acquisition agency | 51.9 (7 days) |
+| 2026-12-25 (morning) | /appointment-setting | New section "B2B Appointment Setting Quote: What Sets the Price" (#quote) with table, call button, 2 links | appointment setting services (query: b2b appointment setting quote) | 7.6 for the query (28 days) |
+| 2026-12-25 (morning) | /compare/appointment-setter-vs-va | New section "When a Virtual Assistant Appointment Setter Works", 1 table row, 1 FAQ, 3 links | appointment setter vs virtual assistant | 18.5 (7 days) |

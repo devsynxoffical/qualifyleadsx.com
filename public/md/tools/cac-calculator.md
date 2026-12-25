@@ -26,6 +26,16 @@ Total Monthly Gross Revenue: $ 36,000
 Estimated Front-End ROAS: 7.20 x
 Net Front-End Cash Profit: $ 28,500
 [Audit My Acquisition System](https://www.qualifiedleadsx.com/book-your-call#book) [View 2026 High-Ticket Benchmarks →](https://www.qualifiedleadsx.com/benchmarks)
+
+## CAC formulas at a glance
+
+The examples use one month with $5,000 in ad spend, $500 in tools, $2,000 in team costs, 200 leads and 8 new clients.
+| | Metric | Formula | Example
+| Media CAC | Ad spend ÷ new clients | $5,000 ÷ 8 = $625
+| Blended CAC | All acquisition costs ÷ new clients | $7,500 ÷ 8 = $938
+| Cost per lead | Ad spend ÷ leads | $5,000 ÷ 200 = $25
+| Lead conversion rate | New clients ÷ leads × 100 | 8 ÷ 200 = 4%
+Check the lead side with the [cost per lead calculator](https://www.qualifiedleadsx.com/tools/cost-per-lead-calculator) and the [lead conversion rate calculator](https://www.qualifiedleadsx.com/tools/lead-conversion-rate-calculator), then compare CAC with client value in the [LTV to CAC calculator](https://www.qualifiedleadsx.com/tools/ltv-cac-calculator).
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Edgar 2:04
 0 1 / 0 3

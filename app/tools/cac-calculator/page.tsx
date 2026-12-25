@@ -302,6 +302,43 @@ export default function CacCalculatorPage() {
         </div>
       </section>
 
+      <section className="py-16 border-t border-line">
+        <div className="container-x max-w-4xl">
+          <h2 className="text-3xl font-bold text-fog">CAC formulas at a glance</h2>
+          <p className="mt-4 text-slate-300 leading-relaxed">
+            The examples use one month with $5,000 in ad spend, $500 in tools, $2,000 in team costs, 200 leads and 8 new clients.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full text-left text-sm">
+              <thead className="bg-panel text-fog border-b border-line">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">Metric</th>
+                  <th scope="col" className="p-4 font-semibold text-lime">Formula</th>
+                  <th scope="col" className="p-4 font-semibold">Example</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {[
+                  ["Media CAC", "Ad spend ÷ new clients", "$5,000 ÷ 8 = $625"],
+                  ["Blended CAC", "All acquisition costs ÷ new clients", "$7,500 ÷ 8 = $938"],
+                  ["Cost per lead", "Ad spend ÷ leads", "$5,000 ÷ 200 = $25"],
+                  ["Lead conversion rate", "New clients ÷ leads × 100", "8 ÷ 200 = 4%"],
+                ].map((r) => (
+                  <tr key={r[0]}>
+                    <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                    <td className="p-4 font-mono text-lime">{r[1]}</td>
+                    <td className="p-4 font-mono text-slate-300">{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 text-sm text-slate-300 leading-relaxed">
+            Check the lead side with the <Link href="/tools/cost-per-lead-calculator" className="text-lime underline">cost per lead calculator</Link> and the <Link href="/tools/lead-conversion-rate-calculator" className="text-lime underline">lead conversion rate calculator</Link>, then compare CAC with client value in the <Link href="/tools/ltv-cac-calculator" className="text-lime underline">LTV to CAC calculator</Link>.
+          </p>
+        </div>
+      </section>
+
       <ProofStack variant="compact" />
 
       <AnswerSection content={answerContent["/tools/cac-calculator"]} />

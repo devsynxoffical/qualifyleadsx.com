@@ -210,6 +210,39 @@ export default function LeadConversionRateCalculatorPage() {
           </div>
 
           <div>
+            <h2 className="text-2xl font-bold text-fog sm:text-3xl">Lead conversion rate formula for each stage</h2>
+            <p className="mt-4">A worked example with 400 leads, 60 calls booked, 45 calls held and 12 clients won in one month:</p>
+            <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+              <table className="w-full text-left text-sm">
+                <thead className="border-b border-line bg-panel text-fog">
+                  <tr>
+                    <th scope="col" className="p-4 font-semibold">Rate</th>
+                    <th scope="col" className="p-4 font-semibold text-lime">Formula</th>
+                    <th scope="col" className="p-4 font-semibold">Example</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {[
+                    ["Booking rate", "Calls booked ÷ leads × 100", "60 ÷ 400 = 15%"],
+                    ["Show rate", "Calls held ÷ calls booked × 100", "45 ÷ 60 = 75%"],
+                    ["Close rate", "Clients won ÷ calls held × 100", "12 ÷ 45 = 26.7%"],
+                    ["Lead conversion rate", "Clients won ÷ leads × 100", "12 ÷ 400 = 3%"],
+                  ].map((r) => (
+                    <tr key={r[0]}>
+                      <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                      <td className="p-4 font-mono text-lime">{r[1]}</td>
+                      <td className="p-4 font-mono text-slate-300">{r[2]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-4">
+              The three stage rates multiply back to the overall rate: 15% × 75% × 26.7% = 3%. To see what each lead costs you, use the <Link href="/tools/cost-per-lead-calculator" className="text-lime underline underline-offset-2">cost per lead calculator</Link>, and compare your figure with the <Link href="/benchmarks/cost-per-lead-by-industry" className="text-lime underline underline-offset-2">cost per lead by industry</Link>.
+            </p>
+          </div>
+
+          <div>
             <h2 className="text-2xl font-bold text-fog sm:text-3xl">Which benchmarks does it compare against?</h2>
             <p className="mt-4">
               Only figures published on this site: a 58.2% cross-industry show rate with email-only confirmations (<Link href="/benchmarks/show-rate" className="text-lime underline underline-offset-2">show rate benchmarks</Link>) and a 24% to 31% close rate on setter-qualified calls for $5,000 to $10,000 offers (<Link href="/benchmarks/close-rate" className="text-lime underline underline-offset-2">close rate benchmarks</Link>). There is no reliable public benchmark for lead-to-booking rate, because it depends so much on lead source and qualification.

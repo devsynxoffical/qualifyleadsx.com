@@ -40,6 +40,7 @@ export const coreServices: Link[] = [
 export const tools: Link[] = [
   { href: "/tools/cac-calculator", label: "B2B CAC benchmarks calculator" },
   { href: "/tools/cost-per-booked-call-calculator", label: "Cost per booked call calculator" },
+  { href: "/tools/cost-per-lead-calculator", label: "Cost per lead calculator" },
   { href: "/tools/ltv-cac-calculator", label: "LTV to CAC calculator" },
   { href: "/tools/roas-calculator", label: "ROAS & break-even calculator" },
   { href: "/tools/meta-ads-budget-calculator", label: "Meta ads budget calculator" },
@@ -57,6 +58,24 @@ export const benchmarks: Link[] = [
   { href: "/benchmarks/meta-ads-cpm", label: "Meta ads CPM benchmarks" },
   { href: "/benchmarks/close-rate", label: "Close rate benchmarks" },
   { href: "/benchmarks/show-rate", label: "Show rate benchmarks" },
+];
+
+/** Comparison pages and lead-type pages (25 Dec 2026: these had few links in from service pages). */
+export const comparisons: Link[] = [
+  { href: "/compare/exclusive-vs-shared-leads", label: "Exclusive vs shared leads" },
+  { href: "/compare/pay-per-lead-vs-pay-per-appointment", label: "Pay per lead vs pay per appointment" },
+  { href: "/compare/appointment-setter-vs-va", label: "Appointment setter vs virtual assistant" },
+  { href: "/compare/done-for-you-vs-done-with-you-lead-generation", label: "Done for you vs done with you lead generation" },
+];
+
+export const leadTypes: Link[] = [
+  { href: "/motivated-seller-leads", label: "Motivated seller leads" },
+  { href: "/mca-leads", label: "MCA leads" },
+  { href: "/life-insurance-leads", label: "Life insurance leads" },
+  { href: "/final-expense-leads", label: "Final expense leads" },
+  { href: "/mortgage-leads", label: "Mortgage leads" },
+  { href: "/real-estate-leads", label: "Real estate leads for agents" },
+  { href: "/hvac-leads", label: "HVAC leads" },
 ];
 
 /** Services that sit closest to each service (for "related services"). */
@@ -256,6 +275,8 @@ function serviceGroups(path: string): Group[] | null {
     { title: "Industries we serve", links: industriesForService(path) },
     { title: "Free tools", links: toolPicks.map((h) => tools.find((t) => t.href === h)!).filter(Boolean) },
     { title: "Guides", links: guides(guidesFor[path] ?? defaultGuides) },
+    { title: "Leads by type", links: leadTypes },
+    { title: "Comparisons", links: comparisons },
   ];
 }
 
@@ -322,7 +343,8 @@ function compareGroups(path: string): Group[] | null {
   if (!path.startsWith("/compare/") && !path.startsWith("/mastermind")) return null;
   return [
     { title: "Services", links: coreServices.slice(0, 6) },
-    { title: "Free tools", links: [tools[0], tools[3]] },
+    ...(path.startsWith("/compare/") ? [{ title: "Other comparisons", links: comparisons }, { title: "Leads by type", links: leadTypes }] : []),
+    { title: "Free tools", links: [tools[0], tools.find((t) => t.href === "/tools/roas-calculator")!] },
     { title: "Guides", links: guides(guidesFor["/mastermind"] ?? defaultGuides) },
   ];
 }

@@ -37,6 +37,16 @@ The overall rate is clients won ÷ leads × 100. The calculator splits it into t
 - Lead to client rate = booking rate × show rate × close rate
 The overall figure is also called the **lead to customer conversion rate** (or lead-to-client rate). Example: 400 leads that become 12 customers give a lead to customer conversion rate of 12 ÷ 400 × 100 = 3%. For a published example of every stage, see the [HVAC funnel](https://www.qualifiedleadsx.com/hvac-leads): 140 booked appointments, 74 connected calls, 49 offers and 12 installs.
 
+## Lead conversion rate formula for each stage
+
+A worked example with 400 leads, 60 calls booked, 45 calls held and 12 clients won in one month:
+| | Rate | Formula | Example
+| Booking rate | Calls booked ÷ leads × 100 | 60 ÷ 400 = 15%
+| Show rate | Calls held ÷ calls booked × 100 | 45 ÷ 60 = 75%
+| Close rate | Clients won ÷ calls held × 100 | 12 ÷ 45 = 26.7%
+| Lead conversion rate | Clients won ÷ leads × 100 | 12 ÷ 400 = 3%
+The three stage rates multiply back to the overall rate: 15% × 75% × 26.7% = 3%. To see what each lead costs you, use the [cost per lead calculator](https://www.qualifiedleadsx.com/tools/cost-per-lead-calculator), and compare your figure with the [cost per lead by industry](https://www.qualifiedleadsx.com/benchmarks/cost-per-lead-by-industry).
+
 ## Which benchmarks does it compare against?
 
 Only figures published on this site: a 58.2% cross-industry show rate with email-only confirmations ( [show rate benchmarks](https://www.qualifiedleadsx.com/benchmarks/show-rate) ) and a 24% to 31% close rate on setter-qualified calls for $5,000 to $10,000 offers ( [close rate benchmarks](https://www.qualifiedleadsx.com/benchmarks/close-rate) ). There is no reliable public benchmark for lead-to-booking rate, because it depends so much on lead source and qualification.

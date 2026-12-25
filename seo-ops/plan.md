@@ -216,3 +216,32 @@ One main keyword per page. These pairs compete for the same query today.
 - Suggested 301s: none yet. They will be listed here as soon as the "Not found (404)" export is in seo-ops/data/. No redirect is added without approval.
 - Sections 3 and 4 (noindex and merge lists): still waiting for approval. Nothing in them has been applied.
 - Open point for section 4: /for/real-estate-investors and /motivated-seller-leads both target "buy motivated seller leads". Today's work on the investors page followed the owner's instruction; the one keyword per page rule still needs a decision on which page keeps the term.
+
+## Drop analysis, 25 Dec 2026
+
+Compared 27 Nov to 9 Dec with 18 to 24 Dec (Search Console).
+
+| Page | Before | Now |
+|---|---|---|
+| /benchmarks/close-rate | 5.1 (266 impressions, 3 clicks) | 15.4 |
+| /benchmarks/cost-per-lead-by-industry | 14.6 (215, 3 clicks) | 41.2 |
+| /vsl-funnels | 14.9 (77, 2 clicks) | 36.5 |
+| /outsourced-sales-closers | 21.4 (51, 3 clicks) | 43.4 |
+| /benchmarks | 20.0 (135) | 59.2 |
+| /benchmarks/show-rate | 7.8 (77) | 18.2 |
+| /tools/lead-conversion-rate-calculator | 20.8 (439) | 37.2 |
+| /tools/cac-calculator | 27.9 (194) | 44.0 |
+| /tools/ad-frequency-calculator | 15.3 (160) | 25.1 |
+| /compare/appointment-setter-vs-va | 11.2 (125) | 18.5 |
+| /appointment-setting | 34.3 (308) | 63.9 |
+| /lead-generation-agency | 37.0 (151) | 48.0 |
+
+Findings:
+- Clicks: 22 in 4 to 9 Dec (6 days), then 6 a week from 11 Dec.
+- All 10 dropped URLs inspected are "Submitted and indexed" with the right canonical. No technical fault.
+- Their titles were not changed on 9 Dec (only /benchmarks/show-rate was), so the title rewrites are not the cause.
+- The drop began on 9 to 10 Dec. On 7 Dec the site added country, city and expert pages; on 11 Dec 30 more location pages; on 21 Dec 132 case study pages were opened to Google. These pages share 61% to 82% of their text. The pages that fell are the site's best original pages, which is the pattern of a sitewide quality reassessment. This is the most likely cause; it cannot be proven from Search Console alone.
+- Several pages have not been crawled since 20 Nov to 2 Dec (/for/insurance-agencies, /mca-leads, /tools/cost-per-lead-calculator).
+- /mca-leads, /life-insurance-leads, /compare/exclusive-vs-shared-leads and /tools/cost-per-lead-calculator had very few in-content links. Fixed on 25 Dec.
+
+What would most likely recover the rankings: section 3 of this plan (noindex for the thin case study and location pages). It still needs the owner's yes.

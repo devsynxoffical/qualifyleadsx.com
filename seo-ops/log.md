@@ -46,3 +46,4 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-25 (evening) | /compare/exclusive-vs-shared-leads | Description rewritten (150 characters, call to action), new section "What counts as an exclusive lead?", FAQs "What is an exclusive lead?" and "What is exclusive lead marketing?", 4 links | exclusive vs shared leads | 21.2 (90 days, 11 impressions) |
 | 2026-12-25 (evening) | /tools/cost-per-lead-calculator | New section "Cost per lead formula, with examples" (table), 3 links | cost per lead calculator | 36.7 (90 days, 72 impressions) |
 | 2026-12-25 (evening) | IndexNow | 20 URLs submitted to Bing: 11 changed pages and 9 case studies (slice 47 to 56) | n/a | n/a |
+| 2026-12-25 (owner approval) | 119 case study pages and 35 location pages | Set to noindex, follow and removed from the sitemap (plan sections 3a and 3b). Sitemap now 169 URLs. Lists in lib/index-policy.ts | n/a | n/a |

@@ -245,3 +245,12 @@ Findings:
 - /mca-leads, /life-insurance-leads, /compare/exclusive-vs-shared-leads and /tools/cost-per-lead-calculator had very few in-content links. Fixed on 25 Dec.
 
 What would most likely recover the rankings: section 3 of this plan (noindex for the thin case study and location pages). It still needs the owner's yes.
+
+## Status of section 3, 25 Dec 2026
+
+- Approved by the owner on 25 Dec 2026 ("Noindex thin pages"): 3a (case study pages) and 3b (location pages). Shipped the same day.
+- 3a: 13 case studies stay indexed (12 hand-built breakdowns and `/case-studies/crm-client-1131-verified-leads-whatsapp-sync`). 119 are noindex, follow and out of the sitemap, including every legal and roofing case study and the hand-built `/case-studies/mva-personal-injury-leads-8810`.
+- 3b: the 20 "keep and rewrite" location pages stay indexed. 35 are noindex, follow and out of the sitemap.
+- The lists live in `lib/index-policy.ts`. To reopen a page after a rewrite, add its slug there.
+- Not approved and not shipped: 3c (blog category pages) and section 4 (merge list).
+- Next: rewrite the 20 indexed location pages one at a time (under 40% shared text, 600 or more unique words), then reopen noindexed pages as each is rewritten.

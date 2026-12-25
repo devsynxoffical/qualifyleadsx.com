@@ -1,3 +1,4 @@
+import { isCaseStudyIndexed, isLocationIndexed } from "@/lib/index-policy";
 import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { locationPages } from "@/lib/locations";
@@ -648,7 +649,8 @@ export function allSitemapEntries(): MetadataRoute.Sitemap {
     };
   });
 
-  const caseStudySlugs = caseStudyPages.map((p) => p.slug);
+  // Only case studies and location pages open to the index (lib/index-policy.ts).
+  const caseStudySlugs = caseStudyPages.map((p) => p.slug).filter(isCaseStudyIndexed);
 
   const caseStudyRoutes: MetadataRoute.Sitemap = caseStudySlugs.map((slug) => ({
     url: `${site.url}/case-studies/${slug}`,
@@ -671,7 +673,7 @@ export function allSitemapEntries(): MetadataRoute.Sitemap {
     return date ? { ...entry, lastModified: new Date(date) } : entry;
   };
 
-  const locationRoutes: MetadataRoute.Sitemap = locationPages.map((l) => ({
+  const locationRoutes: MetadataRoute.Sitemap = locationPages.filter((l) => isLocationIndexed(l.slug)).map((l) => ({
     url: `${site.url}/lead-generation-agency/${l.slug}`,
     // Date the location data files last changed (new pages and cross links, 11 Dec 2026).
     lastModified: new Date("2026-12-11"),

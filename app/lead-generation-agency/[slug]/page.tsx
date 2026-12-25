@@ -1,3 +1,4 @@
+import { isLocationIndexed } from "@/lib/index-policy";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -35,6 +36,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: l.description,
     keywords: l.keywords,
     alternates: { canonical: url },
+    // Index policy (lib/index-policy.ts): thin location pages are noindex, follow until rewritten.
+    ...(isLocationIndexed(l.slug) ? {} : { robots: { index: false, follow: true } }),
     openGraph: { images: [defaultOgImage], title: l.title, description: l.description, url, siteName: site.name, type: "website" },
     twitter: { card: "summary_large_image", title: l.title, description: l.description },
   };

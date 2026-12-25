@@ -1,3 +1,4 @@
+import { isCaseStudyIndexed } from "@/lib/index-policy";
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import Link from "next/link";
@@ -57,8 +58,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: page.title,
     description: page.description,
     alternates: { canonical },
-    // The 13 hand-built breakdowns are indexed and in the sitemap. The other pages are
-    // live and linked from the hub, and stay out of the index until the owner opens them.
+    // Index policy (lib/index-policy.ts): thin case studies are noindex, follow until rewritten.
+    ...(isCaseStudyIndexed(page.slug) ? {} : { robots: { index: false, follow: true } }),
     openGraph: {
       images: [defaultOgImage],
       title: page.title,

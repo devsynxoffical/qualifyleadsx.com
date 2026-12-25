@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/tools/cost-per-lead-calculator
 ---
 
 # Cost Per Lead Calculator with Cost per Client
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 25, 2026
 Quick answer
 
 ## How do you calculate cost per lead?

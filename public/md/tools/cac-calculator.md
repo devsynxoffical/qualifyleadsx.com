@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/tools/cac-calculator
 ---
 
 # CAC Calculator: Customer Acquisition Cost
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 15, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 25, 2026
 Calculate your true blended customer acquisition cost and evaluate front-end margins against verified industry benchmarks.
 Quick answer
 

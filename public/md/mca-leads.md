@@ -60,6 +60,16 @@ Compared
 | Freshness | Merchant asked minutes ago | Often aged or recycled
 | Exclusivity | Only you | Often sold to many brokers
 | Qualifying answers | Collected in the form | Varies by vendor
+Lead types
+
+## Types of MCA leads compared
+
+| | Type of MCA lead | What it is | Trade-off
+| Exclusive leads from your own campaign | Business owners who filled in your form after seeing ads run in your ad account | Fresh and yours alone; you fund the ads
+| Live transfers | A merchant on the phone, passed to your team by a call center | An immediate conversation; quality depends on the vendor's screening
+| Shared web leads | One inquiry sold to several brokers at the same time | Lower price per lead; a race to call first
+| Aged leads | Older inquiries resold at a discount | Cheapest per lead; many merchants have already been called or funded
+QualifiedLeadsX runs the first type only. For the general comparison, see [exclusive vs shared leads](https://www.qualifiedleadsx.com/compare/exclusive-vs-shared-leads), and work out what a funded deal costs you with the [cost per lead calculator](https://www.qualifiedleadsx.com/tools/cost-per-lead-calculator).
 
 ## MCA leads: FAQ
 
@@ -86,6 +96,14 @@ Both are possible. After the phone number is verified and the merchant is contac
 ### What does an MCA lead generation campaign include?
 
 An MCA lead generation campaign has five parts: ads aimed at business owners who need working capital, a qualifying form (monthly revenue, time in business, industry, amount needed and how soon), one-time-code phone verification, contact within minutes by call, SMS and WhatsApp, and a live handoff or booked call. It runs in your own ad account, so the leads are yours alone.
+
+### How much do MCA leads cost?
+
+We have not published an MCA campaign, so we do not quote an MCA cost per lead. In our closest published financial campaigns, verified leads cost $7.79 for final expense insurance, $14.58 for refinance and $23.97 for mortgage. Your own cost depends on the industries you fund, your market and how strict the qualifying questions are.
+
+### What are aged MCA leads?
+
+Aged MCA leads are older merchant inquiries that a vendor resells at a discount, often weeks or months after the business owner first asked about funding. They are the cheapest per lead, but many of those merchants have already been called by other brokers or funded elsewhere. Leads from your own campaign are contacted within minutes of the inquiry.
 
 ### How much does MCA lead generation cost?
 

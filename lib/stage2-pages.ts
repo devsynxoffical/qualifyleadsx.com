@@ -863,6 +863,21 @@ export const stage2Pages: Stage2Page[] = [
           items: [],
           table: { head: ["", "Your own campaign", "Bought MCA data"], rows: [["Freshness", "Merchant asked minutes ago", "Often aged or recycled"], ["Exclusivity", "Only you", "Often sold to many brokers"], ["Qualifying answers", "Collected in the form", "Varies by vendor"]] },
         },
+        {
+          eyebrow: "Lead types",
+          title: "Types of MCA leads compared",
+          items: [],
+          table: {
+            head: ["Type of MCA lead", "What it is", "Trade-off"],
+            rows: [
+              ["Exclusive leads from your own campaign", "Business owners who filled in your form after seeing ads run in your ad account", "Fresh and yours alone; you fund the ads"],
+              ["Live transfers", "A merchant on the phone, passed to your team by a call center", "An immediate conversation; quality depends on the vendor's screening"],
+              ["Shared web leads", "One inquiry sold to several brokers at the same time", "Lower price per lead; a race to call first"],
+              ["Aged leads", "Older inquiries resold at a discount", "Cheapest per lead; many merchants have already been called or funded"],
+            ],
+          },
+          note: "QualifiedLeadsX runs the first type only. For the general comparison, see [exclusive vs shared leads](/compare/exclusive-vs-shared-leads), and work out what a funded deal costs you with the [cost per lead calculator](/tools/cost-per-lead-calculator).",
+        },
       ],
       faqs: [
         { q: "What are MCA leads?", a: "MCA leads are business owners interested in a merchant cash advance, a form of working capital repaid from future sales. Brokers and funders use them to find merchants who need funding. Leads from your own ad campaign are fresh and exclusive, unlike recycled data lists." },
@@ -871,6 +886,8 @@ export const stage2Pages: Stage2Page[] = [
         { q: "Are your MCA leads exclusive?", a: "Yes. Every lead comes from ads run in your own ad account for your brokerage only, so no other broker receives it. You keep the ad account, audiences and data." },
         { q: "Do you book MCA appointments or only send leads?", a: "Both are possible. After the phone number is verified and the merchant is contacted, qualified merchants are either passed to your team live or booked for a call on your calendar. You choose the handoff that fits how your brokerage works, so your team spends its time on merchant cash advance appointment leads who have already answered the qualifying questions." },
         { q: "What does an MCA lead generation campaign include?", a: "An MCA lead generation campaign has five parts: ads aimed at business owners who need working capital, a qualifying form (monthly revenue, time in business, industry, amount needed and how soon), one-time-code phone verification, contact within minutes by call, SMS and WhatsApp, and a live handoff or booked call. It runs in your own ad account, so the leads are yours alone." },
+        { q: "How much do MCA leads cost?", a: "We have not published an MCA campaign, so we do not quote an MCA cost per lead. In our closest published financial campaigns, verified leads cost $7.79 for final expense insurance, $14.58 for refinance and $23.97 for mortgage. Your own cost depends on the industries you fund, your market and how strict the qualifying questions are." },
+        { q: "What are aged MCA leads?", a: "Aged MCA leads are older merchant inquiries that a vendor resells at a discount, often weeks or months after the business owner first asked about funding. They are the cheapest per lead, but many of those merchants have already been called by other brokers or funded elsewhere. Leads from your own campaign are contacted within minutes of the inquiry." },
         { q: "How much does MCA lead generation cost?", a: "Our work is custom quoted on your target industries, monthly ad budget and scope, with ad spend paid directly to Meta from your own account. There is no public price list. Book a free strategy call to get a quote." },
       ],
     },

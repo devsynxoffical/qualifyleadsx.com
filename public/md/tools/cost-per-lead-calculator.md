@@ -24,6 +24,16 @@ Cost per booked appointment $100.00
 Cost per client $500.00
 Lead to booked call rate 20.0%
 Lead to client rate 4.0%
+
+## Cost per lead formula, with examples
+
+One month with $3,000 in ad spend, 150 leads, 30 booked calls and 6 new clients:
+| | Metric | Formula | Example
+| Cost per lead (CPL) | Ad spend ÷ leads | $3,000 ÷ 150 = $20
+| Cost per booked call | Ad spend ÷ calls booked | $3,000 ÷ 30 = $100
+| Cost per client (CPA) | Ad spend ÷ new clients | $3,000 ÷ 6 = $500
+| Lead to client rate | New clients ÷ leads × 100 | 6 ÷ 150 = 4%
+Compare your figure with the published [cost per lead by industry](https://www.qualifiedleadsx.com/benchmarks/cost-per-lead-by-industry), add team and tool costs in the [CAC calculator](https://www.qualifiedleadsx.com/tools/cac-calculator), and read why a cheaper lead is not always a cheaper client in [exclusive vs shared leads](https://www.qualifiedleadsx.com/compare/exclusive-vs-shared-leads).
 Cost per lead: formula, example and how to improve
 
 ## What is the cost per lead formula?

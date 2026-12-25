@@ -7,7 +7,7 @@ import { exclusiveVsSharedContent } from "@/lib/new-pages-content";
 const PATH = "/compare/exclusive-vs-shared-leads";
 const TITLE = "Exclusive vs Shared Leads: Which Costs Less?";
 const DESCRIPTION =
-  "Exclusive vs shared leads compared on price, contact rate and data ownership, with published exclusive lead costs from $7.79 to $23.97.";
+  "Exclusive vs shared leads compared on price, contact rate and data ownership. See published exclusive lead costs of $7.79 to $23.97, then book a call.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

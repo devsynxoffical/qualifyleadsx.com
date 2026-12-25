@@ -171,6 +171,43 @@ export default function CostPerLeadCalculatorPage() {
         </div>
       </section>
 
+      <section className="border-t border-line py-16">
+        <div className="container-x max-w-4xl">
+          <h2 className="text-2xl font-bold text-fog sm:text-3xl">Cost per lead formula, with examples</h2>
+          <p className="mt-4 leading-relaxed text-slate-300">
+            One month with $3,000 in ad spend, 150 leads, 30 booked calls and 6 new clients:
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full min-w-[620px] text-left text-sm">
+              <thead className="border-b border-line bg-panel text-fog">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">Metric</th>
+                  <th scope="col" className="p-4 font-semibold text-lime">Formula</th>
+                  <th scope="col" className="p-4 font-semibold">Example</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {[
+                  ["Cost per lead (CPL)", "Ad spend ÷ leads", "$3,000 ÷ 150 = $20"],
+                  ["Cost per booked call", "Ad spend ÷ calls booked", "$3,000 ÷ 30 = $100"],
+                  ["Cost per client (CPA)", "Ad spend ÷ new clients", "$3,000 ÷ 6 = $500"],
+                  ["Lead to client rate", "New clients ÷ leads × 100", "6 ÷ 150 = 4%"],
+                ].map((r) => (
+                  <tr key={r[0]}>
+                    <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                    <td className="p-4 font-mono text-lime">{r[1]}</td>
+                    <td className="p-4 font-mono text-slate-300">{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 leading-relaxed text-slate-300">
+            Compare your figure with the published <Link href="/benchmarks/cost-per-lead-by-industry" className="text-lime underline underline-offset-2">cost per lead by industry</Link>, add team and tool costs in the <Link href="/tools/cac-calculator" className="text-lime underline underline-offset-2">CAC calculator</Link>, and read why a cheaper lead is not always a cheaper client in <Link href="/compare/exclusive-vs-shared-leads" className="text-lime underline underline-offset-2">exclusive vs shared leads</Link>.
+          </p>
+        </div>
+      </section>
+
       <AnswerSection content={answerContent[PATH]} />
 
       <section className="border-t border-line py-16">

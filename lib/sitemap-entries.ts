@@ -675,7 +675,7 @@ export function allSitemapEntries(): MetadataRoute.Sitemap {
 
   const locationRoutes: MetadataRoute.Sitemap = locationPages.filter((l) => isLocationIndexed(l.slug)).map((l) => ({
     url: `${site.url}/lead-generation-agency/${l.slug}`,
-    // Date the location data files last changed (new pages and cross links, 11 Dec 2026).
+    // Fallback only: withRealDates replaces it with the page's own date from lib/route-lastmod.json.
     lastModified: new Date("2026-12-11"),
     changeFrequency: "monthly",
     priority: 0.7,

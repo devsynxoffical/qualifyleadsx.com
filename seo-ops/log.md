@@ -51,3 +51,6 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-26 (morning) | /benchmarks/show-rate | New section "How to calculate show rate" (formula table), FAQs "What is show rate?", "How do you calculate show rate?", "What is a no-show rate?", 4 links | appointment show rate | 19.6 (19 to 25 Dec, 19 impressions) |
 | 2026-12-26 (morning) | public/llms.txt | Location lists trimmed to the 20 location pages still open to search | n/a | n/a |
 | 2026-12-26 (owner request) | Sitewide WhatsApp button, /contact, schema, llms.txt | WhatsApp number changed to +1 929 706 3144 (office phone unchanged) | n/a | n/a |
+| 2026-12-26 (indexing fixes) | /blog/automated-lead-qualification-system-high-ticket | Text link to /crm-automation added in the reminders paragraph | automated lead qualification | n/a |
+| 2026-12-26 (indexing fixes) | /blog/why-leads-dont-show-up | Text link to /crm-automation added in the intro | why leads don't show up | n/a |
+| 2026-12-26 (indexing fixes) | Sitemap dates | Location pages now carry each page's own date from git history (2 on 25 Nov, 4 on 7 Dec, 14 on 11 Dec) instead of one shared date; case study date no longer moves on metadata-only changes (21 Dec, the day the pages were built, instead of 25 Dec) | n/a | n/a |

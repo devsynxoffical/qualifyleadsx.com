@@ -2690,7 +2690,7 @@ export const blogPosts: BlogPost[] = [
     title: "How to Build an Automated Lead Qualification Filter to Eliminate Unqualified Calls",
     description: "Build conditional logic questions, deposit mechanisms, and pre-call sequences that filter freebie-seekers and boost show-up rates past 85%.",
     publishedAt: "2026-10-05",
-    updatedAt: "2026-10-21",
+    updatedAt: "2026-12-26",
     readTime: "9 min read",
     coverImage: "/images/blog/automated-lead-qualification.jpg",
     author: {
@@ -2753,7 +2753,7 @@ export const blogPosts: BlogPost[] = [
           heading: "The Pre-Call Indoctrination Architecture (Slashing No-Shows)",
           body: [
             "The time between booking and the actual call is where 60% of sales momentum is won or lost. If you rely solely on a generic Google Calendar email invite, your show-up rate will linger around 50%.",
-            "By implementing a synchronized multi-channel protocol, an immediate personal [WhatsApp](/blog/ai-whatsapp-lead-nurture-pipeline-high-ticket) voice note or message, a concise 3-minute 'What to Expect' preparatory video, and SMS appointment checkpoints 24 hours and 1 hour prior, our partner accounts maintain show-up rates exceeding 85%.",
+            "By implementing a synchronized multi-channel protocol, an immediate personal [WhatsApp](/blog/ai-whatsapp-lead-nurture-pipeline-high-ticket) voice note or message, a concise 3-minute 'What to Expect' preparatory video, and SMS appointment checkpoints 24 hours and 1 hour prior, our partner accounts maintain show-up rates exceeding 85%. These steps run from the CRM, so nothing depends on a rep remembering to send them; see how we set up [CRM automation](/crm-automation).",
           ],
           keyMetricOrQuote: {
             metric: "88.6%",
@@ -3895,7 +3895,7 @@ export const blogPosts: BlogPost[] = [
     seoTitle: "Why Leads Don't Show Up: Fix No-Shows (2026)",
     description: "Analyze the psychological drivers behind sales call no-shows. How buyer remorse, friction deficit, and passive booking cause ghosting, and how to fix it.",
     publishedAt: "2026-11-05",
-    updatedAt: "2026-11-05",
+    updatedAt: "2026-12-26",
     readTime: "9 min read",
     coverImage: "/images2/showreel/shot_18_heimdall.webp",
     author: {
@@ -3915,7 +3915,7 @@ export const blogPosts: BlogPost[] = [
       ],
     },
     content: {
-      intro: "A ghosted sales call is worse than a missed ad click because it wastes 45 minutes of expensive closer time and distorts pipeline projections. Review our industry-wide [appointment show rate benchmarks](/benchmarks/show-rate) to see how your attendance compares.",
+      intro: "A ghosted sales call is worse than a missed ad click because it wastes 45 minutes of expensive closer time and distorts pipeline projections. Review our industry-wide [appointment show rate benchmarks](/benchmarks/show-rate) to see how your attendance compares. Reminders and follow-ups that run automatically from your CRM close most of the manual gaps; see [CRM automation](/crm-automation).",
       sections: [
         {
           heading: "1. The 'Friction Paradox'",

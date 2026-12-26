@@ -9,7 +9,7 @@ Analyze the psychological drivers behind sales call no-shows. How buyer remorse,
 QLX
 Sales Leadership
 Senior Closer Coach
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 5, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 26, 2026
 [Back to all guides](https://www.qualifiedleadsx.com/blog)
 Lead Qualification Blueprint
 Quick answer
@@ -20,7 +20,7 @@ Leads ghost primarily due to 3 reasons: 1) Zero emotional commitment (booking wa
 - Friction deficit: Calendly links with 0 qualifying questions cause ghosting
 - Remorse: Leads forget why they booked within 24 hours without video homework
 - Fix: Omnichannel personal confirmation pings via WhatsApp and SMS
-A ghosted sales call is worse than a missed ad click because it wastes 45 minutes of expensive closer time and distorts pipeline projections. Review our industry-wide [appointment show rate benchmarks](https://www.qualifiedleadsx.com/benchmarks/show-rate) to see how your attendance compares.
+A ghosted sales call is worse than a missed ad click because it wastes 45 minutes of expensive closer time and distorts pipeline projections. Review our industry-wide [appointment show rate benchmarks](https://www.qualifiedleadsx.com/benchmarks/show-rate) to see how your attendance compares. Reminders and follow-ups that run automatically from your CRM close most of the manual gaps; see [CRM automation](https://www.qualifiedleadsx.com/crm-automation).
 
 ## 1. The 'Friction Paradox'
 

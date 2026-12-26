@@ -9,7 +9,7 @@ Build conditional logic questions, deposit mechanisms, and pre-call sequences th
 QLX
 QualifiedLeadsX™ Research Team
 Sales Operations & Pipeline Training
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated October 21, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 26, 2026
 [Back to all guides](https://www.qualifiedleadsx.com/blog)
 Lead Qualification Blueprint
 Quick answer
@@ -42,7 +42,7 @@ Increase in sales rep closing efficiency when filtering out sub-threshold prospe
 ## The Pre-Call Indoctrination Architecture (Slashing No-Shows)
 
 The time between booking and the actual call is where 60% of sales momentum is won or lost. If you rely solely on a generic Google Calendar email invite, your show-up rate will linger around 50%.
-By implementing a synchronized multi-channel protocol, an immediate personal [WhatsApp](https://www.qualifiedleadsx.com/blog/ai-whatsapp-lead-nurture-pipeline-high-ticket) voice note or message, a concise 3-minute 'What to Expect' preparatory video, and SMS appointment checkpoints 24 hours and 1 hour prior, our partner accounts maintain show-up rates exceeding 85%.
+By implementing a synchronized multi-channel protocol, an immediate personal [WhatsApp](https://www.qualifiedleadsx.com/blog/ai-whatsapp-lead-nurture-pipeline-high-ticket) voice note or message, a concise 3-minute 'What to Expect' preparatory video, and SMS appointment checkpoints 24 hours and 1 hour prior, our partner accounts maintain show-up rates exceeding 85%. These steps run from the CRM, so nothing depends on a rep remembering to send them; see how we set up [CRM automation](https://www.qualifiedleadsx.com/crm-automation).
 88.6%
 Benchmark show-up rate achieved using WhatsApp + SMS pre-call triggers
 

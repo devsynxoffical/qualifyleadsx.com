@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/case-studies/med-spa-marketing-agency-639k
 ---
 
 # Med Spa Marketing Agency Case Study: $639,000 in Two Months
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 21, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 25, 2026
 A med spa marketing agency crossed $639,000 in sales in two months: 178 clients closed, with 1,116 conversations still open. The work started with the offer, then a funnel built around how med spa owners decide, then scaling on Meta.
 $639,000 Sales in 2 months
 178 Clients closed

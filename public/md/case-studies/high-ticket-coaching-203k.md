@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/case-studies/high-ticket-coaching-203k
 ---
 
 # Fitness Coaching Funnel Case Study: $203,941 in 11 Days
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 21, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 25, 2026
 A fitness coach generated $203,941 in 11 days with an ascension funnel: 1,566 low-ticket memberships ($86,967), 246 one-time offers ($27,974) and 35 mastermind clients ($89,000, $2,542 on average).
 $203,941 Revenue in 11 days
 1,566 Low-ticket memberships

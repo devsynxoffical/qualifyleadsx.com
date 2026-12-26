@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/case-studies/agency-backend-continuity-86k
 ---
 
 # Continuity Offer Case Study: $86K Revenue and 810 Members in 30 Days
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 21, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 25, 2026
 A simple $99/month offer turned $29K in Meta ad spend into $86K in revenue and 810 paying members in 30 days, without a sales team.
 $86K Revenue in 30 days
 $29K Ad spend

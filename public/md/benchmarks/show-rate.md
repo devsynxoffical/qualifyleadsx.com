@@ -23,6 +23,15 @@ Why multi-channel conversational follow-up dramatically outperforms passive cale
 | Two-Way Conversational SMS (Sub-15 Mins) | 79.1% | 20.9% | Requires prospect to text back confirmation, eliminating passive no-shows.
 | QualifiedLeadsX Full Speed-to-Lead Stack | 88.4% | 11.6% | Sub-5-minute SMS, personalized WhatsApp voice memos, and setter intake checks.
 Source: Aggregated from 125+ client accounts managed by QualifiedLeadsX. Updated for Q4 2026
+
+## How to calculate show rate
+
+Show rate is calls held divided by calls booked. The examples use 100 booked calls and the two benchmark rates on this page.
+| | Metric | Formula | Example
+| Show rate | Calls held ÷ calls booked × 100 | 58 held ÷ 100 booked = 58%
+| No-show rate | 100% minus show rate | 100% minus 58% = 42%
+| Calls held | Calls booked × show rate | 100 booked × 88.4% = 88 held
+Work out your own rate and what each no-show costs with the [show rate calculator](https://www.qualifiedleadsx.com/tools/show-rate-calculator). To raise it, read [how to increase show rate](https://www.qualifiedleadsx.com/blog/how-to-increase-show-rate) and [why leads do not show up](https://www.qualifiedleadsx.com/blog/why-leads-dont-show-up), or see how [AI speed to lead](https://www.qualifiedleadsx.com/speed-to-lead) handles the first five minutes.
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Edgar 2:04
 0 1 / 0 3
@@ -34,6 +43,18 @@ Agency Founder · High-Ticket Client
 SHOW RATE FAQ
 
 ## Frequently Asked Questions
+
+### What is show rate?
+
+Show rate, also written showrate or show-up rate, is the share of booked appointments that actually take place. If 100 sales calls are booked and 58 prospects attend, the show rate is 58%. It is measured per booked call, so cancelled and rescheduled calls should be counted the same way every month.
+
+### How do you calculate show rate?
+
+Divide the number of calls held by the number of calls booked in the same period and multiply by 100. For example, 88 calls held from 100 booked is an 88% show rate. Use the same date range for both numbers, and decide once whether rescheduled calls count as booked again.
+
+### What is a no-show rate?
+
+No-show rate is the share of booked appointments where the prospect does not attend. It is 100% minus the show rate, so a 58.2% show rate means a 41.8% no-show rate. In these benchmarks the no-show rate falls to 11.6% with sub-5-minute follow-up and WhatsApp confirmations.
 
 ### What is an acceptable appointment show rate for high-ticket sales calls?
 

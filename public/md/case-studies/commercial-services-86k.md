@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/case-studies/commercial-services-86k
 ---
 
 # Low-Ticket Offer Case Study: $86,275 in 19 Days
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 21, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 25, 2026
 A so-called low-ticket offer generated $86,275 in 19 days: 689 front-end buyers ($38,018), 101 upsell buyers ($11,807) and 15 high-ticket done-for-you clients ($36,450).
 $86,275 Revenue in 19 days
 689 Front-end buyers ($38,018)

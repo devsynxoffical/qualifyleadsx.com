@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/case-studies/b2b-technology-agency-71k
 ---
 
 # AI SaaS Case Study: 320 Customers and $71,934 in 24 Days
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 21, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 25, 2026
 An AI automation SaaS did $71,934 in 24 days: 320 new customers at a $96 average order value (with upsells) and a 2.78 ROAS, after fixing the ideal customer profile, ad angles, segmentation and funnel.
 $71,934 Revenue in 24 days
 320 New customers

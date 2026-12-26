@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/case-studies/b2b-agency-scaling-846k
 ---
 
 # Service Agency Case Study: $846,000 and 235 Clients Closed in 2025
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 21, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 25, 2026
 A service agency recorded $846,000 in 2025 from 235 closed clients at a $3,600 average deal, using Meta ads and a repeatable conversation, follow-up and close system. Even December brought 11 clients and $39,600 from 155 conversations. Recurring payments collected manually are not included, so the real total is higher.
 $846,000 Tracked revenue in 2025
 235 Clients closed

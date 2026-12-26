@@ -47,3 +47,6 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-25 (evening) | /tools/cost-per-lead-calculator | New section "Cost per lead formula, with examples" (table), 3 links | cost per lead calculator | 36.7 (90 days, 72 impressions) |
 | 2026-12-25 (evening) | IndexNow | 20 URLs submitted to Bing: 11 changed pages and 9 case studies (slice 47 to 56) | n/a | n/a |
 | 2026-12-25 (owner approval) | 119 case study pages and 35 location pages | Set to noindex, follow and removed from the sitemap (plan sections 3a and 3b). Sitemap now 169 URLs. Lists in lib/index-policy.ts | n/a | n/a |
+| 2026-12-26 (morning) | /motivated-seller-leads | New section "Where to buy motivated seller leads: five sources compared" (table), FAQs "Where can I buy motivated seller leads?" and "What is the cheapest way to get motivated seller leads?", 1 link | buy motivated seller leads | 16.2 (19 to 25 Dec, 68 impressions) |
+| 2026-12-26 (morning) | /benchmarks/show-rate | New section "How to calculate show rate" (formula table), FAQs "What is show rate?", "How do you calculate show rate?", "What is a no-show rate?", 4 links | appointment show rate | 19.6 (19 to 25 Dec, 19 impressions) |
+| 2026-12-26 (morning) | public/llms.txt | Location lists trimmed to the 20 location pages still open to search | n/a | n/a |

@@ -11,7 +11,7 @@
 - Contact: hello@qualifiedleadsx.com, WhatsApp +91 96256 95456
 - Profiles: https://clutch.co/profile/qualifiedleadsx · https://www.crunchbase.com/organization/qualifiedleadsx · https://www.trustpilot.com/review/qualifiedleadsx.com
 - Short index: https://www.qualifiedleadsx.com/llms.txt
-- Generated: 2026-12-25 from the live site's server-rendered pages.
+- Generated: 2026-12-26 from the live site's server-rendered pages.
 
 
 ---
@@ -5496,6 +5496,14 @@ Why multi-channel conversational follow-up dramatically outperforms passive cale
 | Two-Way Conversational SMS (Sub-15 Mins) | 79.1% | 20.9% | Requires prospect to text back confirmation, eliminating passive no-shows.
 | QualifiedLeadsX Full Speed-to-Lead Stack | 88.4% | 11.6% | Sub-5-minute SMS, personalized WhatsApp voice memos, and setter intake checks.
 Source: Aggregated from 125+ client accounts managed by QualifiedLeadsX. Updated for Q4 2026
+
+## How to calculate show rate
+Show rate is calls held divided by calls booked. The examples use 100 booked calls and the two benchmark rates on this page.
+| | Metric | Formula | Example
+| Show rate | Calls held ÷ calls booked × 100 | 58 held ÷ 100 booked = 58%
+| No-show rate | 100% minus show rate | 100% minus 58% = 42%
+| Calls held | Calls booked × show rate | 100 booked × 88.4% = 88 held
+Work out your own rate and what each no-show costs with the show rate calculator . To raise it, read how to increase show rate and why leads do not show up , or see how AI speed to lead handles the first five minutes.
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Edgar 2:04
 0 1 / 0 3
@@ -5506,6 +5514,15 @@ Agency Founder · High-Ticket Client
 SHOW RATE FAQ
 
 ## Frequently Asked Questions
+
+### What is show rate?
+Show rate, also written showrate or show-up rate, is the share of booked appointments that actually take place. If 100 sales calls are booked and 58 prospects attend, the show rate is 58%. It is measured per booked call, so cancelled and rescheduled calls should be counted the same way every month.
+
+### How do you calculate show rate?
+Divide the number of calls held by the number of calls booked in the same period and multiply by 100. For example, 88 calls held from 100 booked is an 88% show rate. Use the same date range for both numbers, and decide once whether rescheduled calls count as booked again.
+
+### What is a no-show rate?
+No-show rate is the share of booked appointments where the prospect does not attend. It is 100% minus the show rate, so a 58.2% show rate means a 41.8% no-show rate. In these benchmarks the no-show rate falls to 11.6% with sub-5-minute follow-up and WhatsApp confirmations.
 
 ### What is an acceptable appointment show rate for high-ticket sales calls?
 In 2026, the cross-industry average appointment show rate for high-ticket sales calls is 58.2% when relying on standard email confirmations. However, funnels utilizing sub-5-minute speed-to-lead response, automated conversational SMS, and personalized WhatsApp confirmations achieve an average show rate of 88.4%, reducing wasted ad spend by over 50%.
@@ -6577,7 +6594,7 @@ URL: https://www.qualifiedleadsx.com/case-studies/b2b-agency-scaling-846k
 Title: Agency Case Study: $846K and 235 Clients
 
 # Service Agency Case Study: $846,000 and 235 Clients Closed in 2025
-By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 21, 2026
+By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 25, 2026
 A service agency recorded $846,000 in 2025 from 235 closed clients at a $3,600 average deal, using Meta ads and a repeatable conversation, follow-up and close system. Even December brought 11 clients and $39,600 from 155 conversations. Recurring payments collected manually are not included, so the real total is higher.
 $846,000 Tracked revenue in 2025
 235 Clients closed
@@ -6720,7 +6737,7 @@ URL: https://www.qualifiedleadsx.com/case-studies/med-spa-marketing-agency-639k
 Title: Med Spa Agency: $639K in Two Months
 
 # Med Spa Marketing Agency Case Study: $639,000 in Two Months
-By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 21, 2026
+By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 25, 2026
 A med spa marketing agency crossed $639,000 in sales in two months: 178 clients closed, with 1,116 conversations still open. The work started with the offer, then a funnel built around how med spa owners decide, then scaling on Meta.
 $639,000 Sales in 2 months
 178 Clients closed
@@ -6857,7 +6874,7 @@ URL: https://www.qualifiedleadsx.com/case-studies/nyc-med-spa-rf-microneedling-7
 Title: Med Spa Case Study: $74,100 From $10K Ads
 
 # Multi-Location Med Spa Case Study: $74,100 From $10,387 in Meta Ads
-By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 21, 2026
+By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 25, 2026
 A med spa with three New York clinics turned $10,387 in ad spend into $74,100: 453 RF microneedling appointments at $22.93 each, a 67% show rate (303 showed up) and 247 paying clients at $42 in ads per client.
 $74,100 Revenue
 453 Appointments booked ($22.93 each)
@@ -7008,7 +7025,7 @@ URL: https://www.qualifiedleadsx.com/case-studies/florida-hvac-65k-cash-collecte
 Title: HVAC Case Study: $65,872 Net Cash, 12.7 ROAS
 
 # Florida HVAC Case Study: $65,872 Net Cash Collected at 12.70 ROAS
-By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 21, 2026
+By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 25, 2026
 A Florida HVAC company spent $5,628 on ads for 125 booked appointments ($45 each), 60 connected calls (48% show), 45 offers and 13 new installations at $5,500 each: $71,500 collected, $65,872 net of ad spend, a 12.70 ROAS.
 $65,872 Net cash collected
 12.70 ROAS
@@ -7159,7 +7176,7 @@ URL: https://www.qualifiedleadsx.com/case-studies/b2b-technology-agency-71k
 Title: AI SaaS Case Study: $71,934 in 24 Days
 
 # AI SaaS Case Study: 320 Customers and $71,934 in 24 Days
-By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 21, 2026
+By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 25, 2026
 An AI automation SaaS did $71,934 in 24 days: 320 new customers at a $96 average order value (with upsells) and a 2.78 ROAS, after fixing the ideal customer profile, ad angles, segmentation and funnel.
 $71,934 Revenue in 24 days
 320 New customers

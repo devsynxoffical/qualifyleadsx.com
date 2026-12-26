@@ -75,6 +75,23 @@ export const motivatedSellerPage: Stage2Page = {
         note: "Still weighing the two? Read [buying leads vs generating your own](/blog/buy-qualified-leads-vs-generating-your-own).",
       },
       {
+        eyebrow: "Where to buy",
+        title: "Where to buy motivated seller leads: five sources compared",
+        lead: "Investors buy or generate seller leads in five main ways. They differ in who else gets the lead and in how much the seller has told you before the first call.",
+        items: [],
+        table: {
+          head: ["Source", "What you get", "Exclusive?"],
+          rows: [
+            ["Pay per lead vendors", "A seller who filled in the vendor's form, at a set price per lead", "Depends on the vendor; many sell the same lead to several investors"],
+            ["Property lists with skip tracing", "Owner names and phone numbers; the owner has not asked to sell", "No; the same list is open to anyone who buys it"],
+            ["Direct mail", "Calls from owners who received your letter or postcard", "Yes, but replies depend on the list and the mailing volume"],
+            ["Search ads", "Sellers searching for a cash buyer right now", "Yes, when you run the ads yourself"],
+            ["Your own Meta campaign", "Sellers who answered your questions on property, timeline and reason", "Yes; your account, your form, your CRM"],
+          ],
+        },
+        note: "QualifiedLeadsX runs the last one. To compare any two sources fairly, work out what one signed contract costs with the [cost per lead calculator](/tools/cost-per-lead-calculator).",
+      },
+      {
         eyebrow: "Results",
         title: "Results for investors, in numbers",
         items: [
@@ -113,6 +130,8 @@ export const motivatedSellerPage: Stage2Page = {
       { q: "Which markets do you cover?", a: "Anywhere in the United States that Meta ads reach. Campaigns are set by city, county or a radius, within Meta's housing ad rules, which do not allow ZIP code targeting. Our largest published seller campaign ran in Texas. Each market gets its own ad set so costs can be compared." },
       { q: "How fast do leads arrive?", a: "Leads arrive in your CRM the moment a seller submits the form, and each one is contacted within minutes. Once ads are live, volume builds quickly: one published campaign produced 157 motivated seller leads in its first 7 days. Setup comes first, covering offers, creative, the form and follow-up." },
       { q: "Should I buy motivated seller leads or generate my own?", a: "Buying from a broker is faster to start, but the same seller is often sold to several investors and you cannot see how they were qualified. Your own campaign takes setup, gives you exclusive sellers who answered your questions, and leaves you owning the ad account and the data." },
+      { q: "Where can I buy motivated seller leads?", a: "From pay per lead vendors, list providers with skip tracing, direct mail, search ads or your own Meta campaign. Vendors and lists are the fastest to start, but the same seller is often sold to several investors. Leads from a campaign in your own ad account go to you only." },
+      { q: "What is the cheapest way to get motivated seller leads?", a: "The lowest price per lead is rarely the lowest cost per contract. Lists and shared leads cost less up front, but many owners never asked to sell or have already heard from other buyers. In our published campaigns, exclusive seller leads cost $16.48 to $28 each in ad spend." },
       { q: "Can you target probate or pre-foreclosure owners directly?", a: "Not on Meta. Housing ads cannot be targeted with uploaded lists or by age, gender or ZIP code. We reach those owners with offers written for their situation, such as selling an inherited house as-is, and the form asks about it so you know before you call." },
     ],
   },

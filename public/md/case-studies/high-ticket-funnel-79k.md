@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/case-studies/high-ticket-funnel-79k
 ---
 
 # $79,070 in 17 Days With a Low-Ticket-First Booking Funnel
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 21, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 25, 2026
 $79,070 in 17 days at a 2.72 ROAS: cold traffic bought a low-ticket offer first (837 sales), then an upsell, then 376 buyers booked or registered for the high-ticket offer.
 $79,070 Revenue in 17 days
 2.72 ROAS

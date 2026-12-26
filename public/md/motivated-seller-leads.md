@@ -67,6 +67,18 @@ The ads run in your ad account and the form sends leads to your CRM. No lead is 
 
 The market, the offer and how strict the form is. More qualifying questions and phone verification raise the cost per lead and lower the cost per contract, because your acquisitions team stops calling owners who were only curious.
 Still weighing the two? Read [buying leads vs generating your own](https://www.qualifiedleadsx.com/blog/buy-qualified-leads-vs-generating-your-own).
+Where to buy
+
+## Where to buy motivated seller leads: five sources compared
+
+Investors buy or generate seller leads in five main ways. They differ in who else gets the lead and in how much the seller has told you before the first call.
+| | Source | What you get | Exclusive?
+| Pay per lead vendors | A seller who filled in the vendor's form, at a set price per lead | Depends on the vendor; many sell the same lead to several investors
+| Property lists with skip tracing | Owner names and phone numbers; the owner has not asked to sell | No; the same list is open to anyone who buys it
+| Direct mail | Calls from owners who received your letter or postcard | Yes, but replies depend on the list and the mailing volume
+| Search ads | Sellers searching for a cash buyer right now | Yes, when you run the ads yourself
+| Your own Meta campaign | Sellers who answered your questions on property, timeline and reason | Yes; your account, your form, your CRM
+QualifiedLeadsX runs the last one. To compare any two sources fairly, work out what one signed contract costs with the [cost per lead calculator](https://www.qualifiedleadsx.com/tools/cost-per-lead-calculator).
 Results
 
 ## Results for investors, in numbers
@@ -151,6 +163,14 @@ Leads arrive in your CRM the moment a seller submits the form, and each one is c
 ### Should I buy motivated seller leads or generate my own?
 
 Buying from a broker is faster to start, but the same seller is often sold to several investors and you cannot see how they were qualified. Your own campaign takes setup, gives you exclusive sellers who answered your questions, and leaves you owning the ad account and the data.
+
+### Where can I buy motivated seller leads?
+
+From pay per lead vendors, list providers with skip tracing, direct mail, search ads or your own Meta campaign. Vendors and lists are the fastest to start, but the same seller is often sold to several investors. Leads from a campaign in your own ad account go to you only.
+
+### What is the cheapest way to get motivated seller leads?
+
+The lowest price per lead is rarely the lowest cost per contract. Lists and shared leads cost less up front, but many owners never asked to sell or have already heard from other buyers. In our published campaigns, exclusive seller leads cost $16.48 to $28 each in ad spend.
 
 ### Can you target probate or pre-foreclosure owners directly?
 

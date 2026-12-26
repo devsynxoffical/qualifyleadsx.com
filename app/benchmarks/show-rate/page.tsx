@@ -70,7 +70,25 @@ const channelComparisons = [
   },
 ];
 
+const formulas = [
+  ["Show rate", "Calls held ÷ calls booked × 100", "58 held ÷ 100 booked = 58%"],
+  ["No-show rate", "100% minus show rate", "100% minus 58% = 42%"],
+  ["Calls held", "Calls booked × show rate", "100 booked × 88.4% = 88 held"],
+];
+
 const faqs = [
+  {
+    q: "What is show rate?",
+    a: "Show rate, also written showrate or show-up rate, is the share of booked appointments that actually take place. If 100 sales calls are booked and 58 prospects attend, the show rate is 58%. It is measured per booked call, so cancelled and rescheduled calls should be counted the same way every month.",
+  },
+  {
+    q: "How do you calculate show rate?",
+    a: "Divide the number of calls held by the number of calls booked in the same period and multiply by 100. For example, 88 calls held from 100 booked is an 88% show rate. Use the same date range for both numbers, and decide once whether rescheduled calls count as booked again.",
+  },
+  {
+    q: "What is a no-show rate?",
+    a: "No-show rate is the share of booked appointments where the prospect does not attend. It is 100% minus the show rate, so a 58.2% show rate means a 41.8% no-show rate. In these benchmarks the no-show rate falls to 11.6% with sub-5-minute follow-up and WhatsApp confirmations.",
+  },
   {
     q: "What is an acceptable appointment show rate for high-ticket sales calls?",
     a: "In 2026, the cross-industry average appointment show rate for high-ticket sales calls is 58.2% when relying on standard email confirmations. However, funnels utilizing sub-5-minute speed-to-lead response, automated conversational SMS, and personalized WhatsApp confirmations achieve an average show rate of 88.4%, reducing wasted ad spend by over 50%.",
@@ -210,6 +228,38 @@ export default function ShowRateBenchmarkPage() {
               <span className="font-mono text-lime font-medium">Updated for Q4 2026</span>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="py-16 border-t border-line">
+        <div className="container-x max-w-4xl">
+          <h2 className="text-3xl sm:text-4xl font-bold font-heading text-fog">How to calculate show rate</h2>
+          <p className="mt-4 text-sm sm:text-base leading-relaxed text-slate-300">
+            Show rate is calls held divided by calls booked. The examples use 100 booked calls and the two benchmark rates on this page.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full min-w-[620px] text-left text-sm">
+              <thead className="border-b border-line bg-panel text-fog">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">Metric</th>
+                  <th scope="col" className="p-4 font-semibold text-lime">Formula</th>
+                  <th scope="col" className="p-4 font-semibold">Example</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {formulas.map((r) => (
+                  <tr key={r[0]}>
+                    <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                    <td className="p-4 font-mono text-lime">{r[1]}</td>
+                    <td className="p-4 font-mono text-slate-300">{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 text-sm sm:text-base leading-relaxed text-slate-300">
+            Work out your own rate and what each no-show costs with the <Link href="/tools/show-rate-calculator" className="text-lime underline underline-offset-2">show rate calculator</Link>. To raise it, read <Link href="/blog/how-to-increase-show-rate" className="text-lime underline underline-offset-2">how to increase show rate</Link> and <Link href="/blog/why-leads-dont-show-up" className="text-lime underline underline-offset-2">why leads do not show up</Link>, or see how <Link href="/speed-to-lead" className="text-lime underline underline-offset-2">AI speed to lead</Link> handles the first five minutes.
+          </p>
         </div>
       </section>
 

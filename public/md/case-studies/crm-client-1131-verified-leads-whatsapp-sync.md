@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/case-studies/crm-client-1131-verified-leads
 ---
 
 # 1,131 Verified Leads in 30 Days With WhatsApp Sync
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 21, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 25, 2026
 A CRM client got 1,131 OTP-verified leads in 30 days from $27,563 total spend, a $24.37 CPL. Leads came in through a Meta instant form and were synced to the client's WhatsApp, so the sales team was chatting within 60 seconds, then sent to a landing page to book.
 1,131 OTP-verified leads
 $27,563 Total spend

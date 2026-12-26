@@ -42,6 +42,17 @@ Zero Advantage Inquiries are practically cold outbound contacts. Advertising cap
 
 Fast response times convert curiosity into booked revenue. Discover how our appointment setting and CRM automation work together.
 [Explore Appointment Setting](https://www.qualifiedleadsx.com/appointment-setting) [View Show Rate Benchmarks](https://www.qualifiedleadsx.com/benchmarks/show-rate)
+
+## How speed to lead automation works, step by step
+
+Speed to lead automation replies to a new lead within minutes, books the call and records it in your CRM. These are the five steps we set up and run for you.
+| | Step | What is automated | Where it runs
+| Lead opts in | The form or survey answer is sent to your CRM the moment it is submitted. | CRM, webhook
+| First reply | An automated two-way message goes out while the lead is still on their phone. | SMS, WhatsApp
+| Booking | The lead gets a calendar link and picks a slot without waiting for a rep. | Calendar
+| Confirmation | The booking is confirmed and reminders are scheduled. | SMS, WhatsApp, email
+| Handover | The contact, answers and booking are synced so your team sees the full history. | GoHighLevel, HubSpot, Close, Salesforce
+The workflows live in your CRM; see [CRM automation](https://www.qualifiedleadsx.com/crm-automation) and [WhatsApp lead nurture](https://www.qualifiedleadsx.com/whatsapp-lead-nurture). For the numbers behind fast replies, read our [speed to lead statistics](https://www.qualifiedleadsx.com/blog/speed-to-lead-statistics-response-time).
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Trusted by clients across 30+ industries
 -
@@ -192,6 +203,14 @@ Fast contact plus instant confirmation and reminders keeps booked calls on the c
 SPEED TO LEAD FAQ
 
 ## Frequently Asked Questions
+
+### What is speed to lead automation?
+
+Speed to lead automation is a set of workflows that reply to a new lead within minutes of the opt-in, without waiting for a person. It sends the first message by SMS or WhatsApp, offers a calendar slot, confirms the booking and syncs everything to the CRM.
+
+### Is this speed to lead software or a done-for-you service?
+
+It is a done-for-you service. We build and run the workflows inside the CRM you already use, such as GoHighLevel, HubSpot, Close or Salesforce, so you do not have to buy and configure separate speed to lead software or write the message sequences yourself.
 
 ### How does speed to lead achieve quick lead acquisition?
 

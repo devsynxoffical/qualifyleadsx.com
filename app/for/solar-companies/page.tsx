@@ -15,7 +15,7 @@ import { solarDeepDive } from "@/lib/deep-dive-content";
 export const metadata: Metadata = {
   title: "Solar Appointment Setting: Exclusive, Pre-Qualified Leads",
   description:
-    "Exclusive qualified solar appointments with verified homeowners. Credit-checked ($650+ FICO), electric bill qualified ($150+/mo), with 80%+ sit rates.",
+    "Exclusive, preset solar appointments with verified homeowners: 650+ credit, $150+ monthly electric bill, booked on your calendar. Book a strategy call.",
   alternates: {
     canonical: `${site.url}/for/solar-companies`,
   },
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     images: [defaultOgImage],
     title: "Solar Appointment Setting: Exclusive, Pre-Qualified Leads",
     description:
-      "Exclusive qualified solar appointments with verified homeowners. Credit-checked ($650+ FICO), electric bill qualified ($150+/mo), with 80%+ sit rates.",
+      "Exclusive, preset solar appointments with verified homeowners: 650+ credit, $150+ monthly electric bill, booked on your calendar. Book a strategy call.",
     url: `${site.url}/for/solar-companies`,
     siteName: site.name,
     type: "website",
@@ -50,6 +50,18 @@ const faqs = [
   {
     q: "How much do solar leads cost on Meta ads?",
     a: "In a published campaign for a solar company serving California and Texas, $3,642.68 in ads produced 353 OTP-verified leads in 5 days, about $10.32 per lead. Another solar client received 232 qualified homeowner leads in 15 days from about $6,000 in spend.",
+  },
+  {
+    q: "What are preset solar appointments?",
+    a: "A preset solar appointment is a consultation that has already been booked with a homeowner before it reaches your sales rep. The homeowner has answered the qualifying questions, agreed a day and time, and expects the call or visit. Your rep starts with a conversation, not a cold lead.",
+  },
+  {
+    q: "What is the difference between exclusive and shared solar appointments?",
+    a: "An exclusive solar appointment is booked for one company only. A shared appointment or lead is sold to several installers, who then race to reach the same homeowner. We run the ads in your own ad account for your company only, so every appointment we book is exclusive to you.",
+  },
+  {
+    q: "Can I buy solar appointments in bulk?",
+    a: "We do not sell appointments from a list. We run Meta ads in your own ad account, qualify each homeowner and book the consultation on your calendar. That way the appointment is exclusive and you keep the lead data. Book a strategy call for a quote for your territory.",
   },
   ...solarDeepDive.faqs,
 ];
@@ -160,6 +172,45 @@ export default function SolarCompaniesPage() {
         </section>
 
         <DeepDive content={solarDeepDive} />
+
+        <section className="py-16 border-b border-line">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6">
+            <h2 className="text-2xl sm:text-3xl font-bold text-paper">
+              Exclusive, preset and shared solar appointments compared
+            </h2>
+            <p className="mt-4 text-slate-300 leading-relaxed max-w-3xl">
+              Solar appointments are sold under several names. The differences that matter are who else receives the homeowner and how much has been checked before your rep shows up.
+            </p>
+            <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+              <table className="w-full min-w-[620px] text-left text-sm">
+                <thead className="border-b border-line bg-panel text-paper">
+                  <tr>
+                    <th scope="col" className="p-4 font-semibold">Type</th>
+                    <th scope="col" className="p-4 font-semibold">What it means</th>
+                    <th scope="col" className="p-4 font-semibold">Who else gets the homeowner</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {[
+                    ["Shared solar lead", "Contact details sold to several installers. Nothing is booked.", "Several companies"],
+                    ["Exclusive solar lead", "Contact details sent to one company. You still have to reach and book the homeowner.", "Nobody"],
+                    ["Preset solar appointment", "A consultation already booked for a set day and time. Check whether it is exclusive and how it was qualified.", "Depends on the seller"],
+                    ["Exclusive, pre-qualified appointment (how we work)", "Booked on your calendar after checks on home ownership, electric bill and credit, from ads in your own ad account.", "Nobody"],
+                  ].map((r) => (
+                    <tr key={r[0]}>
+                      <th scope="row" className="p-4 font-medium text-paper">{r[0]}</th>
+                      <td className="p-4 text-slate-300">{r[1]}</td>
+                      <td className="p-4 text-slate-300">{r[2]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-6 text-slate-300 leading-relaxed max-w-3xl">
+              See the full comparison in <Link href="/compare/exclusive-vs-shared-leads" className="text-lime underline underline-offset-2">exclusive vs shared leads</Link>, how billing models differ in <Link href="/compare/pay-per-lead-vs-pay-per-appointment" className="text-lime underline underline-offset-2">pay per lead vs pay per appointment</Link>, and what a homeowner lead costs in our <Link href="/benchmarks/cost-per-lead-by-industry" className="text-lime underline underline-offset-2">cost per lead by industry</Link> benchmarks.
+            </p>
+          </div>
+        </section>
 
         <ProofStack variant="full" />
 

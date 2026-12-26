@@ -2219,6 +2219,16 @@ Zero Advantage Inquiries are practically cold outbound contacts. Advertising cap
 ## Pair Speed to Lead With Automated Appointment Setting
 Fast response times convert curiosity into booked revenue. Discover how our appointment setting and CRM automation work together.
 Explore Appointment Setting View Show Rate Benchmarks
+
+## How speed to lead automation works, step by step
+Speed to lead automation replies to a new lead within minutes, books the call and records it in your CRM. These are the five steps we set up and run for you.
+| | Step | What is automated | Where it runs
+| Lead opts in | The form or survey answer is sent to your CRM the moment it is submitted. | CRM, webhook
+| First reply | An automated two-way message goes out while the lead is still on their phone. | SMS, WhatsApp
+| Booking | The lead gets a calendar link and picks a slot without waiting for a rep. | Calendar
+| Confirmation | The booking is confirmed and reminders are scheduled. | SMS, WhatsApp, email
+| Handover | The contact, answers and booking are synced so your team sees the full history. | GoHighLevel, HubSpot, Close, Salesforce
+The workflows live in your CRM; see CRM automation and WhatsApp lead nurture . For the numbers behind fast replies, read our speed to lead statistics .
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Trusted by clients across 30+ industries
 -
@@ -2344,6 +2354,12 @@ Fast contact plus instant confirmation and reminders keeps booked calls on the c
 SPEED TO LEAD FAQ
 
 ## Frequently Asked Questions
+
+### What is speed to lead automation?
+Speed to lead automation is a set of workflows that reply to a new lead within minutes of the opt-in, without waiting for a person. It sends the first message by SMS or WhatsApp, offers a calendar slot, confirms the booking and syncs everything to the CRM.
+
+### Is this speed to lead software or a done-for-you service?
+It is a done-for-you service. We build and run the workflows inside the CRM you already use, such as GoHighLevel, HubSpot, Close or Salesforce, so you do not have to buy and configure separate speed to lead software or write the message sequences yourself.
 
 ### How does speed to lead achieve quick lead acquisition?
 Quick lead acquisition is achieved by closing the gap between ad click and first contact. When an automated conversational sequence reaches a prospect within 180 seconds across WhatsApp and SMS, the prospect is still on their device actively thinking about the problem. This sub-5-minute velocity produces a 391% higher qualification and booking rate, turning paid ad impressions into booked appointments immediately.
@@ -4813,6 +4829,15 @@ Qualified homeowners get a call and text within 5 minutes and book an in-home or
 
 ### 05 Confirm and remind
 Reminders by SMS and WhatsApp before the appointment protect sit rates.
+
+## Exclusive, preset and shared solar appointments compared
+Solar appointments are sold under several names. The differences that matter are who else receives the homeowner and how much has been checked before your rep shows up.
+| | Type | What it means | Who else gets the homeowner
+| Shared solar lead | Contact details sold to several installers. Nothing is booked. | Several companies
+| Exclusive solar lead | Contact details sent to one company. You still have to reach and book the homeowner. | Nobody
+| Preset solar appointment | A consultation already booked for a set day and time. Check whether it is exclusive and how it was qualified. | Depends on the seller
+| Exclusive, pre-qualified appointment (how we work) | Booked on your calendar after checks on home ownership, electric bill and credit, from ads in your own ad account. | Nobody
+See the full comparison in exclusive vs shared leads , how billing models differ in pay per lead vs pay per appointment , and what a homeowner lead costs in our cost per lead by industry benchmarks.
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Trusted by clients across 30+ industries
 -
@@ -4904,6 +4929,15 @@ Depending on utility territory and net metering policy (NEM 3.0 vs 1-to-1 credit
 
 ### How much do solar leads cost on Meta ads?
 In a published campaign for a solar company serving California and Texas, $3,642.68 in ads produced 353 OTP-verified leads in 5 days, about $10.32 per lead. Another solar client received 232 qualified homeowner leads in 15 days from about $6,000 in spend.
+
+### What are preset solar appointments?
+A preset solar appointment is a consultation that has already been booked with a homeowner before it reaches your sales rep. The homeowner has answered the qualifying questions, agreed a day and time, and expects the call or visit. Your rep starts with a conversation, not a cold lead.
+
+### What is the difference between exclusive and shared solar appointments?
+An exclusive solar appointment is booked for one company only. A shared appointment or lead is sold to several installers, who then race to reach the same homeowner. We run the ads in your own ad account for your company only, so every appointment we book is exclusive to you.
+
+### Can I buy solar appointments in bulk?
+We do not sell appointments from a list. We run Meta ads in your own ad account, qualify each homeowner and book the consultation on your calendar. That way the appointment is exclusive and you keep the lead data. Book a strategy call for a quote for your territory.
 
 ### Should I buy solar appointments or generate my own?
 Buying appointments is fast but usually shared or recycled, and you can't control qualification. Generating your own with Meta ads and an in-house or outsourced setter gives you exclusive appointments, your own data, and a cost per appointment that falls as the campaign improves.

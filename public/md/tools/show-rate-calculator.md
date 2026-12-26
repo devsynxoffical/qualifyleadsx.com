@@ -36,6 +36,14 @@ SHOW RATE FAQ
 
 ## Frequently Asked Questions
 
+### What is show up rate?
+
+Show up rate, also called show rate, is the share of booked appointments where the prospect actually attends. If 40 calls are booked and 24 people attend, the show up rate is 60%. The rest are no-shows, so the no-show rate is 40%.
+
+### How do you calculate show up rate?
+
+Divide the number of appointments attended by the number booked, then multiply by 100. Example: 24 attended divided by 40 booked, times 100, is 60%. Use the same period for both numbers, and count rescheduled calls only once.
+
 ### What is an acceptable appointment show rate for high-ticket sales?
 
 For high-ticket sales calls ($3,000 to $25,000 offers), an acceptable appointment show rate is 80% to 90%. While industry averages hover around 50% to 60% due to reliance on passive email notifications, QualifiedLeadsX partners average 88.4% by deploying sub-5-minute automated SMS and WhatsApp confirmations.

@@ -83,7 +83,23 @@ const decayStages = [
   },
 ];
 
+const automationSteps = [
+  ["Lead opts in", "The form or survey answer is sent to your CRM the moment it is submitted.", "CRM, webhook"],
+  ["First reply", "An automated two-way message goes out while the lead is still on their phone.", "SMS, WhatsApp"],
+  ["Booking", "The lead gets a calendar link and picks a slot without waiting for a rep.", "Calendar"],
+  ["Confirmation", "The booking is confirmed and reminders are scheduled.", "SMS, WhatsApp, email"],
+  ["Handover", "The contact, answers and booking are synced so your team sees the full history.", "GoHighLevel, HubSpot, Close, Salesforce"],
+];
+
 const faqs = [
+  {
+    q: "What is speed to lead automation?",
+    a: "Speed to lead automation is a set of workflows that reply to a new lead within minutes of the opt-in, without waiting for a person. It sends the first message by SMS or WhatsApp, offers a calendar slot, confirms the booking and syncs everything to the CRM.",
+  },
+  {
+    q: "Is this speed to lead software or a done-for-you service?",
+    a: "It is a done-for-you service. We build and run the workflows inside the CRM you already use, such as GoHighLevel, HubSpot, Close or Salesforce, so you do not have to buy and configure separate speed to lead software or write the message sequences yourself.",
+  },
   {
     q: "How does speed to lead achieve quick lead acquisition?",
     a: "Quick lead acquisition is achieved by closing the gap between ad click and first contact. When an automated conversational sequence reaches a prospect within 180 seconds across WhatsApp and SMS, the prospect is still on their device actively thinking about the problem. This sub-5-minute velocity produces a 391% higher qualification and booking rate, turning paid ad impressions into booked appointments immediately.",
@@ -277,6 +293,38 @@ export default function SpeedToLeadPage() {
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
+        </div>
+      </section>
+
+      <section className="py-16 border-t border-line">
+        <div className="container-x max-w-4xl">
+          <h2 className="text-2xl font-bold text-fog sm:text-3xl">How speed to lead automation works, step by step</h2>
+          <p className="mt-4 leading-relaxed text-slate-300">
+            Speed to lead automation replies to a new lead within minutes, books the call and records it in your CRM. These are the five steps we set up and run for you.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full min-w-[620px] text-left text-sm">
+              <thead className="border-b border-line bg-panel text-fog">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">Step</th>
+                  <th scope="col" className="p-4 font-semibold">What is automated</th>
+                  <th scope="col" className="p-4 font-semibold">Where it runs</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {automationSteps.map((r) => (
+                  <tr key={r[0]}>
+                    <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                    <td className="p-4 text-slate-300">{r[1]}</td>
+                    <td className="p-4 text-slate-300">{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 leading-relaxed text-slate-300">
+            The workflows live in your CRM; see <Link href="/crm-automation" className="text-lime underline underline-offset-2">CRM automation</Link> and <Link href="/whatsapp-lead-nurture" className="text-lime underline underline-offset-2">WhatsApp lead nurture</Link>. For the numbers behind fast replies, read our <Link href="/blog/speed-to-lead-statistics-response-time" className="text-lime underline underline-offset-2">speed to lead statistics</Link>.
+          </p>
         </div>
       </section>
 

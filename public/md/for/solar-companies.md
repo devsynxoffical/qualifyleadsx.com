@@ -1,6 +1,6 @@
 ---
 title: "Solar Appointment Setting: Exclusive, Pre-Qualified Leads"
-description: "Exclusive qualified solar appointments with verified homeowners. Credit-checked ($650+ FICO), electric bill qualified ($150+/mo), with 80%+ sit rates."
+description: "Exclusive, preset solar appointments with verified homeowners: 650+ credit, $150+ monthly electric bill, booked on your calendar. Book a strategy call."
 url: https://www.qualifiedleadsx.com/for/solar-companies
 ---
 
@@ -75,6 +75,16 @@ Qualified homeowners get a call and text within 5 minutes and book an in-home or
 ### 05 Confirm and remind
 
 Reminders by SMS and WhatsApp before the appointment protect sit rates.
+
+## Exclusive, preset and shared solar appointments compared
+
+Solar appointments are sold under several names. The differences that matter are who else receives the homeowner and how much has been checked before your rep shows up.
+| | Type | What it means | Who else gets the homeowner
+| Shared solar lead | Contact details sold to several installers. Nothing is booked. | Several companies
+| Exclusive solar lead | Contact details sent to one company. You still have to reach and book the homeowner. | Nobody
+| Preset solar appointment | A consultation already booked for a set day and time. Check whether it is exclusive and how it was qualified. | Depends on the seller
+| Exclusive, pre-qualified appointment (how we work) | Booked on your calendar after checks on home ownership, electric bill and credit, from ads in your own ad account. | Nobody
+See the full comparison in [exclusive vs shared leads](https://www.qualifiedleadsx.com/compare/exclusive-vs-shared-leads), how billing models differ in [pay per lead vs pay per appointment](https://www.qualifiedleadsx.com/compare/pay-per-lead-vs-pay-per-appointment), and what a homeowner lead costs in our [cost per lead by industry](https://www.qualifiedleadsx.com/benchmarks/cost-per-lead-by-industry) benchmarks.
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Trusted by clients across 30+ industries
 -
@@ -184,6 +194,18 @@ Depending on utility territory and net metering policy (NEM 3.0 vs 1-to-1 credit
 ### How much do solar leads cost on Meta ads?
 
 In a published campaign for a solar company serving California and Texas, $3,642.68 in ads produced 353 OTP-verified leads in 5 days, about $10.32 per lead. Another solar client received 232 qualified homeowner leads in 15 days from about $6,000 in spend.
+
+### What are preset solar appointments?
+
+A preset solar appointment is a consultation that has already been booked with a homeowner before it reaches your sales rep. The homeowner has answered the qualifying questions, agreed a day and time, and expects the call or visit. Your rep starts with a conversation, not a cold lead.
+
+### What is the difference between exclusive and shared solar appointments?
+
+An exclusive solar appointment is booked for one company only. A shared appointment or lead is sold to several installers, who then race to reach the same homeowner. We run the ads in your own ad account for your company only, so every appointment we book is exclusive to you.
+
+### Can I buy solar appointments in bulk?
+
+We do not sell appointments from a list. We run Meta ads in your own ad account, qualify each homeowner and book the consultation on your calendar. That way the appointment is exclusive and you keep the lead data. Book a strategy call for a quote for your territory.
 
 ### Should I buy solar appointments or generate my own?
 

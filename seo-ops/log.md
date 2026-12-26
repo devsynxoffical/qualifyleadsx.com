@@ -54,3 +54,6 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-26 (indexing fixes) | /blog/automated-lead-qualification-system-high-ticket | Text link to /crm-automation added in the reminders paragraph | automated lead qualification | n/a |
 | 2026-12-26 (indexing fixes) | /blog/why-leads-dont-show-up | Text link to /crm-automation added in the intro | why leads don't show up | n/a |
 | 2026-12-26 (indexing fixes) | Sitemap dates | Location pages now carry each page's own date from git history (2 on 25 Nov, 4 on 7 Dec, 14 on 11 Dec) instead of one shared date; case study date no longer moves on metadata-only changes (21 Dec, the day the pages were built, instead of 25 Dec) | n/a | n/a |
+| 2026-12-26 (evening) | /for/solar-companies | Table "Exclusive, preset and shared solar appointments compared" with 3 links; 3 FAQs (preset, exclusive vs shared, buying in bulk); description rewritten (151 chars) | solar appointments | 37.0 |
+| 2026-12-26 (evening) | /tools/show-rate-calculator | 2 FAQs: what is show up rate, how to calculate show up rate | show rate calculator | 13.7 (show up rate 6.4) |
+| 2026-12-26 (evening) | /speed-to-lead | Intent fix: table "How speed to lead automation works, step by step" with 3 links (incl. /crm-automation); 2 FAQs (definition; software or service) | speed to lead automation | 42.0 |

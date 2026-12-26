@@ -14,7 +14,7 @@ The fastest way to reach QualifiedLeadsX is to book a free 30-minute strategy ca
 - Phone
 [+91 96256 95456](tel:+919625695456)
 - WhatsApp
-[+91 96256 95456](https://wa.me/919625695456)
+[+1 929 706 3144](https://wa.me/19297063144)
 
 ## Where is QualifiedLeadsX based?
 

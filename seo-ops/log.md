@@ -50,3 +50,4 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-26 (morning) | /motivated-seller-leads | New section "Where to buy motivated seller leads: five sources compared" (table), FAQs "Where can I buy motivated seller leads?" and "What is the cheapest way to get motivated seller leads?", 1 link | buy motivated seller leads | 16.2 (19 to 25 Dec, 68 impressions) |
 | 2026-12-26 (morning) | /benchmarks/show-rate | New section "How to calculate show rate" (formula table), FAQs "What is show rate?", "How do you calculate show rate?", "What is a no-show rate?", 4 links | appointment show rate | 19.6 (19 to 25 Dec, 19 impressions) |
 | 2026-12-26 (morning) | public/llms.txt | Location lists trimmed to the 20 location pages still open to search | n/a | n/a |
+| 2026-12-26 (owner request) | Sitewide WhatsApp button, /contact, schema, llms.txt | WhatsApp number changed to +1 929 706 3144 (office phone unchanged) | n/a | n/a |

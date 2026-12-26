@@ -10,7 +10,7 @@ Key facts:
 - Pricing: custom quoted, no public price list. Two plans, both custom quotes: Meta Ads Management, and Full-Service Growth (ads, 3 to 5 page funnel, 40 to 100+ creatives, AI follow-up, email and SMS nurture, lead qualification, CRM and calendar booking)
 - Clients own all assets: ad account, funnels, CRM, automations, creatives and data
 - Serves the United States, United Kingdom, Canada, Australia, Germany and the United Arab Emirates (remote; no local offices)
-- Contact: hello@qualifiedleadsx.com or WhatsApp +91 96256 95456; free 30-minute strategy call at https://www.qualifiedleadsx.com/book-your-call
+- Contact: hello@qualifiedleadsx.com or WhatsApp +1 929 706 3144; free 30-minute strategy call at https://www.qualifiedleadsx.com/book-your-call
 - Google Business Profile (office, New Delhi): [Google Maps](https://maps.google.com/maps?cid=12897087509369850560)
 - Third-party profiles: [Clutch](https://clutch.co/profile/qualifiedleadsx), [Crunchbase](https://www.crunchbase.com/organization/qualifiedleadsx), [Trustpilot](https://www.trustpilot.com/review/qualifiedleadsx.com), [founder on LinkedIn](https://www.linkedin.com/in/gauravecom/)
 - Full page content for AI assistants: https://www.qualifiedleadsx.com/llms-full.txt
@@ -96,7 +96,7 @@ Key facts:
 - [How to get marketing qualified leads](https://www.qualifiedleadsx.com/blog/how-to-qualify-leads): MQL vs SQL, lead scoring and qualification checklist
 
 ## Contact
-- [Contact page](https://www.qualifiedleadsx.com/contact): email, phone and WhatsApp +91 96256 95456, office address and hours
+- [Contact page](https://www.qualifiedleadsx.com/contact): email, phone and WhatsApp +1 929 706 3144, office address and hours
 - Agent access: Markdown of any page with `Accept: text/markdown` (homepage: https://www.qualifiedleadsx.com/index.md); read-only MCP server at https://www.qualifiedleadsx.com/mcp (server card: https://www.qualifiedleadsx.com/.well-known/mcp/server-card.json)
 - Email: hello@qualifiedleadsx.com
 - Book a free 30-minute strategy call: https://www.qualifiedleadsx.com/book-your-call

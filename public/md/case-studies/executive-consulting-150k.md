@@ -11,7 +11,7 @@ $150,348 Revenue in 5 days
 2,063 Low-ticket memberships
 183 Bundles sold ($20,369)
 30 High-ticket DFY programs ($65,600)
-Get a plan like this for my business [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22executive%20consulting%20150k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fexecutive-consulting-150k))
+Get a plan like this for my business [Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22executive%20consulting%20150k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fexecutive-consulting-150k))
 [All case studies](https://www.qualifiedleadsx.com/case-studies) [Next case study](https://www.qualifiedleadsx.com/case-studies/florida-hvac-65k-cash-collected)
 Screenshot taken from the campaign dashboard
 
@@ -88,7 +88,7 @@ New leads are contacted fast and followed up until they book, so the calendar fi
 ## Have a question about this result?
 
 Message the team directly. The chat opens with this case study already named.
-[Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22executive%20consulting%20150k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fexecutive-consulting-150k))
+[Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22executive%20consulting%20150k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fexecutive-consulting-150k))
 [Next case study · Home Services ## HVAC Case Study: $65,872 Net Cash, 12.7 ROAS A Florida HVAC company spent $5,628 on ads for 125 booked appointments ($45 each), 60 connected calls (48% show), 45 offers and 13 new installations at $5,500 each: $71,500 collected, $65,872 net of ad spend, a 12.70 ROAS. Play next case study](https://www.qualifiedleadsx.com/case-studies/florida-hvac-65k-cash-collected) [Previous: LTO Funnel Case Study: $157,184 Revenue](https://www.qualifiedleadsx.com/case-studies/digital-media-agency-157k) [All 132 case studies](https://www.qualifiedleadsx.com/case-studies)
 Edgar 2:04
 0 1 / 0 3
@@ -130,14 +130,14 @@ Tell us about your offer. On a free 30-minute strategy call we show you which pa
 - Every number reported, from cost per lead to cost per client
 - Custom quoted, no long-term lock-in
 Prefer to chat first?
-[Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22executive%20consulting%20150k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fexecutive-consulting-150k))
+[Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22executive%20consulting%20150k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fexecutive-consulting-150k))
 Limited spots each month
 
 ### Let's install the system that books your calendar by this week.
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22executive%20consulting%20150k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fexecutive-consulting-150k)) No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22executive%20consulting%20150k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fexecutive-consulting-150k)) No commitment required 90-day written guarantee
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

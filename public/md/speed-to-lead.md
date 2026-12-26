@@ -230,7 +230,7 @@ UPGRADE YOUR RESPONSE TIME
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20interested%20in%20your%20AI%20speed-to-lead%20follow-up%20so%20we%20respond%20to%20every%20lead%20instantly.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fspeed-to-lead)) No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I'm%20interested%20in%20your%20AI%20speed-to-lead%20follow-up%20so%20we%20respond%20to%20every%20lead%20instantly.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fspeed-to-lead)) No commitment required 90-day written guarantee
 Funnel Build
 Client Offer Architecture LIVE RECORDING
 Strategy Session

@@ -11,7 +11,7 @@ $203,941 Revenue in 11 days
 1,566 Low-ticket memberships
 246 One-time offers sold
 35 Mastermind clients ($89,000)
-Get a plan like this for my business [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22high%20ticket%20coaching%20203k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fhigh-ticket-coaching-203k))
+Get a plan like this for my business [Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22high%20ticket%20coaching%20203k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fhigh-ticket-coaching-203k))
 [All case studies](https://www.qualifiedleadsx.com/case-studies) [Next case study](https://www.qualifiedleadsx.com/case-studies/landscaping-funnel-20x-roas-177k)
 Screenshot taken from the campaign dashboard
 The full breakdown
@@ -77,7 +77,7 @@ New leads are contacted fast and followed up until they book, so the calendar fi
 ## Have a question about this result?
 
 Message the team directly. The chat opens with this case study already named.
-[Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22high%20ticket%20coaching%20203k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fhigh-ticket-coaching-203k))
+[Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22high%20ticket%20coaching%20203k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fhigh-ticket-coaching-203k))
 [Next case study · Home Services ## Landscaping Funnel: $177,000 at a 20.3X ROAS A landscaping client's funnel (ad, opt-in page, 5-minute video explaining the offer, booked call) generated $177,000 from $8700 in Facebook ads, a 20.3X ROAS. 152 of 228 leads showed up (67%) and 59 of them closed (39%) at $3K per installation. A small refundable $3 fee per appointment kept prospects serious. Play next case study](https://www.qualifiedleadsx.com/case-studies/landscaping-funnel-20x-roas-177k) [Previous: 15,538 Home Service Leads in 25 Days at $10.64](https://www.qualifiedleadsx.com/case-studies/home-service-leads-15538-in-25-days) [All 132 case studies](https://www.qualifiedleadsx.com/case-studies)
 Edgar 2:04
 0 1 / 0 3
@@ -119,14 +119,14 @@ Tell us about your offer. On a free 30-minute strategy call we show you which pa
 - Every number reported, from cost per lead to cost per client
 - Custom quoted, no long-term lock-in
 Prefer to chat first?
-[Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22high%20ticket%20coaching%20203k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fhigh-ticket-coaching-203k))
+[Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22high%20ticket%20coaching%20203k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fhigh-ticket-coaching-203k))
 Limited spots each month
 
 ### Let's install the system that books your calendar by this week.
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22high%20ticket%20coaching%20203k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fhigh-ticket-coaching-203k)) No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22high%20ticket%20coaching%20203k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fhigh-ticket-coaching-203k)) No commitment required 90-day written guarantee
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

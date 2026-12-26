@@ -185,7 +185,7 @@ Limited spots each month
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20read%20your%20comparison%20%22appointment%20setter%20vs%20va%22%20and%20have%20a%20few%20questions.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcompare%2Fappointment-setter-vs-va)) No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20read%20your%20comparison%20%22appointment%20setter%20vs%20va%22%20and%20have%20a%20few%20questions.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcompare%2Fappointment-setter-vs-va)) No commitment required 90-day written guarantee
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

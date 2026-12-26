@@ -257,7 +257,7 @@ Still have questions?
 
 Book a call and talk through what you are running now. As Gaurav says in the training, it is not a high pressure sales call. It is a conversation to see whether there is a fit.
 [Book your free strategy call](https://www.qualifiedleadsx.com/book-your-call#book)
-[Ask for the four sample ads on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20watched%20your%20mastermind%20breakdown%20%22insurance%20lead%20generation%20meta%20ads%22%20and%20would%20like%20to%20know%20more.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fmastermind%2Finsurance-lead-generation-meta-ads))
+[Ask for the four sample ads on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20watched%20your%20mastermind%20breakdown%20%22insurance%20lead%20generation%20meta%20ads%22%20and%20would%20like%20to%20know%20more.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fmastermind%2Finsurance-lead-generation-meta-ads))
 Funnel Build
 Client Offer Architecture LIVE RECORDING
 Strategy Session

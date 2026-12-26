@@ -11,7 +11,7 @@ $85K Previous month
 $70K Month to date
 $95K+ Tracking toward
 1 h 45 min Done-with-you session
-Get a plan like this for my business [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22strategic%20consulting%2085k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fstrategic-consulting-85k))
+Get a plan like this for my business [Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22strategic%20consulting%2085k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fstrategic-consulting-85k))
 [All case studies](https://www.qualifiedleadsx.com/case-studies) [Next case study](https://www.qualifiedleadsx.com/case-studies/high-ticket-funnel-79k)
 Video breakdown recorded from the campaign
 
@@ -85,7 +85,7 @@ New leads are contacted fast and followed up until they book, so the calendar fi
 ## Have a question about this result?
 
 Message the team directly. The chat opens with this case study already named.
-[Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22strategic%20consulting%2085k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fstrategic-consulting-85k))
+[Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22strategic%20consulting%2085k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fstrategic-consulting-85k))
 [Next case study · Coaching and Courses ## $79,070 in 17 Days: Booking Funnel Case $79,070 in 17 days at a 2.72 ROAS: cold traffic bought a low-ticket offer first (837 sales), then an upsell, then 376 buyers booked or registered for the high-ticket offer. Open next case study](https://www.qualifiedleadsx.com/case-studies/high-ticket-funnel-79k) [Previous: $99/Month Offer: $86K and 810 Members](https://www.qualifiedleadsx.com/case-studies/agency-backend-continuity-86k) [All 132 case studies](https://www.qualifiedleadsx.com/case-studies)
 Edgar 2:04
 0 1 / 0 3
@@ -127,14 +127,14 @@ Tell us about your offer. On a free 30-minute strategy call we show you which pa
 - Every number reported, from cost per lead to cost per client
 - Custom quoted, no long-term lock-in
 Prefer to chat first?
-[Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22strategic%20consulting%2085k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fstrategic-consulting-85k))
+[Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22strategic%20consulting%2085k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fstrategic-consulting-85k))
 Limited spots each month
 
 ### Let's install the system that books your calendar by this week.
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22strategic%20consulting%2085k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fstrategic-consulting-85k)) No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22strategic%20consulting%2085k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fstrategic-consulting-85k)) No commitment required 90-day written guarantee
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

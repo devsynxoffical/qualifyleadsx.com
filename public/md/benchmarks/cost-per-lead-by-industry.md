@@ -76,7 +76,7 @@ Limited spots each month
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20was%20looking%20at%20your%20cost%20per%20lead%20by%20industry%20benchmarks%20and%20want%20to%20see%20how%20my%20numbers%20compare.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fbenchmarks%2Fcost-per-lead-by-industry)) No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20was%20looking%20at%20your%20cost%20per%20lead%20by%20industry%20benchmarks%20and%20want%20to%20see%20how%20my%20numbers%20compare.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fbenchmarks%2Fcost-per-lead-by-industry)) No commitment required 90-day written guarantee
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

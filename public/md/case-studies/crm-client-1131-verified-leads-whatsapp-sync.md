@@ -11,7 +11,7 @@ A CRM client got 1,131 OTP-verified leads in 30 days from $27,563 total spend, a
 $27,563 Total spend
 $24.37 Cost per lead
 60 seconds Time to first chat
-Get a plan like this for my business [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22crm%20client%201131%20verified%20leads%20whatsapp%20sync%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fcrm-client-1131-verified-leads-whatsapp-sync))
+Get a plan like this for my business [Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22crm%20client%201131%20verified%20leads%20whatsapp%20sync%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fcrm-client-1131-verified-leads-whatsapp-sync))
 [All case studies](https://www.qualifiedleadsx.com/case-studies) [Next case study](https://www.qualifiedleadsx.com/case-studies/course-community-630-subscriptions-23-days)
 Video breakdown recorded from the campaign
 The full breakdown
@@ -88,7 +88,7 @@ New leads are contacted fast and followed up until they book, so the calendar fi
 ## Have a question about this result?
 
 Message the team directly. The chat opens with this case study already named.
-[Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22crm%20client%201131%20verified%20leads%20whatsapp%20sync%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fcrm-client-1131-verified-leads-whatsapp-sync))
+[Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22crm%20client%201131%20verified%20leads%20whatsapp%20sync%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fcrm-client-1131-verified-leads-whatsapp-sync))
 [Next case study · Coaching and Courses ## 630 Subscriptions at $97/Month in 23 Days In 23 days, $25,183 in ad spend generated $67,394+ in revenue from 630 subscriptions at $97/month, for a course and community on landing high-ticket clients for an agency. Play next case study](https://www.qualifiedleadsx.com/case-studies/course-community-630-subscriptions-23-days) [Previous: $81,327 in 29 Days: Live Ad Account Breakdown](https://www.qualifiedleadsx.com/case-studies/live-ad-account-breakdown-81327-in-29-days) [All 132 case studies](https://www.qualifiedleadsx.com/case-studies)
 Edgar 2:04
 0 1 / 0 3
@@ -130,14 +130,14 @@ Tell us about your offer. On a free 30-minute strategy call we show you which pa
 - Every number reported, from cost per lead to cost per client
 - Custom quoted, no long-term lock-in
 Prefer to chat first?
-[Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22crm%20client%201131%20verified%20leads%20whatsapp%20sync%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fcrm-client-1131-verified-leads-whatsapp-sync))
+[Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22crm%20client%201131%20verified%20leads%20whatsapp%20sync%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fcrm-client-1131-verified-leads-whatsapp-sync))
 Limited spots each month
 
 ### Let's install the system that books your calendar by this week.
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22crm%20client%201131%20verified%20leads%20whatsapp%20sync%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fcrm-client-1131-verified-leads-whatsapp-sync)) No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22crm%20client%201131%20verified%20leads%20whatsapp%20sync%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fcrm-client-1131-verified-leads-whatsapp-sync)) No commitment required 90-day written guarantee
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

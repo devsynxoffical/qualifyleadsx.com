@@ -11,7 +11,7 @@ $86K Revenue in 30 days
 $29K Ad spend
 810 Paying members
 $99/mo Offer price
-Get a plan like this for my business [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22agency%20backend%20continuity%2086k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fagency-backend-continuity-86k))
+Get a plan like this for my business [Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22agency%20backend%20continuity%2086k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fagency-backend-continuity-86k))
 [All case studies](https://www.qualifiedleadsx.com/case-studies) [Next case study](https://www.qualifiedleadsx.com/case-studies/strategic-consulting-85k)
 Video breakdown recorded from the campaign
 The full breakdown
@@ -75,7 +75,7 @@ New leads are contacted fast and followed up until they book, so the calendar fi
 ## Have a question about this result?
 
 Message the team directly. The chat opens with this case study already named.
-[Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22agency%20backend%20continuity%2086k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fagency-backend-continuity-86k))
+[Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22agency%20backend%20continuity%2086k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fagency-backend-continuity-86k))
 [Next case study · Agencies and B2B ## Agency Client Case Study: $85K Month From a recorded 1 hour 45 minute done-with-you session with an agency client who did $85K the previous month, was at $70K in the current month and was tracking toward $95K+. The session covered retargeting for high-ticket acquisition, live in Ads Manager. Play next case study](https://www.qualifiedleadsx.com/case-studies/strategic-consulting-85k) [Previous: Low-Ticket Offer Case Study: $86,275](https://www.qualifiedleadsx.com/case-studies/commercial-services-86k) [All 132 case studies](https://www.qualifiedleadsx.com/case-studies)
 Edgar 2:04
 0 1 / 0 3
@@ -117,14 +117,14 @@ Tell us about your offer. On a free 30-minute strategy call we show you which pa
 - Every number reported, from cost per lead to cost per client
 - Custom quoted, no long-term lock-in
 Prefer to chat first?
-[Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22agency%20backend%20continuity%2086k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fagency-backend-continuity-86k))
+[Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22agency%20backend%20continuity%2086k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fagency-backend-continuity-86k))
 Limited spots each month
 
 ### Let's install the system that books your calendar by this week.
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22agency%20backend%20continuity%2086k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fagency-backend-continuity-86k)) No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20saw%20your%20case%20study%20%22agency%20backend%20continuity%2086k%22%20and%20want%20similar%20results%20for%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcase-studies%2Fagency-backend-continuity-86k)) No commitment required 90-day written guarantee
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

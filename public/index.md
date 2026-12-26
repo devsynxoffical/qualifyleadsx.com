@@ -244,7 +244,7 @@ Done-for-you
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com)) No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com)) No commitment required 90-day written guarantee
 7:51
 Behind-The-Scenes Training
 
@@ -339,7 +339,7 @@ Risk reversed
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com)) No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com)) No commitment required 90-day written guarantee
 Edgar 2:04
 0 1 / 0 3
 “Edgar Landed A New Agency Client At A $1500/ Month MRR Deal For 3 Months ($4,500) At A $7 Lead Cost”

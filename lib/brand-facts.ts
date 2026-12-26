@@ -9,8 +9,8 @@ export const brandFacts = {
   legalName: "Ecom Expertz LLC",
   url: "https://www.qualifiedleadsx.com",
   email: "hello@qualifiedleadsx.com",
-  whatsappNumber: "919625695456",
-  whatsappDisplay: "+91 96256 95456",
+  whatsappNumber: "19297063144",
+  whatsappDisplay: "+1 929 706 3144",
   foundedYear: 2022,
   address: {
     streetAddress: "1309 Coffeen Avenue STE 1200",

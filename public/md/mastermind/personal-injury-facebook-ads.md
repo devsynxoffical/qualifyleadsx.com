@@ -124,7 +124,7 @@ Want us to run your ads?
 
 If you'd rather have experts handle your Facebook Ads, audience research, and campaign optimization, our team can help. Let us take care of your advertising while you focus on growing your law firm or agency.
 [Let's Discuss Your Campaigns](https://www.qualifiedleadsx.com/book-your-call#book)
-[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20watched%20your%20mastermind%20breakdown%20%22personal%20injury%20facebook%20ads%22%20and%20would%20like%20to%20know%20more.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fmastermind%2Fpersonal-injury-facebook-ads)) Personal injury & MVA campaigns Law firms and agencies
+[Or chat with us on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20watched%20your%20mastermind%20breakdown%20%22personal%20injury%20facebook%20ads%22%20and%20would%20like%20to%20know%20more.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fmastermind%2Fpersonal-injury-facebook-ads)) Personal injury & MVA campaigns Law firms and agencies
 Funnel Build
 Client Offer Architecture LIVE RECORDING
 Strategy Session

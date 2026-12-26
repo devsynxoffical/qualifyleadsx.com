@@ -7,7 +7,7 @@ url: https://www.qualifiedleadsx.com/lead-generation-agency/austin-tx
 # Lead Generation Agency in Austin
 By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor)
 In short QualifiedLeadsX runs lead generation for Austin businesses that close on a call or a visit: software and B2B service firms, real estate investors and agents, solar installers and home service companies across Travis County and the wider metro. We build the Meta ads, qualify each lead with your questions, follow up within minutes and book qualified prospects into your calendar. Several of our published campaigns ran in Texas.
-[Book a free strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See published results](https://www.qualifiedleadsx.com/case-studies) [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Flead-generation-agency%2Faustin-tx))
+[Book a free strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See published results](https://www.qualifiedleadsx.com/case-studies) [Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I'm%20on%20your%20website%20and%20want%20to%20scale%20my%20client%20acquisition.%20Can%20we%20talk%20about%20how%20your%20system%20would%20work%20for%20my%20business%3F%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Flead-generation-agency%2Faustin-tx))
 
 ## The Austin market in numbers
 

@@ -77,7 +77,7 @@ Limited spots each month
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20was%20using%20your%20ad%20frequency%20calculator%20and%20want%20help%20improving%20my%20numbers.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Ftools%2Fad-frequency-calculator)) No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20was%20using%20your%20ad%20frequency%20calculator%20and%20want%20help%20improving%20my%20numbers.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Ftools%2Fad-frequency-calculator)) No commitment required 90-day written guarantee
 Funnel Build
 Client Offer Architecture LIVE RECORDING
 Strategy Session

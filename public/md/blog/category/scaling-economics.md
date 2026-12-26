@@ -60,7 +60,7 @@ Done-For-You Acquisition Architecture
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I've%20been%20reading%20your%20scaling%20economics%20guides%20and%20have%20a%20question%20about%20my%20client%20acquisition.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fblog%2Fcategory%2Fscaling-economics)) No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I've%20been%20reading%20your%20scaling%20economics%20guides%20and%20have%20a%20question%20about%20my%20client%20acquisition.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fblog%2Fcategory%2Fscaling-economics)) No commitment required 90-day written guarantee
 Funnel Build
 Client Offer Architecture LIVE RECORDING
 Strategy Session

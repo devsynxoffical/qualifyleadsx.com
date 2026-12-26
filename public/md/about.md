@@ -155,7 +155,7 @@ Legal Entity Ecom Expertz LLC
 Registered Address 1309 Coffeen Avenue STE 1200
 Sheridan, Wyoming 82801, USA
 Direct Contact hello@qualifiedleadsx.com
-WhatsApp: [+91 96256 95456](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20was%20reading%20about%20QualifiedLeadsX%20and%20want%20to%20learn%20how%20you%20can%20help%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fabout))
+WhatsApp: [+1 929 706 3144](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20was%20reading%20about%20QualifiedLeadsX%20and%20want%20to%20learn%20how%20you%20can%20help%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fabout))
 Official Channels [Clutch.co Verified Profile](https://clutch.co/profile/qualifiedleadsx) [Crunchbase Organization](https://www.crunchbase.com/organization/qualifiedleadsx) [Trustpilot Business Profile](https://www.trustpilot.com/review/qualifiedleadsx.com) [Sortlist Agency Profile](https://www.sortlist.com/agency/qualifiedleadsx) [Agency Spotter Verified](https://www.agencyspotter.com/qualifiedleadsx) [YouTube @QualifiedLeadsX](https://www.youtube.com/@QualifiedLeadsX) [Facebook Group (350+ Leaders)](https://www.facebook.com/groups/qualifiedleadsx)
 
 ## Find QualifiedLeadsX on Google
@@ -197,7 +197,7 @@ Direct-Response Acquisition
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20was%20reading%20about%20QualifiedLeadsX%20and%20want%20to%20learn%20how%20you%20can%20help%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fabout)) No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20was%20reading%20about%20QualifiedLeadsX%20and%20want%20to%20learn%20how%20you%20can%20help%20my%20business.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fabout)) No commitment required 90-day written guarantee
 
 ---
 Site index for agents: https://www.qualifiedleadsx.com/llms.txt

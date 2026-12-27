@@ -60,7 +60,23 @@ const comparisonTable = [
   },
 ];
 
+const dfyScope = [
+  ["Ads", "Media buying, ad creative and testing on Meta", "Your ad account, so you keep the data"],
+  ["Funnel", "Landing page, qualifying form and booking calendar", "Built around your offer"],
+  ["Follow-up", "Fast first reply, reminders and CRM workflows", "The CRM you already use"],
+  ["Appointment setting", "Setters qualify leads and confirm the call", "Our team, on your calendar"],
+  ["Reporting", "Leads, booked calls and cost per result", "Shared with you"],
+];
+
 const faqs = [
+  {
+    q: "What is done for you lead generation?",
+    a: "Done for you lead generation means an outside team builds and runs the whole system that brings in leads: the ads, the landing page and form, the follow-up and the appointment setting. You approve the offer and take the booked calls. You do not run campaigns or manage tools yourself.",
+  },
+  {
+    q: "What is included in a done for you lead generation service?",
+    a: "At QualifiedLeadsX it includes media buying and ad creative on Meta, the funnel and qualifying form, CRM setup and follow-up workflows, and appointment setters who confirm each call. Everything runs in your own ad account and CRM, so the leads and the data stay with you.",
+  },
   {
     q: "What is the core difference between DFY and DWY lead generation?",
     a: "Done-For-You (DFY) means an expert team builds, executes, optimizes, and manages your entire ad campaigns, funnels, and appointment setters. Done-With-You (DWY) is coaching or consulting where you are taught how to build it yourself.",
@@ -200,6 +216,38 @@ export default function DfyVsDwyPage() {
                 </tbody>
               </table>
             </div>
+          </div>
+        </section>
+
+        <section className="py-16 border-b border-line">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6">
+            <h2 className="text-2xl sm:text-3xl font-bold text-paper">What is done for you lead generation?</h2>
+            <p className="mt-4 text-slate-300 leading-relaxed max-w-3xl">
+              Done for you lead generation means an outside team builds and runs the whole system for you, from the first ad to the booked call. This is what the service covers and where each part runs.
+            </p>
+            <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+              <table className="w-full min-w-[620px] text-left text-sm">
+                <thead className="border-b border-line bg-panel text-paper">
+                  <tr>
+                    <th scope="col" className="p-4 font-semibold">Part</th>
+                    <th scope="col" className="p-4 font-semibold">What we do</th>
+                    <th scope="col" className="p-4 font-semibold">Where it runs</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {dfyScope.map((r) => (
+                    <tr key={r[0]}>
+                      <th scope="row" className="p-4 font-medium text-paper">{r[0]}</th>
+                      <td className="p-4 text-slate-300">{r[1]}</td>
+                      <td className="p-4 text-slate-300">{r[2]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-6 text-slate-300 leading-relaxed max-w-3xl">
+              See the full service on our <Link href="/lead-generation-agency" className="text-lime underline underline-offset-2">lead generation agency</Link> page, the follow-up side in <Link href="/appointment-setting" className="text-lime underline underline-offset-2">appointment setting</Link> and <Link href="/crm-automation" className="text-lime underline underline-offset-2">CRM automation</Link>, and how quotes work in <Link href="/pricing" className="text-lime underline underline-offset-2">pricing</Link>.
+            </p>
           </div>
         </section>
 

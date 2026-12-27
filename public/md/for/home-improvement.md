@@ -16,6 +16,16 @@ Average Contract Value
 Contractor Cash ROAS
 [Book Your Territory Exclusivity](https://www.qualifiedleadsx.com/book-your-call#book) [Model Job Profitability & CAC →](https://www.qualifiedleadsx.com/tools/cac-calculator)
 [HVAC HVAC leads → 140 booked appointments and 12 installs from $1,956 in ads for a New Jersey HVAC company.](https://www.qualifiedleadsx.com/hvac-leads)
+
+## Home improvement lead sources compared
+
+There are four main ways to get home improvement leads. They differ in who else receives the homeowner and how much control you have over volume.
+| | Source | How it works | Exclusive to you | Best for
+| Shared lead marketplaces | You pay per lead and the same homeowner is sent to several contractors. | No | Filling gaps quickly when speed matters more than margin
+| Referrals and repeat customers | Past customers send you work. Cheap and high trust, but you cannot scale it on demand. | Yes | A steady base of small and mid-size jobs
+| Google search ads | Your ad shows when a homeowner searches for a service in your area. | Yes, in your own account | Urgent repairs and searches with clear intent
+| Meta ads in your own account (how we work) | Ads reach homeowners in your service area, a form qualifies them and a setter confirms the estimate. | Yes | Planned projects such as remodels, HVAC replacement and solar
+Read more in [exclusive vs shared leads](https://www.qualifiedleadsx.com/compare/exclusive-vs-shared-leads) and [pay per lead vs pay per appointment](https://www.qualifiedleadsx.com/compare/pay-per-lead-vs-pay-per-appointment), work out your own numbers with the [cost per lead calculator](https://www.qualifiedleadsx.com/tools/cost-per-lead-calculator), or see the trade pages for [HVAC companies](https://www.qualifiedleadsx.com/for/hvac) and [solar companies](https://www.qualifiedleadsx.com/for/solar-companies).
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Trusted by clients across 30+ industries
 -
@@ -110,6 +120,14 @@ No. Every lead comes from a campaign run in your own ad account, so it is never 
 Source: published campaigns on this site, each with the ad spend shown in the original post. Results vary by offer, market and budget.
 
 ## Frequently Asked Questions
+
+### What does a home improvement lead generation company do?
+
+A home improvement lead generation company finds homeowners who want a project done and passes them to a contractor. Marketplaces sell the same lead to several contractors. We run Meta ads in your own ad account, qualify each homeowner and book a confirmed in-home estimate for your company only.
+
+### What are exclusive home improvement leads?
+
+Exclusive home improvement leads are sent to one contractor only. They come from your own ads, website or referrals, not from a marketplace that resells the homeowner. You are not racing other contractors to the phone, so more of your follow-up turns into estimates.
 
 ### Do you sell home improvement leads by the lead?
 

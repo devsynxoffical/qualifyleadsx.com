@@ -28,7 +28,23 @@ export const metadata: Metadata = {
   },
 };
 
+const funnelStages = [
+  ["Cold audience", "Short product video showing one workflow problem being solved", "Get the right people to click"],
+  ["Landing page", "One offer: a demo or a trial, with proof", "Turn the click into a request"],
+  ["Qualifying form", "Business email, company size and role", "Keep students and freelancers off the calendar"],
+  ["Follow-up", "Fast reply and reminders before the demo", "Make sure the demo happens"],
+  ["Retargeting", "Case study and objection ads to people who did not book", "Bring back warm visitors"],
+];
+
 const faqs = [
+  {
+    q: "Do Facebook ads work for B2B SaaS?",
+    a: "Yes, when the ad shows the product and the form filters who can book. In a published campaign, an AI automation SaaS added 320 customers and $71,934 in revenue in 24 days at a 2.78 ROAS. Results depend on the offer, the price point and how fast leads are followed up.",
+  },
+  {
+    q: "What should a Facebook ads funnel for SaaS include?",
+    a: "Five parts: a short product video for cold audiences, a landing page with one offer, a qualifying form that asks for a business email, company size and role, fast follow-up with reminders, and retargeting for people who visited but did not book a demo.",
+  },
   {
     q: "Can B2B software companies really scale on Meta vs LinkedIn?",
     a: "Yes. Meta Ads delivers 60% lower CPMs ($25 vs $75+) than LinkedIn, allowing SaaS brands to test 5x more product-led video hooks and reach technical founders and VP buyers during personal mobile downtime.",
@@ -154,6 +170,38 @@ export default function MetaAdsForSaasPage() {
         </section>
 
         <DeepDive content={metaAdsSaasDeepDive} />
+
+        <section className="py-16 border-b border-line">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6">
+            <h2 className="text-2xl sm:text-3xl font-bold text-paper">Facebook ads for SaaS: the funnel, stage by stage</h2>
+            <p className="mt-4 text-slate-300 leading-relaxed max-w-3xl">
+              Facebook ads for SaaS work as a funnel, not a single ad. Each stage has one job, and the qualifying form is what keeps demo calendars clean.
+            </p>
+            <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+              <table className="w-full min-w-[620px] text-left text-sm">
+                <thead className="border-b border-line bg-panel text-paper">
+                  <tr>
+                    <th scope="col" className="p-4 font-semibold">Stage</th>
+                    <th scope="col" className="p-4 font-semibold">What runs</th>
+                    <th scope="col" className="p-4 font-semibold">Job</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {funnelStages.map((r) => (
+                    <tr key={r[0]}>
+                      <th scope="row" className="p-4 font-medium text-paper">{r[0]}</th>
+                      <td className="p-4 text-slate-300">{r[1]}</td>
+                      <td className="p-4 text-slate-300">{r[2]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-6 text-slate-300 leading-relaxed max-w-3xl">
+              Compare channels in <Link href="/compare/meta-ads-vs-google-ads-high-ticket" className="text-lime underline underline-offset-2">Meta ads vs Google ads</Link>, check current <Link href="/benchmarks/meta-ads-cpm" className="text-lime underline underline-offset-2">Meta ads CPM benchmarks</Link>, plan spend with the <Link href="/tools/meta-ads-budget-calculator" className="text-lime underline underline-offset-2">Meta ads budget calculator</Link>, and see the wider <Link href="/for/saas" className="text-lime underline underline-offset-2">SaaS lead generation</Link> page.
+            </p>
+          </div>
+        </section>
 
         <ProofStack variant="full" />
 

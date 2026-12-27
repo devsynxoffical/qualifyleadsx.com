@@ -65,6 +65,17 @@ Tells you whether the ads attract buyers or browsers.
 
 Use the [CAC calculator](https://www.qualifiedleadsx.com/tools/cac-calculator) and [LTV to CAC calculator](https://www.qualifiedleadsx.com/tools/ltv-cac-calculator) before scaling spend.
 For sales-led SaaS that needs demos rather than self-serve sign-ups, see [lead generation for SaaS](https://www.qualifiedleadsx.com/for/saas) and [appointment setting](https://www.qualifiedleadsx.com/appointment-setting).
+
+## Facebook ads for SaaS: the funnel, stage by stage
+
+Facebook ads for SaaS work as a funnel, not a single ad. Each stage has one job, and the qualifying form is what keeps demo calendars clean.
+| | Stage | What runs | Job
+| Cold audience | Short product video showing one workflow problem being solved | Get the right people to click
+| Landing page | One offer: a demo or a trial, with proof | Turn the click into a request
+| Qualifying form | Business email, company size and role | Keep students and freelancers off the calendar
+| Follow-up | Fast reply and reminders before the demo | Make sure the demo happens
+| Retargeting | Case study and objection ads to people who did not book | Bring back warm visitors
+Compare channels in [Meta ads vs Google ads](https://www.qualifiedleadsx.com/compare/meta-ads-vs-google-ads-high-ticket), check current [Meta ads CPM benchmarks](https://www.qualifiedleadsx.com/benchmarks/meta-ads-cpm), plan spend with the [Meta ads budget calculator](https://www.qualifiedleadsx.com/tools/meta-ads-budget-calculator), and see the wider [SaaS lead generation](https://www.qualifiedleadsx.com/for/saas) page.
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Trusted by clients across 30+ industries
 -
@@ -138,6 +149,14 @@ Signed & sealed
 Guarantee
 
 ## Frequently Asked Questions
+
+### Do Facebook ads work for B2B SaaS?
+
+Yes, when the ad shows the product and the form filters who can book. In a published campaign, an AI automation SaaS added 320 customers and $71,934 in revenue in 24 days at a 2.78 ROAS. Results depend on the offer, the price point and how fast leads are followed up.
+
+### What should a Facebook ads funnel for SaaS include?
+
+Five parts: a short product video for cold audiences, a landing page with one offer, a qualifying form that asks for a business email, company size and role, fast follow-up with reminders, and retargeting for people who visited but did not book a demo.
 
 ### Can B2B software companies really scale on Meta vs LinkedIn?
 

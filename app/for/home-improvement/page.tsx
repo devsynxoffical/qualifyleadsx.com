@@ -28,7 +28,22 @@ export const metadata: Metadata = {
   },
 };
 
+const leadSources = [
+  ["Shared lead marketplaces", "You pay per lead and the same homeowner is sent to several contractors.", "No", "Filling gaps quickly when speed matters more than margin"],
+  ["Referrals and repeat customers", "Past customers send you work. Cheap and high trust, but you cannot scale it on demand.", "Yes", "A steady base of small and mid-size jobs"],
+  ["Google search ads", "Your ad shows when a homeowner searches for a service in your area.", "Yes, in your own account", "Urgent repairs and searches with clear intent"],
+  ["Meta ads in your own account (how we work)", "Ads reach homeowners in your service area, a form qualifies them and a setter confirms the estimate.", "Yes", "Planned projects such as remodels, HVAC replacement and solar"],
+];
+
 const faqs = [
+  {
+    q: "What does a home improvement lead generation company do?",
+    a: "A home improvement lead generation company finds homeowners who want a project done and passes them to a contractor. Marketplaces sell the same lead to several contractors. We run Meta ads in your own ad account, qualify each homeowner and book a confirmed in-home estimate for your company only.",
+  },
+  {
+    q: "What are exclusive home improvement leads?",
+    a: "Exclusive home improvement leads are sent to one contractor only. They come from your own ads, website or referrals, not from a marketplace that resells the homeowner. You are not racing other contractors to the phone, so more of your follow-up turns into estimates.",
+  },
   {
     q: "Do you sell home improvement leads by the lead?",
     a: "No. We are a home improvement lead generation company, not a marketplace with leads for sale. We run Meta ad campaigns in your own ad account, qualify each homeowner and book confirmed in-home estimates, so every lead is exclusive to you and is never sold to another contractor.",
@@ -171,6 +186,40 @@ export default function HomeImprovementPage() {
                 <span className="mt-1 block text-sm text-mist">140 booked appointments and 12 installs from $1,956 in ads for a New Jersey HVAC company.</span>
               </Link>
             </div>
+          </div>
+        </section>
+
+        <section className="py-16 border-b border-line">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6">
+            <h2 className="text-2xl sm:text-3xl font-bold text-paper">Home improvement lead sources compared</h2>
+            <p className="mt-4 text-slate-300 leading-relaxed max-w-3xl">
+              There are four main ways to get home improvement leads. They differ in who else receives the homeowner and how much control you have over volume.
+            </p>
+            <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+              <table className="w-full min-w-[620px] text-left text-sm">
+                <thead className="border-b border-line bg-panel text-paper">
+                  <tr>
+                    <th scope="col" className="p-4 font-semibold">Source</th>
+                    <th scope="col" className="p-4 font-semibold">How it works</th>
+                    <th scope="col" className="p-4 font-semibold">Exclusive to you</th>
+                    <th scope="col" className="p-4 font-semibold">Best for</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {leadSources.map((r) => (
+                    <tr key={r[0]}>
+                      <th scope="row" className="p-4 font-medium text-paper">{r[0]}</th>
+                      <td className="p-4 text-slate-300">{r[1]}</td>
+                      <td className="p-4 text-slate-300">{r[2]}</td>
+                      <td className="p-4 text-slate-300">{r[3]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-6 text-slate-300 leading-relaxed max-w-3xl">
+              Read more in <Link href="/compare/exclusive-vs-shared-leads" className="text-lime underline underline-offset-2">exclusive vs shared leads</Link> and <Link href="/compare/pay-per-lead-vs-pay-per-appointment" className="text-lime underline underline-offset-2">pay per lead vs pay per appointment</Link>, work out your own numbers with the <Link href="/tools/cost-per-lead-calculator" className="text-lime underline underline-offset-2">cost per lead calculator</Link>, or see the trade pages for <Link href="/for/hvac" className="text-lime underline underline-offset-2">HVAC companies</Link> and <Link href="/for/solar-companies" className="text-lime underline underline-offset-2">solar companies</Link>.
+            </p>
           </div>
         </section>
 

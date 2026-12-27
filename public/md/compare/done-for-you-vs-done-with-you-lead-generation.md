@@ -18,6 +18,17 @@ Quick answer **Done-For-You (DFY) lead generation** is optimal for established b
 | Setter & CRM Infrastructure | Pre-built, connected & managed live | Founder must troubleshoot Zapier/GHL errors
 | Performance Accountability | Agency is measured on booked calls and ROAS | Accountability falls solely on founder execution
 | Ideal Annual Revenue | $250K to $10M+ businesses ready to scale | Pre-revenue founders with zero budget
+
+## What is done for you lead generation?
+
+Done for you lead generation means an outside team builds and runs the whole system for you, from the first ad to the booked call. This is what the service covers and where each part runs.
+| | Part | What we do | Where it runs
+| Ads | Media buying, ad creative and testing on Meta | Your ad account, so you keep the data
+| Funnel | Landing page, qualifying form and booking calendar | Built around your offer
+| Follow-up | Fast first reply, reminders and CRM workflows | The CRM you already use
+| Appointment setting | Setters qualify leads and confirm the call | Our team, on your calendar
+| Reporting | Leads, booked calls and cost per result | Shared with you
+See the full service on our [lead generation agency](https://www.qualifiedleadsx.com/lead-generation-agency) page, the follow-up side in [appointment setting](https://www.qualifiedleadsx.com/appointment-setting) and [CRM automation](https://www.qualifiedleadsx.com/crm-automation), and how quotes work in [pricing](https://www.qualifiedleadsx.com/pricing).
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Trusted by clients across 30+ industries
 -
@@ -91,6 +102,14 @@ Signed & sealed
 Guarantee
 
 ## Frequently Asked Questions
+
+### What is done for you lead generation?
+
+Done for you lead generation means an outside team builds and runs the whole system that brings in leads: the ads, the landing page and form, the follow-up and the appointment setting. You approve the offer and take the booked calls. You do not run campaigns or manage tools yourself.
+
+### What is included in a done for you lead generation service?
+
+At QualifiedLeadsX it includes media buying and ad creative on Meta, the funnel and qualifying form, CRM setup and follow-up workflows, and appointment setters who confirm each call. Everything runs in your own ad account and CRM, so the leads and the data stay with you.
 
 ### What is the core difference between DFY and DWY lead generation?
 

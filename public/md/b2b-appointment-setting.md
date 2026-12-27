@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/b2b-appointment-setting
 ---
 
 # B2B Appointment Setting for Qualified Sales Meetings
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 1, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Short answer B2B appointment setting books qualified sales meetings with business decision makers. QualifiedLeadsX contacts every inbound B2B lead within minutes, qualifies on company, role, budget and timeline, and books meetings with your team with reminders. Our appointment setting system averages an 88.3% call show-up rate.
 Under 3 min
 First contact

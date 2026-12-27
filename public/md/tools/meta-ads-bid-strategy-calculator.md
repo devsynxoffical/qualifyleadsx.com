@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/tools/meta-ads-bid-strategy-calculator
 ---
 
 # Meta Ads Bid Strategy Calculator
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Short answer
 A cost cap tells Meta the most you want to pay per result. This calculator works it out from your offer price, margin, show rate and close rate, gives a target and break-even cost per client, and recommends lowest cost, cost cap or bid cap based on Meta's learning threshold of about 50 conversions a week.
 Turn your deal value, margin, close rate and show rate into the cost cap to enter in Meta Ads Manager, and see which bid strategy your budget can support.

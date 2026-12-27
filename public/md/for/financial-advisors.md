@@ -38,6 +38,16 @@ PROVEN TRACK RECORD
 
 We do not have a published financial advisor case study yet, so here are campaigns with the same high-ticket, call-based sale: 453 med spa appointments that became 247 clients, and 10 luxury real estate buyer appointments in 24 hours. Selling insurance too? See [lead generation for insurance agents](https://www.qualifiedleadsx.com/for/insurance-agencies).
 [View 125+ Verified Case Studies](https://www.qualifiedleadsx.com/case-studies) [Browse All Industries](https://www.qualifiedleadsx.com/for)
+
+## Financial advisor leads: four sources compared
+
+Advisors get leads from four main sources. They differ in how the prospect is qualified and whether anyone else receives the same contact.
+| | Source | How it works | How leads are qualified | Exclusive to you
+| Purchased lead lists | You buy contact details that are often sold to several advisors. | Usually none | No
+| Referrals and centers of influence | Clients, accountants and attorneys introduce prospects. | By the person referring | Yes
+| Seminars and webinars | Prospects attend an educational event, then book a meeting. | By attendance only | Yes
+| Your own ad campaign (how we work) | Educational ads lead to a short survey, then a booked meeting. | By investable assets, goals and timing | Yes
+Compare the models in [exclusive vs shared leads](https://www.qualifiedleadsx.com/compare/exclusive-vs-shared-leads) and [pay per lead vs pay per appointment](https://www.qualifiedleadsx.com/compare/pay-per-lead-vs-pay-per-appointment), see how follow-up works in [appointment setting](https://www.qualifiedleadsx.com/appointment-setting), and build your own filter with the free [lead scoring template](https://www.qualifiedleadsx.com/tools/lead-scoring-template).
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Trusted by clients across 30+ industries
 -
@@ -125,6 +135,14 @@ Within minutes. Our system contacts new leads in under 3 minutes by call, SMS an
 FINANCIAL ADVISOR FAQ
 
 ## Frequently Asked Questions
+
+### What are qualified leads for financial advisors?
+
+Qualified leads for financial advisors are prospects who have confirmed they meet your minimum before a meeting is booked. The usual checks are investable assets, the goal such as retirement income or a business exit, and timing. Unqualified contacts are filtered out by the survey.
+
+### Do you offer appointment setting for financial advisors?
+
+Yes. New leads are contacted in under 3 minutes by call, SMS and email, the meeting is booked on your calendar and reminders go out before it. You meet prospects who fit your minimums and do not chase contacts yourself.
 
 ### How do financial advisors get new clients?
 

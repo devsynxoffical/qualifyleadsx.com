@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/sales-outsourcing
 ---
 
 # Sales Outsourcing for Service Businesses
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 1, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Short answer Sales outsourcing means hiring an outside team to handle part or all of your selling. QualifiedLeadsX provides appointment setters who contact and qualify every lead within minutes and book calls, plus outsourced closers who run those calls. Our appointment setting system averages an 88.3% call show-up rate.
 Under 3 min
 First contact with new leads

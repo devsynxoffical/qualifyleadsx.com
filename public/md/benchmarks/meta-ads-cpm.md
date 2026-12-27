@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/benchmarks/meta-ads-cpm
 ---
 
 # Meta Ads CPM Benchmarks 2026
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Quick answer In 2026, **Meta Ads CPMs for high-ticket lead generation average $24.50 across Tier-1 markets** (US, UK, Canada, Australia). Pricing fluctuates predictably from Q1 lows ($18.40) to Q4 retail auction peaks ($54.20). Broad Advantage+ targeting paired with 3-second hook testing reduces effective CPMs by 28%.
 [Scale Your Meta Ad Campaigns](https://www.qualifiedleadsx.com/meta-ads-agency) [Model Expected CPM & ROAS →](https://www.qualifiedleadsx.com/tools/roas-calculator)
 

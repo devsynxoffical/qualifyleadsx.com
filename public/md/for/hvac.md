@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/for/hvac
 ---
 
 # HVAC Marketing Agency for Booked Installs
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 1, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Short answer QualifiedLeadsX is an HVAC marketing agency that runs Meta ads in your own account, qualifies homeowners on service area and job type, contacts each lead within minutes and books estimates into your calendar. For a New Jersey HVAC company, $1,956 in ads booked 140 appointments that led to 12 installs worth $38,400.
 140
 Booked appointments, NJ

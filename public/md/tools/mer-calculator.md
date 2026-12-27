@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/tools/mer-calculator
 ---
 
 # Marketing Efficiency Ratio Calculator (MER)
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 See how much revenue every marketing dollar brings in across the whole business, and whether that is enough to cover your margin.
 Short answer
 

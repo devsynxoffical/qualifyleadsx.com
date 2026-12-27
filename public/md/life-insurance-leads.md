@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/life-insurance-leads
 ---
 
 # Exclusive Life Insurance Leads for Agents
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 1, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Short answer We generate exclusive life insurance leads from Meta ads in your own ad account, ask a few qualifying questions, verify phone numbers and contact each lead within minutes. In a published 14-day campaign for life insurance agents, $990 in ads produced 55 qualified leads, about $18 each.
 55
 Qualified life insurance leads

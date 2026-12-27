@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/paid-social-agency
 ---
 
 # Paid Media Agency for Paid Social Advertising
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 1, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Short answer QualifiedLeadsX is a paid media agency that specializes in paid social: Facebook and Instagram ads built to produce booked sales calls, not just clicks. We plan, create and run the ads in your own account and connect them to qualification and follow-up. Published campaigns booked appointments for $4.81 to $45 each.
 $50M+
 Meta ad spend managed

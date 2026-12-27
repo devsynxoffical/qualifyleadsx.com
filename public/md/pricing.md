@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/pricing
 ---
 
 # Lead Generation Pricing: Plans and What Changes the Quote
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Short answer QualifiedLeadsX **lead generation pricing** is custom quoted: you pay a management fee to us and ad spend directly to the ad platform. The quote depends on your niche, monthly ad budget, funnel scope and number of offers. Published campaigns cost $4.81 to $45 per booked appointment, and every engagement carries a 90-day written guarantee.
 2
 Plans, both custom quoted

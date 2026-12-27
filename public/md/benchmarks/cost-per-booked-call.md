@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/benchmarks/cost-per-booked-call
 ---
 
 # Cost Per Booked Call Benchmarks 2026: Data by Offer Size
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Aggregated from over $50M+ in managed Meta advertising spend across 125+ client accounts in 30+ high-ticket industries.
 Quick answer
 

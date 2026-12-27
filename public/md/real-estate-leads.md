@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/real-estate-leads
 ---
 
 # Real Estate Leads for Agents and Brokers
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Short answer We generate **exclusive real estate leads** for agents and brokers from Meta ads in your own ad account, qualify them on budget, area and timeline, and contact each one within minutes. Published campaigns produced 69 luxury condo leads in 5 days at $11.57 each and 10 qualified buyer appointments in 24 hours.
 $11.57
 Per luxury condo lead

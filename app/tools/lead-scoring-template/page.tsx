@@ -82,7 +82,33 @@ const tiers = [
   },
 ];
 
+const scoringRows = [
+  ["Monthly revenue", "$50,000 or more", "30"],
+  ["Monthly revenue", "$15,000 to $50,000", "22"],
+  ["Monthly revenue", "$5,000 to $15,000", "12"],
+  ["Monthly revenue", "Pre-revenue", "0"],
+  ["Investment capacity", "$10,000 or more available now", "30"],
+  ["Investment capacity", "$5,000 to $10,000", "22"],
+  ["Investment capacity", "Needs financing or approval", "10"],
+  ["Investment capacity", "No budget", "0"],
+  ["Timeline to start", "Within 14 days", "20"],
+  ["Timeline to start", "Within 30 days", "15"],
+  ["Timeline to start", "60 days or more", "5"],
+  ["Timeline to start", "Just researching", "0"],
+  ["Decision-maker", "Sole founder or CEO", "20"],
+  ["Decision-maker", "Decides with a partner (partner joins the call)", "12"],
+  ["Decision-maker", "Needs someone else's approval", "5"],
+];
+
 const faqs = [
+  {
+    q: "What should a lead scoring template include?",
+    a: "Four things: the questions you ask, the possible answers, the points for each answer and the score ranges that decide what happens next. This template scores monthly revenue and investment capacity out of 30 each, and timeline and decision-maker out of 20 each, for a total of 100.",
+  },
+  {
+    q: "How do I use the lead scoring template?",
+    a: "Add the four questions to your booking form, give each answer the points in the table and add them up. A score of 85 or more goes straight to your senior closer, 65 to 84 gets a discovery call, 45 to 64 goes to nurture and under 45 does not get calendar access.",
+  },
   {
     q: "What is a high-ticket lead scoring template?",
     a: "A high-ticket lead scoring template is an intake qualification framework that evaluates inbound prospects across four primary variables: liquid investment capital, current operational revenue, timeline urgency, and decision-making authority. It automatically assigns point scores to route tier-1 VIP prospects to senior closers while disqualifying or nurturing low-intent tire-kickers.",
@@ -236,6 +262,38 @@ export default function LeadScoringTemplatePage() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="py-16 border-t border-line">
+        <div className="container-x max-w-4xl">
+          <h2 className="text-2xl font-bold text-fog sm:text-3xl">Lead scoring template: questions, answers and points</h2>
+          <p className="mt-4 leading-relaxed text-slate-300">
+            This is the full template. Each lead answers four questions, and the points add up to a score out of 100 that decides the route in the rubric above.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full min-w-[620px] text-left text-sm">
+              <thead className="border-b border-line bg-panel text-fog">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">Criterion</th>
+                  <th scope="col" className="p-4 font-semibold">Answer</th>
+                  <th scope="col" className="p-4 font-semibold">Points</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {scoringRows.map((r) => (
+                  <tr key={r[0] + r[1]}>
+                    <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                    <td className="p-4 text-slate-300">{r[1]}</td>
+                    <td className="p-4 text-slate-300">{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 leading-relaxed text-slate-300">
+            The same values are in the <a href="/downloads/lead-scoring-template.csv" download className="text-lime underline underline-offset-2">free CSV download</a>. To see how scoring fits into follow-up, read <Link href="/blog/how-to-qualify-leads" className="text-lime underline underline-offset-2">how to qualify leads</Link>, <Link href="/crm-automation" className="text-lime underline underline-offset-2">CRM automation</Link> and <Link href="/appointment-setting" className="text-lime underline underline-offset-2">appointment setting</Link>.
+          </p>
         </div>
       </section>
 

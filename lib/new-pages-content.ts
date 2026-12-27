@@ -275,10 +275,12 @@ export const payPerLeadVsAppointmentContent: DeepDiveContent = {
     },
   ],
   faqs: [
+    { q: "What is pay per appointment lead generation?", a: "Pay per appointment lead generation is a pricing model where you pay a fixed price for each booked, qualified sales appointment, not for each contact. The provider runs the ads, contacts and qualifies the lead and books the call. Agree in writing what counts as qualified before you start." },
     { q: "What is the difference between pay per lead and pay per appointment?", a: "Pay per lead charges for each contact delivered, and your team does all the follow-up. Pay per appointment charges for each booked, qualified sales appointment, so the provider contacts, qualifies and books the lead first. You pay more per unit with appointments but less of your own time." },
     { q: "Is pay per appointment better than pay per lead?", a: "For most owners without a fast sales team, yes, because each appointment has already been reached and qualified. Pay per lead suits businesses with setters who call every lead within minutes. Compare both on cost per paying client, not on the price per unit." },
     { q: "How much does a booked appointment cost?", a: "In published campaigns on this site, booked appointments cost $4.81 to $45 each, depending on the industry, offer and market. A New York remodeling campaign booked 337 appointments at $4.81, and a Florida HVAC campaign booked 125 at $45 that led to $65,872 net." },
     { q: "Are pay per lead leads exclusive?", a: "Not always. Many pay per lead companies sell the same contact to several businesses, so you race competitors to the phone. Ask every provider whether leads are exclusive. Leads from a campaign run in your own ad account are exclusive to you." },
+    { q: "What should a pay per appointment agreement cover?", a: "Four points: the qualifying rules such as budget, area and timeline, what happens with no-shows and rescheduled calls, whether appointments are exclusive to you, and who owns the ad account and the lead data. Without these, a cheap price per appointment can hide weak appointments." },
     { q: "How does QualifiedLeadsX charge?", a: "We charge a custom-quoted management fee, and ad spend is paid directly to the ad platform from your own account. Campaigns are judged on booked, qualified appointments and reported as cost per appointment, per show and per sale. See our pricing page for how quotes work." },
   ],
 };

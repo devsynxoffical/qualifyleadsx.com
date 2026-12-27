@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/tools/cost-per-booked-call-calculator
 ---
 
 # Cost Per Booked Call Calculator for Qualified Meetings
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Determine your maximum allowable cost per sales appointment and break-even thresholds based on offer pricing, show rate, and closing rate.
 Quick answer
 

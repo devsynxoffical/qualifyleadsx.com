@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/for/construction
 ---
 
 # Construction Marketing for Booked Estimates
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 1, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Short answer Our construction marketing runs Meta ads in your own account for the projects you want, qualifies homeowners on project type, budget and timeline, contacts each one within minutes and books estimates into your calendar. A New York kitchen remodeling campaign booked 337 appointments in 19 days from $1,621, and a Texas remodeler received 542 leads in 30 days.
 337
 Remodeling appointments, 19 days

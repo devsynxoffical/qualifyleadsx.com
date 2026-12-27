@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/for/medical-practices
 ---
 
 # Medical Marketing Agency for Private Practices
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 1, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Short answer QualifiedLeadsX is a medical marketing agency for private, self-pay and elective practices. We run Meta ads in your own account, ask new patients a few intake questions, contact each one within minutes and book appointments with reminders. Our published clinic result: a med spa with three New York clinics booked 453 appointments from $10,387 in ads.
 453
 Clinic appointments booked

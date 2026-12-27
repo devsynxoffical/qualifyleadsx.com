@@ -40,6 +40,27 @@ Automated Disqualification Under 45 Points
 
 **Qualification Criteria:** Pre-revenue, zero liquid capital, seeking free consultation or job opportunities.
 **Automated Action:** Calendar access blocked. Redirected to free YouTube training and blog insights.
+
+## Lead scoring template: questions, answers and points
+
+This is the full template. Each lead answers four questions, and the points add up to a score out of 100 that decides the route in the rubric above.
+| | Criterion | Answer | Points
+| Monthly revenue | $50,000 or more | 30
+| Monthly revenue | $15,000 to $50,000 | 22
+| Monthly revenue | $5,000 to $15,000 | 12
+| Monthly revenue | Pre-revenue | 0
+| Investment capacity | $10,000 or more available now | 30
+| Investment capacity | $5,000 to $10,000 | 22
+| Investment capacity | Needs financing or approval | 10
+| Investment capacity | No budget | 0
+| Timeline to start | Within 14 days | 20
+| Timeline to start | Within 30 days | 15
+| Timeline to start | 60 days or more | 5
+| Timeline to start | Just researching | 0
+| Decision-maker | Sole founder or CEO | 20
+| Decision-maker | Decides with a partner (partner joins the call) | 12
+| Decision-maker | Needs someone else's approval | 5
+The same values are in the [free CSV download](https://www.qualifiedleadsx.com/downloads/lead-scoring-template.csv). To see how scoring fits into follow-up, read [how to qualify leads](https://www.qualifiedleadsx.com/blog/how-to-qualify-leads), [CRM automation](https://www.qualifiedleadsx.com/crm-automation) and [appointment setting](https://www.qualifiedleadsx.com/appointment-setting).
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Edgar 2:04
 0 1 / 0 3
@@ -51,6 +72,14 @@ Agency Founder · High-Ticket Client
 LEAD SCORING FAQ
 
 ## Frequently Asked Questions
+
+### What should a lead scoring template include?
+
+Four things: the questions you ask, the possible answers, the points for each answer and the score ranges that decide what happens next. This template scores monthly revenue and investment capacity out of 30 each, and timeline and decision-maker out of 20 each, for a total of 100.
+
+### How do I use the lead scoring template?
+
+Add the four questions to your booking form, give each answer the points in the table and add them up. A score of 85 or more goes straight to your senior closer, 65 to 84 gets a discovery call, 45 to 64 goes to nurture and under 45 does not get calendar access.
 
 ### What is a high-ticket lead scoring template?
 

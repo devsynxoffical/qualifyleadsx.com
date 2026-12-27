@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/compare/pay-per-lead-vs-pay-per-appointment
 ---
 
 # Pay Per Lead vs Pay Per Appointment
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 9, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Short answer **Pay per lead** charges for each contact delivered, and your team does the follow-up. **Pay per appointment** charges for each booked, qualified appointment. Appointments cost more per unit but save sales time; compare both on cost per paying client. Published campaigns cost $7.79 to $23.09 per lead and $4.81 to $45 per booked appointment.
 [Book a free strategy call](https://www.qualifiedleadsx.com/book-your-call#book) [See pay per appointment lead generation →](https://www.qualifiedleadsx.com/pay-per-appointment) [Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20read%20your%20comparison%20%22pay%20per%20lead%20vs%20pay%20per%20appointment%22%20and%20have%20a%20few%20questions.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Fcompare%2Fpay-per-lead-vs-pay-per-appointment))
 Pay per lead vs pay per appointment
@@ -67,6 +67,10 @@ Run both for a few weeks if you can and compare total spend divided by paying cl
 
 ## Pay per lead vs pay per appointment: FAQ
 
+### What is pay per appointment lead generation?
+
+Pay per appointment lead generation is a pricing model where you pay a fixed price for each booked, qualified sales appointment, not for each contact. The provider runs the ads, contacts and qualifies the lead and books the call. Agree in writing what counts as qualified before you start.
+
 ### What is the difference between pay per lead and pay per appointment?
 
 Pay per lead charges for each contact delivered, and your team does all the follow-up. Pay per appointment charges for each booked, qualified sales appointment, so the provider contacts, qualifies and books the lead first. You pay more per unit with appointments but less of your own time.
@@ -82,6 +86,10 @@ In published campaigns on this site, booked appointments cost $4.81 to $45 each,
 ### Are pay per lead leads exclusive?
 
 Not always. Many pay per lead companies sell the same contact to several businesses, so you race competitors to the phone. Ask every provider whether leads are exclusive. Leads from a campaign run in your own ad account are exclusive to you.
+
+### What should a pay per appointment agreement cover?
+
+Four points: the qualifying rules such as budget, area and timeline, what happens with no-shows and rescheduled calls, whether appointments are exclusive to you, and who owns the ad account and the lead data. Without these, a cheap price per appointment can hide weak appointments.
 
 ### How does QualifiedLeadsX charge?
 

@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/about/gaurav-kapoor
 ---
 
 # Gaurav Kapoor
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Short answer
 Gaurav Kapoor is the founder of QualifiedLeadsX, a done-for-you client acquisition agency started in 2022. He has more than 12 years of experience in paid media buying and direct-response marketing and leads the Meta ads and acquisition strategy for the agency's clients.
 Gaurav Kapoor founded QualifiedLeadsX in 2022 after more than 12 years in paid media buying, direct-response copywriting and performance marketing. He leads campaign strategy, Meta ads and the acquisition systems the team builds for agencies, coaches, consultants and B2B service businesses.

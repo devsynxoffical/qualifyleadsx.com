@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/final-expense-leads
 ---
 
 # Final Expense & Burial Insurance Leads
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 19, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Short answer QualifiedLeadsX generates **exclusive final expense and burial insurance leads** from Meta ads in your own ad account, with a qualifying form and follow-up within minutes. For a pay-per-lead client we generated 2,440 final expense leads at $7.79 each from $19,011.31 in one month.
 2,440
 Final expense leads

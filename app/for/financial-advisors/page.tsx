@@ -75,7 +75,22 @@ const pillars = [
   },
 ];
 
+const advisorLeadSources = [
+  ["Purchased lead lists", "You buy contact details that are often sold to several advisors.", "Usually none", "No"],
+  ["Referrals and centers of influence", "Clients, accountants and attorneys introduce prospects.", "By the person referring", "Yes"],
+  ["Seminars and webinars", "Prospects attend an educational event, then book a meeting.", "By attendance only", "Yes"],
+  ["Your own ad campaign (how we work)", "Educational ads lead to a short survey, then a booked meeting.", "By investable assets, goals and timing", "Yes"],
+];
+
 const faqs = [
+  {
+    q: "What are qualified leads for financial advisors?",
+    a: "Qualified leads for financial advisors are prospects who have confirmed they meet your minimum before a meeting is booked. The usual checks are investable assets, the goal such as retirement income or a business exit, and timing. Unqualified contacts are filtered out by the survey.",
+  },
+  {
+    q: "Do you offer appointment setting for financial advisors?",
+    a: "Yes. New leads are contacted in under 3 minutes by call, SMS and email, the meeting is booked on your calendar and reminders go out before it. You meet prospects who fit your minimums and do not chase contacts yourself.",
+  },
   {
     q: "How do financial advisors get new clients?",
     a: "The main channels are referrals, seminars, content and paid ads with a qualification funnel. Paid ads with asset-based qualification give the most predictable flow of new meetings.",
@@ -255,6 +270,40 @@ export default function FinancialAdvisorsPage() {
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
+        </div>
+      </section>
+
+      <section className="py-16 border-t border-line">
+        <div className="container-x max-w-4xl">
+          <h2 className="text-2xl font-bold text-fog sm:text-3xl">Financial advisor leads: four sources compared</h2>
+          <p className="mt-4 leading-relaxed text-slate-300">
+            Advisors get leads from four main sources. They differ in how the prospect is qualified and whether anyone else receives the same contact.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full min-w-[620px] text-left text-sm">
+              <thead className="border-b border-line bg-panel text-fog">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">Source</th>
+                  <th scope="col" className="p-4 font-semibold">How it works</th>
+                  <th scope="col" className="p-4 font-semibold">How leads are qualified</th>
+                  <th scope="col" className="p-4 font-semibold">Exclusive to you</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {advisorLeadSources.map((r) => (
+                  <tr key={r[0] + r[1]}>
+                    <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                    <td className="p-4 text-slate-300">{r[1]}</td>
+                    <td className="p-4 text-slate-300">{r[2]}</td>
+                    <td className="p-4 text-slate-300">{r[3]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 leading-relaxed text-slate-300">
+            Compare the models in <Link href="/compare/exclusive-vs-shared-leads" className="text-lime underline underline-offset-2">exclusive vs shared leads</Link> and <Link href="/compare/pay-per-lead-vs-pay-per-appointment" className="text-lime underline underline-offset-2">pay per lead vs pay per appointment</Link>, see how follow-up works in <Link href="/appointment-setting" className="text-lime underline underline-offset-2">appointment setting</Link>, and build your own filter with the free <Link href="/tools/lead-scoring-template" className="text-lime underline underline-offset-2">lead scoring template</Link>.
+          </p>
         </div>
       </section>
 

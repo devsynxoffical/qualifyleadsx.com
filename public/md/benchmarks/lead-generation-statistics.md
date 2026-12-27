@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/benchmarks/lead-generation-statistics
 ---
 
 # Lead Generation Statistics From Published Campaigns (2026)
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 30, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
 Short answer These **lead generation statistics** come only from campaigns QualifiedLeadsX ran and published with the ad spend shown. Leads cost from $7.79 (final expense insurance) to $28 (motivated home sellers), booked appointments from $4.81 to $45, and the appointment setting system averages an 88.3% call show-up rate.
 $7.79
 Final expense cost per lead

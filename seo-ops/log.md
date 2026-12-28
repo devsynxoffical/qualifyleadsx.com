@@ -70,3 +70,6 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-28 (owner request) | sitewide | WhatsApp number put back to +91 96256 95456 (wa.me/919625695456); +1 929 706 3144 removed from buttons, llms.txt and llms-full.txt | n/a | n/a |
 | 2026-12-28 (owner request: positions) | /tools | Table "Which lead generation calculator do you need?" with 8 links; 1 FAQ | lead generation calculator | 43.5 |
 | 2026-12-28 (owner request: positions) | /benchmarks | Table "B2B lead generation benchmarks at a glance" (ranges already on the page) with 8 links; 1 FAQ | b2b lead generation benchmarks | 55.3 |
+| 2026-12-28 (evening) | /b2b-appointment-setting | Table "What goes into a B2B appointment setting quote?" with 3 links | b2b appointment setting | 77.8 (quote query 7.7) |
+| 2026-12-28 (evening) | /tools/meta-ads-budget-calculator | Section "Facebook ad budget: worked examples" with 3 links; 1 FAQ | meta ads budget calculator | 27.3 (facebook ad budget calculator 69.0) |
+| 2026-12-28 (evening) | /tools/cost-per-booked-call-calculator | Table "Cost per lead, booked call and qualified meeting compared" with 3 links | cost per booked call calculator | 21.7 |

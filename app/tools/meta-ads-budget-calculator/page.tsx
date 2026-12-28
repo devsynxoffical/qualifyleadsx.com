@@ -16,6 +16,10 @@ const PATH = "/tools/meta-ads-budget-calculator";
 
 const faqs = [
   {
+    q: "How do I calculate a Facebook ad budget?",
+    a: "Divide the clients you want by your close rate, then by your show rate, to get the booked calls you need. Multiply the booked calls by your cost per booked call. Example: 4 clients at a 25% close rate and a 70% show rate need about 23 booked calls, which at $130 each is roughly $3,000 a month.",
+  },
+  {
     q: "How much should I spend on Facebook ads per month?",
     a: "Work backwards from the clients you want. With a 25% close rate, a 70% show rate and a $130 cost per booked call, 4 new clients need about 23 booked calls, or roughly $3,000 a month in ad spend. This calculator does that maths with your own numbers.",
   },
@@ -193,6 +197,36 @@ export default function MetaAdsBudgetCalculatorPage() {
                 <li key={t} className="flex gap-3"><CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-lime" /><span>{t}</span></li>
               ))}
             </ul>
+          </div>
+
+          <div>
+            <h2 className="text-2xl sm:text-3xl font-bold text-fog">Facebook ad budget: worked examples</h2>
+            <p className="mt-4">These examples use the calculator&apos;s formula with a 25% close rate, a 70% show rate and a $130 cost per booked call. Change any input above to see your own figures.</p>
+            <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+              <table className="w-full min-w-[620px] text-left text-sm">
+                <thead className="border-b border-line bg-panel text-fog">
+                  <tr>
+                    <th scope="col" className="p-4 font-semibold">Goal per month</th>
+                    <th scope="col" className="p-4 font-semibold">Booked calls needed</th>
+                    <th scope="col" className="p-4 font-semibold">Monthly ad budget</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {[
+                    ["2 new clients", "About 11", "About $1,500"],
+                    ["4 new clients", "About 23", "About $3,000"],
+                    ["8 new clients", "About 46", "About $5,900"],
+                  ].map((r) => (
+                    <tr key={r[0]}>
+                      <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                      <td className="p-4 text-slate-300">{r[1]}</td>
+                      <td className="p-4 text-slate-300">{r[2]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-6">These are worked examples, not quotes. To check each input, use the <Link href="/tools/cost-per-booked-call-calculator" className="text-lime underline underline-offset-2">cost per booked call calculator</Link>, the <Link href="/tools/show-rate-calculator" className="text-lime underline underline-offset-2">show rate calculator</Link> and the <Link href="/benchmarks/close-rate" className="text-lime underline underline-offset-2">close rate benchmarks</Link>.</p>
           </div>
 
           <div>

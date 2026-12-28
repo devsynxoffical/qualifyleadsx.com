@@ -275,6 +275,40 @@ export default function CostPerBookedCallCalculatorPage() {
         </div>
       </section>
 
+      <section className="py-16 border-t border-line">
+        <div className="container-x max-w-4xl">
+          <div>
+            <h2 className="text-2xl font-bold text-fog sm:text-3xl">Cost per lead, booked call and qualified meeting compared</h2>
+            <p className="mt-4 leading-relaxed text-slate-300">The three numbers measure different steps of the same funnel. Each one is ad spend divided by a different count.</p>
+            <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+              <table className="w-full min-w-[620px] text-left text-sm">
+                <thead className="border-b border-line bg-panel text-fog">
+                  <tr>
+                    <th scope="col" className="p-4 font-semibold">Metric</th>
+                    <th scope="col" className="p-4 font-semibold">What is counted</th>
+                    <th scope="col" className="p-4 font-semibold">Use it to</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {[
+                    ["Cost per lead", "Every form filled in", "Compare ads and audiences"],
+                    ["Cost per booked call", "Every call booked on the calendar", "Set your target with this calculator"],
+                    ["Cost per qualified meeting", "Booked calls that showed up and fit your criteria", "Judge the whole funnel, follow-up included"],
+                  ].map((r) => (
+                    <tr key={r[0]}>
+                      <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                      <td className="p-4 text-slate-300">{r[1]}</td>
+                      <td className="p-4 text-slate-300">{r[2]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-6 leading-relaxed text-slate-300">Work out the first step with the <Link href="/tools/cost-per-lead-calculator" className="text-lime underline underline-offset-2">cost per lead calculator</Link>, see how many calls are held with the <Link href="/tools/show-rate-calculator" className="text-lime underline underline-offset-2">show rate calculator</Link>, and compare the models in <Link href="/compare/pay-per-lead-vs-pay-per-appointment" className="text-lime underline underline-offset-2">pay per lead vs pay per appointment</Link>.</p>
+          </div>
+        </div>
+      </section>
+
       <ProofStack variant="compact" />
 
       <AnswerSection content={answerContent["/tools/cost-per-booked-call-calculator"]} />

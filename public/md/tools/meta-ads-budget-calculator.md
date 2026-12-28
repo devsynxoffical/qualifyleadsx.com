@@ -42,6 +42,15 @@ The formula is simple: clients ÷ close rate ÷ show rate = booked calls, and bo
 - Close rate moves the budget more than ad costs. Raising close rate from 15% to 30% halves the calls you need.
 - Q4 costs more. Tier-1 CPMs run about $36.80 to $54.20 in Q4 against $18.40 to $24.80 in Q1, so add headroom for October to December.
 
+## Facebook ad budget: worked examples
+
+These examples use the calculator's formula with a 25% close rate, a 70% show rate and a $130 cost per booked call. Change any input above to see your own figures.
+| | Goal per month | Booked calls needed | Monthly ad budget
+| 2 new clients | About 11 | About $1,500
+| 4 new clients | About 23 | About $3,000
+| 8 new clients | About 46 | About $5,900
+These are worked examples, not quotes. To check each input, use the [cost per booked call calculator](https://www.qualifiedleadsx.com/tools/cost-per-booked-call-calculator), the [show rate calculator](https://www.qualifiedleadsx.com/tools/show-rate-calculator) and the [close rate benchmarks](https://www.qualifiedleadsx.com/benchmarks/close-rate).
+
 ## How to lower the budget you need
 
 - **Budget too high for your margins?** Raise close rate first with pre-call qualification. See [appointment setting](https://www.qualifiedleadsx.com/appointment-setting).
@@ -51,6 +60,10 @@ The formula is simple: clients ÷ close rate ÷ show rate = booked calls, and bo
 For the full picture on spend levels and auction costs, read [how much Meta ads cost in 2026](https://www.qualifiedleadsx.com/blog/how-much-does-meta-ads-cost).
 
 ## Frequently asked questions
+
+### How do I calculate a Facebook ad budget?
+
+Divide the clients you want by your close rate, then by your show rate, to get the booked calls you need. Multiply the booked calls by your cost per booked call. Example: 4 clients at a 25% close rate and a 70% show rate need about 23 booked calls, which at $130 each is roughly $3,000 a month.
 
 ### How much should I spend on Facebook ads per month?
 

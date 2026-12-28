@@ -748,6 +748,13 @@ export const stage2Pages: Stage2Page[] = [
           note: "Read [appointment setting vs cold calling](/blog/appointment-setting-vs-cold-calling).",
         },
         {
+          eyebrow: "Your quote",
+          title: "What goes into a B2B appointment setting quote?",
+          items: [],
+          table: { head: ["What we ask", "Why it changes the quote"], rows: [["Monthly lead volume", "More leads need more setter time and follow-up"], ["Deal size", "Larger deals justify stricter qualification"], ["Qualifying rules", "Company size, role, budget and timeline set how many leads become meetings"], ["Follow-up scope", "Calls only, or calls plus SMS, WhatsApp and email"], ["Number of offers and markets", "Each offer needs its own script and booking flow"]] },
+          note: "There is no public price list. See how quotes work on the [pricing page](/pricing), compare [pay per lead vs pay per appointment](/compare/pay-per-lead-vs-pay-per-appointment) and set a target with the [cost per booked call calculator](/tools/cost-per-booked-call-calculator).",
+        },
+        {
           eyebrow: "Published B2B results",
           title: "What have B2B pipelines produced?",
           items: [

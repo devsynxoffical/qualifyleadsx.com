@@ -61,6 +61,17 @@ Compared
 | Qualification | Answers collected before the call | Done live on the call
 | Best fit | Offers that can be explained in an ad | Narrow lists of known accounts
 Read [appointment setting vs cold calling](https://www.qualifiedleadsx.com/blog/appointment-setting-vs-cold-calling).
+Your quote
+
+## What goes into a B2B appointment setting quote?
+
+| | What we ask | Why it changes the quote
+| Monthly lead volume | More leads need more setter time and follow-up
+| Deal size | Larger deals justify stricter qualification
+| Qualifying rules | Company size, role, budget and timeline set how many leads become meetings
+| Follow-up scope | Calls only, or calls plus SMS, WhatsApp and email
+| Number of offers and markets | Each offer needs its own script and booking flow
+There is no public price list. See how quotes work on the [pricing page](https://www.qualifiedleadsx.com/pricing), compare [pay per lead vs pay per appointment](https://www.qualifiedleadsx.com/compare/pay-per-lead-vs-pay-per-appointment) and set a target with the [cost per booked call calculator](https://www.qualifiedleadsx.com/tools/cost-per-booked-call-calculator).
 Published B2B results
 
 ## What have B2B pipelines produced?

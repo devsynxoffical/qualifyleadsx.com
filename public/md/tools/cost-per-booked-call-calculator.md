@@ -24,6 +24,15 @@ Expected Revenue Per Call: $ 1063
 Booked Calls Per Closed Client: 4.7 calls
 Estimated Front-End Net Profit: $ 3,000 / deal
 [Audit My Cost Per Call](https://www.qualifiedleadsx.com/book-your-call#book) [View 2026 Cost Per Booked Call Benchmarks →](https://www.qualifiedleadsx.com/benchmarks/cost-per-booked-call)
+
+## Cost per lead, booked call and qualified meeting compared
+
+The three numbers measure different steps of the same funnel. Each one is ad spend divided by a different count.
+| | Metric | What is counted | Use it to
+| Cost per lead | Every form filled in | Compare ads and audiences
+| Cost per booked call | Every call booked on the calendar | Set your target with this calculator
+| Cost per qualified meeting | Booked calls that showed up and fit your criteria | Judge the whole funnel, follow-up included
+Work out the first step with the [cost per lead calculator](https://www.qualifiedleadsx.com/tools/cost-per-lead-calculator), see how many calls are held with the [show rate calculator](https://www.qualifiedleadsx.com/tools/show-rate-calculator), and compare the models in [pay per lead vs pay per appointment](https://www.qualifiedleadsx.com/compare/pay-per-lead-vs-pay-per-appointment).
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Edgar 2:04
 0 1 / 0 3

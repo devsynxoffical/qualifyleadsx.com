@@ -5854,6 +5854,14 @@ Expected Revenue Per Call: $ 1063
 Booked Calls Per Closed Client: 4.7 calls
 Estimated Front-End Net Profit: $ 3,000 / deal
 Audit My Cost Per Call View 2026 Cost Per Booked Call Benchmarks →
+
+## Cost per lead, booked call and qualified meeting compared
+The three numbers measure different steps of the same funnel. Each one is ad spend divided by a different count.
+| | Metric | What is counted | Use it to
+| Cost per lead | Every form filled in | Compare ads and audiences
+| Cost per booked call | Every call booked on the calendar | Set your target with this calculator
+| Cost per qualified meeting | Booked calls that showed up and fit your criteria | Judge the whole funnel, follow-up included
+Work out the first step with the cost per lead calculator , see how many calls are held with the show rate calculator , and compare the models in pay per lead vs pay per appointment .
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Edgar 2:04
 0 1 / 0 3
@@ -5984,6 +5992,14 @@ The formula is simple: clients ÷ close rate ÷ show rate = booked calls, and bo
 - Close rate moves the budget more than ad costs. Raising close rate from 15% to 30% halves the calls you need.
 - Q4 costs more. Tier-1 CPMs run about $36.80 to $54.20 in Q4 against $18.40 to $24.80 in Q1, so add headroom for October to December.
 
+## Facebook ad budget: worked examples
+These examples use the calculator's formula with a 25% close rate, a 70% show rate and a $130 cost per booked call. Change any input above to see your own figures.
+| | Goal per month | Booked calls needed | Monthly ad budget
+| 2 new clients | About 11 | About $1,500
+| 4 new clients | About 23 | About $3,000
+| 8 new clients | About 46 | About $5,900
+These are worked examples, not quotes. To check each input, use the cost per booked call calculator , the show rate calculator and the close rate benchmarks .
+
 ## How to lower the budget you need
 - Budget too high for your margins? Raise close rate first with pre-call qualification. See appointment setting .
 - Cost per booked call above $200? The funnel is usually the problem, not the ads. See VSL funnels .
@@ -5992,6 +6008,9 @@ The formula is simple: clients ÷ close rate ÷ show rate = booked calls, and bo
 For the full picture on spend levels and auction costs, read how much Meta ads cost in 2026 .
 
 ## Frequently asked questions
+
+### How do I calculate a Facebook ad budget?
+Divide the clients you want by your close rate, then by your show rate, to get the booked calls you need. Multiply the booked calls by your cost per booked call. Example: 4 clients at a 25% close rate and a 70% show rate need about 23 booked calls, which at $130 each is roughly $3,000 a month.
 
 ### How much should I spend on Facebook ads per month?
 Work backwards from the clients you want. With a 25% close rate, a 70% show rate and a $130 cost per booked call, 4 new clients need about 23 booked calls, or roughly $3,000 a month in ad spend. This calculator does that maths with your own numbers.

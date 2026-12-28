@@ -64,6 +64,16 @@ PRACTICAL APPLICATION
 
 Apply these benchmarks to your offer economics with our suite of free lead generation calculators and financial models.
 [Explore Free Calculators](https://www.qualifiedleadsx.com/tools) [See How We Hit These Metrics](https://www.qualifiedleadsx.com/services)
+
+## B2B lead generation benchmarks at a glance
+
+These are the 2026 ranges from our own campaigns for $3,000 to $25,000 offers, as given in the quick answer above. Each row links to the full dataset.
+| | Metric | 2026 range | Full dataset
+| Cost per lead | $22 to $65 | [Cost per lead by industry](https://www.qualifiedleadsx.com/benchmarks/cost-per-lead-by-industry)
+| Cost per qualified booked call | $90 to $180 | [Cost per booked call](https://www.qualifiedleadsx.com/benchmarks/cost-per-booked-call)
+| Appointment show rate | 82% to 91% | [Show rate benchmarks](https://www.qualifiedleadsx.com/benchmarks/show-rate)
+| Front-end ROAS on Meta ads | 3.8x to 6.4x | [ROAS and CAC benchmarks](https://www.qualifiedleadsx.com/blog/b2b-roas-benchmarks-qualified-appointment-generation)
+For campaign-level figures see the [lead generation statistics](https://www.qualifiedleadsx.com/benchmarks/lead-generation-statistics), [close rate data](https://www.qualifiedleadsx.com/benchmarks/close-rate) and [Meta ads CPM benchmarks](https://www.qualifiedleadsx.com/benchmarks/meta-ads-cpm), or run your own numbers in the [lead generation calculators](https://www.qualifiedleadsx.com/tools).
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Edgar 2:04
 0 1 / 0 3
@@ -75,6 +85,10 @@ Agency Founder · High-Ticket Client
 BENCHMARK FAQ
 
 ## Frequently Asked Questions
+
+### What are B2B lead generation benchmarks?
+
+B2B lead generation benchmarks are reference figures for each step of a funnel: cost per lead, cost per booked call, show rate, close rate and return on ad spend. Compare your own numbers with them step by step to find where your funnel loses the most.
 
 ### Where does QualifiedLeadsX source its benchmark data?
 

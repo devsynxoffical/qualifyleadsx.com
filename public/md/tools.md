@@ -88,6 +88,18 @@ NEXT STEPS
 
 Modeling is only half the battle. Explore our proven services and benchmarks to see how we install these systems for clients.
 [Review 2026 Industry Benchmarks](https://www.qualifiedleadsx.com/benchmarks) [Explore Done-For-You Services](https://www.qualifiedleadsx.com/services)
+
+## Which lead generation calculator do you need?
+
+Pick the calculator by the question you want answered. Each one is free and needs only the numbers in the last column.
+| | Your question | Calculator | What you enter
+| What does one lead cost me? | [Cost per lead calculator](https://www.qualifiedleadsx.com/tools/cost-per-lead-calculator) | Ad spend and number of leads
+| How many leads become clients? | [Lead conversion rate calculator](https://www.qualifiedleadsx.com/tools/lead-conversion-rate-calculator) | Leads, booked calls, shows and sales
+| What can I pay for a booked call? | [Cost per booked call calculator](https://www.qualifiedleadsx.com/tools/cost-per-booked-call-calculator) | Offer price, show rate, close rate and margin
+| How much should I spend on ads? | [Meta ads budget calculator](https://www.qualifiedleadsx.com/tools/meta-ads-budget-calculator) | Revenue goal, offer price and funnel rates
+| What does a new client cost in total? | [CAC calculator](https://www.qualifiedleadsx.com/tools/cac-calculator) | Ad spend, team and tool costs, new clients
+| How many booked calls actually show up? | [Show rate calculator](https://www.qualifiedleadsx.com/tools/show-rate-calculator) | Booked calls and calls held
+To compare your results with published figures, see the [marketing benchmarks](https://www.qualifiedleadsx.com/benchmarks) and the [cost per lead by industry](https://www.qualifiedleadsx.com/benchmarks/cost-per-lead-by-industry) data.
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Edgar 2:04
 0 1 / 0 3
@@ -99,6 +111,10 @@ Agency Founder · High-Ticket Client
 TOOLS FAQ
 
 ## Frequently Asked Questions
+
+### Which lead generation calculator should I start with?
+
+Start with the cost per lead calculator if you only know your ad spend and lead count. If you also track booked calls and sales, use the lead conversion rate calculator to see the whole funnel, then the cost per booked call calculator to set a target.
 
 ### Why are high-ticket acquisition calculations different from e-commerce?
 

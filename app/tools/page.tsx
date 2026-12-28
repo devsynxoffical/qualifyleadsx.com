@@ -159,7 +159,20 @@ const toolList = [
   },
 ];
 
+const whichCalculator = [
+  { q: "What does one lead cost me?", tool: "Cost per lead calculator", href: "/tools/cost-per-lead-calculator", needs: "Ad spend and number of leads" },
+  { q: "How many leads become clients?", tool: "Lead conversion rate calculator", href: "/tools/lead-conversion-rate-calculator", needs: "Leads, booked calls, shows and sales" },
+  { q: "What can I pay for a booked call?", tool: "Cost per booked call calculator", href: "/tools/cost-per-booked-call-calculator", needs: "Offer price, show rate, close rate and margin" },
+  { q: "How much should I spend on ads?", tool: "Meta ads budget calculator", href: "/tools/meta-ads-budget-calculator", needs: "Revenue goal, offer price and funnel rates" },
+  { q: "What does a new client cost in total?", tool: "CAC calculator", href: "/tools/cac-calculator", needs: "Ad spend, team and tool costs, new clients" },
+  { q: "How many booked calls actually show up?", tool: "Show rate calculator", href: "/tools/show-rate-calculator", needs: "Booked calls and calls held" },
+];
+
 const faqs = [
+  {
+    q: "Which lead generation calculator should I start with?",
+    a: "Start with the cost per lead calculator if you only know your ad spend and lead count. If you also track booked calls and sales, use the lead conversion rate calculator to see the whole funnel, then the cost per booked call calculator to set a target.",
+  },
   {
     q: "Why are high-ticket acquisition calculations different from e-commerce?",
     a: "E-commerce calculates transactional ROAS on immediate purchase carts. High-ticket B2B client acquisition operates with non-linear multi-stage sales funnels: ad click to lead, lead to booked call, call to show, and show to closed contract. Measuring each bottleneck separately is required to optimize unit economics.",
@@ -353,6 +366,38 @@ export default function ToolsHubPage() {
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
+        </div>
+      </section>
+
+      <section className="py-16 border-t border-line">
+        <div className="container-x max-w-4xl">
+          <h2 className="text-2xl font-bold text-fog sm:text-3xl">Which lead generation calculator do you need?</h2>
+          <p className="mt-4 leading-relaxed text-slate-300">
+            Pick the calculator by the question you want answered. Each one is free and needs only the numbers in the last column.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full min-w-[620px] text-left text-sm">
+              <thead className="border-b border-line bg-panel text-fog">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">Your question</th>
+                  <th scope="col" className="p-4 font-semibold">Calculator</th>
+                  <th scope="col" className="p-4 font-semibold">What you enter</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {whichCalculator.map((r) => (
+                  <tr key={r.q}>
+                    <th scope="row" className="p-4 font-medium text-fog">{r.q}</th>
+                    <td className="p-4"><Link href={r.href} className="text-lime underline underline-offset-2">{r.tool}</Link></td>
+                    <td className="p-4 text-slate-300">{r.needs}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 leading-relaxed text-slate-300">
+            To compare your results with published figures, see the <Link href="/benchmarks" className="text-lime underline underline-offset-2">marketing benchmarks</Link> and the <Link href="/benchmarks/cost-per-lead-by-industry" className="text-lime underline underline-offset-2">cost per lead by industry</Link> data.
+          </p>
         </div>
       </section>
 

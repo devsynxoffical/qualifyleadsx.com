@@ -68,3 +68,5 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-28 (morning) | /tools/meta-ads-bid-strategy-calculator | Section "How to calculate cost per result" with formula table and 3 links; 2 FAQs | bid strategy calculator | 11.0 (page 22.2) |
 | 2026-12-28 (morning) | seo-ops/data | Monday refresh: Search Console 30 Sep to 27 Dec; pages.csv, keywords.csv, similarity.csv rebuilt | n/a | n/a |
 | 2026-12-28 (owner request) | sitewide | WhatsApp number put back to +91 96256 95456 (wa.me/919625695456); +1 929 706 3144 removed from buttons, llms.txt and llms-full.txt | n/a | n/a |
+| 2026-12-28 (owner request: positions) | /tools | Table "Which lead generation calculator do you need?" with 8 links; 1 FAQ | lead generation calculator | 43.5 |
+| 2026-12-28 (owner request: positions) | /benchmarks | Table "B2B lead generation benchmarks at a glance" (ranges already on the page) with 8 links; 1 FAQ | b2b lead generation benchmarks | 55.3 |

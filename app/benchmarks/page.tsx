@@ -115,7 +115,18 @@ const benchmarkReports = [
   },
 ];
 
+const glance = [
+  { q: "Cost per lead", range: "$22 to $65", href: "/benchmarks/cost-per-lead-by-industry", label: "Cost per lead by industry" },
+  { q: "Cost per qualified booked call", range: "$90 to $180", href: "/benchmarks/cost-per-booked-call", label: "Cost per booked call" },
+  { q: "Appointment show rate", range: "82% to 91%", href: "/benchmarks/show-rate", label: "Show rate benchmarks" },
+  { q: "Front-end ROAS on Meta ads", range: "3.8x to 6.4x", href: "/blog/b2b-roas-benchmarks-qualified-appointment-generation", label: "ROAS and CAC benchmarks" },
+];
+
 const faqs = [
+  {
+    q: "What are B2B lead generation benchmarks?",
+    a: "B2B lead generation benchmarks are reference figures for each step of a funnel: cost per lead, cost per booked call, show rate, close rate and return on ad spend. Compare your own numbers with them step by step to find where your funnel loses the most.",
+  },
   {
     q: "Where does QualifiedLeadsX source its benchmark data?",
     a: "Our benchmark datasets are aggregated directly from over $50M+ in collective Meta advertising spend managed across 125+ client accounts in 30+ high-ticket industries between 2022 and 2026. Every metric is backed by verified ad account dashboards and CRM tracking ledgers.",
@@ -306,6 +317,38 @@ export default function BenchmarksHubPage() {
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
+        </div>
+      </section>
+
+      <section className="py-16 border-t border-line">
+        <div className="container-x max-w-4xl">
+          <h2 className="text-2xl font-bold text-fog sm:text-3xl">B2B lead generation benchmarks at a glance</h2>
+          <p className="mt-4 leading-relaxed text-slate-300">
+            These are the 2026 ranges from our own campaigns for $3,000 to $25,000 offers, as given in the quick answer above. Each row links to the full dataset.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full min-w-[620px] text-left text-sm">
+              <thead className="border-b border-line bg-panel text-fog">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">Metric</th>
+                  <th scope="col" className="p-4 font-semibold">2026 range</th>
+                  <th scope="col" className="p-4 font-semibold">Full dataset</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {glance.map((r) => (
+                  <tr key={r.q}>
+                    <th scope="row" className="p-4 font-medium text-fog">{r.q}</th>
+                    <td className="p-4 text-slate-300">{r.range}</td>
+                    <td className="p-4"><Link href={r.href} className="text-lime underline underline-offset-2">{r.label}</Link></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 leading-relaxed text-slate-300">
+            For campaign-level figures see the <Link href="/benchmarks/lead-generation-statistics" className="text-lime underline underline-offset-2">lead generation statistics</Link>, <Link href="/benchmarks/close-rate" className="text-lime underline underline-offset-2">close rate data</Link> and <Link href="/benchmarks/meta-ads-cpm" className="text-lime underline underline-offset-2">Meta ads CPM benchmarks</Link>, or run your own numbers in the <Link href="/tools" className="text-lime underline underline-offset-2">lead generation calculators</Link>.
+          </p>
         </div>
       </section>
 

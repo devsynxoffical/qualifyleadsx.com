@@ -67,3 +67,4 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-28 (morning) | /for/insurance-agencies | Intent fix: 2 FAQs (exclusive insurance leads; buying insurance leads) | lead generation for insurance agents | 52.0 (insurance leads 57.4) |
 | 2026-12-28 (morning) | /tools/meta-ads-bid-strategy-calculator | Section "How to calculate cost per result" with formula table and 3 links; 2 FAQs | bid strategy calculator | 11.0 (page 22.2) |
 | 2026-12-28 (morning) | seo-ops/data | Monday refresh: Search Console 30 Sep to 27 Dec; pages.csv, keywords.csv, similarity.csv rebuilt | n/a | n/a |
+| 2026-12-28 (owner request) | sitewide | WhatsApp number put back to +91 96256 95456 (wa.me/919625695456); +1 929 706 3144 removed from buttons, llms.txt and llms-full.txt | n/a | n/a |

@@ -5,7 +5,7 @@ url: https://www.qualifiedleadsx.com/tools/meta-ads-bid-strategy-calculator
 ---
 
 # Meta Ads Bid Strategy Calculator
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 16, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 28, 2026
 Short answer
 A cost cap tells Meta the most you want to pay per result. This calculator works it out from your offer price, margin, show rate and close rate, gives a target and break-even cost per client, and recommends lowest cost, cost cap or bid cap based on Meta's learning threshold of about 50 conversions a week.
 Turn your deal value, margin, close rate and show rate into the cost cap to enter in Meta Ads Manager, and see which bid strategy your budget can support.
@@ -129,7 +129,7 @@ Want it done for you?
 
 Book a free strategy call. We'll audit your offer, show you the exact funnel you need, and get qualified sales calls onto your calendar. No pressure, no fluff.
 [Book Your Free Strategy Call](https://www.qualifiedleadsx.com/book-your-call#book)
-[Or chat with us on WhatsApp](https://wa.me/19297063144?text=Hi%20QualifiedLeadsX%20team!%20I%20was%20using%20your%20meta%20ads%20bid%20strategy%20calculator%20and%20want%20help%20improving%20my%20numbers.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Ftools%2Fmeta-ads-bid-strategy-calculator)) No commitment required 90-day written guarantee
+[Or chat with us on WhatsApp](https://wa.me/919625695456?text=Hi%20QualifiedLeadsX%20team!%20I%20was%20using%20your%20meta%20ads%20bid%20strategy%20calculator%20and%20want%20help%20improving%20my%20numbers.%0A%0A(Page%3A%20https%3A%2F%2Fwww.qualifiedleadsx.com%2Ftools%2Fmeta-ads-bid-strategy-calculator)) No commitment required 90-day written guarantee
 Funnel Build
 Client Offer Architecture LIVE RECORDING
 Strategy Session

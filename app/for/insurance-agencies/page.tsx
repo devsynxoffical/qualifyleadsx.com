@@ -109,6 +109,8 @@ export default function Page() {
       faqTitle="Lead generation for insurance agents: FAQ"
       faqs={[
         { q: "What is the best lead generation for insurance agents?", a: "Exclusive leads from your own ad campaigns usually beat shared vendor leads because you are the only agent calling. Our published final expense campaign produced leads at $7.79 each." },
+        { q: "What are exclusive insurance leads?", a: "Exclusive insurance leads are sent to one agent or agency only. Ours come from ads run in your own ad account, so no other agent gets the same contact. Shared leads are sold to several agents at once, so you compete on who calls first." },
+        { q: "Can I buy insurance leads from you?", a: "We do not sell leads from a list. We run a campaign for your agency that generates new leads in your licensed states, qualifies them and sends them to you or books the call. Ad spend is paid directly to the ad platform and our work is custom quoted." },
         { q: "How much do insurance leads cost?", a: "In our published campaigns, final expense leads cost $7.79 and life insurance leads about $18. Prices depend on product, state and targeting." },
         { q: "How do insurance agents get leads?", a: "Most use one of three routes: referrals, buying leads from vendors, or running their own ads with a qualification form. Your own campaign gives exclusive leads; in our published campaigns final expense leads cost $7.79 each and life insurance leads about $18." },
         { q: "How do life insurance agents get leads?", a: "The main options are referrals, buying vendor leads, and running your own ads with a qualification funnel. The last gives exclusive leads and steady volume." },

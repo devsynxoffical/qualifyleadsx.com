@@ -1,6 +1,6 @@
 ---
-title: "Exclusive Life Insurance and Final Expense Leads | QLX"
-description: "Exclusive life insurance and final expense leads from Meta ads in your own account. Published: 2,440 final expense leads at $7.79 each. Get a quote."
+title: "Exclusive Life Insurance Leads for Agents | QualifiedLeadsX"
+description: "Exclusive life insurance leads from Meta ads in your own account, phone verified and called within minutes. Published: 55 leads at about $18. Get a quote."
 url: https://www.qualifiedleadsx.com/life-insurance-leads
 ---
 
@@ -70,8 +70,26 @@ Compared
 | Questions asked | Set by you | Set by the vendor
 | Data | Yours | The vendor's
 Read the [best leads for insurance agents](https://www.qualifiedleadsx.com/blog/best-leads-for-insurance-agents) and [exclusive vs shared leads](https://www.qualifiedleadsx.com/compare/exclusive-vs-shared-leads).
+Lead types
+
+## Types of life insurance leads compared
+
+| | Lead type | What it is | Exclusive to you | How fresh
+| Exclusive leads from your own campaign | A person who answered your ad and your questions | Yes | Minutes old
+| Shared vendor leads | One quote request sold to several agents | No | Minutes to hours old
+| Aged leads | Older quote requests resold at a lower price | No | Weeks or months old
+| Live transfers | A caller passed to you by a call center | Depends on the vendor | Live on the phone
+We only run the first type. To compare what you pay for, see [pay per lead vs pay per appointment](https://www.qualifiedleadsx.com/compare/pay-per-lead-vs-pay-per-appointment), work out your numbers with the [cost per lead calculator](https://www.qualifiedleadsx.com/tools/cost-per-lead-calculator) and see how calls get booked in [appointment setting](https://www.qualifiedleadsx.com/appointment-setting).
 
 ## Life insurance leads: FAQ
+
+### What are exclusive life insurance leads?
+
+Exclusive life insurance leads are quote requests that go to one agent only. With us they come from Meta ads run in your own ad account, so nobody else receives the contact, and you call while the person still remembers filling in the form.
+
+### Can I buy life insurance leads from you?
+
+We do not sell leads from a list or a shared pool. We build and run a campaign in your own ad account that produces leads for your agency only. Ad spend is paid directly to Meta and our work is custom quoted.
 
 ### How much do life insurance leads cost?
 

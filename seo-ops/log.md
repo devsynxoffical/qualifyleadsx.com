@@ -63,3 +63,7 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-27 (evening) | /for/financial-advisors | Intent fix: table "Financial advisor leads: four sources compared" with 4 links; 2 FAQs (qualified leads; appointment setting) | financial advisor leads | 67.3 |
 | 2026-12-27 (evening) | /tools/lead-scoring-template | Full template shown as a table (criterion, answer, points, from the site's CSV) with 3 links; 2 FAQs | lead scoring template | 59.5 |
 | 2026-12-27 (evening) | /compare/pay-per-lead-vs-pay-per-appointment | 2 FAQs: what pay per appointment lead generation is; what an agreement should cover | pay per lead vs pay per appointment | 18.7 (pay per appointment 53.0) |
+| 2026-12-28 (morning) | /life-insurance-leads | Title "Exclusive Life Insurance Leads for Agents | QualifiedLeadsX", new description; table "Types of life insurance leads compared" with 3 links; 2 FAQs | exclusive life insurance leads | 18.1 |
+| 2026-12-28 (morning) | /for/insurance-agencies | Intent fix: 2 FAQs (exclusive insurance leads; buying insurance leads) | lead generation for insurance agents | 52.0 (insurance leads 57.4) |
+| 2026-12-28 (morning) | /tools/meta-ads-bid-strategy-calculator | Section "How to calculate cost per result" with formula table and 3 links; 2 FAQs | bid strategy calculator | 11.0 (page 22.2) |
+| 2026-12-28 (morning) | seo-ops/data | Monday refresh: Search Console 30 Sep to 27 Dec; pages.csv, keywords.csv, similarity.csv rebuilt | n/a | n/a |

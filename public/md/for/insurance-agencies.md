@@ -161,6 +161,14 @@ FAQ
 
 Exclusive leads from your own ad campaigns usually beat shared vendor leads because you are the only agent calling. Our published final expense campaign produced leads at $7.79 each.
 
+### What are exclusive insurance leads?
+
+Exclusive insurance leads are sent to one agent or agency only. Ours come from ads run in your own ad account, so no other agent gets the same contact. Shared leads are sold to several agents at once, so you compete on who calls first.
+
+### Can I buy insurance leads from you?
+
+We do not sell leads from a list. We run a campaign for your agency that generates new leads in your licensed states, qualifies them and sends them to you or books the call. Ad spend is paid directly to the ad platform and our work is custom quoted.
+
 ### How much do insurance leads cost?
 
 In our published campaigns, final expense leads cost $7.79 and life insurance leads about $18. Prices depend on product, state and targeting.

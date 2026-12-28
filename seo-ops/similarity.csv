@@ -1,50 +1,50 @@
 group,url,words,shared_text_pct,unique_words,flag
-benchmark,/benchmarks/meta-ads-cpm,425,29,289,under 600 unique words
-benchmark,/benchmarks/show-rate,525,28,355,under 600 unique words
-benchmark,/benchmarks/cost-per-booked-call,647,24,459,under 600 unique words
-benchmark,/benchmarks/close-rate,508,23,377,under 600 unique words
-benchmark,/benchmarks/cost-per-lead-by-industry,665,19,514,under 600 unique words
-benchmark,/benchmarks/lead-generation-statistics,1076,7,975,
+benchmark,/benchmarks/meta-ads-cpm,425,28,293,under 600 unique words
+benchmark,/benchmarks/cost-per-booked-call,647,23,457,under 600 unique words
+benchmark,/benchmarks/show-rate,806,18,635,
+benchmark,/benchmarks/close-rate,776,16,634,
+benchmark,/benchmarks/cost-per-lead-by-industry,917,15,744,
+benchmark,/benchmarks/lead-generation-statistics,1076,7,974,
 blog category,/blog/category/funnel-strategy,379,27,259,under 600 unique words
-blog category,/blog/category/scaling-economics,399,25,276,under 600 unique words
+blog category,/blog/category/scaling-economics,407,24,284,under 600 unique words
 blog category,/blog/category/paid-advertising,440,23,314,under 600 unique words
 blog category,/blog/category/lead-qualification,632,16,506,under 600 unique words
-blog post,/blog/how-to-increase-show-rate,920,69,251,over 40% shared
+blog post,/blog/how-to-increase-show-rate,928,69,251,over 40% shared
 blog post,/blog/b2b-sales-closer-job-description,903,69,254,over 40% shared
 blog post,/blog/whatsapp-marketing-for-consultants,872,69,242,over 40% shared
 blog post,/blog/high-ticket-funnel-examples,926,68,273,over 40% shared
 blog post,/blog/appointment-setter-compensation-models,943,67,294,over 40% shared
 blog post,/blog/high-ticket-lead-generation-strategies,943,67,269,over 40% shared
-blog post,/blog/why-leads-dont-show-up,951,66,294,over 40% shared
+blog post,/blog/why-leads-dont-show-up,970,65,313,over 40% shared
 blog post,/blog/meta-advantage-plus-for-b2b,983,65,312,over 40% shared
-blog post,/blog/scaling-from-100k-to-500k-coaching,987,64,311,over 40% shared
+blog post,/blog/scaling-from-100k-to-500k-coaching,995,64,311,over 40% shared
 blog post,/blog/vsl-script-template-high-ticket,938,64,313,over 40% shared
 blog post,/blog/ai-whatsapp-lead-nurture-pipeline-high-ticket,1252,50,581,over 40% shared
 blog post,/blog/meta-ads-for-coaches-guide,1249,50,572,over 40% shared
-blog post,/blog/cost-per-acquisition-vs-cost-per-lead,1376,46,674,over 40% shared
+blog post,/blog/cost-per-acquisition-vs-cost-per-lead,1384,46,674,over 40% shared
 blog post,/blog/cold-outreach-vs-paid-traffic-high-ticket-b2b,1348,46,705,over 40% shared
-blog post,/blog/automated-lead-qualification-system-high-ticket,1420,44,750,over 40% shared
+blog post,/blog/automated-lead-qualification-system-high-ticket,1444,43,774,over 40% shared
 blog post,/blog/how-to-hire-an-appointment-setter,1533,43,826,over 40% shared
 blog post,/blog/how-much-do-hvac-leads-cost,1681,41,886,over 40% shared
-blog post,/blog/appointment-setting-vs-cold-calling,1642,40,924,
+blog post,/blog/appointment-setting-vs-cold-calling,1642,40,923,
 blog post,/blog/facebook-ads-for-hvac-companies,1625,40,900,
 blog post,/blog/how-to-qualify-leads,1658,38,977,
 blog post,/blog/best-leads-for-insurance-agents,1850,37,1078,
 blog post,/blog/how-to-get-coaching-clients,1729,36,1033,
-blog post,/blog/b2b-client-acquisition-cost-cac-benchmarks-2026,1955,33,1265,
+blog post,/blog/b2b-client-acquisition-cost-cac-benchmarks-2026,1963,33,1265,
 blog post,/blog/buy-qualified-leads-vs-generating-your-own,1941,33,1229,
 blog post,/blog/the-2026-vsl-funnel-blueprint-high-ticket-client-acquisition,1896,33,1224,
 blog post,/blog/high-ticket-sales-training-framework,1970,32,1305,
 blog post,/blog/meta-ads-for-high-ticket-b2b-broad-targeting,2073,31,1346,
 blog post,/blog/b2b-appointment-setting-vs-in-house-sdr-teams,2076,30,1407,
 blog post,/blog/speed-to-lead,2112,30,1408,
-blog post,/blog/b2b-roas-benchmarks-qualified-appointment-generation,2306,29,1553,
-blog post,/blog/facebook-ads-agency-vs-in-house-media-buyer,2557,26,1812,
+blog post,/blog/b2b-roas-benchmarks-qualified-appointment-generation,2314,29,1553,
+blog post,/blog/facebook-ads-agency-vs-in-house-media-buyer,2659,25,1914,
 blog post,/blog/how-much-does-meta-ads-cost,2656,25,1922,
 blog post,/blog/speed-to-lead-statistics-response-time,2560,24,1902,
-blog post,/blog/how-much-does-a-lead-generation-agency-cost,2817,23,2068,
+blog post,/blog/how-much-does-a-lead-generation-agency-cost,2920,23,2149,
 blog post,/blog/how-to-write-a-vsl-script-12-minute-structure,2800,22,2122,
-blog post,/blog/high-ticket-sales-how-to-get-high-ticket-clients,3144,21,2416,
+blog post,/blog/high-ticket-sales-how-to-get-high-ticket-clients,3152,21,2416,
 case study,/case-studies/agency-client-256-into-4k-deals,912,94,23,over 40% shared
 case study,/case-studies/investor-summit-2000-registrations,907,94,13,over 40% shared
 case study,/case-studies/home-services-agency-15900-closed-10-days,958,93,22,over 40% shared
@@ -178,13 +178,12 @@ case study,/case-studies/mva-personal-injury-leads-8810,1265,69,335,over 40% sha
 case study,/case-studies/nyc-med-spa-rf-microneedling-74k,1379,65,420,over 40% shared
 case study,/case-studies/florida-hvac-65k-cash-collected,1440,63,477,over 40% shared
 comparison,/compare/meta-ads-vs-google-ads-high-ticket,756,46,399,over 40% shared
-comparison,/compare/done-for-you-vs-done-with-you-lead-generation,759,45,405,over 40% shared
-comparison,/compare/qualifiedleadsx-alternatives,822,42,464,over 40% shared
-comparison,/compare/appointment-setter-vs-va,1171,29,817,
-comparison,/compare/exclusive-vs-shared-leads,810,13,673,
-comparison,/compare/pay-per-lead-vs-pay-per-appointment,823,13,667,
+comparison,/compare/qualifiedleadsx-alternatives,822,42,465,over 40% shared
+comparison,/compare/done-for-you-vs-done-with-you-lead-generation,1017,34,660,
+comparison,/compare/appointment-setter-vs-va,1383,25,1025,
+comparison,/compare/pay-per-lead-vs-pay-per-appointment,932,12,780,
+comparison,/compare/exclusive-vs-shared-leads,1034,10,903,
 industry,/for/recruitment-agencies,572,58,227,over 40% shared
-industry,/for/home-improvement,935,45,439,over 40% shared
 industry,/for/electricians,654,44,254,over 40% shared
 industry,/for/fitness-coaches,766,44,404,over 40% shared
 industry,/for/saas,861,44,443,over 40% shared
@@ -192,101 +191,102 @@ industry,/for/course-creators,771,44,410,over 40% shared
 industry,/for/b2b-services,866,43,462,over 40% shared
 industry,/for/construction,751,39,368,under 600 unique words
 industry,/for/med-spas,983,39,576,under 600 unique words
-industry,/for/financial-advisors,970,39,572,under 600 unique words
+industry,/for/home-improvement,1242,36,693,
 industry,/for/pest-control,786,34,410,under 600 unique words
 industry,/for/orthodontists,716,33,387,under 600 unique words
 industry,/for/chiropractors,751,33,383,under 600 unique words
 industry,/for/medical-practices,729,33,407,under 600 unique words
 industry,/for/auto-dealers,624,31,355,under 600 unique words
-industry,/for/solar-companies,1345,27,941,
+industry,/for/financial-advisors,1221,31,799,
 industry,/for/hvac,788,27,487,under 600 unique words
 industry,/for/home-care,725,24,459,under 600 unique words
-industry,/for/real-estate-investors,1553,23,1165,
+industry,/for/solar-companies,1683,23,1231,
 industry,/for/manufacturers,665,21,464,under 600 unique words
-industry,/for/consultants,1608,11,1383,
-industry,/for/agencies,2204,8,1952,
+industry,/for/real-estate-investors,1810,20,1414,
+industry,/for/consultants,1618,11,1393,
+industry,/for/agencies,2206,8,1954,
 industry,/for/coaches,1963,7,1771,
-industry,/for/insurance-agencies,1484,3,1379,
-lead type,/life-insurance-leads,734,30,392,under 600 unique words
-lead type,/mca-leads,828,22,573,under 600 unique words
+industry,/for/insurance-agencies,1590,3,1469,
+lead type,/life-insurance-leads,961,24,586,under 600 unique words
 lead type,/mortgage-leads,1458,20,1043,
 lead type,/hvac-leads,1577,19,1162,
-lead type,/final-expense-leads,1088,14,809,
-lead type,/real-estate-leads,1034,14,765,
-lead type,/motivated-seller-leads,1773,6,1589,
-location,/lead-generation-agency/montreal-canada,909,69,153,over 40% shared
-location,/lead-generation-agency/hamburg-germany,873,67,178,over 40% shared
-location,/lead-generation-agency/munich-germany,868,66,190,over 40% shared
-location,/lead-generation-agency/orlando-fl,949,66,173,over 40% shared
-location,/lead-generation-agency/nashville-tn,1008,66,193,over 40% shared
-location,/lead-generation-agency/frankfurt-germany,886,65,198,over 40% shared
-location,/lead-generation-agency/phoenix-az,999,65,200,over 40% shared
-location,/lead-generation-agency/jacksonville-fl,964,64,221,over 40% shared
-location,/lead-generation-agency/georgia,904,64,166,over 40% shared
-location,/lead-generation-agency/boston-ma,999,63,219,over 40% shared
-location,/lead-generation-agency/san-antonio-tx,955,63,197,over 40% shared
-location,/lead-generation-agency/edinburgh-uk,907,62,221,over 40% shared
-location,/lead-generation-agency/vancouver-canada,883,62,225,over 40% shared
-location,/lead-generation-agency/perth-australia,893,62,218,over 40% shared
-location,/lead-generation-agency/calgary-canada,889,62,222,over 40% shared
-location,/lead-generation-agency/seattle-wa,980,62,210,over 40% shared
-location,/lead-generation-agency/toronto-canada,907,62,226,over 40% shared
-location,/lead-generation-agency/berlin-germany,875,62,223,over 40% shared
-location,/lead-generation-agency/melbourne-australia,868,61,231,over 40% shared
-location,/lead-generation-agency/birmingham-uk,931,61,236,over 40% shared
-location,/lead-generation-agency/arizona,887,61,199,over 40% shared
-location,/lead-generation-agency/charlotte-nc,992,61,235,over 40% shared
-location,/lead-generation-agency/philadelphia-pa,1029,61,261,over 40% shared
-location,/lead-generation-agency/illinois,889,61,191,over 40% shared
-location,/lead-generation-agency/manchester-uk,889,61,213,over 40% shared
-location,/lead-generation-agency/washington-dc,1019,61,232,over 40% shared
-location,/lead-generation-agency/brisbane-australia,910,61,218,over 40% shared
-location,/lead-generation-agency/canada,974,61,260,over 40% shared
-location,/lead-generation-agency/sydney-australia,903,60,245,over 40% shared
-location,/lead-generation-agency/las-vegas-nv,1015,60,253,over 40% shared
-location,/lead-generation-agency/colorado,890,59,200,over 40% shared
-location,/lead-generation-agency/abu-dhabi-uae,951,59,287,over 40% shared
-location,/lead-generation-agency/austin-tx,1009,59,245,over 40% shared
-location,/lead-generation-agency/london-uk,936,58,274,over 40% shared
-location,/lead-generation-agency/san-francisco-ca,1072,58,290,over 40% shared
-location,/lead-generation-agency/dubai-uae,948,58,286,over 40% shared
-location,/lead-generation-agency/north-carolina,922,58,241,over 40% shared
-location,/lead-generation-agency/california,951,57,251,over 40% shared
-location,/lead-generation-agency/san-diego-ca,1058,57,260,over 40% shared
-location,/lead-generation-agency/los-angeles-ca,1177,57,358,over 40% shared
-location,/lead-generation-agency/australia,1001,56,312,over 40% shared
-location,/lead-generation-agency/new-york,935,55,276,over 40% shared
-location,/lead-generation-agency/united-arab-emirates,1020,54,351,over 40% shared
-location,/lead-generation-agency/germany,969,54,302,over 40% shared
-location,/lead-generation-agency/united-kingdom,1089,51,357,over 40% shared
-location,/lead-generation-agency/miami-fl,939,48,333,over 40% shared
-location,/lead-generation-agency/florida,728,47,259,over 40% shared
-location,/lead-generation-agency/tampa-fl,847,46,338,over 40% shared
-location,/lead-generation-agency/houston-tx,858,44,366,over 40% shared
-location,/lead-generation-agency/new-york-ny,1037,43,432,over 40% shared
-location,/lead-generation-agency/texas,761,43,282,over 40% shared
-location,/lead-generation-agency/dallas-tx,905,43,383,over 40% shared
-location,/lead-generation-agency/chicago-il,912,40,444,under 600 unique words
-location,/lead-generation-agency/denver-co,855,39,403,under 600 unique words
-location,/lead-generation-agency/atlanta-ga,892,39,433,under 600 unique words
+lead type,/mca-leads,1095,17,814,
+lead type,/real-estate-leads,1034,15,758,
+lead type,/final-expense-leads,1088,14,804,
+lead type,/motivated-seller-leads,2080,6,1872,
+location,/lead-generation-agency/montreal-canada,915,69,153,over 40% shared
+location,/lead-generation-agency/hamburg-germany,879,67,178,over 40% shared
+location,/lead-generation-agency/frankfurt-germany,892,66,198,over 40% shared
+location,/lead-generation-agency/munich-germany,874,66,190,over 40% shared
+location,/lead-generation-agency/orlando-fl,955,66,173,over 40% shared
+location,/lead-generation-agency/nashville-tn,1014,66,193,over 40% shared
+location,/lead-generation-agency/phoenix-az,1005,65,200,over 40% shared
+location,/lead-generation-agency/georgia,910,65,166,over 40% shared
+location,/lead-generation-agency/jacksonville-fl,970,64,221,over 40% shared
+location,/lead-generation-agency/edinburgh-uk,913,63,221,over 40% shared
+location,/lead-generation-agency/boston-ma,1005,63,219,over 40% shared
+location,/lead-generation-agency/seattle-wa,986,63,210,over 40% shared
+location,/lead-generation-agency/berlin-germany,881,63,223,over 40% shared
+location,/lead-generation-agency/san-antonio-tx,961,63,197,over 40% shared
+location,/lead-generation-agency/birmingham-uk,937,62,236,over 40% shared
+location,/lead-generation-agency/vancouver-canada,889,62,225,over 40% shared
+location,/lead-generation-agency/perth-australia,899,62,218,over 40% shared
+location,/lead-generation-agency/charlotte-nc,998,62,235,over 40% shared
+location,/lead-generation-agency/calgary-canada,895,62,222,over 40% shared
+location,/lead-generation-agency/philadelphia-pa,1035,62,261,over 40% shared
+location,/lead-generation-agency/toronto-canada,913,62,226,over 40% shared
+location,/lead-generation-agency/illinois,895,62,191,over 40% shared
+location,/lead-generation-agency/canada,980,62,260,over 40% shared
+location,/lead-generation-agency/melbourne-australia,874,61,231,over 40% shared
+location,/lead-generation-agency/arizona,893,61,199,over 40% shared
+location,/lead-generation-agency/manchester-uk,895,61,213,over 40% shared
+location,/lead-generation-agency/washington-dc,1025,61,232,over 40% shared
+location,/lead-generation-agency/brisbane-australia,916,61,218,over 40% shared
+location,/lead-generation-agency/sydney-australia,909,60,245,over 40% shared
+location,/lead-generation-agency/austin-tx,1015,60,245,over 40% shared
+location,/lead-generation-agency/las-vegas-nv,1021,60,253,over 40% shared
+location,/lead-generation-agency/colorado,896,59,200,over 40% shared
+location,/lead-generation-agency/san-francisco-ca,1078,59,290,over 40% shared
+location,/lead-generation-agency/abu-dhabi-uae,957,59,287,over 40% shared
+location,/lead-generation-agency/dubai-uae,954,59,286,over 40% shared
+location,/lead-generation-agency/london-uk,942,58,274,over 40% shared
+location,/lead-generation-agency/north-carolina,928,58,241,over 40% shared
+location,/lead-generation-agency/california,957,57,251,over 40% shared
+location,/lead-generation-agency/san-diego-ca,1064,57,260,over 40% shared
+location,/lead-generation-agency/los-angeles-ca,1183,57,358,over 40% shared
+location,/lead-generation-agency/australia,1007,56,312,over 40% shared
+location,/lead-generation-agency/new-york,941,56,276,over 40% shared
+location,/lead-generation-agency/united-arab-emirates,1026,54,351,over 40% shared
+location,/lead-generation-agency/germany,975,54,302,over 40% shared
+location,/lead-generation-agency/united-kingdom,1095,51,357,over 40% shared
+location,/lead-generation-agency/miami-fl,945,48,333,over 40% shared
+location,/lead-generation-agency/florida,734,48,259,over 40% shared
+location,/lead-generation-agency/tampa-fl,853,46,338,over 40% shared
+location,/lead-generation-agency/new-york-ny,1043,44,432,over 40% shared
+location,/lead-generation-agency/texas,767,44,282,over 40% shared
+location,/lead-generation-agency/houston-tx,864,44,366,over 40% shared
+location,/lead-generation-agency/dallas-tx,911,43,383,over 40% shared
+location,/lead-generation-agency/denver-co,861,40,403,under 600 unique words
+location,/lead-generation-agency/atlanta-ga,898,40,433,under 600 unique words
+location,/lead-generation-agency/chicago-il,918,40,444,under 600 unique words
 service by audience,/meta-ads-for-financial-advisors,593,57,250,over 40% shared
 service by audience,/appointment-setting-for-consultants,833,41,481,over 40% shared
-service by audience,/meta-ads-for-consultants,871,39,509,under 600 unique words
+service by audience,/meta-ads-for-consultants,871,39,510,under 600 unique words
 service by audience,/meta-ads-for-med-spas,896,38,537,under 600 unique words
 service by audience,/appointment-setting-for-agencies,926,37,563,under 600 unique words
-service by audience,/meta-ads-for-saas,903,37,560,under 600 unique words
 service by audience,/meta-ads-for-coaches,999,34,641,
-tool,/tools/ltv-cac-calculator,480,28,326,under 600 unique words
-tool,/tools/show-rate-calculator,488,27,326,under 600 unique words
+service by audience,/meta-ads-for-saas,1165,29,824,
+tool,/tools/ltv-cac-calculator,480,28,327,under 600 unique words
 tool,/tools/roas-calculator,526,26,366,under 600 unique words
-tool,/tools/cost-per-booked-call-calculator,1009,25,664,
-tool,/tools/meta-ads-bid-strategy-calculator,1269,19,955,
-tool,/tools/cac-calculator,1074,19,777,
-tool,/tools/lead-scoring-template,730,18,578,under 600 unique words
-tool,/tools/cost-per-lead-calculator,926,17,703,
-tool,/tools/ad-frequency-calculator,628,16,509,under 600 unique words
-tool,/tools/lead-conversion-rate-calculator,861,16,686,
+tool,/tools/cost-per-booked-call-calculator,1009,25,661,
+tool,/tools/show-rate-calculator,581,23,420,under 600 unique words
+tool,/tools/cac-calculator,1186,18,864,
+tool,/tools/meta-ads-bid-strategy-calculator,1499,17,1154,
+tool,/tools/cost-per-lead-calculator,1047,15,805,
 tool,/tools/meta-ads-budget-calculator,1019,15,836,
+tool,/tools/lead-conversion-rate-calculator,988,15,793,
+tool,/tools/lead-scoring-template,1012,13,866,
+tool,/tools/ad-frequency-calculator,788,13,662,
 tool,/tools/mer-calculator,961,12,820,
 training,/mastermind/personal-injury-facebook-ads,1001,32,653,
 training,/mastermind/hidden-facebook-interest,1803,21,1389,

@@ -770,8 +770,8 @@ export const stage2Pages: Stage2Page[] = [
   // ---------------- Life insurance leads ----------------
   {
     path: "/life-insurance-leads",
-    title: "Exclusive Life Insurance and Final Expense Leads | QLX",
-    description: "Exclusive life insurance and final expense leads from Meta ads in your own account. Published: 2,440 final expense leads at $7.79 each. Get a quote.",
+    title: "Exclusive Life Insurance Leads for Agents | QualifiedLeadsX",
+    description: "Exclusive life insurance leads from Meta ads in your own account, phone verified and called within minutes. Published: 55 leads at about $18. Get a quote.",
     keywords: ["life insurance leads", "exclusive life insurance leads", "life insurance leads for agents"],
     eyebrow: "For life insurance agents and agencies",
     h1: "Exclusive Life Insurance Leads for Agents",
@@ -811,8 +811,17 @@ export const stage2Pages: Stage2Page[] = [
           table: { head: ["", "Your own campaign", "Shared vendor leads"], rows: [["Who receives the lead", "Only you", "Several agents"], ["Time to first call", "Minutes", "Often hours"], ["Questions asked", "Set by you", "Set by the vendor"], ["Data", "Yours", "The vendor's"]] },
           note: "Read the [best leads for insurance agents](/blog/best-leads-for-insurance-agents) and [exclusive vs shared leads](/compare/exclusive-vs-shared-leads).",
         },
+        {
+          eyebrow: "Lead types",
+          title: "Types of life insurance leads compared",
+          items: [],
+          table: { head: ["Lead type", "What it is", "Exclusive to you", "How fresh"], rows: [["Exclusive leads from your own campaign", "A person who answered your ad and your questions", "Yes", "Minutes old"], ["Shared vendor leads", "One quote request sold to several agents", "No", "Minutes to hours old"], ["Aged leads", "Older quote requests resold at a lower price", "No", "Weeks or months old"], ["Live transfers", "A caller passed to you by a call center", "Depends on the vendor", "Live on the phone"]] },
+          note: "We only run the first type. To compare what you pay for, see [pay per lead vs pay per appointment](/compare/pay-per-lead-vs-pay-per-appointment), work out your numbers with the [cost per lead calculator](/tools/cost-per-lead-calculator) and see how calls get booked in [appointment setting](/appointment-setting).",
+        },
       ],
       faqs: [
+        { q: "What are exclusive life insurance leads?", a: "Exclusive life insurance leads are quote requests that go to one agent only. With us they come from Meta ads run in your own ad account, so nobody else receives the contact, and you call while the person still remembers filling in the form." },
+        { q: "Can I buy life insurance leads from you?", a: "We do not sell leads from a list or a shared pool. We build and run a campaign in your own ad account that produces leads for your agency only. Ad spend is paid directly to Meta and our work is custom quoted." },
         { q: "How much do life insurance leads cost?", a: "In a published 14-day campaign for life insurance agents, $990 in Meta ads produced 55 qualified life insurance leads, about $18 each. Costs depend on the state, age band, coverage type and how strictly leads are verified." },
         { q: "Are your life insurance leads exclusive?", a: "Yes. Every lead comes from ads run in your own ad account for your agency only, so no other agent receives it. You also keep the ad account, the audiences and the data." },
         { q: "How fast should I call a life insurance lead?", a: "Within minutes. Many people request quotes from more than one place, and the first agent to call usually gets the conversation. Our system contacts new leads in under 3 minutes by call, SMS and WhatsApp." },

@@ -62,6 +62,15 @@ Source: published campaigns on this site, each with the ad spend shown in the or
 - **Cost cap per lead** = cost cap per booked call × the share of leads that book.
 - **Strategy** compares your weekly budget with Meta's learning threshold of about 50 optimization events per ad set per week.
 
+## How to calculate cost per result
+
+Cost per result is the amount spent divided by the number of results. The result is whatever the ad set is optimized for, so the same spend gives a different figure for each event.
+| | Result | Formula | Example
+| Lead | Spend / leads | $600 / 24 leads = $25
+| Booked call | Spend / booked calls | $600 / 6 calls = $100
+| Client | Spend / new clients | $600 / 1 client = $600
+The figures in the table are worked examples, not benchmarks. For published numbers see the [cost per booked call benchmarks](https://www.qualifiedleadsx.com/benchmarks/cost-per-booked-call), and check each step with the [cost per lead calculator](https://www.qualifiedleadsx.com/tools/cost-per-lead-calculator) and the [cost per booked call calculator](https://www.qualifiedleadsx.com/tools/cost-per-booked-call-calculator).
+
 ## Which Meta bid strategy to use
 
 - Highest volume (lowest cost): Meta spends your budget to get as many results as possible. Best while testing creative or when budget is tight.
@@ -74,6 +83,14 @@ Source: published campaigns on this site, each with the ad spend shown in the or
 Plan total spend with the [Meta ads budget calculator](https://www.qualifiedleadsx.com/tools/meta-ads-budget-calculator), check what a booked call is worth with the [cost per booked call calculator](https://www.qualifiedleadsx.com/tools/cost-per-booked-call-calculator), and compare against [cost per booked call benchmarks](https://www.qualifiedleadsx.com/benchmarks/cost-per-booked-call). Want the bidding handled for you? See our [Meta ads agency](https://www.qualifiedleadsx.com/meta-ads-agency).
 
 ## Frequently asked questions
+
+### How do you calculate cost per result?
+
+Divide the amount spent by the number of results. Example: $600 spent for 24 leads is $25 per lead. In Meta Ads Manager the result is the event your ad set is optimized for, such as a lead or a booked call, so compare ad sets that share the same result.
+
+### What is a cost per result goal on Meta?
+
+A cost per result goal is the average cost you ask Meta to stay near for each optimization event. It is the setting many advertisers call a cost cap. Set it from your margins: the calculator gives a starting value per lead, per booked call and per client.
 
 ### What is a bid strategy calculator?
 

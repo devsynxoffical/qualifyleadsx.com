@@ -19,6 +19,14 @@ const PATH = "/tools/meta-ads-bid-strategy-calculator";
 
 const faqs = [
   {
+    q: "How do you calculate cost per result?",
+    a: "Divide the amount spent by the number of results. Example: $600 spent for 24 leads is $25 per lead. In Meta Ads Manager the result is the event your ad set is optimized for, such as a lead or a booked call, so compare ad sets that share the same result.",
+  },
+  {
+    q: "What is a cost per result goal on Meta?",
+    a: "A cost per result goal is the average cost you ask Meta to stay near for each optimization event. It is the setting many advertisers call a cost cap. Set it from your margins: the calculator gives a starting value per lead, per booked call and per client.",
+  },
+  {
     q: "What is a bid strategy calculator?",
     a: "A bid strategy calculator turns your business numbers (deal value, margin, close rate and show rate) into the bid settings to use in Meta Ads Manager: the most you can pay per client, per booked call and per lead, the cost cap to enter, and which bid strategy fits your budget.",
   },
@@ -185,6 +193,40 @@ export default function MetaAdsBidStrategyCalculatorPage() {
               <li><strong className="text-fog">Cost cap per lead</strong> = cost cap per booked call × the share of leads that book.</li>
               <li><strong className="text-fog">Strategy</strong> compares your weekly budget with Meta&apos;s learning threshold of about 50 optimization events per ad set per week.</li>
             </ol>
+          </div>
+
+          <div>
+            <h2 className="text-2xl sm:text-3xl font-bold text-fog">How to calculate cost per result</h2>
+            <p className="mt-4">
+              Cost per result is the amount spent divided by the number of results. The result is whatever the ad set is optimized for, so the same spend gives a different figure for each event.
+            </p>
+            <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+              <table className="w-full min-w-[620px] text-left text-sm">
+                <thead className="border-b border-line bg-panel text-fog">
+                  <tr>
+                    <th scope="col" className="p-4 font-semibold">Result</th>
+                    <th scope="col" className="p-4 font-semibold">Formula</th>
+                    <th scope="col" className="p-4 font-semibold">Example</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {[
+                    ["Lead", "Spend / leads", "$600 / 24 leads = $25"],
+                    ["Booked call", "Spend / booked calls", "$600 / 6 calls = $100"],
+                    ["Client", "Spend / new clients", "$600 / 1 client = $600"],
+                  ].map((r) => (
+                    <tr key={r[0]}>
+                      <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                      <td className="p-4 text-slate-300">{r[1]}</td>
+                      <td className="p-4 text-slate-300">{r[2]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-6">
+              The figures in the table are worked examples, not benchmarks. For published numbers see the <Link href="/benchmarks/cost-per-booked-call" className="text-lime underline underline-offset-2">cost per booked call benchmarks</Link>, and check each step with the <Link href="/tools/cost-per-lead-calculator" className="text-lime underline underline-offset-2">cost per lead calculator</Link> and the <Link href="/tools/cost-per-booked-call-calculator" className="text-lime underline underline-offset-2">cost per booked call calculator</Link>.
+            </p>
           </div>
 
           <div>

@@ -110,13 +110,8 @@ Yes. The campaign runs in an ad account in your name, and every lead and booked 
 ## Areas we cover in Illinois
 
 Chicago, Naperville, Aurora, Joliet, Schaumburg, Rockford, Peoria and Springfield.
-Cities in this state
-- [Lead generation agency in Chicago](https://www.qualifiedleadsx.com/lead-generation-agency/chicago-il)
+Up one level
 - [Lead generation agency (US)](https://www.qualifiedleadsx.com/lead-generation-agency)
-Other locations
-- [Lead generation in New York State](https://www.qualifiedleadsx.com/lead-generation-agency/new-york)
-- [Lead generation in Georgia](https://www.qualifiedleadsx.com/lead-generation-agency/georgia)
-- [Lead generation in Colorado](https://www.qualifiedleadsx.com/lead-generation-agency/colorado)
 Industries
 - [Insurance agents](https://www.qualifiedleadsx.com/for/insurance-agencies)
 - [Financial advisors](https://www.qualifiedleadsx.com/for/financial-advisors)

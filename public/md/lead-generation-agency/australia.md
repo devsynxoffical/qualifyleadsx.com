@@ -122,9 +122,6 @@ Cities in this country
 - [Lead generation agency (US)](https://www.qualifiedleadsx.com/lead-generation-agency)
 Other locations
 - [Lead generation in the UK](https://www.qualifiedleadsx.com/lead-generation-agency/united-kingdom)
-- [Lead generation in Canada](https://www.qualifiedleadsx.com/lead-generation-agency/canada)
-- [Lead generation in Germany](https://www.qualifiedleadsx.com/lead-generation-agency/germany)
-- [Lead generation in the UAE](https://www.qualifiedleadsx.com/lead-generation-agency/united-arab-emirates)
 Industries
 - [Home improvement](https://www.qualifiedleadsx.com/for/home-improvement)
 - [Solar companies](https://www.qualifiedleadsx.com/for/solar-companies)

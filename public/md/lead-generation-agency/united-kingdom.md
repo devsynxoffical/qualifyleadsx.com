@@ -120,15 +120,10 @@ India Standard Time is 5 hours 30 minutes ahead of GMT and 4 hours 30 minutes ah
 England, Scotland, Wales and Northern Ireland, including London, Manchester, Birmingham, Leeds, Glasgow, Edinburgh, Bristol, Cardiff and Belfast.
 Cities in this country
 - [Lead generation agency in London](https://www.qualifiedleadsx.com/lead-generation-agency/london-uk)
-- [Lead generation agency in Manchester](https://www.qualifiedleadsx.com/lead-generation-agency/manchester-uk)
 - [Lead generation agency in Birmingham](https://www.qualifiedleadsx.com/lead-generation-agency/birmingham-uk)
-- [Lead generation agency in Edinburgh](https://www.qualifiedleadsx.com/lead-generation-agency/edinburgh-uk)
 - [Lead generation agency (US)](https://www.qualifiedleadsx.com/lead-generation-agency)
 Other locations
 - [Lead generation in Australia](https://www.qualifiedleadsx.com/lead-generation-agency/australia)
-- [Lead generation in Canada](https://www.qualifiedleadsx.com/lead-generation-agency/canada)
-- [Lead generation in Germany](https://www.qualifiedleadsx.com/lead-generation-agency/germany)
-- [Lead generation in the UAE](https://www.qualifiedleadsx.com/lead-generation-agency/united-arab-emirates)
 Industries
 - [B2B service firms](https://www.qualifiedleadsx.com/for/b2b-services)
 - [Consultants](https://www.qualifiedleadsx.com/for/consultants)

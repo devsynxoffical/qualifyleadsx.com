@@ -102,12 +102,7 @@ Yes. A single campaign can target several metros or the whole state, with separa
 Miami, Tampa, Orlando, Jacksonville, Fort Lauderdale, St. Petersburg and the rest of the state.
 Cities in this state
 - [Lead generation agency in Miami](https://www.qualifiedleadsx.com/lead-generation-agency/miami-fl)
-- [Lead generation agency in Tampa](https://www.qualifiedleadsx.com/lead-generation-agency/tampa-fl)
-- [Lead generation agency in Orlando](https://www.qualifiedleadsx.com/lead-generation-agency/orlando-fl)
-- [Lead generation agency in Jacksonville](https://www.qualifiedleadsx.com/lead-generation-agency/jacksonville-fl)
 - [Lead generation agency (US)](https://www.qualifiedleadsx.com/lead-generation-agency)
-Other locations
-- [Lead generation in Texas](https://www.qualifiedleadsx.com/lead-generation-agency/texas)
 Industries
 - [Insurance agents](https://www.qualifiedleadsx.com/for/insurance-agencies)
 - [Real estate investors](https://www.qualifiedleadsx.com/for/real-estate-investors)

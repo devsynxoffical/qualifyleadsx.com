@@ -75,3 +75,4 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-28 (evening) | /tools/cost-per-booked-call-calculator | Table "Cost per lead, booked call and qualified meeting compared" with 3 links | cost per booked call calculator | 21.7 |
 | 2026-12-29 (morning) | /case-studies | Table "Lead generation case studies by industry" (5 indexed case studies, published figures) with 8 links | lead generation case studies | 74.0 (page 18.2) |
 | 2026-12-29 (morning) | /blog/best-leads-for-insurance-agents | Section "What to Ask an Insurance Lead Company Before You Buy" with 2 links; updatedAt 29 Dec | best leads for insurance agents | 55.3 (page 34.7) |
+| 2026-12-29 (evening) | /lead-generation-agency/[20 indexed location pages] | Cleanup only: city and other-location lists link to indexed location pages only; empty column hidden. No content or meta change | n/a | n/a |

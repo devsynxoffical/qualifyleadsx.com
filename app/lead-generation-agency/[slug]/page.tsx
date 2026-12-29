@@ -1,4 +1,7 @@
 import { isLocationIndexed } from "@/lib/index-policy";
+
+/** Location lists link only to indexed location pages; hidden ones stay reachable from the hub. */
+const indexedHref = (c: { href: string }) => isLocationIndexed(c.href.split("/").pop() ?? "");
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -52,6 +55,10 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
   const path = `/lead-generation-agency/${l.slug}`;
   const url = `${site.url}${path}`;
   const inName = l.inName ?? l.name;
+  const otherLocations = (l.kind === "city"
+    ? locationPages.filter((c) => c.kind === "city" && c.slug !== l.slug && Boolean(c.country) === Boolean(l.country)).map((c) => ({ name: c.name, href: `/lead-generation-agency/${c.slug}` }))
+    : l.siblings
+  ).filter(indexedHref);
   const area =
     l.kind === "city"
       ? { "@type": "City", name: `${l.name}, ${l.country ?? l.stateName}` }
@@ -245,25 +252,24 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
             <p className="mt-3 max-w-3xl text-mist">{l.nearby}</p>
             <div className="mt-8 grid gap-6 sm:grid-cols-3">
               <div>
-                <p className="font-mono text-xs uppercase tracking-wider text-dim">{l.children ? (l.kind === "country" ? "Cities in this country" : "Cities in this state") : "Up one level"}</p>
+                <p className="font-mono text-xs uppercase tracking-wider text-dim">{(l.children ?? []).some(indexedHref) ? (l.kind === "country" ? "Cities in this country" : "Cities in this state") : "Up one level"}</p>
                 <ul className="mt-3 space-y-2">
-                  {(l.children ?? []).map((c) => (
+                  {(l.children ?? []).filter(indexedHref).map((c) => (
                     <li key={c.href}><Link href={c.href} className={linkCls}>Lead generation agency in {c.name}</Link></li>
                   ))}
                   <li><Link href={l.parent.href} className={linkCls}>{l.parent.name}</Link></li>
                 </ul>
               </div>
+              {otherLocations.length > 0 && (
               <div>
                 <p className="font-mono text-xs uppercase tracking-wider text-dim">Other locations</p>
                 <ul className="mt-3 space-y-2">
-                  {(l.kind === "city"
-                    ? locationPages.filter((c) => c.kind === "city" && c.slug !== l.slug && Boolean(c.country) === Boolean(l.country)).map((c) => ({ name: c.name, href: `/lead-generation-agency/${c.slug}` }))
-                    : l.siblings
-                  ).map((c) => (
+                  {otherLocations.map((c) => (
                     <li key={c.href}><Link href={c.href} className={linkCls}>Lead generation in {c.name}</Link></li>
                   ))}
                 </ul>
               </div>
+              )}
               <div>
                 <p className="font-mono text-xs uppercase tracking-wider text-dim">Industries</p>
                 <ul className="mt-3 space-y-2">

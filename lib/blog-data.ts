@@ -188,7 +188,7 @@ export const blogPosts: BlogPost[] = [
     title: "Best Leads for Insurance Agents: Exclusive vs Shared, Aged and Live Transfers",
     description: "The best leads for insurance agents are exclusive and contacted fast. Compare lead types, with published costs: final expense $7.79, life about $18.",
     publishedAt: "2026-11-29",
-    updatedAt: "2026-11-29",
+    updatedAt: "2026-12-29",
     readTime: "8 min read",
     coverImage: "/images2/showreel/shot_15_calendar_booked.webp",
     author: {
@@ -285,6 +285,24 @@ export const blogPosts: BlogPost[] = [
           calloutBox: {
             title: "Rule of thumb",
             content: "A lead that costs twice as much but closes three times as often is the cheaper lead. Compare sources on cost per policy, never on cost per lead alone.",
+          },
+        },
+        {
+          heading: "What to Ask an Insurance Lead Company Before You Buy",
+          body: [
+            "Whichever company you consider, ask the same six questions and get the answers in writing. They show whether the leads are high quality before you spend anything.",
+          ],
+          bulletList: [
+            "1. Is each lead sold to me only, or to other agents as well?",
+            "2. How old is the lead when I receive it: minutes, hours or days?",
+            "3. Which questions did the person answer, and can I change them?",
+            "4. Are phone numbers verified before the lead is sent?",
+            "5. What is the return or replacement policy for wrong numbers and duplicates?",
+            "6. Who owns the lead data and the ad account if we stop working together?",
+          ],
+          calloutBox: {
+            title: "How we answer",
+            content: "Leads come from ads in your own ad account, so they are yours only and arrive within minutes. Questions are set with you, phone verification is optional, and you keep the account and the data. See [exclusive vs shared leads](/compare/exclusive-vs-shared-leads) and [pay per lead vs pay per appointment](/compare/pay-per-lead-vs-pay-per-appointment).",
           },
         },
         {

@@ -418,6 +418,44 @@ export default function CaseStudiesPage() {
         <CaseStudiesGallery items={galleryItems} />
       </Section>
 
+      <section className="border-t border-line py-16">
+        <div className="container-x max-w-4xl">
+          <h2 className="text-2xl font-bold text-fog sm:text-3xl">Lead generation case studies by industry</h2>
+          <p className="mt-4 leading-relaxed text-slate-300">
+            Five published campaigns, each with the figures from the original breakdown. Open a case study for the screenshots, the offer and the funnel behind the result.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full min-w-[620px] text-left text-sm">
+              <thead className="border-b border-line bg-panel text-fog">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">Industry</th>
+                  <th scope="col" className="p-4 font-semibold">Published result</th>
+                  <th scope="col" className="p-4 font-semibold">Case study</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {[
+                  ["HVAC, Florida", "125 appointments at $45 each, $65,872 net collected", "/case-studies/florida-hvac-65k-cash-collected", "Florida HVAC"],
+                  ["Med spa, New York", "453 appointments at $22.93 each from $10,387 in ads", "/case-studies/nyc-med-spa-rf-microneedling-74k", "NYC med spa"],
+                  ["B2B agency", "$846,000 tracked from 235 clients in 2025", "/case-studies/b2b-agency-scaling-846k", "B2B agency"],
+                  ["AI SaaS", "320 customers and $71,934 in 24 days at a 2.78 ROAS", "/case-studies/b2b-technology-agency-71k", "B2B technology"],
+                  ["Executive consulting", "$150,348 collected in five days", "/case-studies/executive-consulting-150k", "Executive consulting"],
+                ].map((r) => (
+                  <tr key={r[2]}>
+                    <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                    <td className="p-4 text-slate-300">{r[1]}</td>
+                    <td className="p-4"><Link href={r[2]} className="text-lime underline underline-offset-2">{r[3]}</Link></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 leading-relaxed text-slate-300">
+            For figures across all campaigns see the <Link href="/benchmarks/lead-generation-statistics" className="text-lime underline underline-offset-2">lead generation statistics</Link> and the <Link href="/benchmarks/cost-per-lead-by-industry" className="text-lime underline underline-offset-2">cost per lead by industry</Link> data, or read how the service works on the <Link href="/lead-generation-agency" className="text-lime underline underline-offset-2">lead generation agency</Link> page.
+          </p>
+        </div>
+      </section>
+
       {/* Bottom CTA Banner */}
       <LinkGroups
         id="case-study-breakdowns"

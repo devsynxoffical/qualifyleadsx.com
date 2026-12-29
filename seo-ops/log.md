@@ -73,3 +73,5 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-28 (evening) | /b2b-appointment-setting | Table "What goes into a B2B appointment setting quote?" with 3 links | b2b appointment setting | 77.8 (quote query 7.7) |
 | 2026-12-28 (evening) | /tools/meta-ads-budget-calculator | Section "Facebook ad budget: worked examples" with 3 links; 1 FAQ | meta ads budget calculator | 27.3 (facebook ad budget calculator 69.0) |
 | 2026-12-28 (evening) | /tools/cost-per-booked-call-calculator | Table "Cost per lead, booked call and qualified meeting compared" with 3 links | cost per booked call calculator | 21.7 |
+| 2026-12-29 (morning) | /case-studies | Table "Lead generation case studies by industry" (5 indexed case studies, published figures) with 8 links | lead generation case studies | 74.0 (page 18.2) |
+| 2026-12-29 (morning) | /blog/best-leads-for-insurance-agents | Section "What to Ask an Insurance Lead Company Before You Buy" with 2 links; updatedAt 29 Dec | best leads for insurance agents | 55.3 (page 34.7) |

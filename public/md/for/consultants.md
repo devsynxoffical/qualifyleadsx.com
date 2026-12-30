@@ -173,6 +173,16 @@ Plan for a diagnostic or proposal step and nurture between them.
 ### 04 Measuring cost per lead
 
 For $10K+ engagements, cost per signed client is the only number that matters. Model it with the [LTV to CAC calculator](https://www.qualifiedleadsx.com/tools/ltv-cac-calculator).
+
+## Consultant lead generation: four channels compared
+
+Consulting lead generation means creating a steady flow of conversations with people who can approve an engagement. Most firms use a mix of four channels. The table shows what each gives you and where it falls short.
+| | Channel | What you get | Main limit
+| Referrals and repeat work | Warm introductions that close easily | You cannot turn the volume up when the pipeline is thin
+| Outbound email and LinkedIn | Direct reach to named decision makers | Low reply rates; needs daily effort and careful targeting
+| Content and search | Inbound interest that builds over time | Slow to start; months before it produces steady calls
+| Paid ads with an application and booked calls | Calls with vetted buyers on a schedule you control | Needs ad spend, proof to show and fast follow-up
+We run the fourth channel. A published example is the [executive consulting funnel that collected $150,348 in five days](https://www.qualifiedleadsx.com/case-studies/executive-consulting-150k). For budgeting, our benchmarks put executive consulting at $45 to $95 per lead: see [cost per lead by industry](https://www.qualifiedleadsx.com/benchmarks/cost-per-lead-by-industry). If you only need the calls booked, read about [B2B appointment setting](https://www.qualifiedleadsx.com/b2b-appointment-setting), and compare [done for you and done with you lead generation](https://www.qualifiedleadsx.com/compare/done-for-you-vs-done-with-you-lead-generation) before you choose.
 Consulting clients: direct answers
 
 ## How do consultants get clients consistently?
@@ -191,6 +201,8 @@ Consultant FAQs
 
 ### Frequently Asked Questions
 
+What is consultant lead generation?
+Consultant lead generation is the work of creating conversations with people who can approve a consulting engagement. The main channels are referrals, outbound email and LinkedIn, content and search, and paid ads with an application and booked calls. Most firms combine them so the pipeline does not depend on referrals alone.
 Can high-ticket corporate consulting really be sold via paid acquisition funnels?
 Yes. Enterprise executives, VP of Operations, and founders spend significant personal time on digital channels. By positioning your advisory framework with authoritative, data-backed VSLs, you pre-sell corporate buyers before they even speak with your team.
 How do you ensure discovery calls are booked with actual decision-makers and not junior researchers?

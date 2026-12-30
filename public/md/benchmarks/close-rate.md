@@ -34,6 +34,22 @@ Find your offer price in the table above, then read across. A 12% close rate is 
 ### Track it with show rate
 
 Booked calls x show rate x close rate gives deals. Model the full chain in the [show rate calculator](https://www.qualifiedleadsx.com/tools/show-rate-calculator) and the [lead conversion rate calculator](https://www.qualifiedleadsx.com/tools/lead-conversion-rate-calculator).
+
+## What Is a Good Close Rate for Sales?
+
+A good close rate depends on the price of the offer and on whether the call was qualified first. Use the table to judge your own number: find your price tier, then see which band your close rate falls in. The bands come from the benchmark table above.
+| | Offer price | Needs work | Good | Excellent
+| $3,000 to $5,000 | Under 28% | 28% to 36% | About 42%
+| $5,000 to $10,000 | Under 24% | 24% to 31% | About 38%
+| $10,000 to $25,000 | Under 19% | 19% to 26% | About 32%
+| $25,000 and above | Under 15% | 15% to 22% | About 28%
+
+### Close rate, win rate and lead to close ratio
+
+- **Close rate:** deals closed divided by sales calls attended. This page measures it this way.
+- **Win rate:** deals won divided by all opportunities that reached a decision, won or lost. Common in longer B2B sales with proposals.
+- **Lead to close ratio:** deals closed divided by all leads. It is always lower than close rate, because it also counts leads who never booked or never showed.
+To raise the number, start before the call: see [appointment setting](https://www.qualifiedleadsx.com/appointment-setting) for how calls are qualified, [outsourced sales closers](https://www.qualifiedleadsx.com/outsourced-sales-closers) for who takes them, and the [cost per booked call benchmarks](https://www.qualifiedleadsx.com/benchmarks/cost-per-booked-call) for what each call costs.
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Edgar 2:04
 0 1 / 0 3
@@ -44,6 +60,10 @@ Edgar 2:04
 Agency Founder · High-Ticket Client
 
 ## Frequently Asked Questions
+
+### Is close rate the same as win rate?
+
+Not quite. Close rate is deals closed divided by sales calls attended. Win rate is deals won divided by all opportunities that reached a decision, and is used more in longer B2B sales with proposals. Lead to close ratio divides deals by all leads, so it is always the lowest of the three.
 
 ### How do you calculate close rate?
 

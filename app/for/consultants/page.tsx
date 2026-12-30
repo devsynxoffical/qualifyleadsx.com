@@ -53,7 +53,18 @@ export const metadata: Metadata = {
   },
 };
 
+const consultantChannels = [
+  ["Referrals and repeat work", "Warm introductions that close easily", "You cannot turn the volume up when the pipeline is thin"],
+  ["Outbound email and LinkedIn", "Direct reach to named decision makers", "Low reply rates; needs daily effort and careful targeting"],
+  ["Content and search", "Inbound interest that builds over time", "Slow to start; months before it produces steady calls"],
+  ["Paid ads with an application and booked calls", "Calls with vetted buyers on a schedule you control", "Needs ad spend, proof to show and fast follow-up"],
+];
+
 const consultantFaqs = [
+  {
+    q: "What is consultant lead generation?",
+    a: "Consultant lead generation is the work of creating conversations with people who can approve a consulting engagement. The main channels are referrals, outbound email and LinkedIn, content and search, and paid ads with an application and booked calls. Most firms combine them so the pipeline does not depend on referrals alone.",
+  },
   {
     q: "Can high-ticket corporate consulting really be sold via paid acquisition funnels?",
     a: "Yes. Enterprise executives, VP of Operations, and founders spend significant personal time on digital channels. By positioning your advisory framework with authoritative, data-backed VSLs, you pre-sell corporate buyers before they even speak with your team.",
@@ -437,6 +448,38 @@ export default function ConsultantsLandingPage() {
       </section>
 
       <DeepDive content={consultantsDeepDive} />
+
+      <section className="py-16 border-t border-line">
+        <div className="container-x max-w-4xl">
+          <h2 className="text-2xl font-bold text-fog sm:text-3xl">Consultant lead generation: four channels compared</h2>
+          <p className="mt-4 leading-relaxed text-slate-300">
+            Consulting lead generation means creating a steady flow of conversations with people who can approve an engagement. Most firms use a mix of four channels. The table shows what each gives you and where it falls short.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full min-w-[620px] text-left text-sm">
+              <thead className="border-b border-line bg-panel text-fog">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">Channel</th>
+                  <th scope="col" className="p-4 font-semibold">What you get</th>
+                  <th scope="col" className="p-4 font-semibold">Main limit</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {consultantChannels.map((r) => (
+                  <tr key={r[0]}>
+                    <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                    <td className="p-4 text-slate-300">{r[1]}</td>
+                    <td className="p-4 text-slate-300">{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 leading-relaxed text-slate-300">
+            We run the fourth channel. A published example is the <Link href="/case-studies/executive-consulting-150k" className="text-lime underline underline-offset-2">executive consulting funnel that collected $150,348 in five days</Link>. For budgeting, our benchmarks put executive consulting at $45 to $95 per lead: see <Link href="/benchmarks/cost-per-lead-by-industry" className="text-lime underline underline-offset-2">cost per lead by industry</Link>. If you only need the calls booked, read about <Link href="/b2b-appointment-setting" className="text-lime underline underline-offset-2">B2B appointment setting</Link>, and compare <Link href="/compare/done-for-you-vs-done-with-you-lead-generation" className="text-lime underline underline-offset-2">done for you and done with you lead generation</Link> before you choose.
+          </p>
+        </div>
+      </section>
 
       <AnswerSection content={answerContent["/for/consultants"]} />
       {/* FAQ */}

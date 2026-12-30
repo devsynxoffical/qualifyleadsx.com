@@ -34,7 +34,18 @@ const closeRateData = [
   { tier: "$25,000+ Enterprise", coldLead: "4% to 7%", setterQualified: "15% to 22%", topPerformer: "28%" },
 ];
 
+const goodCloseRate = [
+  ["$3,000 to $5,000", "Under 28%", "28% to 36%", "About 42%"],
+  ["$5,000 to $10,000", "Under 24%", "24% to 31%", "About 38%"],
+  ["$10,000 to $25,000", "Under 19%", "19% to 26%", "About 32%"],
+  ["$25,000 and above", "Under 15%", "15% to 22%", "About 28%"],
+];
+
 const faqs = [
+  {
+    q: "Is close rate the same as win rate?",
+    a: "Not quite. Close rate is deals closed divided by sales calls attended. Win rate is deals won divided by all opportunities that reached a decision, and is used more in longer B2B sales with proposals. Lead to close ratio divides deals by all leads, so it is always the lowest of the three.",
+  },
   {
     q: "How do you calculate close rate?",
     a: "Close rate is deals closed divided by sales calls attended, multiplied by 100. Count only calls that took place, so no-shows are measured separately as show rate. Example from a published campaign: 247 paying clients from 303 attended appointments is a close rate of about 82%.",
@@ -215,6 +226,46 @@ export default function HighTicketCloseRatePage() {
                 </p>
               </div>
             </div>
+          </div>
+        </section>
+
+        <section className="py-16 border-b border-line">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6">
+            <h2 className="text-2xl sm:text-3xl font-bold text-paper mb-4">What Is a Good Close Rate for Sales?</h2>
+            <p className="text-slate-300 leading-relaxed max-w-3xl">
+              A good close rate depends on the price of the offer and on whether the call was qualified first. Use the table to judge your own number: find your price tier, then see which band your close rate falls in. The bands come from the benchmark table above.
+            </p>
+            <div className="mt-6 overflow-x-auto border border-line rounded-xl">
+              <table className="w-full min-w-[620px] text-left text-sm">
+                <thead className="bg-paper/5 text-paper border-b border-line">
+                  <tr>
+                    <th scope="col" className="p-4 font-semibold">Offer price</th>
+                    <th scope="col" className="p-4 font-semibold">Needs work</th>
+                    <th scope="col" className="p-4 font-semibold text-lime">Good</th>
+                    <th scope="col" className="p-4 font-semibold">Excellent</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {goodCloseRate.map((r) => (
+                    <tr key={r[0]}>
+                      <th scope="row" className="p-4 font-medium text-paper">{r[0]}</th>
+                      <td className="p-4 text-fog font-mono">{r[1]}</td>
+                      <td className="p-4 text-lime font-mono font-bold">{r[2]}</td>
+                      <td className="p-4 text-paper font-mono">{r[3]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <h3 className="mt-10 text-xl font-semibold text-paper">Close rate, win rate and lead to close ratio</h3>
+            <ul className="mt-4 space-y-3 text-slate-300 leading-relaxed max-w-3xl">
+              <li><strong className="text-paper">Close rate:</strong> deals closed divided by sales calls attended. This page measures it this way.</li>
+              <li><strong className="text-paper">Win rate:</strong> deals won divided by all opportunities that reached a decision, won or lost. Common in longer B2B sales with proposals.</li>
+              <li><strong className="text-paper">Lead to close ratio:</strong> deals closed divided by all leads. It is always lower than close rate, because it also counts leads who never booked or never showed.</li>
+            </ul>
+            <p className="mt-6 text-slate-300 leading-relaxed max-w-3xl">
+              To raise the number, start before the call: see <Link href="/appointment-setting" className="text-lime underline-offset-2 hover:underline">appointment setting</Link> for how calls are qualified, <Link href="/outsourced-sales-closers" className="text-lime underline-offset-2 hover:underline">outsourced sales closers</Link> for who takes them, and the <Link href="/benchmarks/cost-per-booked-call" className="text-lime underline-offset-2 hover:underline">cost per booked call benchmarks</Link> for what each call costs.
+            </p>
           </div>
         </section>
 

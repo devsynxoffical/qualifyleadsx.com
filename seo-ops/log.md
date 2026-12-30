@@ -76,3 +76,7 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-29 (morning) | /case-studies | Table "Lead generation case studies by industry" (5 indexed case studies, published figures) with 8 links | lead generation case studies | 74.0 (page 18.2) |
 | 2026-12-29 (morning) | /blog/best-leads-for-insurance-agents | Section "What to Ask an Insurance Lead Company Before You Buy" with 2 links; updatedAt 29 Dec | best leads for insurance agents | 55.3 (page 34.7) |
 | 2026-12-29 (evening) | /lead-generation-agency/[20 indexed location pages] | Cleanup only: city and other-location lists link to indexed location pages only; empty column hidden. No content or meta change | n/a | n/a |
+| 2026-12-30 (morning) | /benchmarks/close-rate | Section "What Is a Good Close Rate for Sales?" (band table from the page's own data, close rate vs win rate vs lead to close, 3 links); FAQ on win rate | close rate benchmarks | "close rates" 49.8 (page 26.6) |
+| 2026-12-30 (morning) | /benchmarks/cost-per-lead-by-industry | Section "What Is the Average Cost Per Lead?" (three groups, B2B SaaS block, 3 links); FAQ | cost per lead by industry | 59.4 (page 55.2) |
+| 2026-12-30 (morning) | /for/consultants | Section "Consultant lead generation: four channels compared" (table, 4 links); FAQ | lead generation for consultants | "consultant lead generation" 64.9 |
+| 2026-12-30 (morning) | /for/coaches | Meta description: dash replaced with "30 to 50" | lead generation for coaches | n/a |

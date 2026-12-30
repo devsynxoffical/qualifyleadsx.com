@@ -24,6 +24,18 @@ Cost per lead, cost per booked call and target CAC by industry, 2026 | | | | |
 | Legal & High-Stakes Litigation | $110 to $280 | $320 to $680 | $3,000 to $8,500
 | Solar & High-Ticket Renewable | $45 to $95 | $130 to $240 | $900 to $2,200
 Cost per lead is ad spend divided by leads. Work out yours in the [cost per lead calculator](https://www.qualifiedleadsx.com/tools/cost-per-lead-calculator), then check what each lead is worth with the [lead conversion rate calculator](https://www.qualifiedleadsx.com/tools/lead-conversion-rate-calculator).
+
+## What Is the Average Cost Per Lead?
+
+There is no single average: in our 2026 benchmarks cost per lead runs from $24 to $280 depending on the industry. The industries fall into three groups, and the group tells you more than one blended figure would.
+| | Group | Industries | Cost per lead
+| Lower cost | Med spas and aesthetics, high-ticket coaching | $24 to $68
+| Middle | Executive consulting, solar, commercial B2B services | $45 to $140
+| Higher cost | Real estate investing, B2B SaaS, financial advisors, legal | $75 to $280
+
+### Cost per lead for B2B SaaS
+
+SaaS demo requests cost $85 to $190 per lead in these benchmarks, a booked demo costs $240 to $480 and a healthy customer acquisition cost is $1,800 to $4,200. The lead is expensive because the audience is a narrow set of business buyers, so judge the campaign on cost per customer, not cost per lead. See [Meta ads for SaaS](https://www.qualifiedleadsx.com/meta-ads-for-saas), work out your own figure in the [CAC calculator](https://www.qualifiedleadsx.com/tools/cac-calculator), and compare the two measures in [cost per acquisition vs cost per lead](https://www.qualifiedleadsx.com/blog/cost-per-acquisition-vs-cost-per-lead).
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Edgar 2:04
 0 1 / 0 3
@@ -34,6 +46,10 @@ Edgar 2:04
 Agency Founder · High-Ticket Client
 
 ## Frequently Asked Questions
+
+### What is the average cost per lead?
+
+There is no single average cost per lead. In our 2026 benchmarks it runs from $24 to $280 depending on the industry: $24 to $68 for med spas and coaching, $45 to $140 for consulting, solar and commercial B2B services, and $75 to $280 for real estate investing, B2B SaaS, financial advisors and legal.
 
 ### What is the average cost per lead by industry?
 

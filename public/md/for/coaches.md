@@ -1,6 +1,6 @@
 ---
 title: "Lead Generation for Coaches: Client Acquisition Funnels"
-description: "Done-for-you lead generation for business and executive coaches: 30–50 qualified sales calls a month from clients ready to invest."
+description: "Done-for-you lead generation for business and executive coaches: 30 to 50 qualified sales calls a month from clients ready to invest."
 url: https://www.qualifiedleadsx.com/for/coaches
 ---
 

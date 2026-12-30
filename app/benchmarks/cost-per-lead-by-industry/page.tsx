@@ -47,7 +47,17 @@ const cplColumns = [
   { key: "targetCac", label: "Healthy target CAC" },
 ];
 
+const cplGroups = [
+  ["Lower cost", "Med spas and aesthetics, high-ticket coaching", "$24 to $68"],
+  ["Middle", "Executive consulting, solar, commercial B2B services", "$45 to $140"],
+  ["Higher cost", "Real estate investing, B2B SaaS, financial advisors, legal", "$75 to $280"],
+];
+
 const faqs = [
+  {
+    q: "What is the average cost per lead?",
+    a: "There is no single average cost per lead. In our 2026 benchmarks it runs from $24 to $280 depending on the industry: $24 to $68 for med spas and coaching, $45 to $140 for consulting, solar and commercial B2B services, and $75 to $280 for real estate investing, B2B SaaS, financial advisors and legal.",
+  },
   {
     q: "What is the average cost per lead by industry?",
     a: "In our 2026 benchmarks the average cost per lead runs from $24 to $52 for med spas, $32 to $68 for high-ticket coaching, $45 to $95 for consulting and solar, $60 to $140 for commercial B2B services, $75 to $180 for real estate investing, $85 to $190 for B2B SaaS, $90 to $210 for financial advisors and $110 to $280 for legal.",
@@ -185,6 +195,39 @@ export default function CplByIndustryPage() {
             <SortableTable columns={cplColumns} rows={cplData} caption="Cost per lead, cost per booked call and target CAC by industry, 2026" />
             <p className="mt-6 text-sm text-slate-300 leading-relaxed max-w-3xl">
               Cost per lead is ad spend divided by leads. Work out yours in the <Link href="/tools/cost-per-lead-calculator" className="text-lime underline-offset-2 hover:underline">cost per lead calculator</Link>, then check what each lead is worth with the <Link href="/tools/lead-conversion-rate-calculator" className="text-lime underline-offset-2 hover:underline">lead conversion rate calculator</Link>.
+            </p>
+          </div>
+        </section>
+
+        <section className="py-16 border-b border-line">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6">
+            <h2 className="text-2xl sm:text-3xl font-bold text-paper mb-4">What Is the Average Cost Per Lead?</h2>
+            <p className="text-slate-300 leading-relaxed max-w-3xl">
+              There is no single average: in our 2026 benchmarks cost per lead runs from $24 to $280 depending on the industry. The industries fall into three groups, and the group tells you more than one blended figure would.
+            </p>
+            <div className="mt-6 overflow-x-auto border border-line rounded-xl">
+              <table className="w-full min-w-[620px] text-left text-sm">
+                <thead className="bg-paper/5 text-paper border-b border-line">
+                  <tr>
+                    <th scope="col" className="p-4 font-semibold">Group</th>
+                    <th scope="col" className="p-4 font-semibold">Industries</th>
+                    <th scope="col" className="p-4 font-semibold text-lime">Cost per lead</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {cplGroups.map((r) => (
+                    <tr key={r[0]}>
+                      <th scope="row" className="p-4 font-medium text-paper">{r[0]}</th>
+                      <td className="p-4 text-slate-300">{r[1]}</td>
+                      <td className="p-4 text-lime font-mono font-bold">{r[2]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <h3 className="mt-10 text-xl font-semibold text-paper">Cost per lead for B2B SaaS</h3>
+            <p className="mt-3 text-slate-300 leading-relaxed max-w-3xl">
+              SaaS demo requests cost $85 to $190 per lead in these benchmarks, a booked demo costs $240 to $480 and a healthy customer acquisition cost is $1,800 to $4,200. The lead is expensive because the audience is a narrow set of business buyers, so judge the campaign on cost per customer, not cost per lead. See <Link href="/meta-ads-for-saas" className="text-lime underline-offset-2 hover:underline">Meta ads for SaaS</Link>, work out your own figure in the <Link href="/tools/cac-calculator" className="text-lime underline-offset-2 hover:underline">CAC calculator</Link>, and compare the two measures in <Link href="/blog/cost-per-acquisition-vs-cost-per-lead" className="text-lime underline-offset-2 hover:underline">cost per acquisition vs cost per lead</Link>.
             </p>
           </div>
         </section>

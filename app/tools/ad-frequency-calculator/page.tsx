@@ -228,6 +228,29 @@ export default function AdFrequencyCalculatorPage() {
 
       <section className="py-16 border-t border-line">
         <div className="container-x max-w-4xl">
+          <h2 className="text-3xl font-bold text-fog">How to calculate frequency in advertising, step by step</h2>
+          <ol className="mt-6 space-y-4 text-slate-300 leading-relaxed">
+            <li>
+              <strong className="text-fog">1. Pick one campaign and one date range.</strong> Frequency only means something when both numbers cover the same ads over the same days.
+            </li>
+            <li>
+              <strong className="text-fog">2. Read impressions and reach.</strong> In Meta Ads Manager both are standard columns. Impressions counts every time an ad was shown; reach counts the accounts that saw it at least once.
+            </li>
+            <li>
+              <strong className="text-fog">3. Divide impressions by reach.</strong> Example: 48,000 impressions and a reach of 16,000 gives 48,000 ÷ 16,000 = a frequency of 3.0.
+            </li>
+            <li>
+              <strong className="text-fog">4. Compare it with last week.</strong> One reading says little. A frequency that rises week after week on the same audience is the signal to act on.
+            </li>
+          </ol>
+          <p className="mt-6 text-sm text-slate-300 leading-relaxed">
+            The numbers in step 3 are an example, not a benchmark. To plan spend from a target frequency, use the <Link href="/tools/meta-ads-budget-calculator" className="text-lime underline">Meta ads budget calculator</Link>; to see what the reach is worth, use the <Link href="/tools/cost-per-lead-calculator" className="text-lime underline">cost per lead calculator</Link>. All calculators are listed on the <Link href="/tools" className="text-lime underline">lead generation calculators</Link> page.
+          </p>
+        </div>
+      </section>
+
+      <section className="py-16 border-t border-line">
+        <div className="container-x max-w-4xl">
           <h2 className="text-3xl font-bold text-fog">What to do when frequency climbs</h2>
           <ul className="mt-6 space-y-3 text-mist">
             <li>

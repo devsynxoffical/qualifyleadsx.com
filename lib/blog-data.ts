@@ -3969,7 +3969,7 @@ export const blogPosts: BlogPost[] = [
     seoTitle: "Cost Per Acquisition vs Cost Per Lead (CPA vs CPL)",
     description: "The real difference between cost per lead (CPL) and cost per acquisition (CPA), and why optimizing for cheap leads destroys high-ticket margins.",
     publishedAt: "2026-11-05",
-    updatedAt: "2026-11-11",
+    updatedAt: "2026-12-30",
     readTime: "8 min read",
     coverImage: "/images2/showreel/shot_20_growth_proof.webp",
     author: {
@@ -4021,6 +4021,15 @@ export const blogPosts: BlogPost[] = [
           "body": [
             "The three metrics are often mixed up. They measure different points in the funnel and include different costs:"
           ],
+          "table": {
+            "caption": "Cost per lead, cost per acquisition and customer acquisition cost compared",
+            "headers": ["Metric", "What it tells you", "Main risk"],
+            "rows": [
+              ["CPL", "What one enquiry costs", "Looks good while lead quality falls"],
+              ["CPA", "What one paying customer costs in ads", "Leaves out fees, commission and tools"],
+              ["CAC", "The full cost of winning a customer", "Slower to measure; needs complete cost data"]
+            ]
+          },
           "bulletList": [
             "CPL (cost per lead): ad spend per enquiry. Easy to measure, easy to game with low-quality leads.",
             "CPA (cost per acquisition): ad spend per paying customer. Shows whether the campaign makes money.",

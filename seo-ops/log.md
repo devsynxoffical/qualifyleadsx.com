@@ -80,3 +80,5 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-30 (morning) | /benchmarks/cost-per-lead-by-industry | Section "What Is the Average Cost Per Lead?" (three groups, B2B SaaS block, 3 links); FAQ | cost per lead by industry | 59.4 (page 55.2) |
 | 2026-12-30 (morning) | /for/consultants | Section "Consultant lead generation: four channels compared" (table, 4 links); FAQ | lead generation for consultants | "consultant lead generation" 64.9 |
 | 2026-12-30 (morning) | /for/coaches | Meta description: dash replaced with "30 to 50" | lead generation for coaches | n/a |
+| 2026-12-30 (evening) | /blog/cost-per-acquisition-vs-cost-per-lead | Comparison table (CPL, CPA, CAC) in the side by side section; updatedAt 30 Dec | cost per acquisition vs cost per lead | 9.9 (page 7.8) |
+| 2026-12-30 (evening) | /tools/ad-frequency-calculator | Section "How to calculate frequency in advertising, step by step" (4 steps, 3 links) | ad frequency calculator | 14.5; "how to calculate frequency advertising" 54.4 (page 34.2) |

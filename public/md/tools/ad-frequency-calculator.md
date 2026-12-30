@@ -39,6 +39,14 @@ One formula answers every frequency question. Rearrange it for the number you ar
 | Budget needed | Impressions ÷ 1,000 × CPM | 75,000 ÷ 1,000 × $20 = $1,500
 Always use impressions and reach from the same campaign and the same date range. For current CPM figures, see the [Meta ads CPM benchmarks](https://www.qualifiedleadsx.com/benchmarks/meta-ads-cpm), and plan the full spend with the [Meta ads budget calculator](https://www.qualifiedleadsx.com/tools/meta-ads-budget-calculator).
 
+## How to calculate frequency in advertising, step by step
+
+- **1. Pick one campaign and one date range.** Frequency only means something when both numbers cover the same ads over the same days.
+- **2. Read impressions and reach.** In Meta Ads Manager both are standard columns. Impressions counts every time an ad was shown; reach counts the accounts that saw it at least once.
+- **3. Divide impressions by reach.** Example: 48,000 impressions and a reach of 16,000 gives 48,000 ÷ 16,000 = a frequency of 3.0.
+- **4. Compare it with last week.** One reading says little. A frequency that rises week after week on the same audience is the signal to act on.
+The numbers in step 3 are an example, not a benchmark. To plan spend from a target frequency, use the [Meta ads budget calculator](https://www.qualifiedleadsx.com/tools/meta-ads-budget-calculator); to see what the reach is worth, use the [cost per lead calculator](https://www.qualifiedleadsx.com/tools/cost-per-lead-calculator). All calculators are listed on the [lead generation calculators](https://www.qualifiedleadsx.com/tools) page.
+
 ## What to do when frequency climbs
 
 - **Check the trend, not one number.** Rising frequency with falling click-through rate and rising cost per lead means creative fatigue.

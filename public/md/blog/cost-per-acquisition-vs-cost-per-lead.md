@@ -9,7 +9,7 @@ The real difference between cost per lead (CPL) and cost per acquisition (CPA), 
 QLX
 Operations Team
 Growth Economics Analyst
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated November 11, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 30, 2026
 [Back to all guides](https://www.qualifiedleadsx.com/blog)
 Scaling & Economics Blueprint
 Quick answer
@@ -45,6 +45,10 @@ The three metrics are often mixed up. They measure different points in the funne
 - CPL (cost per lead): ad spend per enquiry. Easy to measure, easy to game with low-quality leads.
 - CPA (cost per acquisition): ad spend per paying customer. Shows whether the campaign makes money.
 - CAC (customer acquisition cost): all sales and marketing costs per customer, including agency fees, sales commission and tools. The number to compare with lifetime value. See our [B2B CAC benchmarks](https://www.qualifiedleadsx.com/blog/b2b-client-acquisition-cost-cac-benchmarks-2026).
+Cost per lead, cost per acquisition and customer acquisition cost compared | | Metric | What it tells you | Main risk
+| CPL | What one enquiry costs | Looks good while lead quality falls
+| CPA | What one paying customer costs in ads | Leaves out fees, commission and tools
+| CAC | The full cost of winning a customer | Slower to measure; needs complete cost data
 
 ## Worked Example: Why the Cheaper Lead Can Cost More
 

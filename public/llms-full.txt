@@ -5658,7 +5658,7 @@ URL: https://www.qualifiedleadsx.com/benchmarks/cost-per-lead-by-industry
 Title: Cost Per Lead by Industry (2026): $24 to $280 Benchmarks
 
 # Cost Per Lead by Industry 2026
-By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 23, 2026
+By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 30, 2026
 Quick answer In 2026, the average cost per lead (CPL) across high-ticket industries ranges from $24 to $280 . Med spas experience the lowest CPL ($24 to $52), high-ticket coaching averages $32 to $68, B2B SaaS averages $85 to $190, and financial advisory averages $90 to $210 based on analysis of over $50M in Meta ad spend.
 Cost per lead follows the price of reach: see the 2026 Meta ads CPM benchmarks . Advisors can see how we qualify on investable assets on our lead generation for financial advisors page.
 Benchmark Your CAC Now Cost Per Booked Call Benchmarks →
@@ -5793,7 +5793,7 @@ URL: https://www.qualifiedleadsx.com/benchmarks/close-rate
 Title: Close Rate Benchmarks 2026: 24 to 31% on Qualified Calls
 
 # Close Rate Benchmarks for High-Ticket Sales (2026)
-By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 23, 2026
+By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 30, 2026
 Quick answer The average high-ticket close rate for setter-qualified calls is 24% to 31% on offers between $3,000 and $10,000. In contrast, unvetted calendar bookings close at only 9% to 14%. Pre-call qualification and VSL homework double closing efficiency and save over 15 hours of closer time weekly.
 To see what a close rate is worth, compare lifetime value with acquisition cost in the LTV to CAC ratio calculator .
 Hire Vetted Sales Closers Model Close Rate Economics →
@@ -9030,7 +9030,7 @@ The real difference between cost per lead (CPL) and cost per acquisition (CPA), 
 QLX
 Operations Team
 Growth Economics Analyst
-By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated November 11, 2026
+By the QualifiedLeadsX team, led by Gaurav Kapoor · Last updated December 30, 2026
 Back to all guides
 Scaling & Economics Blueprint
 Quick answer
@@ -9061,6 +9061,10 @@ The three metrics are often mixed up. They measure different points in the funne
 - CPL (cost per lead): ad spend per enquiry. Easy to measure, easy to game with low-quality leads.
 - CPA (cost per acquisition): ad spend per paying customer. Shows whether the campaign makes money.
 - CAC (customer acquisition cost): all sales and marketing costs per customer, including agency fees, sales commission and tools. The number to compare with lifetime value. See our B2B CAC benchmarks .
+Cost per lead, cost per acquisition and customer acquisition cost compared | | Metric | What it tells you | Main risk
+| CPL | What one enquiry costs | Looks good while lead quality falls
+| CPA | What one paying customer costs in ads | Leaves out fees, commission and tools
+| CAC | The full cost of winning a customer | Slower to measure; needs complete cost data
 
 ## Worked Example: Why the Cheaper Lead Can Cost More
 Campaign A produces leads at $20; 2% become customers, so CPA = $20 ÷ 0.02 = $1,000. Campaign B produces leads at $60; 10% become customers, so CPA = $60 ÷ 0.10 = $600. Campaign B costs three times as much per lead but 40% less per customer.

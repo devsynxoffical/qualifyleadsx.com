@@ -8,9 +8,9 @@ url: https://www.qualifiedleadsx.com/lead-generation-agency
 We install, manage, and scale complete client acquisition funnels that book qualified sales calls, with published campaigns booking appointments for $4.81 to $45 each. From Meta media buying to sub-5-minute appointment setting, everything is done for you.
 Quick answer
 
-## What does a modern lead generation agency do?
+## What does a customer acquisition agency do?
 
-A modern lead generation agency engineers end-to-end client acquisition pipelines rather than delivering raw unverified spreadsheets. At QualifiedLeadsX, we manage algorithmic broad-targeted Meta Ads, construct 12-minute VSL funnels, deploy strict 4-tier qualification surveys, and activate sub-5-minute appointment setters that book sales-ready discovery calls directly on your calendar.
+A customer acquisition agency is paid to bring in paying customers, not just leads. It runs every step between a stranger and a signed client: the ads, the funnel that explains the offer, the questions that qualify each lead, and the booking of sales calls. QualifiedLeadsX does this with Meta ads, VSL funnels and appointment setting within minutes.
 OUR PROVEN METHODOLOGY
 
 ## How Our Lead Generation System Works
@@ -52,6 +52,15 @@ PROVEN TRACK RECORD
 
 Every lead generation claim we make is backed by real ad account spends, recorded cash collections, and verified client video breakdowns.
 [Explore 125+ Verified Case Studies](https://www.qualifiedleadsx.com/case-studies) [Review All Services](https://www.qualifiedleadsx.com/services)
+
+## Customer acquisition agency vs lead generation agency vs marketing agency
+
+The three names are often used for the same thing, but they are paid for different results. The table shows what each one delivers and how to judge it.
+| | Type | Delivers | Typical work | Judge it on
+| Customer acquisition agency | Paying customers | Ads, funnel, qualification, booking and follow-up as one system | Cost per customer and revenue
+| Lead generation agency | Leads or booked calls | Ads and forms; sometimes appointment setting | Cost per lead or per call
+| Marketing agency | Reach and brand | Content, social, SEO, design and campaigns | Traffic, engagement and impressions
+Lead qualification is the step that separates the first row from the second: see [appointment setting](https://www.qualifiedleadsx.com/appointment-setting) and [speed to lead](https://www.qualifiedleadsx.com/speed-to-lead) for how each lead is checked and called. For prices, read [what lead generation costs in 2026](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost), and for B2B offers see [B2B lead generation services](https://www.qualifiedleadsx.com/b2b-lead-generation).
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Trusted by clients across 30+ industries
 -
@@ -267,6 +276,10 @@ Source: published campaigns on this site, each with the ad spend shown in the or
 COMMON QUESTIONS
 
 ## Frequently Asked Questions About Our Agency
+
+### What is a customer acquisition agency?
+
+A customer acquisition agency is paid to bring in paying customers, not just leads. It runs the ads, the funnel, lead qualification and the booking of sales calls as one system, and reports on cost per customer and revenue instead of clicks or lead counts.
 
 ### Why do businesses choose customer acquisition agencies over traditional lead gen agencies?
 

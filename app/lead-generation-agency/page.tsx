@@ -94,7 +94,17 @@ const processSteps = [
   },
 ];
 
+const agencyTypes = [
+  ["Customer acquisition agency", "Paying customers", "Ads, funnel, qualification, booking and follow-up as one system", "Cost per customer and revenue"],
+  ["Lead generation agency", "Leads or booked calls", "Ads and forms; sometimes appointment setting", "Cost per lead or per call"],
+  ["Marketing agency", "Reach and brand", "Content, social, SEO, design and campaigns", "Traffic, engagement and impressions"],
+];
+
 const faqs = [
+  {
+    q: "What is a customer acquisition agency?",
+    a: "A customer acquisition agency is paid to bring in paying customers, not just leads. It runs the ads, the funnel, lead qualification and the booking of sales calls as one system, and reports on cost per customer and revenue instead of clicks or lead counts.",
+  },
   {
     q: "Why do businesses choose customer acquisition agencies over traditional lead gen agencies?",
     a: "Traditional lead generation agencies focus on cheap lead volume, delivering low-intent form fills or cold scraped emails that waste your sales team's hours. Modern customer acquisition agencies engineer end-to-end buyer systems: combining high-converting VSL funnels, broad Meta ad buying, strict financial qualification surveys, and sub-3-minute speed-to-lead nurture to deliver closed revenue rather than vanity metrics.",
@@ -202,10 +212,10 @@ export default function LeadGenAgencyPage() {
               Quick answer
             </span>
             <h2 className="mt-2 text-xl font-bold text-fog">
-              What does a modern lead generation agency do?
+              What does a customer acquisition agency do?
             </h2>
             <p className="mt-3 text-sm sm:text-base leading-relaxed text-mist">
-              A modern lead generation agency engineers end-to-end client acquisition pipelines rather than delivering raw unverified spreadsheets. At QualifiedLeadsX, we manage algorithmic broad-targeted Meta Ads, construct 12-minute VSL funnels, deploy strict 4-tier qualification surveys, and activate sub-5-minute appointment setters that book sales-ready discovery calls directly on your calendar.
+              A customer acquisition agency is paid to bring in paying customers, not just leads. It runs every step between a stranger and a signed client: the ads, the funnel that explains the offer, the questions that qualify each lead, and the booking of sales calls. QualifiedLeadsX does this with Meta ads, VSL funnels and appointment setting within minutes.
             </p>
           </div>
         </div>
@@ -276,6 +286,40 @@ export default function LeadGenAgencyPage() {
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
+        </div>
+      </section>
+
+      <section className="py-16 border-t border-line">
+        <div className="container-x max-w-4xl">
+          <h2 className="text-2xl font-bold text-fog sm:text-3xl">Customer acquisition agency vs lead generation agency vs marketing agency</h2>
+          <p className="mt-4 leading-relaxed text-slate-300">
+            The three names are often used for the same thing, but they are paid for different results. The table shows what each one delivers and how to judge it.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full min-w-[620px] text-left text-sm">
+              <thead className="border-b border-line bg-panel text-fog">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">Type</th>
+                  <th scope="col" className="p-4 font-semibold">Delivers</th>
+                  <th scope="col" className="p-4 font-semibold">Typical work</th>
+                  <th scope="col" className="p-4 font-semibold">Judge it on</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {agencyTypes.map((r) => (
+                  <tr key={r[0]}>
+                    <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                    <td className="p-4 text-slate-300">{r[1]}</td>
+                    <td className="p-4 text-slate-300">{r[2]}</td>
+                    <td className="p-4 text-slate-300">{r[3]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 leading-relaxed text-slate-300">
+            Lead qualification is the step that separates the first row from the second: see <Link href="/appointment-setting" className="text-lime underline underline-offset-2">appointment setting</Link> and <Link href="/speed-to-lead" className="text-lime underline underline-offset-2">speed to lead</Link> for how each lead is checked and called. For prices, read <Link href="/blog/how-much-does-a-lead-generation-agency-cost" className="text-lime underline underline-offset-2">what lead generation costs in 2026</Link>, and for B2B offers see <Link href="/b2b-lead-generation" className="text-lime underline underline-offset-2">B2B lead generation services</Link>.
+          </p>
         </div>
       </section>
 

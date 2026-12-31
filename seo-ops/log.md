@@ -82,3 +82,5 @@ Full history before 23 Dec 2026 is in docs/seo-log.md.
 | 2026-12-30 (morning) | /for/coaches | Meta description: dash replaced with "30 to 50" | lead generation for coaches | n/a |
 | 2026-12-30 (evening) | /blog/cost-per-acquisition-vs-cost-per-lead | Comparison table (CPL, CPA, CAC) in the side by side section; updatedAt 30 Dec | cost per acquisition vs cost per lead | 9.9 (page 7.8) |
 | 2026-12-30 (evening) | /tools/ad-frequency-calculator | Section "How to calculate frequency in advertising, step by step" (4 steps, 3 links) | ad frequency calculator | 14.5; "how to calculate frequency advertising" 54.4 (page 34.2) |
+| 2026-12-31 (morning) | /blog/how-much-does-a-lead-generation-agency-cost | Section "Lead Generation Cost per Lead by Industry" (8-row table from the benchmarks page, 3 links); updatedAt 31 Dec | lead generation cost | 13.9 (page 19.7) |
+| 2026-12-31 (morning) | /b2b-lead-generation | Title "B2B Lead Generation Services for Qualified B2B Leads"; section "B2B lead generation services: what is included" (5 services, 7 links); 1 FAQ | b2b lead generation services | 68.9 (page 67.4) |

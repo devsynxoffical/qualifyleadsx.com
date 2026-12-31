@@ -9,7 +9,7 @@ Lead generation cost in 2026: agencies charge $2,000 to $7,500 a month plus ad s
 QLX
 QualifiedLeadsX™ Research Team
 Acquisition Economics & Agency Pricing Analysis
-By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 24, 2026
+By the QualifiedLeadsX team, led by [Gaurav Kapoor](https://www.qualifiedleadsx.com/about/gaurav-kapoor) · Last updated December 31, 2026
 [Back to all guides](https://www.qualifiedleadsx.com/blog)
 Scaling & Economics Blueprint
 Quick answer
@@ -64,6 +64,22 @@ Lead generation cost by service, 2026 (tier-1 markets, offers of $3,000 and abov
 | Enterprise B2B demand generation | $10,000 to $25,000+ a month | Usually more than a single-offer business needs
 $90 to $180
 Benchmark cost per qualified booked call for high-ticket offers on Meta ads (tier-1 markets, 2026)
+
+## Lead Generation Cost per Lead by Industry
+
+Agency fees are one part of lead generation cost. The other is what each lead costs in ad spend, and that depends mostly on the industry. These ranges are from our 2026 benchmarks.
+- Full table with target acquisition cost: [cost per lead by industry](https://www.qualifiedleadsx.com/benchmarks/cost-per-lead-by-industry).
+- Work out your own figure in the [cost per lead calculator](https://www.qualifiedleadsx.com/tools/cost-per-lead-calculator).
+- See what a booked call costs in the [cost per booked call benchmarks](https://www.qualifiedleadsx.com/benchmarks/cost-per-booked-call).
+Cost per lead and cost per booked call by industry, 2026 | | Industry | Cost per lead | Cost per booked call
+| Med spas and aesthetics | $24 to $52 | $65 to $135
+| High-ticket coaching | $32 to $68 | $140 to $260
+| Executive consulting | $45 to $95 | $180 to $340
+| Solar | $45 to $95 | $130 to $240
+| Commercial B2B services | $60 to $140 | $210 to $390
+| Real estate investing | $75 to $180 | $220 to $460
+| B2B SaaS (demo requests) | $85 to $190 | $240 to $480
+| Financial advisors | $90 to $210 | $280 to $550
 
 ## 3. Why the Cheapest Agency Is Usually the Most Expensive
 

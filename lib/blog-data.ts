@@ -1526,7 +1526,7 @@ export const blogPosts: BlogPost[] = [
     title: "How Much Does a Lead Generation Agency Cost in 2026? Pricing Models, Benchmarks & What You Actually Get",
     description: "Lead generation cost in 2026: agencies charge $2,000 to $7,500 a month plus ad spend, or $150 to $400 per booked call. Compare models before you sign.",
     publishedAt: "2026-10-27",
-    updatedAt: "2026-12-24",
+    updatedAt: "2026-12-31",
     readTime: "11 min read",
     coverImage: "/images2/showreel/shot_07_calculator.webp",
     author: {
@@ -1623,6 +1623,31 @@ export const blogPosts: BlogPost[] = [
             metric: "$90 to $180",
             label: "Benchmark cost per qualified booked call for high-ticket offers on Meta ads (tier-1 markets, 2026)",
           },
+        },
+        {
+          heading: "Lead Generation Cost per Lead by Industry",
+          body: [
+            "Agency fees are one part of lead generation cost. The other is what each lead costs in ad spend, and that depends mostly on the industry. These ranges are from our 2026 benchmarks.",
+          ],
+          table: {
+            caption: "Cost per lead and cost per booked call by industry, 2026",
+            headers: ["Industry", "Cost per lead", "Cost per booked call"],
+            rows: [
+              ["Med spas and aesthetics", "$24 to $52", "$65 to $135"],
+              ["High-ticket coaching", "$32 to $68", "$140 to $260"],
+              ["Executive consulting", "$45 to $95", "$180 to $340"],
+              ["Solar", "$45 to $95", "$130 to $240"],
+              ["Commercial B2B services", "$60 to $140", "$210 to $390"],
+              ["Real estate investing", "$75 to $180", "$220 to $460"],
+              ["B2B SaaS (demo requests)", "$85 to $190", "$240 to $480"],
+              ["Financial advisors", "$90 to $210", "$280 to $550"],
+            ],
+          },
+          bulletList: [
+            "Full table with target acquisition cost: [cost per lead by industry](/benchmarks/cost-per-lead-by-industry).",
+            "Work out your own figure in the [cost per lead calculator](/tools/cost-per-lead-calculator).",
+            "See what a booked call costs in the [cost per booked call benchmarks](/benchmarks/cost-per-booked-call).",
+          ],
         },
         {
           heading: "3. Why the Cheapest Agency Is Usually the Most Expensive",

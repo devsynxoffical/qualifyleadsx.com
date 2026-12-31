@@ -26,7 +26,7 @@ import { DeepDive } from "@/components/sections/DeepDive";
 import { b2bLeadGenDeepDive } from "@/lib/deep-dive-content";
 
 export const metadata: Metadata = {
-  title: "Qualified B2B Leads: Enterprise Lead Generation Services",
+  title: "B2B Lead Generation Services for Qualified B2B Leads",
   description:
     "Qualified B2B leads for high-ticket firms ($10K to $100K+ contracts): Meta ads, 12-minute VSL pre-selling and appointment setting in under 5 minutes.",
   keywords: [
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     images: [defaultOgImage],
-    title: "Qualified B2B Leads: Enterprise Lead Generation Services",
+    title: "B2B Lead Generation Services for Qualified B2B Leads",
     description:
       "Premier B2B lead generation agency building outbound and paid acquisition funnels. Book 30 to 50 qualified appointments monthly.",
     url: `${site.url}/b2b-lead-generation`,
@@ -79,7 +79,19 @@ const capabilities = [
   },
 ];
 
+const b2bServices = [
+  ["Meta ads management", "Campaigns on Facebook and Instagram that reach business buyers", "/meta-ads-agency", "Meta ads agency"],
+  ["VSL funnel", "A short video and application that explain the offer and filter out poor fits", "/vsl-funnels", "VSL funnels"],
+  ["Appointment setting", "Every lead contacted within minutes, qualified and booked on your calendar", "/b2b-appointment-setting", "B2B appointment setting"],
+  ["CRM and follow-up", "Pipeline, reminders and nurture so booked calls show up", "/crm-automation", "CRM automation"],
+  ["Sales closing", "Closers who take the calls if you do not have a sales team", "/outsourced-sales-closers", "Outsourced sales closers"],
+];
+
 const faqs = [
+  {
+    q: "What are B2B lead generation services?",
+    a: "B2B lead generation services find business buyers and turn them into sales conversations for you. A full service covers five parts: ads that reach decision makers, a funnel that explains the offer and filters poor fits, appointment setting, CRM follow-up and, if needed, sales closing. You can buy the parts separately or as one system.",
+  },
   ...b2bLeadGenDeepDive.faqs,
   {
     q: "What does a specialized B2B lead generation agency do?",
@@ -260,6 +272,38 @@ export default function B2bLeadGenAgencyPage() {
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
+        </div>
+      </section>
+
+      <section className="py-16 border-t border-line">
+        <div className="container-x max-w-4xl">
+          <h2 className="text-2xl font-bold text-fog sm:text-3xl">B2B lead generation services: what is included</h2>
+          <p className="mt-4 leading-relaxed text-slate-300">
+            B2B lead generation services cover five parts. We run all five as one system, and each has its own page if you only need one.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full min-w-[620px] text-left text-sm">
+              <thead className="border-b border-line bg-panel text-fog">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">Service</th>
+                  <th scope="col" className="p-4 font-semibold">What it does</th>
+                  <th scope="col" className="p-4 font-semibold">Details</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {b2bServices.map((r) => (
+                  <tr key={r[2]}>
+                    <th scope="row" className="p-4 font-medium text-fog">{r[0]}</th>
+                    <td className="p-4 text-slate-300">{r[1]}</td>
+                    <td className="p-4"><Link href={r[2]} className="text-lime underline underline-offset-2">{r[3]}</Link></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 leading-relaxed text-slate-300">
+            For pricing, read <Link href="/blog/how-much-does-a-lead-generation-agency-cost" className="text-lime underline underline-offset-2">what lead generation costs in 2026</Link>, and compare buying models in <Link href="/compare/pay-per-lead-vs-pay-per-appointment" className="text-lime underline underline-offset-2">pay per lead vs pay per appointment</Link>.
+          </p>
         </div>
       </section>
 

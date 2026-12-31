@@ -1,5 +1,5 @@
 ---
-title: "Qualified B2B Leads: Enterprise Lead Generation Services"
+title: "B2B Lead Generation Services for Qualified B2B Leads"
 description: "Qualified B2B leads for high-ticket firms ($10K to $100K+ contracts): Meta ads, 12-minute VSL pre-selling and appointment setting in under 5 minutes."
 url: https://www.qualifiedleadsx.com/b2b-lead-generation
 ---
@@ -109,6 +109,17 @@ $150M+ VERIFIED RESULTS
 
 See how our acquisition engine scales enterprise consultancies, software platforms, and professional service agencies.
 [Explore 125+ Case Studies](https://www.qualifiedleadsx.com/case-studies) [Explore B2B Services Blueprint](https://www.qualifiedleadsx.com/for/b2b-services)
+
+## B2B lead generation services: what is included
+
+B2B lead generation services cover five parts. We run all five as one system, and each has its own page if you only need one.
+| | Service | What it does | Details
+| Meta ads management | Campaigns on Facebook and Instagram that reach business buyers | [Meta ads agency](https://www.qualifiedleadsx.com/meta-ads-agency)
+| VSL funnel | A short video and application that explain the offer and filter out poor fits | [VSL funnels](https://www.qualifiedleadsx.com/vsl-funnels)
+| Appointment setting | Every lead contacted within minutes, qualified and booked on your calendar | [B2B appointment setting](https://www.qualifiedleadsx.com/b2b-appointment-setting)
+| CRM and follow-up | Pipeline, reminders and nurture so booked calls show up | [CRM automation](https://www.qualifiedleadsx.com/crm-automation)
+| Sales closing | Closers who take the calls if you do not have a sales team | [Outsourced sales closers](https://www.qualifiedleadsx.com/outsourced-sales-closers)
+For pricing, read [what lead generation costs in 2026](https://www.qualifiedleadsx.com/blog/how-much-does-a-lead-generation-agency-cost), and compare buying models in [pay per lead vs pay per appointment](https://www.qualifiedleadsx.com/compare/pay-per-lead-vs-pay-per-appointment).
 12+ Years Experience $50M+ Managed in Meta Ads Multi-Industry Experience Proven Client Acquisition Framework 100% Done-For-You
 Trusted by clients across 30+ industries
 -
@@ -196,6 +207,10 @@ Yes, for many B2B service and software offers. A published AI SaaS campaign adde
 B2B LEAD GEN FAQ
 
 ## Frequently Asked Questions
+
+### What are B2B lead generation services?
+
+B2B lead generation services find business buyers and turn them into sales conversations for you. A full service covers five parts: ads that reach decision makers, a funnel that explains the offer and filters poor fits, appointment setting, CRM follow-up and, if needed, sales closing. You can buy the parts separately or as one system.
 
 ### What are qualified B2B leads?
 

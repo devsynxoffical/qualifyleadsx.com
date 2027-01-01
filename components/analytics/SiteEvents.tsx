@@ -10,10 +10,11 @@ const CLARITY_ID = process.env.NEXT_PUBLIC_CLARITY_ID;
 /**
  * Site-wide GA4 events, attached once with document listeners:
  *   click_whatsapp, click_email, click_phone  (any matching link)
+ *   book_call_click                          (links to /book-your-call or a Google Calendar booking page)
  *   scroll_75                                (once per page)
  *   tool_used                                (first input on a /tools page)
  * Lead events (generate_lead, contact, view_booking_form) stay in the forms and
- * lib/pixel.ts. Microsoft Clarity loads only when NEXT_PUBLIC_CLARITY_ID is set.
+ * lib/pixel.ts; email opt-ins send sign_up. Microsoft Clarity loads only when NEXT_PUBLIC_CLARITY_ID is set.
  */
 export function SiteEvents() {
   const pathname = usePathname() || "/";
@@ -27,6 +28,10 @@ export function SiteEvents() {
       if (/wa\.me|whatsapp\.com/i.test(href)) gaEvent("click_whatsapp", { page, placement: a?.getAttribute("data-wa-placement") || "link" });
       else if (href.startsWith("mailto:")) gaEvent("click_email", { page });
       else if (href.startsWith("tel:")) gaEvent("click_phone", { page });
+      else if (/^(https?:\/\/[^/]+)?\/book-your-call(?=$|[/?#])|calendar\.app\.google|calendar\.google\.com/i.test(href)) {
+        const placement = a?.closest("header") ? "header" : a?.closest("footer") ? "footer" : "body";
+        gaEvent("book_call_click", { page, placement });
+      }
     };
     document.addEventListener("click", onClick, { capture: true });
     return () => document.removeEventListener("click", onClick, { capture: true });

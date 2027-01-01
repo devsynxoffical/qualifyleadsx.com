@@ -39,7 +39,7 @@ export function OptInSection() {
       const data = (await res.json()) as { success?: string | boolean };
       if (data.success === "true" || data.success === true) {
         setStatus("success");
-        gaEvent("generate_lead", { form: "email_optin" });
+        gaEvent("sign_up", { form: "email_optin" });
         form.reset();
       } else {
         setStatus("error");

@@ -47,6 +47,15 @@ An agency brings the ads, scripts, automation and setters as one system; in-hous
 ### Who we set appointments for
 
 [Coaches](https://www.qualifiedleadsx.com/for/coaches), [consultants](https://www.qualifiedleadsx.com/for/consultants), [financial advisors](https://www.qualifiedleadsx.com/for/financial-advisors) and [insurance agents](https://www.qualifiedleadsx.com/for/insurance-agencies), plus agencies and B2B service firms. Pricing is custom quoted; on the free strategy call we work out a realistic cost per booked appointment for your offer. Compare payment models in [pay per appointment lead generation](https://www.qualifiedleadsx.com/pay-per-appointment).
+
+## Lead generation and appointment setting services: how they fit together
+
+Lead generation brings in the people; appointment setting turns them into booked sales calls. You can buy either one, or both as a single service. The table shows what each covers and what is left to you.
+| | Service | What you get | What is left to you | Fits when
+| Lead generation only | Names and contact details from ads or forms | Calling, qualifying and booking every lead | You have setters or a sales team with spare time
+| Appointment setting only | Your existing leads contacted, qualified and booked | Producing a steady flow of new leads | You already get leads but few turn into calls
+| Both as one service | Ads, funnel, follow-up in minutes and booked calls | Taking the calls and closing | You want booked sales calls without building either part
+For the lead side, see [B2B lead generation services](https://www.qualifiedleadsx.com/b2b-lead-generation) and [Meta ads management](https://www.qualifiedleadsx.com/meta-ads-agency). To compare ways of paying, read [pay per lead vs pay per appointment](https://www.qualifiedleadsx.com/compare/pay-per-lead-vs-pay-per-appointment), and for who does the booking, [appointment setter vs virtual assistant](https://www.qualifiedleadsx.com/compare/appointment-setter-vs-va).
 THE MATHEMATICS OF CONVERSION
 
 ## Why 5 Minutes Decides A $10,000+ High-Ticket Deal
@@ -256,6 +265,10 @@ Questions & Answers
 ## Frequently Asked Questions About Appointment Setting
 
 Insights into our speed-to-lead automation, qualification surveys, and calendar integration.
+
+### Do you offer lead generation and appointment setting services together?
+
+Yes. Most clients use both as one service: we run the ads and funnel that produce the leads, contact each lead within minutes, qualify them on your questions and book the fit ones into your calendar. You can also use appointment setting alone on leads you already have.
 
 ### How much do appointment setting services cost?
 

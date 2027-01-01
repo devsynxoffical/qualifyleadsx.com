@@ -87,7 +87,17 @@ export const metadata: Metadata = {
   },
 };
 
+const leadGenVsSetting = [
+  ["Lead generation only", "Names and contact details from ads or forms", "Calling, qualifying and booking every lead", "You have setters or a sales team with spare time"],
+  ["Appointment setting only", "Your existing leads contacted, qualified and booked", "Producing a steady flow of new leads", "You already get leads but few turn into calls"],
+  ["Both as one service", "Ads, funnel, follow-up in minutes and booked calls", "Taking the calls and closing", "You want booked sales calls without building either part"],
+];
+
 const appointmentFaqs = [
+  {
+    q: "Do you offer lead generation and appointment setting services together?",
+    a: "Yes. Most clients use both as one service: we run the ads and funnel that produce the leads, contact each lead within minutes, qualify them on your questions and book the fit ones into your calendar. You can also use appointment setting alone on leads you already have.",
+  },
   {
     q: "How much do appointment setting services cost?",
     a: "Most providers charge a monthly retainer, a fee per appointment, or both. With us you pay a management fee plus ad spend, and published campaigns have produced booked appointments from $4.81 to $45 each.",
@@ -364,6 +374,41 @@ export default function AppointmentSettingPage() {
               <Link href="/for/coaches" className="text-lime hover:underline">Coaches</Link>, <Link href="/for/consultants" className="text-lime hover:underline">consultants</Link>, <Link href="/for/financial-advisors" className="text-lime hover:underline">financial advisors</Link> and <Link href="/for/insurance-agencies" className="text-lime hover:underline">insurance agents</Link>, plus agencies and B2B service firms. Pricing is custom quoted; on the free strategy call we work out a realistic cost per booked appointment for your offer. Compare payment models in <Link href="/pay-per-appointment" className="text-lime hover:underline">pay per appointment lead generation</Link>.
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* Lead generation and appointment setting together */}
+      <section className="py-16 sm:py-20 bg-ink border-t border-line">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl sm:text-4xl font-bold font-heading text-white tracking-tight max-w-3xl">Lead generation and appointment setting services: how they fit together</h2>
+          <p className="mt-4 max-w-3xl text-mist">
+            Lead generation brings in the people; appointment setting turns them into booked sales calls. You can buy either one, or both as a single service. The table shows what each covers and what is left to you.
+          </p>
+          <div className="mt-8 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full min-w-[720px] text-left text-sm">
+              <thead className="border-b border-line bg-panel text-white">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">Service</th>
+                  <th scope="col" className="p-4 font-semibold">What you get</th>
+                  <th scope="col" className="p-4 font-semibold">What is left to you</th>
+                  <th scope="col" className="p-4 font-semibold">Fits when</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {leadGenVsSetting.map((r) => (
+                  <tr key={r[0]}>
+                    <th scope="row" className="p-4 font-medium text-white">{r[0]}</th>
+                    <td className="p-4 text-mist">{r[1]}</td>
+                    <td className="p-4 text-mist">{r[2]}</td>
+                    <td className="p-4 text-mist">{r[3]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 max-w-3xl text-mist">
+            For the lead side, see <Link href="/b2b-lead-generation" className="text-lime underline-offset-2 hover:underline">B2B lead generation services</Link> and <Link href="/meta-ads-agency" className="text-lime underline-offset-2 hover:underline">Meta ads management</Link>. To compare ways of paying, read <Link href="/compare/pay-per-lead-vs-pay-per-appointment" className="text-lime underline-offset-2 hover:underline">pay per lead vs pay per appointment</Link>, and for who does the booking, <Link href="/compare/appointment-setter-vs-va" className="text-lime underline-offset-2 hover:underline">appointment setter vs virtual assistant</Link>.
+          </p>
         </div>
       </section>
 

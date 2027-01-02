@@ -207,6 +207,10 @@ An exclusive solar appointment is booked for one company only. A shared appointm
 
 We do not sell appointments from a list. We run Meta ads in your own ad account, qualify each homeowner and book the consultation on your calendar. That way the appointment is exclusive and you keep the lead data. Book a strategy call for a quote for your territory.
 
+### Do you offer guaranteed solar appointments?
+
+We do not promise a fixed number of appointments, because that depends on your market and ad budget. What we put in writing is a 90-day guarantee: if the agreed milestones are not met by day 90, there is no management fee until they are. Each appointment is booked only after checks on home ownership, electric bill and credit.
+
 ### Should I buy solar appointments or generate my own?
 
 Buying appointments is fast but usually shared or recycled, and you can't control qualification. Generating your own with Meta ads and an in-house or outsourced setter gives you exclusive appointments, your own data, and a cost per appointment that falls as the campaign improves.

@@ -172,6 +172,10 @@ From pay per lead vendors, list providers with skip tracing, direct mail, search
 
 The lowest price per lead is rarely the lowest cost per contract. Lists and shared leads cost less up front, but many owners never asked to sell or have already heard from other buyers. In our published campaigns, exclusive seller leads cost $16.48 to $28 each in ad spend.
 
+### What do motivated seller ads look like?
+
+A motivated seller ad on Facebook or Instagram makes one clear offer to a homeowner in one situation, such as selling an inherited house as-is, a cash offer in 24 hours, or a sale with no repairs and no agent fees. It leads to a short form that asks about the property, its condition and the timeline. The ads run under Meta's housing rules, so they are set by city, county or radius and not by age, gender or ZIP code.
+
 ### Can you target probate or pre-foreclosure owners directly?
 
 Not on Meta. Housing ads cannot be targeted with uploaded lists or by age, gender or ZIP code. We reach those owners with offers written for their situation, such as selling an inherited house as-is, and the form asks about it so you know before you call.

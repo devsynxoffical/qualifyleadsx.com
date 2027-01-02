@@ -63,6 +63,10 @@ const faqs = [
     q: "Can I buy solar appointments in bulk?",
     a: "We do not sell appointments from a list. We run Meta ads in your own ad account, qualify each homeowner and book the consultation on your calendar. That way the appointment is exclusive and you keep the lead data. Book a strategy call for a quote for your territory.",
   },
+  {
+    q: "Do you offer guaranteed solar appointments?",
+    a: "We do not promise a fixed number of appointments, because that depends on your market and ad budget. What we put in writing is a 90-day guarantee: if the agreed milestones are not met by day 90, there is no management fee until they are. Each appointment is booked only after checks on home ownership, electric bill and credit.",
+  },
   ...solarDeepDive.faqs,
 ];
 

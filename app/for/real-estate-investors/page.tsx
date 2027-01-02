@@ -13,14 +13,14 @@ import { DeepDive } from "@/components/sections/DeepDive";
 import { realEstateInvestorsDeepDive } from "@/lib/deep-dive-content";
 
 export const metadata: Metadata = {
-  title: "Buy Motivated Seller Leads: Off-Market Real Estate Deals",
+  title: "Lead Generation for Real Estate Investors: Exclusive Leads",
   description:
-    "Buy motivated seller leads that are exclusive to you: Meta ads in your own account, sellers qualified and called in 90 seconds. See costs and get a quote.",
+    "Lead generation for real estate investors: Meta ads in your own account, sellers qualified and called in 90 seconds. See published costs and get a quote.",
   keywords: [
-    "buy motivated seller leads",
+    "lead generation for real estate investors",
     "real estate investor leads",
     "off market property leads",
-    "motivated seller leads for wholesalers",
+    "lead generation for real estate wholesalers",
     "direct to seller marketing",
     "real estate acquisition funnel",
   ],
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     images: [defaultOgImage],
-    title: "Buy Motivated Seller Leads: Off-Market Real Estate Deals",
+    title: "Lead Generation for Real Estate Investors: Exclusive Leads",
     description:
-      "Buy motivated seller leads that are exclusive to you: Meta ads in your own account, sellers qualified and called in 90 seconds. See costs and get a quote.",
+      "Lead generation for real estate investors: Meta ads in your own account, sellers qualified and called in 90 seconds. See published costs and get a quote.",
     url: `${site.url}/for/real-estate-investors`,
     siteName: site.name,
     type: "website",
@@ -141,7 +141,7 @@ export default function RealEstateInvestorsPage() {
               Off-Market Acquisitions & Private Equity
             </span>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-paper mt-3 mb-6">
-              Buy Motivated Seller Leads &amp; Off-Market Contracts
+              Lead Generation for Real Estate Investors &amp; Wholesalers
             </h1>
 
             {/* AEO Direct Answer */}
@@ -150,12 +150,12 @@ export default function RealEstateInvestorsPage() {
                 Quick answer
               </span>
               <p className="text-base sm:text-lg text-paper leading-relaxed">
-                Rather than buying recycled shared lists from third-party lead brokers, we engineer a <strong>done-for-you acquisition machine to buy and generate exclusive motivated seller leads</strong> directly from Meta and paid social. Paired with sub-90-second phone triage, our system filters for high home equity, urgent timelines (probate, foreclosure, tax liens, landlord fatigue), and books sales-ready acquisition discovery calls at $180 to $350 per qualified call.
+                <strong>Lead generation for real estate investors</strong> is a done-for-you service, for investors and wholesalers who buy houses directly, that brings in exclusive seller inquiries from Meta ads in your own ad account in place of shared lists from lead brokers. Paired with sub-90-second phone triage, our system filters for high home equity, urgent timelines (probate, foreclosure, tax liens, landlord fatigue), and books sales-ready acquisition discovery calls at $180 to $350 per qualified call.
               </p>
             </div>
 
             <p className="text-base text-mist leading-relaxed mb-8">
-              Only need seller leads? See{" "}
+              Want to buy motivated seller leads or see pricing? See{" "}
               <Link href="/motivated-seller-leads" className="text-lime underline underline-offset-2 hover:no-underline">
                 motivated seller leads for real estate investors
               </Link>
@@ -252,7 +252,7 @@ export default function RealEstateInvestorsPage() {
         {/* How it works and what it costs (published figures only) */}
         <section className="py-16 border-b border-line">
           <div className="max-w-5xl mx-auto px-4 sm:px-6">
-            <h2 className="text-2xl sm:text-3xl font-bold text-paper">How Buying Motivated Seller Leads From Us Works</h2>
+            <h2 className="text-2xl sm:text-3xl font-bold text-paper">How Lead Generation for Real Estate Investors Works</h2>
             <p className="mt-4 text-slate-300 leading-relaxed max-w-3xl">
               You do not buy a list. We run Facebook and Instagram ads in an ad account you own, so each motivated seller lead is generated for you and sent to nobody else.
             </p>
@@ -266,7 +266,7 @@ export default function RealEstateInvestorsPage() {
               ))}
             </ol>
 
-            <h2 className="mt-14 text-2xl sm:text-3xl font-bold text-paper">What Motivated Seller Leads Cost</h2>
+            <h2 className="mt-14 text-2xl sm:text-3xl font-bold text-paper">What Real Estate Investor Leads Have Cost</h2>
             <p className="mt-4 text-slate-300 leading-relaxed max-w-3xl">
               There is no price per lead. You pay your own ad spend plus a monthly management fee that is quoted after a strategy call. These are the ad costs per lead in campaigns we have published:
             </p>

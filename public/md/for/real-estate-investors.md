@@ -1,12 +1,12 @@
 ---
-title: "Buy Motivated Seller Leads: Off-Market Real Estate Deals"
-description: "Buy motivated seller leads that are exclusive to you: Meta ads in your own account, sellers qualified and called in 90 seconds. See costs and get a quote."
+title: "Lead Generation for Real Estate Investors: Exclusive Leads"
+description: "Lead generation for real estate investors: Meta ads in your own account, sellers qualified and called in 90 seconds. See published costs and get a quote."
 url: https://www.qualifiedleadsx.com/for/real-estate-investors
 ---
 
-# Buy Motivated Seller Leads & Off-Market Contracts
-Quick answer Rather than buying recycled shared lists from third-party lead brokers, we engineer a **done-for-you acquisition machine to buy and generate exclusive motivated seller leads** directly from Meta and paid social. Paired with sub-90-second phone triage, our system filters for high home equity, urgent timelines (probate, foreclosure, tax liens, landlord fatigue), and books sales-ready acquisition discovery calls at $180 to $350 per qualified call.
-Only need seller leads? See [motivated seller leads for real estate investors](https://www.qualifiedleadsx.com/motivated-seller-leads), with published costs per lead and how each seller is qualified.
+# Lead Generation for Real Estate Investors & Wholesalers
+Quick answer **Lead generation for real estate investors** is a done-for-you service, for investors and wholesalers who buy houses directly, that brings in exclusive seller inquiries from Meta ads in your own ad account in place of shared lists from lead brokers. Paired with sub-90-second phone triage, our system filters for high home equity, urgent timelines (probate, foreclosure, tax liens, landlord fatigue), and books sales-ready acquisition discovery calls at $180 to $350 per qualified call.
+Want to buy motivated seller leads or see pricing? See [motivated seller leads for real estate investors](https://www.qualifiedleadsx.com/motivated-seller-leads), with published costs per lead and how each seller is qualified.
 
 ## Why Buying Shared Lists Fails vs. Proprietary Direct-to-Seller Funnels
 
@@ -29,7 +29,7 @@ Acquisition ROI Multiple
 Every seller lead is routed, tagged and followed up automatically through our [CRM automation](https://www.qualifiedleadsx.com/crm-automation), so no inquiry waits for a callback.
 [Scale Off-Market Acquisitions](https://www.qualifiedleadsx.com/book-your-call#book) [Inspect Real Estate CPL Data →](https://www.qualifiedleadsx.com/benchmarks/cost-per-lead-by-industry)
 
-## How Buying Motivated Seller Leads From Us Works
+## How Lead Generation for Real Estate Investors Works
 
 You do not buy a list. We run Facebook and Instagram ads in an ad account you own, so each motivated seller lead is generated for you and sent to nobody else.
 - Step 1
@@ -53,7 +53,7 @@ Sellers answer questions on mortgage status, asking price, repairs and timeline 
 
 Each inquiry is called and texted while the seller still has the phone in hand, then routed to your CRM.
 
-## What Motivated Seller Leads Cost
+## What Real Estate Investor Leads Have Cost
 
 There is no price per lead. You pay your own ad spend plus a monthly management fee that is quoted after a strategy call. These are the ad costs per lead in campaigns we have published:
 | | Published campaign | Ad spend | Leads | Cost per lead
